@@ -1,0 +1,40 @@
+{
+  "source_sha256": "1caccd732ba007a6b7046c8eb8b73b3efc455a293f796445acbe2b746effe49c",
+  "formal_blocks": {
+    "prop:ensemble-delayed-contraction": "Proposition 1",
+    "def:cue-effect": "Definition 1",
+    "prop:cue-projection": "Proposition 2",
+    "prop:observer-only-reference": "Proposition 3"
+  },
+  "extension_sha256": "24910e73fd522217b353754bc4dd4ff21c2082f529c0f9c27a645a89616ce184",
+  "generative_sha256": "f5343b661f902d3d27fea62fdc9510fa549660dc839a49ffba99d0ccdb1f7a68",
+  "domain_check_sha256": "476c77661e7e53d3af7db1b130c6550653a8ff35419b60142ad0fd36d3ae9058",
+  "domain_proof_sha256": "8f921f0a687c2775613c93e0056bee5a315d857af68ef61d861b7b35090e88bf",
+  "market_sha256": "052a98f6478c742abb37647ba12ff5632cd5a24a666a769bd9547c5c4f1aace4",
+  "integration_sha256": "4b41d0ecdcf2607cf2fc5f47acf8d8c334be3424f0cf443111612eee8ecfb6b8",
+  "offline_sha256": "ae2265dbc6fdc92334ca59e9e131dfba02a1cb7f42ce38bc99ab6b6999657898",
+  "figures": 9,
+  "mathml": 121,
+  "numbered_equations": {
+    "ensemble-emission-update": "1",
+    "md894671ad875": "2",
+    "mcd7afecac12a": "3",
+    "m8f4953e2faf6": "4",
+    "cue-reference": "5",
+    "m5e24285ad9e2": "6",
+    "m451aa9d264e9": "7",
+    "m147cfb28a930": "8",
+    "md0883ca386be": "9",
+    "pairedrestore": "10"
+  },
+  "contact": "daniel@activeinference.institute",
+  "doi_status": "10.5281/zenodo.25247867 (reserved)",
+  "reserved_doi": "10.5281/zenodo.25247867",
+  "model_study_sha256": "e48ec437fa833bc871edabee4842d93815adbb1abf2848541df906db994c7f28",
+  "acquisition_sha256": "3537adda082bd14d30dd1daef18adff35869221fc65997676ea37fc648c92827",
+  "internal_links": 76,
+  "commit": "e9c2f6ac45c8d30e5f1ba537e4668c72edd85ee9",
+  "pdf_sha256": "ecbdc301c06e27161a0676f37e2dddeff8c867b969d85ba9d4bf9319349cfef7",
+  "pilot_sha256": "3a1ef19a9ee93398ea366c40973c65d7e783c35aabcf1cfdf5519ff6d9c4a358",
+  "robustness_sha256": "c258a67592adcb3c14c935e4f33caf7d1780893fa25416b9aee4291e4c0bf2ab"
+}
