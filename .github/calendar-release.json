@@ -1,0 +1,13 @@
+{
+  "anchors": [
+    "pyproject.toml",
+    "CITATION.cff",
+    "paper/gnn-domain-music.pdf",
+    "docs/release.md"
+  ],
+  "mode": "python",
+  "rationale": "The package follows the release date. The preprint DOI and its original evidence remain tied to the tagged revision.",
+  "repository": "ActiveInferenceInstitute/gnn-domain-music",
+  "schema": 1,
+  "tag": "v2026.12.16"
+}
