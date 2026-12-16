@@ -15,6 +15,1009 @@
     20480,
     40
   ],
+  "exploratory_sources": {
+    "exploratory/margins.json": {
+      "data": {
+        "primary": {
+          "phases": {
+            "mechanism": {
+              "break_even": null,
+              "deletion": {
+                "count": 283,
+                "excess": "48478804560170929/562949953421312",
+                "removed": "179187144523090663/1125899906842624",
+                "status": "erasable",
+                "survives": 282,
+                "threshold": "290563729338335/1125899906842624",
+                "total": "178938118491392687/1125899906842624",
+                "witness_sha256": "1233b1f5a3fdde23b18944bd605f9c4a0df5370c630336fda4d7c492df246592"
+              },
+              "gain": "178938118491392687/576460752303423488",
+              "recovery": "-424399162504367827/288230376151711744",
+              "recovery_deletion": {
+                "count": 446,
+                "excess": "306034349191954113/562949953421312",
+                "removed": "424623161055499057/562949953421312",
+                "status": "erasable",
+                "survives": 445,
+                "threshold": "33236774625433/70368744177664",
+                "total": "424399162504367827/562949953421312",
+                "witness_sha256": "d4818ff3b9de38593e18052f99f5193539f07184eb602af63b3b08289a8b5177"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_primary_mechanism"
+            },
+            "restored": {
+              "break_even": null,
+              "deletion": {
+                "count": 415,
+                "excess": "309471358383050459/1125899906842624",
+                "removed": "453531676425500739/1125899906842624",
+                "status": "erasable",
+                "survives": 414,
+                "threshold": "43391662060979/140737488355328",
+                "total": "453494262357489975/1125899906842624",
+                "witness_sha256": "ae74c3050bb55212b7b9d740c5cd7eab7e9ca54bc0feedef94756239b8c56c7e"
+              },
+              "gain": "453494262357489975/576460752303423488",
+              "recovery": "-90336525224166499/36028797018963968",
+              "recovery_deletion": {
+                "count": 464,
+                "excess": "67772041747951289/70368744177664",
+                "removed": "90356820445656661/70368744177664",
+                "status": "erasable",
+                "survives": 463,
+                "threshold": "194696368083667/281474976710656",
+                "total": "90336525224166499/70368744177664",
+                "witness_sha256": "7c41cfe641737922e14f040434c561b68a65bc52f3a0b7566dc5990adce50b2d"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_primary_restored"
+            },
+            "stress": {
+              "break_even": null,
+              "deletion": {
+                "count": 394,
+                "excess": "298814190986954917/1125899906842624",
+                "removed": "425469204371609229/1125899906842624",
+                "status": "erasable",
+                "survives": 393,
+                "threshold": "80364856208537/281474976710656",
+                "total": "212597884972268223/562949953421312",
+                "witness_sha256": "048fb5d0bae0cda3f8f7f1d7bbe48d06fbd308b2298cf6d348292854986581f9"
+              },
+              "gain": "212597884972268223/288230376151711744",
+              "recovery": "-41288935707257597/18014398509481984",
+              "recovery_deletion": {
+                "count": 454,
+                "excess": "247587094430871567/281474976710656",
+                "removed": "330463527147585863/281474976710656",
+                "status": "erasable",
+                "survives": 453,
+                "threshold": "45636802156781/70368744177664",
+                "total": "41288935707257597/35184372088832",
+                "witness_sha256": "4221d5d20cfa05be8c8303666a1f67fd2cdf01a198051aaccd032531c4aaaef1"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_primary_stress"
+            }
+          },
+          "question": "Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?",
+          "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+          "study": "04.primary",
+          "unit": "milliseconds of next beat period error"
+        },
+        "second": {
+          "phases": {
+            "mechanism": {
+              "break_even": null,
+              "deletion": {
+                "count": 402,
+                "excess": "702061141911200473/9007199254740992",
+                "removed": "1104382708622964961/9007199254740992",
+                "status": "erasable",
+                "survives": 401,
+                "threshold": "250199979298361/2251799813685248",
+                "total": "551941154332184121/4503599627370496",
+                "witness_sha256": "15c1d5b38812b7ff8b35302dd817023634ddf54cfda89d32aa8e4c2668c4ae9e"
+              },
+              "gain": "551941154332184121/2305843009213693952",
+              "recovery": "-1047/2048",
+              "recovery_deletion": {
+                "count": 446,
+                "excess": "206",
+                "removed": "1047/4",
+                "status": "erasable",
+                "survives": 445,
+                "threshold": "1/8",
+                "total": "1047/4",
+                "witness_sha256": "b7d3eadbc0573f91693b05e6aca2b64054d70fc687a966d79164874d7bd4b0b4"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_second_mechanism"
+            },
+            "restored": {
+              "break_even": null,
+              "deletion": {
+                "count": 332,
+                "excess": "476380760584079283/9007199254740992",
+                "removed": "891712726219358211/9007199254740992",
+                "status": "erasable",
+                "survives": 331,
+                "threshold": "312749974122951/2251799813685248",
+                "total": "890962126281463129/9007199254740992",
+                "witness_sha256": "1d0ecc3481ce68f8c5763336de6a332b1d8f13b4d67a35d800eaf60a97bc313c"
+              },
+              "gain": "890962126281463129/4611686018427387904",
+              "recovery": "-1911/4096",
+              "recovery_deletion": {
+                "count": 381,
+                "excess": "575/4",
+                "removed": "239",
+                "status": "erasable",
+                "survives": 380,
+                "threshold": "1/4",
+                "total": "1911/8",
+                "witness_sha256": "f1802b59718144cc383995ac5f8f0d83a168809a19eb8541bda77800b85bfdec"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_second_restored"
+            },
+            "stress": {
+              "break_even": null,
+              "deletion": {
+                "count": 162,
+                "excess": "139861788427783919/9007199254740992",
+                "removed": "464120961598459451/9007199254740992",
+                "status": "erasable",
+                "survives": 161,
+                "threshold": "1000799917193443/4503599627370496",
+                "total": "231184780871685467/4503599627370496",
+                "witness_sha256": "5a5b613bbb68680eb3b025a479dbf23408483e47e921b4bcc9cbb49a8b32a747"
+              },
+              "gain": "231184780871685467/2305843009213693952",
+              "recovery": "-675/2048",
+              "recovery_deletion": {
+                "count": 280,
+                "excess": "395/4",
+                "removed": "675/4",
+                "status": "erasable",
+                "survives": 279,
+                "threshold": "1/4",
+                "total": "675/4",
+                "witness_sha256": "1cd1aa92bd84f64f8edf81639b75b6c4527d136b28ffdd7937374be7bf85eb74"
+              },
+              "regime": "proposal",
+              "theorem": "StudyMargins.music_second_stress"
+            }
+          },
+          "question": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation?",
+          "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+          "study": "04.second",
+          "unit": "fraction of chord events assigned the wrong tonal center"
+        }
+      },
+      "sha256": "9493031bab9741e36eaf8b062453f44a77410298c618455a517b630265830022"
+    },
+    "exploratory/primary.json": {
+      "data": {
+        "arms": [
+          "delivery_recency",
+          "emission_recency"
+        ],
+        "cells": [
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 7,
+            "decisive": 512,
+            "gain": [
+              0.7375970840088211,
+              0.025394843548927064
+            ],
+            "rows_sha256": "4f8e9f231523796c91dcc1096fabb0109cb588123a3b528fa3ab3b20dcabee8a",
+            "value": 0.6,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 7,
+            "decisive": 512,
+            "gain": [
+              0.7470939765107419,
+              0.02532872576181901
+            ],
+            "rows_sha256": "3ab6797be68db3fafed5696926ccc8c24b4efb70b8efd6bd9aa5bf2c6fd3c10b",
+            "value": 0.555,
+            "within_context": {
+              "changed": {
+                "gain": 508,
+                "observation": 510,
+                "output": 510,
+                "output_without_score": 0,
+                "score": 510,
+                "score_without_gain": 2,
+                "score_without_output": 0,
+                "strict_rank_flip": 10,
+                "world": 510
+              },
+              "delta": [
+                0.009496892501920902,
+                0.00626151203836412
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 7,
+            "decisive": 512,
+            "gain": [
+              0.762083541267217,
+              0.025273357500658775
+            ],
+            "rows_sha256": "d97377a6b60e62a2194c4723b2603de264273cf74322b120aa1dab425770e34d",
+            "value": 0.51,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 20,
+                "world": 512
+              },
+              "delta": [
+                0.02448645725839589,
+                0.008629470786199555
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 7,
+            "decisive": 512,
+            "gain": [
+              0.7753243720497912,
+              0.024915416337046203
+            ],
+            "rows_sha256": "70368ed9907de5c5297f26ffea643fb4adf3002275cf7c93fae3de465fe27f40",
+            "value": 0.465,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 24,
+                "world": 512
+              },
+              "delta": [
+                0.03772728804097018,
+                0.00989219805358665
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 7,
+            "decisive": 512,
+            "gain": [
+              0.7866871431323231,
+              0.024794558907007064
+            ],
+            "rows_sha256": "77d3430155e87bab4fbd08ff4f387eacdd5b6ee63b2a1cad98d3742ec77f5c67",
+            "value": 0.42,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 29,
+                "world": 512
+              },
+              "delta": [
+                0.04909005912350205,
+                0.011071044972385884
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 164,
+                "world": 512
+              },
+              "delta": [
+                -0.6238098457632851,
+                0.02684331013808263
+              ]
+            },
+            "context": 2,
+            "decisive": 512,
+            "gain": [
+              0.11378723824553598,
+              0.00871424548656846
+            ],
+            "rows_sha256": "a82162e6e9348dc25157104e6e39c8224216d1ad1afb205186beca4e3a7c3248",
+            "value": 0.6,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 162,
+                "world": 512
+              },
+              "delta": [
+                -0.6356927543580309,
+                0.02665740574769981
+              ]
+            },
+            "context": 2,
+            "decisive": 512,
+            "gain": [
+              0.11140122215271107,
+              0.008428172696274999
+            ],
+            "rows_sha256": "f8e2f146b64df78c600fd68890bc3502ffd42e729bbf569caeb0fb002c3872a6",
+            "value": 0.555,
+            "within_context": {
+              "changed": {
+                "gain": 510,
+                "observation": 510,
+                "output": 510,
+                "output_without_score": 0,
+                "score": 510,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 52,
+                "world": 510
+              },
+              "delta": [
+                -0.0023860160928249018,
+                0.002643033175253484
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 156,
+                "world": 512
+              },
+              "delta": [
+                -0.6493878909302155,
+                0.026364587142396617
+              ]
+            },
+            "context": 2,
+            "decisive": 512,
+            "gain": [
+              0.1126956503370014,
+              0.00828733617198609
+            ],
+            "rows_sha256": "ef3ddb3f3cd2501310b32bf147112cfcb72a5d9e00d0879b5c279a606bd5fce7",
+            "value": 0.51,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 62,
+                "world": 512
+              },
+              "delta": [
+                -0.0010915879085345859,
+                0.0036519779387203916
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 155,
+                "world": 512
+              },
+              "delta": [
+                -0.6622895604003086,
+                0.026034346931352613
+              ]
+            },
+            "context": 2,
+            "decisive": 512,
+            "gain": [
+              0.1130348116494826,
+              0.008257156619083423
+            ],
+            "rows_sha256": "cb0420c32d5589344ac3a2f075a83b5cd625a55561a5d5fa82b57438f1f9cf1c",
+            "value": 0.465,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 69,
+                "world": 512
+              },
+              "delta": [
+                -0.0007524265960533703,
+                0.004145926304428393
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 142,
+                "world": 512
+              },
+              "delta": [
+                -0.6727844598277407,
+                0.025695518200800266
+              ]
+            },
+            "context": 2,
+            "decisive": 512,
+            "gain": [
+              0.1139026833045824,
+              0.008120830179758044
+            ],
+            "rows_sha256": "a366b31f50fd9f73d663d7cb67bdb1ee6a8057cf2fe86566df2c423e84b825e8",
+            "value": 0.42,
+            "within_context": {
+              "changed": {
+                "gain": 512,
+                "observation": 512,
+                "output": 512,
+                "output_without_score": 0,
+                "score": 512,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 77,
+                "world": 512
+              },
+              "delta": [
+                0.00011544505904642795,
+                0.004473509580818534
+              ]
+            }
+          }
+        ],
+        "contexts": [
+          7,
+          2
+        ],
+        "direction": "min",
+        "exploratory": true,
+        "factor": "cue_loss",
+        "interaction": [
+          -0.04897461406445562,
+          0.011872892701018295
+        ],
+        "labels": "e9aa6203b5eb298422854e66e16bb59f8ebe073e90533599e413428fe5a979c4",
+        "levels": [
+          0.6,
+          0.555,
+          0.51,
+          0.465,
+          0.42
+        ],
+        "n": 512,
+        "nuisance": "late_delay",
+        "protocol": "f9d3d178afce7b5f12019dc97a4853648cf1d5a3d23d1738d19884a6d0bc496c",
+        "question": "Does restoring cues matter when delayed cues arrive after only two beats?",
+        "registration": "1ead0fabe0277023c367a506633330f7583f801e",
+        "schema": "gnn-exploratory-sensitivity/v1",
+        "smoke": false,
+        "study": "04.primary",
+        "unit": "milliseconds of next beat period error"
+      },
+      "sha256": "d504f1aac92c799ac78140f8b3b9b01ccc0ea997b7a8a0883ebfdb4550b80f55"
+    },
+    "exploratory/second.json": {
+      "data": {
+        "arms": [
+          "cumulative_key",
+          "adaptive_key"
+        ],
+        "cells": [
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.76,
+            "decisive": 493,
+            "gain": [
+              0.10026041666666667,
+              0.00868461034755383
+            ],
+            "rows_sha256": "d1a214c10683e0c641a13b33679cbfd7f9ceba903151de46472f517b8f99096c",
+            "value": 0.23,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.76,
+            "decisive": 499,
+            "gain": [
+              0.12380642361111112,
+              0.008586797747999161
+            ],
+            "rows_sha256": "e6d6ce52949182dc177714785ebb2ea3907fc6643bbc9bcd4bbc2a00f05adf48",
+            "value": 0.205,
+            "within_context": {
+              "changed": {
+                "gain": 329,
+                "observation": 456,
+                "output": 389,
+                "output_without_score": 50,
+                "score": 339,
+                "score_without_gain": 10,
+                "score_without_output": 0,
+                "strict_rank_flip": 35,
+                "world": 456
+              },
+              "delta": [
+                0.023546006944444444,
+                0.004073394340350605
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.76,
+            "decisive": 494,
+            "gain": [
+              0.14567057291666666,
+              0.008530531568087866
+            ],
+            "rows_sha256": "06036270861b48f92ed420a5ee4b2579f4a8c62931eb598c496dce912685591e",
+            "value": 0.18,
+            "within_context": {
+              "changed": {
+                "gain": 435,
+                "observation": 506,
+                "output": 475,
+                "output_without_score": 32,
+                "score": 443,
+                "score_without_gain": 8,
+                "score_without_output": 0,
+                "strict_rank_flip": 64,
+                "world": 506
+              },
+              "delta": [
+                0.04541015625,
+                0.006060643304450004
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.76,
+            "decisive": 500,
+            "gain": [
+              0.16802300347222224,
+              0.008565601663431273
+            ],
+            "rows_sha256": "873dafd9c1879b635b63df85444d02fa9f7b4b93598387a4aa72736f76fe427b",
+            "value": 0.155,
+            "within_context": {
+              "changed": {
+                "gain": 481,
+                "observation": 512,
+                "output": 502,
+                "output_without_score": 12,
+                "score": 490,
+                "score_without_gain": 9,
+                "score_without_output": 0,
+                "strict_rank_flip": 90,
+                "world": 512
+              },
+              "delta": [
+                0.06776258680555555,
+                0.006977517225966047
+              ]
+            }
+          },
+          {
+            "arms_differ": 512,
+            "between_contexts": null,
+            "context": 0.76,
+            "decisive": 491,
+            "gain": [
+              0.19319661458333334,
+              0.007936183247204631
+            ],
+            "rows_sha256": "50e935b8f17664ca5edd3c93fd3a19a73bda0e509a3a5bf38569bb5392a61af5",
+            "value": 0.13,
+            "within_context": {
+              "changed": {
+                "gain": 492,
+                "observation": 512,
+                "output": 509,
+                "output_without_score": 7,
+                "score": 502,
+                "score_without_gain": 10,
+                "score_without_output": 0,
+                "strict_rank_flip": 95,
+                "world": 512
+              },
+              "delta": [
+                0.09293619791666667,
+                0.0072806834390053456
+              ]
+            }
+          },
+          {
+            "arms_differ": 497,
+            "between_contexts": {
+              "changed": {
+                "gain": 470,
+                "observation": 0,
+                "output": 507,
+                "output_without_score": 37,
+                "score": 470,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 94,
+                "world": 0
+              },
+              "delta": [
+                0.02593315972222222,
+                0.0066714733795022185
+              ]
+            },
+            "context": 0.93,
+            "decisive": 472,
+            "gain": [
+              0.1261935763888889,
+              0.005885448859308532
+            ],
+            "rows_sha256": "974488bc5117f8a6aa7434bc4b915b0fd810f21c211c9aef5ff33c8dcce29d0e",
+            "value": 0.23,
+            "within_context": {
+              "changed": {
+                "gain": 0,
+                "observation": 0,
+                "output": 0,
+                "output_without_score": 0,
+                "score": 0,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 0,
+                "world": 0
+              },
+              "delta": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "arms_differ": 500,
+            "between_contexts": {
+              "changed": {
+                "gain": 468,
+                "observation": 0,
+                "output": 507,
+                "output_without_score": 39,
+                "score": 468,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 83,
+                "world": 0
+              },
+              "delta": [
+                0.016384548611111112,
+                0.006615121242645985
+              ]
+            },
+            "context": 0.93,
+            "decisive": 480,
+            "gain": [
+              0.14019097222222224,
+              0.005816347453924783
+            ],
+            "rows_sha256": "60a3baf136c0948767cb26fa1ee3c91588546ae604212cd595b36d69561b60de",
+            "value": 0.205,
+            "within_context": {
+              "changed": {
+                "gain": 265,
+                "observation": 456,
+                "output": 307,
+                "output_without_score": 26,
+                "score": 281,
+                "score_without_gain": 16,
+                "score_without_output": 0,
+                "strict_rank_flip": 21,
+                "world": 456
+              },
+              "delta": [
+                0.013997395833333336,
+                0.0034492096706488984
+              ]
+            }
+          },
+          {
+            "arms_differ": 499,
+            "between_contexts": {
+              "changed": {
+                "gain": 474,
+                "observation": 0,
+                "output": 506,
+                "output_without_score": 32,
+                "score": 474,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 74,
+                "world": 0
+              },
+              "delta": [
+                0.007107204861111113,
+                0.0065008077196224276
+              ]
+            },
+            "context": 0.93,
+            "decisive": 477,
+            "gain": [
+              0.1527777777777778,
+              0.0059574042685328595
+            ],
+            "rows_sha256": "e6d44055d72e02ec617dc2199c539993b6e3106e7e27c74e9ca0824dcdf10ea0",
+            "value": 0.18,
+            "within_context": {
+              "changed": {
+                "gain": 385,
+                "observation": 506,
+                "output": 432,
+                "output_without_score": 26,
+                "score": 406,
+                "score_without_gain": 21,
+                "score_without_output": 0,
+                "strict_rank_flip": 37,
+                "world": 506
+              },
+              "delta": [
+                0.02658420138888889,
+                0.005188776603076016
+              ]
+            }
+          },
+          {
+            "arms_differ": 500,
+            "between_contexts": {
+              "changed": {
+                "gain": 474,
+                "observation": 0,
+                "output": 511,
+                "output_without_score": 37,
+                "score": 474,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 63,
+                "world": 0
+              },
+              "delta": [
+                -0.009494357638888888,
+                0.006277324305911066
+              ]
+            },
+            "context": 0.93,
+            "decisive": 485,
+            "gain": [
+              0.15852864583333334,
+              0.006139293905483091
+            ],
+            "rows_sha256": "48ee3be1c32fc7565e0001f32717a80c53c9bd77cf988752bd1d877ff7305d80",
+            "value": 0.155,
+            "within_context": {
+              "changed": {
+                "gain": 430,
+                "observation": 512,
+                "output": 471,
+                "output_without_score": 18,
+                "score": 453,
+                "score_without_gain": 23,
+                "score_without_output": 0,
+                "strict_rank_flip": 53,
+                "world": 512
+              },
+              "delta": [
+                0.03233506944444445,
+                0.006139813670603973
+              ]
+            }
+          },
+          {
+            "arms_differ": 496,
+            "between_contexts": {
+              "changed": {
+                "gain": 470,
+                "observation": 0,
+                "output": 510,
+                "output_without_score": 40,
+                "score": 470,
+                "score_without_gain": 0,
+                "score_without_output": 0,
+                "strict_rank_flip": 52,
+                "world": 0
+              },
+              "delta": [
+                -0.02891710069444444,
+                0.005877697744925637
+              ]
+            },
+            "context": 0.93,
+            "decisive": 480,
+            "gain": [
+              0.1642795138888889,
+              0.0057148997654360625
+            ],
+            "rows_sha256": "e6d74cb32406d8f80bed189f21e4bcc5972d22b636539bd43060ea335f8cbc68",
+            "value": 0.13,
+            "within_context": {
+              "changed": {
+                "gain": 457,
+                "observation": 512,
+                "output": 498,
+                "output_without_score": 16,
+                "score": 482,
+                "score_without_gain": 25,
+                "score_without_output": 0,
+                "strict_rank_flip": 51,
+                "world": 512
+              },
+              "delta": [
+                0.0380859375,
+                0.006007562289038288
+              ]
+            }
+          }
+        ],
+        "contexts": [
+          0.76,
+          0.93
+        ],
+        "direction": "min",
+        "exploratory": true,
+        "factor": "note_error",
+        "interaction": [
+          -0.054850260416666664,
+          0.005915342547424848
+        ],
+        "labels": "35686d65ab3fbb20ab0b8d060667654ccb91d83f6565086038651b161d6dc521",
+        "levels": [
+          0.23,
+          0.205,
+          0.18,
+          0.155,
+          0.13
+        ],
+        "n": 512,
+        "nuisance": "retention",
+        "protocol": "b41dedb58d5ebd3e3874ccf300271a91118eaa2a35f2ea2bdd9b6b2f0494b402",
+        "question": "Do cleaner notes still help when older harmony has more weight?",
+        "registration": "1ead0fabe0277023c367a506633330f7583f801e",
+        "schema": "gnn-exploratory-sensitivity/v1",
+        "smoke": false,
+        "study": "04.second",
+        "unit": "fraction of chord events assigned the wrong tonal center"
+      },
+      "sha256": "ecdae0de1f3e0e48876af82d16158eee76380f94d21dd9d8b997a0f315d3d581"
+    }
+  },
   "extension_summary": {
     "last_read_margin_exponent": -14,
     "percentile_interval_coverage": 0.95
@@ -14750,5 +15753,19 @@
       "regret": 0.03228,
       "stale_discount": 0.26004
     }
-  }
+  },
+  "sensitivity_design": [
+    180,
+    92160,
+    512,
+    60,
+    40,
+    50,
+    47,
+    366,
+    12,
+    7,
+    6,
+    1e-19
+  ]
 }

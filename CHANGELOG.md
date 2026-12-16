@@ -1,3 +1,11 @@
+# 2026.12.16 · Public preprint
+
+This release adds the two-factor sensitivity study, formal bounds for recovery weights and selective omission, primary-source comparisons, a cover based on the reported evidence and a versioned citation. The registered simulations and all earlier evidence remain unchanged. The new analysis reuses the public labels.
+
+## Historical integration snapshot
+
+The preceding snapshot introduced public registrations, matched interventions and independent native checks.
+
 # Version 2026.12.15.dev9
 
 Add separately registered independent validation, two fresh 512-world comparisons per study, paired Monte Carlo error, native backend checks and a revised manuscript. The 128-world ledgers are retained.

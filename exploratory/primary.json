@@ -1,0 +1,406 @@
+{
+  "arms": [
+    "delivery_recency",
+    "emission_recency"
+  ],
+  "cells": [
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 512,
+      "gain": [
+        0.7375970840088211,
+        0.025394843548927064
+      ],
+      "rows_sha256": "4f8e9f231523796c91dcc1096fabb0109cb588123a3b528fa3ab3b20dcabee8a",
+      "value": 0.6,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 512,
+      "gain": [
+        0.7470939765107419,
+        0.02532872576181901
+      ],
+      "rows_sha256": "3ab6797be68db3fafed5696926ccc8c24b4efb70b8efd6bd9aa5bf2c6fd3c10b",
+      "value": 0.555,
+      "within_context": {
+        "changed": {
+          "gain": 508,
+          "observation": 510,
+          "output": 510,
+          "output_without_score": 0,
+          "score": 510,
+          "score_without_gain": 2,
+          "score_without_output": 0,
+          "strict_rank_flip": 10,
+          "world": 510
+        },
+        "delta": [
+          0.009496892501920902,
+          0.00626151203836412
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 512,
+      "gain": [
+        0.762083541267217,
+        0.025273357500658775
+      ],
+      "rows_sha256": "d97377a6b60e62a2194c4723b2603de264273cf74322b120aa1dab425770e34d",
+      "value": 0.51,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 20,
+          "world": 512
+        },
+        "delta": [
+          0.02448645725839589,
+          0.008629470786199555
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 512,
+      "gain": [
+        0.7753243720497912,
+        0.024915416337046203
+      ],
+      "rows_sha256": "70368ed9907de5c5297f26ffea643fb4adf3002275cf7c93fae3de465fe27f40",
+      "value": 0.465,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 24,
+          "world": 512
+        },
+        "delta": [
+          0.03772728804097018,
+          0.00989219805358665
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 512,
+      "gain": [
+        0.7866871431323231,
+        0.024794558907007064
+      ],
+      "rows_sha256": "77d3430155e87bab4fbd08ff4f387eacdd5b6ee63b2a1cad98d3742ec77f5c67",
+      "value": 0.42,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 29,
+          "world": 512
+        },
+        "delta": [
+          0.04909005912350205,
+          0.011071044972385884
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 164,
+          "world": 512
+        },
+        "delta": [
+          -0.6238098457632851,
+          0.02684331013808263
+        ]
+      },
+      "context": 2,
+      "decisive": 512,
+      "gain": [
+        0.11378723824553598,
+        0.00871424548656846
+      ],
+      "rows_sha256": "a82162e6e9348dc25157104e6e39c8224216d1ad1afb205186beca4e3a7c3248",
+      "value": 0.6,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 162,
+          "world": 512
+        },
+        "delta": [
+          -0.6356927543580309,
+          0.02665740574769981
+        ]
+      },
+      "context": 2,
+      "decisive": 512,
+      "gain": [
+        0.11140122215271107,
+        0.008428172696274999
+      ],
+      "rows_sha256": "f8e2f146b64df78c600fd68890bc3502ffd42e729bbf569caeb0fb002c3872a6",
+      "value": 0.555,
+      "within_context": {
+        "changed": {
+          "gain": 510,
+          "observation": 510,
+          "output": 510,
+          "output_without_score": 0,
+          "score": 510,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 52,
+          "world": 510
+        },
+        "delta": [
+          -0.0023860160928249018,
+          0.002643033175253484
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 156,
+          "world": 512
+        },
+        "delta": [
+          -0.6493878909302155,
+          0.026364587142396617
+        ]
+      },
+      "context": 2,
+      "decisive": 512,
+      "gain": [
+        0.1126956503370014,
+        0.00828733617198609
+      ],
+      "rows_sha256": "ef3ddb3f3cd2501310b32bf147112cfcb72a5d9e00d0879b5c279a606bd5fce7",
+      "value": 0.51,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 62,
+          "world": 512
+        },
+        "delta": [
+          -0.0010915879085345859,
+          0.0036519779387203916
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 155,
+          "world": 512
+        },
+        "delta": [
+          -0.6622895604003086,
+          0.026034346931352613
+        ]
+      },
+      "context": 2,
+      "decisive": 512,
+      "gain": [
+        0.1130348116494826,
+        0.008257156619083423
+      ],
+      "rows_sha256": "cb0420c32d5589344ac3a2f075a83b5cd625a55561a5d5fa82b57438f1f9cf1c",
+      "value": 0.465,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 69,
+          "world": 512
+        },
+        "delta": [
+          -0.0007524265960533703,
+          0.004145926304428393
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 142,
+          "world": 512
+        },
+        "delta": [
+          -0.6727844598277407,
+          0.025695518200800266
+        ]
+      },
+      "context": 2,
+      "decisive": 512,
+      "gain": [
+        0.1139026833045824,
+        0.008120830179758044
+      ],
+      "rows_sha256": "a366b31f50fd9f73d663d7cb67bdb1ee6a8057cf2fe86566df2c423e84b825e8",
+      "value": 0.42,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 77,
+          "world": 512
+        },
+        "delta": [
+          0.00011544505904642795,
+          0.004473509580818534
+        ]
+      }
+    }
+  ],
+  "contexts": [
+    7,
+    2
+  ],
+  "direction": "min",
+  "exploratory": true,
+  "factor": "cue_loss",
+  "interaction": [
+    -0.04897461406445562,
+    0.011872892701018295
+  ],
+  "labels": "e9aa6203b5eb298422854e66e16bb59f8ebe073e90533599e413428fe5a979c4",
+  "levels": [
+    0.6,
+    0.555,
+    0.51,
+    0.465,
+    0.42
+  ],
+  "n": 512,
+  "nuisance": "late_delay",
+  "protocol": "f9d3d178afce7b5f12019dc97a4853648cf1d5a3d23d1738d19884a6d0bc496c",
+  "question": "Does restoring cues matter when delayed cues arrive after only two beats?",
+  "registration": "1ead0fabe0277023c367a506633330f7583f801e",
+  "schema": "gnn-exploratory-sensitivity/v1",
+  "smoke": false,
+  "study": "04.primary",
+  "unit": "milliseconds of next beat period error"
+}

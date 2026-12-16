@@ -2,7 +2,7 @@ paper:
   title: Timing and tonal inference in changing musical ensembles
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Four voices over 32 beats with a change at beat 17
+    alt: Paired mean gains with standard errors for Period error avoided and Tonal error avoided under two alternative settings.
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md
@@ -14,8 +14,8 @@ authors:
   email: daniel@activeinference.institute
   orcid: 0000-0001-6232-9096
 publication:
-  release_status: unreleased
-  doi_status: 10.5281/zenodo.25247867 (reserved)
+  release_status: published
+  doi: 10.5281/zenodo.25247867
 metadata:
   language: en
 manuscript_dir: docs/manuscript
