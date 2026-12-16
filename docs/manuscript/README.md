@@ -14,7 +14,7 @@ The [configuration](config.yaml) defines the cover and byline. The [bibliography
 
 ## Build from a clean revision
 
-Use a separate checkout of [docxology/template](https://github.com/docxology/template/tree/0fe518f39b79bd35e257d4f6ff518053d563a88a) at commit `0fe518f39b79bd35e257d4f6ff518053d563a88a` or a merge containing the identical Git tree `30248e8722ff73227b3c090829a57e913ef517f6`. The patch at `scripts/validation.patch` documents the historical renderer. Leave it unapplied for this build.
+Use a separate checkout of [the reviewed manuscript rendering source](https://github.com/docxology/template/tree/0fe518f39b79bd35e257d4f6ff518053d563a88a) at commit `0fe518f39b79bd35e257d4f6ff518053d563a88a` or a merge containing the identical Git tree `30248e8722ff73227b3c090829a57e913ef517f6`. The patch at `scripts/validation.patch` documents the historical renderer. Leave it unapplied for this build.
 
 Install Python 3.14 for the renderer, Python 3.14 or 3.15 for the experiments, Git, uv, Pandoc 3, pandoc-crossref, Poppler and TeX Live with XeLaTeX, BibTeX and kpsewhich. Prepare the locked environment before going offline.
 
