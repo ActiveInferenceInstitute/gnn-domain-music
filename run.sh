@@ -6,11 +6,8 @@ export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD/vendor:$PWD"
 "$PYTHON" -c 'import sys; sys.version_info >= (3,14) or sys.exit("Use Python 3.14 or 3.15")'
 case "${1:-check}" in
     validate) shift; exec "$PYTHON" -m gnn_research.validation "$@" ;;
-    inference) shift
-        case " $* " in
-          *" rxinfer "*|*"--backend=rxinfer "*) exec "$PYTHON" -m gnn_research.validation "$@" ;;
-          *) exec "$PYTHON" -m gnn_research.paired_inference "$@" ;;
-        esac ;;
+    round) shift; export PYTHONPATH="$PWD/public_core:$PYTHONPATH"; exec "$PYTHON" -m gnn_round "$@" ;;
+    inference) shift; export PYTHONPATH="$PWD/public_core:$PYTHONPATH"; exec "$PYTHON" -m gnn_round.native "$@" ;;
     study) shift
         case "${1:-}" in
           primary|second) exec "$PYTHON" -m gnn_research.validation "$@" ;;
@@ -47,7 +44,7 @@ case "${1:-check}" in
     robustness) exec "$PYTHON" scripts/robustness.py ;;
     paper) export PYTHON; exec sh scripts/render.sh ;;
     experiment) shift; exec "$PYTHON" experiment.py "$@" ;;
-    *) echo "Expected study, full, quick, simulate, recover, profile, check, model, experiment, evidence, robustness, or paper" >&2; exit 2 ;;
+    *) echo "Expected round, inference, study, full, quick, simulate, recover, profile, check, model, experiment, evidence, robustness, or paper" >&2; exit 2 ;;
 esac
 "$PYTHON" -m unittest discover -s tests -v
 "$PYTHON" reference.py --check

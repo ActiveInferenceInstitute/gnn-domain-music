@@ -1,0 +1,16 @@
+{
+  "execute": "608c50a666624be240fec8103fddaab24acccf08",
+  "files": {
+    "public_core/gnn_execute/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "public_core/gnn_execute/NOTICE": "725e540b61ed030ffa87854f6b99e41e127322cc22f03666f653df02f1acfa81",
+    "public_core/gnn_execute/__init__.py": "a1473224b907fca34ae1161df577dec166ef33c76aa40dcbabb65717170f4306",
+    "public_core/gnn_execute/jsonio.py": "5c2713410af4a0825afa49873590569a4fa537f1efa39f3b207ab166a88963f8",
+    "public_core/gnn_execute/study.py": "c3482880bfcb5e9d2fbaac12d0dceb062f316058f63bfcad4acc1ff54e52fb56",
+    "public_core/gnn_round/__init__.py": "e196d9bd3bb1520b813c161b51a37b665162247881c42034501dd2af1f1cf6cb",
+    "public_core/gnn_round/__main__.py": "6bf36bc9db4ac1c316e7a20cefd77b99babafd8e1e003092d278d11ab76d3b50",
+    "public_core/gnn_round/experiment.py": "a316dd099da1260fc31c0eb4d49d52be0f0eb2faf391321401142e012252c371",
+    "public_core/gnn_round/native.py": "44d6786ff48c4d9deeab017f0ee7c63200f2b13cc5c2110b77ef47e40aa59624",
+    "public_core/gnn_round/test_round.py": "d7a7519512ec6910b2762d4ee8dc79359bfd1e92f27eabf5c0713371dfd3afe1"
+  },
+  "schema": "gnn-runner/v2"
+}
