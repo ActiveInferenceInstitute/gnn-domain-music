@@ -1,5 +1,5 @@
 {
-  "source_sha256": "1caccd732ba007a6b7046c8eb8b73b3efc455a293f796445acbe2b746effe49c",
+  "source_sha256": "f99cf73682ebbc91b9ccc6b1878adc6aa2e38970253ec0397dc42c6c901d6400",
   "formal_blocks": {
     "prop:ensemble-delayed-contraction": "Proposition 1",
     "def:cue-effect": "Definition 1",
@@ -12,9 +12,9 @@
   "domain_proof_sha256": "8f921f0a687c2775613c93e0056bee5a315d857af68ef61d861b7b35090e88bf",
   "market_sha256": "052a98f6478c742abb37647ba12ff5632cd5a24a666a769bd9547c5c4f1aace4",
   "integration_sha256": "4b41d0ecdcf2607cf2fc5f47acf8d8c334be3424f0cf443111612eee8ecfb6b8",
-  "offline_sha256": "ae2265dbc6fdc92334ca59e9e131dfba02a1cb7f42ce38bc99ab6b6999657898",
+  "offline_sha256": "b7034dd0dddd89f41fb13e66173a270d9e5f19dee88d3f644e1adfac97943483",
   "figures": 9,
-  "mathml": 121,
+  "mathml": 137,
   "numbered_equations": {
     "ensemble-emission-update": "1",
     "md894671ad875": "2",
@@ -25,16 +25,19 @@
     "m451aa9d264e9": "7",
     "m147cfb28a930": "8",
     "md0883ca386be": "9",
-    "pairedrestore": "10"
+    "pairedrestore": "10",
+    "twofactors": "11",
+    "recoverysign": "12",
+    "omitpairs": "13"
   },
   "contact": "daniel@activeinference.institute",
-  "doi_status": "10.5281/zenodo.25247867 (reserved)",
-  "reserved_doi": "10.5281/zenodo.25247867",
+  "doi_status": "10.5281/zenodo.25247867",
+  "manuscript_doi": "10.5281/zenodo.25247867",
   "model_study_sha256": "e48ec437fa833bc871edabee4842d93815adbb1abf2848541df906db994c7f28",
   "acquisition_sha256": "3537adda082bd14d30dd1daef18adff35869221fc65997676ea37fc648c92827",
-  "internal_links": 76,
-  "commit": "e9c2f6ac45c8d30e5f1ba537e4668c72edd85ee9",
-  "pdf_sha256": "ecbdc301c06e27161a0676f37e2dddeff8c867b969d85ba9d4bf9319349cfef7",
+  "internal_links": 87,
+  "commit": "d29b5bf8073734a090a899dc67e48cc4dd0fe4fc",
+  "pdf_sha256": "4821b7720c2c4c06060951c33a78966d24757e3416df9c3c7a9b3d12dccd4487",
   "pilot_sha256": "3a1ef19a9ee93398ea366c40973c65d7e783c35aabcf1cfdf5519ff6d9c4a358",
   "robustness_sha256": "c258a67592adcb3c14c935e4f33caf7d1780893fa25416b9aee4291e4c0bf2ab"
 }
