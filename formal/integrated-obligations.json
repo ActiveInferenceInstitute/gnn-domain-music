@@ -1,0 +1,40 @@
+{
+  "module": "59d32f876e351a5e238d1861e2181937c135230a2777e135bb61c2ab3a8bb127",
+  "repository": "gnn-domain-music",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "For two ordered period forecasts, the longer forecast reduces absolute error exactly when the realized next period exceeds their midpoint. Opposite signed errors can cancel in the bias while absolute loss remains positive.",
+      "sources": {
+        "settings/primary.json": "767f1f81a45000f1277b67bb632062ebe543f5b2ae1ea7a231cebdd481d7d552",
+        "studies/primary/design.json": "68ec6c9028e165bf46398f189140b2ce0c0dcd878260f6c529efc48329b51654",
+        "studies/primary/intervention.json": "d2d332acb673d9194dc0f57221e3323d0c84d35908389ebea383b0b0be2bb271",
+        "studies/primary/jax_policy.py": "18fd6497e901852a903c086c495b82693e2e44a9966cfd9d21257744b51f9a44",
+        "studies/primary/model.gnn.md": "4ccb0b5a4bc9b9eb4bc9472f152691630fdbce97be4ce50e31b1cc96888c00e2",
+        "studies/primary/operators.py": "055077dd617502672a37410787dab265b0dc51baa11b9a830de99e79b2343404",
+        "studies/primary/validation.py": "0cfa56264d7faf84864e116e6b0116549899573a0f12721da5dcbab8271df2fc"
+      },
+      "theorems": [
+        "Integrated.Music.primary_period",
+        "Integrated.Music.primary_zero_bias"
+      ]
+    },
+    "second": {
+      "claim": "For tonics encoded from zero through eleven, circular distance vanishes exactly on a correct label. One-semitone and six-semitone errors incur the same classification loss despite their different pitch distances.",
+      "sources": {
+        "settings/second.json": "e866736459d850e18ccd0681b2f0abfd19a772a5146977baec58806113bd50c9",
+        "studies/second/design.json": "7970faca1eace62f1547eba541b84cfbd7dc645a789b39abce27b166cdcb2158",
+        "studies/second/intervention.json": "0629506fc6c2cde74b65c4e196e48c5567345389b9ac931a48ee7f0c1e8aeb1f",
+        "studies/second/jax_policy.py": "03196e203563ce0f38b546a02fdaa9ee0ef218f6c7d55a950a9b8274a89e8b04",
+        "studies/second/model.gnn.md": "132926fb89b3226bcaefbcccb86dfe3ec7706ab82296ac2fd868d2143abae0c4",
+        "studies/second/operators.py": "c5adb6e9f624cf54b89697a22eb8b296ee35614e637e4e169ee16929787443b4",
+        "studies/second/validation.py": "fcbc9353811beb6e93235c313cc09bb4ab43bbdeb7d92840e6cbd2ce8fec7414"
+      },
+      "theorems": [
+        "Integrated.Music.second_classification",
+        "Integrated.Music.second_distance_tie"
+      ]
+    }
+  }
+}

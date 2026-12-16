@@ -9,6 +9,12 @@
     3.14,
     3.15
   ],
+  "design_counts": [
+    512,
+    10240,
+    20480,
+    40
+  ],
   "extension_summary": {
     "last_read_margin_exponent": -14,
     "percentile_interval_coverage": 0.95
@@ -13840,6 +13846,94 @@
       },
       "sha256": "11c2d34d03dd35ae36c54825189b6b67c6b05916c9483b5e6c0053daabc3a43b"
     },
+    "studies/primary/protocol.json": {
+      "data": {
+        "baseline": "delivery_recency",
+        "direction": "min",
+        "inputs": {
+          "docs/registration.md": "eded8cb5d342bc2216cb194e83177a8a65ee3d59817a6687ca8744d4ccdff281",
+          "methods.lock.json": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+          "round.lock.json": "efc86d61663aa761bab40800c9e85e0d631dd2dd2643f7fc65b8b55f6c68d700",
+          "run.sh": "f65f2f467eb80191e61119d848cf46c80f06f31734f65ed7b1e7b6652c45a592",
+          "scripts/generative.py": "cdba599402689aef9d96e21dcac5a2f0d622a6599e2160ddc8f61bcb67004bb6",
+          "src/gnn_ensemble_music/__init__.py": "2f5234eddedd9a70eec7a23994c10b0a4fb888c39cd8ab94632c9c2c89d60c07",
+          "src/gnn_ensemble_music/binding.py": "64a1535598d0905e47c2da1a6a64ccf2404932cd0d7d92794975513637bc7ff1",
+          "src/gnn_ensemble_music/clock.py": "ea37bde3a19428a60d10e2ecf7cf2767dac6eebadb818c2dda5a3af61af28e1b",
+          "src/gnn_ensemble_music/coupling.py": "59a6b6d28fa53987a06e436016c018bd74a729de2f6bada450c18c416f82581b",
+          "src/gnn_ensemble_music/onset.py": "46c30b1d1701161ab8c11d90d0cc18974618cb7fb7e56584ec79de76ea046c5f",
+          "src/gnn_ensemble_music/simulation.py": "e55183af0b51b5fd8263b683245981af143b8dce3c3a835bd595b2893c0cdd47",
+          "studies/primary/binding.json": "66ef7a7e11d1e725b9a3cd12074189378d779a08c32dbfe6034d3a816aee4140",
+          "studies/primary/design.json": "68ec6c9028e165bf46398f189140b2ce0c0dcd878260f6c529efc48329b51654",
+          "studies/primary/intervention.json": "d2d332acb673d9194dc0f57221e3323d0c84d35908389ebea383b0b0be2bb271",
+          "studies/primary/jax_policy.py": "18fd6497e901852a903c086c495b82693e2e44a9966cfd9d21257744b51f9a44",
+          "studies/primary/validation.py": "0cfa56264d7faf84864e116e6b0116549899573a0f12721da5dcbab8271df2fc"
+        },
+        "intervention": {
+          "factor": "cue_loss",
+          "question": "Can recovering dropped cues compensate for delayed evidence under a tempo shock?",
+          "restored": 0.42,
+          "stress": 0.6
+        },
+        "n": 512,
+        "plan": "8ac550b66c87cada077abd6951cdcd508a33902f1df5a3b36937186537276171",
+        "proposal": "emission_recency",
+        "question": "Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?",
+        "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+        "scenarios": [
+          "mechanism",
+          "stress",
+          "restored"
+        ],
+        "schema": "gnn-preregistration/v2",
+        "study": "04.primary",
+        "unit": "milliseconds of next beat period error"
+      },
+      "sha256": "f9d3d178afce7b5f12019dc97a4853648cf1d5a3d23d1738d19884a6d0bc496c"
+    },
+    "studies/second/protocol.json": {
+      "data": {
+        "baseline": "cumulative_key",
+        "direction": "min",
+        "inputs": {
+          "docs/registration.md": "eded8cb5d342bc2216cb194e83177a8a65ee3d59817a6687ca8744d4ccdff281",
+          "methods.lock.json": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+          "round.lock.json": "efc86d61663aa761bab40800c9e85e0d631dd2dd2643f7fc65b8b55f6c68d700",
+          "run.sh": "f65f2f467eb80191e61119d848cf46c80f06f31734f65ed7b1e7b6652c45a592",
+          "scripts/generative.py": "cdba599402689aef9d96e21dcac5a2f0d622a6599e2160ddc8f61bcb67004bb6",
+          "src/gnn_ensemble_music/__init__.py": "2f5234eddedd9a70eec7a23994c10b0a4fb888c39cd8ab94632c9c2c89d60c07",
+          "src/gnn_ensemble_music/binding.py": "64a1535598d0905e47c2da1a6a64ccf2404932cd0d7d92794975513637bc7ff1",
+          "src/gnn_ensemble_music/clock.py": "ea37bde3a19428a60d10e2ecf7cf2767dac6eebadb818c2dda5a3af61af28e1b",
+          "src/gnn_ensemble_music/coupling.py": "59a6b6d28fa53987a06e436016c018bd74a729de2f6bada450c18c416f82581b",
+          "src/gnn_ensemble_music/onset.py": "46c30b1d1701161ab8c11d90d0cc18974618cb7fb7e56584ec79de76ea046c5f",
+          "src/gnn_ensemble_music/simulation.py": "e55183af0b51b5fd8263b683245981af143b8dce3c3a835bd595b2893c0cdd47",
+          "studies/second/binding.json": "709808186b8d4243eb81909ed2e15ae36455645a10f9ddd99dc9e57667c2c4a8",
+          "studies/second/design.json": "7970faca1eace62f1547eba541b84cfbd7dc645a789b39abce27b166cdcb2158",
+          "studies/second/intervention.json": "0629506fc6c2cde74b65c4e196e48c5567345389b9ac931a48ee7f0c1e8aeb1f",
+          "studies/second/jax_policy.py": "03196e203563ce0f38b546a02fdaa9ee0ef218f6c7d55a950a9b8274a89e8b04",
+          "studies/second/validation.py": "fcbc9353811beb6e93235c313cc09bb4ab43bbdeb7d92840e6cbd2ce8fec7414"
+        },
+        "intervention": {
+          "factor": "note_error",
+          "question": "Does cleaner pitch evidence change the benefit of discounting older notes?",
+          "restored": 0.13,
+          "stress": 0.23
+        },
+        "n": 512,
+        "plan": "7a9c1950d45267eded79eda491372c16c350e674a1bd688533531106b66b1102",
+        "proposal": "adaptive_key",
+        "question": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation?",
+        "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+        "scenarios": [
+          "mechanism",
+          "stress",
+          "restored"
+        ],
+        "schema": "gnn-preregistration/v2",
+        "study": "04.second",
+        "unit": "fraction of chord events assigned the wrong tonal center"
+      },
+      "sha256": "b41dedb58d5ebd3e3874ccf300271a91118eaa2a35f2ea2bdd9b6b2f0494b402"
+    },
     "tests/expected.json": {
       "data": {
         "case": "04-ensemble-music",
@@ -14251,6 +14345,380 @@
       -0.09592,
       0.01857
     ]
+  },
+  "prospective_tables": {
+    "primary": [
+      0.4272,
+      0.02877,
+      0.04909,
+      0.01107,
+      0.3104,
+      0.01568,
+      -1.472,
+      0.03989,
+      0.7867,
+      0.02479,
+      -2.507,
+      0.06304,
+      0.7376,
+      0.02539,
+      -2.292,
+      0.06326
+    ],
+    "second": [
+      -0.1391,
+      0.008748,
+      0.09294,
+      0.007281,
+      0.2394,
+      0.007327,
+      -0.5112,
+      0.01326,
+      0.1932,
+      0.007936,
+      -0.4666,
+      0.01541,
+      0.1003,
+      0.008685,
+      -0.3296,
+      0.0161
+    ]
+  },
+  "public_round": {
+    "studies": {
+      "primary": {
+        "labels": "e9aa6203b5eb298422854e66e16bb59f8ebe073e90533599e413428fe5a979c4",
+        "phases": {
+          "mechanism": {
+            "changed": 512,
+            "changed_ties": 0,
+            "gain": [
+              0.3104081548941385,
+              0.015676964289915857
+            ],
+            "losses": 100,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  412.5,
+                  100.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  512.5,
+                  0.5
+                ],
+                "predictive": [
+                  0.8033098503243162,
+                  0.0009746588693957392,
+                  0.19571549080628797
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  413.0,
+                  101.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  513.0,
+                  1.0
+                ],
+                "predictive": [
+                  0.8019387121682385,
+                  0.0019455252918288979,
+                  0.19611576253993254
+                ]
+              }
+            },
+            "recovery": [
+              -1.4724303807624455,
+              0.03988641003551079
+            ],
+            "ties": 0,
+            "wins": 412
+          },
+          "restored": {
+            "changed": 512,
+            "changed_ties": 0,
+            "gain": [
+              0.7866871431323231,
+              0.024794558907007064
+            ],
+            "losses": 35,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  477.5,
+                  35.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  512.5,
+                  0.5
+                ],
+                "predictive": [
+                  0.9298920085572387,
+                  0.0009746588693957392,
+                  0.06913333257336549
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  478.0,
+                  36.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  513.0,
+                  1.0
+                ],
+                "predictive": [
+                  0.9281518266741356,
+                  0.0019455252918288979,
+                  0.06990264803403541
+                ]
+              }
+            },
+            "recovery": [
+              -2.507342256712522,
+              0.06304150820004928
+            ],
+            "ties": 0,
+            "wins": 477
+          },
+          "stress": {
+            "changed": 512,
+            "changed_ties": 0,
+            "gain": [
+              0.7375970840088211,
+              0.025394843548927064
+            ],
+            "losses": 42,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  470.5,
+                  42.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  512.5,
+                  0.5
+                ],
+                "predictive": [
+                  0.9162600838244626,
+                  0.0009746588693957392,
+                  0.0827652573061417
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  471.0,
+                  43.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  513.0,
+                  1.0
+                ],
+                "predictive": [
+                  0.9145596451119622,
+                  0.0019455252918288979,
+                  0.08349482959620891
+                ]
+              }
+            },
+            "recovery": [
+              -2.291996354223258,
+              0.0632616799911287
+            ],
+            "ties": 0,
+            "wins": 470
+          }
+        },
+        "protocol": "f9d3d178afce7b5f12019dc97a4853648cf1d5a3d23d1738d19884a6d0bc496c",
+        "restoration": [
+          0.04909005912350205,
+          0.011071044972385884
+        ],
+        "schema": "gnn-public-pairs/v2",
+        "shift": [
+          0.42718892911468254,
+          0.02877223214715044
+        ],
+        "study": "04.primary"
+      },
+      "second": {
+        "labels": "35686d65ab3fbb20ab0b8d060667654ccb91d83f6565086038651b161d6dc521",
+        "phases": {
+          "mechanism": {
+            "changed": 512,
+            "changed_ties": 11,
+            "gain": [
+              0.23936631944444445,
+              0.00732694919969514
+            ],
+            "losses": 42,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  459.5,
+                  42.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  501.5,
+                  11.5
+                ],
+                "predictive": [
+                  0.8948193580454014,
+                  0.022417153996101225,
+                  0.08276348795849744
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  460.0,
+                  43.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  502.0,
+                  12.0
+                ],
+                "predictive": [
+                  0.8931624262208848,
+                  0.023346303501945553,
+                  0.08349127027716964
+                ]
+              }
+            },
+            "recovery": [
+              -0.51123046875,
+              0.013259394401356149
+            ],
+            "ties": 11,
+            "wins": 459
+          },
+          "restored": {
+            "changed": 512,
+            "changed_ties": 21,
+            "gain": [
+              0.19319661458333334,
+              0.007936183247204631
+            ],
+            "losses": 65,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  426.5,
+                  65.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  491.5,
+                  21.5
+                ],
+                "predictive": [
+                  0.8305391131396693,
+                  0.041910331384015675,
+                  0.12755055547631503
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  427.0,
+                  66.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  492.0,
+                  22.0
+                ],
+                "predictive": [
+                  0.8290542300376478,
+                  0.04280155642023342,
+                  0.12814421354211877
+                ]
+              }
+            },
+            "recovery": [
+              -0.466552734375,
+              0.01541400972747964
+            ],
+            "ties": 21,
+            "wins": 426
+          },
+          "stress": {
+            "changed": 512,
+            "changed_ties": 19,
+            "gain": [
+              0.10026041666666667,
+              0.00868461034755383
+            ],
+            "losses": 142,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  351.5,
+                  142.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  493.5,
+                  19.5
+                ],
+                "predictive": [
+                  0.6844916779127305,
+                  0.03801169590643272,
+                  0.2774966261808368
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  352.0,
+                  143.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  494.0,
+                  20.0
+                ],
+                "predictive": [
+                  0.6834414180717683,
+                  0.03891050583657585,
+                  0.2776480760916558
+                ]
+              }
+            },
+            "recovery": [
+              -0.32958984375,
+              0.016096478138706745
+            ],
+            "ties": 19,
+            "wins": 351
+          }
+        },
+        "protocol": "b41dedb58d5ebd3e3874ccf300271a91118eaa2a35f2ea2bdd9b6b2f0494b402",
+        "restoration": [
+          0.09293619791666667,
+          0.0072806834390053456
+        ],
+        "schema": "gnn-public-pairs/v2",
+        "shift": [
+          -0.13910590277777776,
+          0.00874789883075355
+        ],
+        "study": "04.second"
+      }
+    }
   },
   "renderer_interpreter": 3.14,
   "report_display": {

@@ -137,3 +137,53 @@ A prospective listening test would compare listener judgments with annotations b
 Stress changed the mean gain by -0.1306 (paired SE 0.008917). The complete policy outputs differed in 512 mechanism worlds and 512 stress worlds. The recovery endpoint was key misclassification fraction during the first eight chords after the modulation. Its proposed-minus-comparator contrast was -0.4858 under the mechanism and -0.2815 under stress.
 
 Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.6826 to 0.6815.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## Tempo forecasting under delayed and missing cues
+
+Can recovering dropped cues compensate for delayed evidence under a tempo shock? The diagnostic changes `cue_loss` from 0.6 to 0.42. We measure gain in milliseconds of next beat period error.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.3104 (0.01568) | 412 | 0 | 100 | 0 |
+| Stress | 0.7376 (0.02539) | 470 | 0 | 42 | 0 |
+| Restored | 0.7867 (0.02479) | 477 | 0 | 35 | 0 |
+
+Stress minus mechanism was 0.4272 (0.02877). Restoration minus stress was 0.04909 (0.01107). The recovery endpoint was mean absolute next-period error for six forecasts targeting the post-checkpoint beats. Its stress difference, proposed minus baseline, was −2.292 (0.06326).
+
+Reducing cue loss barely moved the advantage of weighting by emission time. Reports still arrived late. This leaves the timing of surviving reports as a separate explanation for the forecasting difference.
+
+**Decision boundary.** For two ordered period forecasts, the longer forecast reduces absolute error exactly when the realized next period exceeds their midpoint. Opposite signed errors can cancel in the bias while absolute loss remains positive.
+
+## Harmonic inference after modulation
+
+Does cleaner pitch evidence change the benefit of discounting older notes? The diagnostic changes `note_error` from 0.23 to 0.13. We measure gain in fraction of chord events assigned the wrong tonal center.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.2394 (0.007327) | 459 | 11 | 42 | 11 |
+| Stress | 0.1003 (0.008685) | 351 | 19 | 142 | 19 |
+| Restored | 0.1932 (0.007936) | 426 | 21 | 65 | 21 |
+
+Stress minus mechanism was −0.1391 (0.008748). Restoration minus stress was 0.09294 (0.007281). The recovery endpoint was key misclassification fraction during the first eight chords after the modulation. Its stress difference, proposed minus baseline, was −0.3296 (0.0161).
+
+Reducing note corruption nearly doubled the gain from adaptive key inference in this setting. Accurate recent notes make it easier to distinguish a modulation from an isolated outlier.
+
+**Decision boundary.** For tonics encoded from zero through eleven, circular distance vanishes exactly on a correct label. One-semitone and six-semitone errors incur the same classification loss despite their different pitch distances.
+
+## Limits of the comparison
+
+The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.

@@ -90,4 +90,14 @@ record["printed_inference"] = {
         row["shift"]["mean"][0], row["shift"]["sd"][0])]
     for key, row in posteriors.items()
 }
+record["public_round"] = json.loads((BASE / "evidence/public-summary.json").read_bytes())
+record["design_counts"] = [512, 10240, 20480, 40]
+record["prospective_tables"] = {}
+for name, study in record["public_round"]["studies"].items():
+    contrasts = [study["shift"], study["restoration"]]
+    for phase in study["phases"].values():
+        contrasts += [phase["gain"], phase["recovery"]]
+    record["prospective_tables"][name] = [float(format(x,".4g")) for values in contrasts for x in values]
+for f in sorted((BASE / "studies").glob("*/protocol.json")):
+    record["inputs"][str(f.relative_to(BASE))] = {"sha256": sha256(f.read_bytes()).hexdigest(),"data":json.loads(f.read_bytes())}
 (out / "measurements.json").write_text(json.dumps(record,sort_keys=True,allow_nan=False,indent=2)+"\n")

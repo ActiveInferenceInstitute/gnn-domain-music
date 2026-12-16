@@ -1,8 +1,8 @@
 # Developer guide
 
-[Project entry](../README.md) · [Model and event order](methods.md) · [Implementation handoff](HANDOFF.md) · [Working agreement](../AGENTS.md)
+[Project entry](../README.md) · [Model and event order](methods.md) · [Contribute](HANDOFF.md) · [Working agreement](../AGENTS.md)
 
-Run the offline gate with `PYTHON=python3.12 sh run.sh` and `PYTHON=python3.13 sh run.sh`. The gate discovers both the v1 controls and domain tests. No dependencies, setup credentials, sibling clones or recorded performances are required.
+Run the offline checks from the root with `PYTHON=python3.15 sh run.sh check` and `PYTHON=python3.14 sh run.sh check`. Git and a POSIX shell are required. The reference path works from this checkout alone. See [the paper](../paper/gnn-domain-music.pdf) and [the build guide](manuscript/README.md) for the separate rendering prerequisites. The [study descriptions](../studies/synthesis.md) explain the paired comparisons. Use `--sample` to select the dataset independently of the backend. The original control and its fixtures are documented below.
 
 Verify the domain specification with `python3 experiment.py --check-model`. Generate the public and evaluator traces with `python3 experiment.py --config fixtures/small.json --seed 17 --output output/run-17.json`. Keep the two trace files paired when evaluating forecasts. Their shared model and configuration digests describe the experiment, and the evaluator's public hash identifies the corresponding output after the execution field is removed.
 
