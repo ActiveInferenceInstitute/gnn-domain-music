@@ -1,0 +1,218 @@
+{
+  "classification_unit": "probability of error",
+  "input_sha256": "3537adda082bd14d30dd1daef18adff35869221fc65997676ea37fc648c92827",
+  "price_unit": "nats",
+  "scenarios": {
+    "labels_permuted": {
+      "calibrated_max_fee_nats": 0.227759020076,
+      "coarse_error": "1913/12500",
+      "decoder_penalty_nats": 1.040141036632,
+      "discount_nats": 0.0,
+      "extra_error": "0",
+      "extra_error_decimal": 0.0,
+      "fine": [
+        [
+          41,
+          9
+        ],
+        [
+          7,
+          43
+        ]
+      ],
+      "fine_error": "1913/12500",
+      "information_nats": 0.227759020076,
+      "postprocessor": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "prior": "163/500",
+      "recoverable": true,
+      "separation": null,
+      "stale_discount_nats": 1.040141036632,
+      "stale_max_fee_nats": -0.812382016556,
+      "swap": "1",
+      "transformed": [
+        [
+          9,
+          41
+        ],
+        [
+          43,
+          7
+        ]
+      ]
+    },
+    "no_corruption": {
+      "calibrated_max_fee_nats": 0.227759020076,
+      "coarse_error": "1913/12500",
+      "decoder_penalty_nats": 0.0,
+      "discount_nats": 0.0,
+      "extra_error": "0",
+      "extra_error_decimal": 0.0,
+      "fine": [
+        [
+          41,
+          9
+        ],
+        [
+          7,
+          43
+        ]
+      ],
+      "fine_error": "1913/12500",
+      "information_nats": 0.227759020076,
+      "postprocessor": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "prior": "163/500",
+      "recoverable": true,
+      "separation": null,
+      "stale_discount_nats": 0.0,
+      "stale_max_fee_nats": 0.227759020076,
+      "swap": "0",
+      "transformed": [
+        [
+          41,
+          9
+        ],
+        [
+          7,
+          43
+        ]
+      ]
+    },
+    "randomized": {
+      "calibrated_max_fee_nats": 0.0,
+      "coarse_error": "163/500",
+      "decoder_penalty_nats": 0.29231149824,
+      "discount_nats": 0.227759020076,
+      "extra_error": "1081/6250",
+      "extra_error_decimal": 0.17296,
+      "fine": [
+        [
+          41,
+          9
+        ],
+        [
+          7,
+          43
+        ]
+      ],
+      "fine_error": "1913/12500",
+      "information_nats": 0.227759020076,
+      "postprocessor": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "prior": "163/500",
+      "recoverable": false,
+      "separation": {
+        "payoff": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "target": "21/25",
+        "upper_bound": "1/2"
+      },
+      "stale_discount_nats": 0.520070518316,
+      "stale_max_fee_nats": -0.29231149824,
+      "swap": "1/2",
+      "transformed": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "skip_early": {
+      "calibrated_max_fee_nats": 0.052062649166,
+      "coarse_error": "163/500",
+      "decoder_penalty_nats": 0.084338888248,
+      "discount_nats": 0.17569637091,
+      "extra_error": "1081/6250",
+      "extra_error_decimal": 0.17296,
+      "fine": [
+        [
+          41,
+          9
+        ],
+        [
+          7,
+          43
+        ]
+      ],
+      "fine_error": "1913/12500",
+      "information_nats": 0.227759020076,
+      "postprocessor": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "prior": "163/500",
+      "recoverable": false,
+      "separation": {
+        "payoff": [
+          [
+            16,
+            0
+          ],
+          [
+            0,
+            33
+          ]
+        ],
+        "target": "83/4",
+        "upper_bound": "33/2"
+      },
+      "stale_discount_nats": 0.260035259158,
+      "stale_max_fee_nats": -0.032276239082,
+      "swap": "1/4",
+      "transformed": [
+        [
+          33,
+          17
+        ],
+        [
+          16,
+          34
+        ]
+      ]
+    }
+  },
+  "scope": "Binary terminal prediction under a fixed prior, comparing the original report, the transformed report and skipping both."
+}

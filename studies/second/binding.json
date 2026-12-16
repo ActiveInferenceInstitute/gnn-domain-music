@@ -1,0 +1,15 @@
+{
+  "files": {
+    "model": "132926fb89b3226bcaefbcccb86dfe3ec7706ab82296ac2fd868d2143abae0c4",
+    "operator": "c5adb6e9f624cf54b89697a22eb8b296ee35614e637e4e169ee16929787443b4",
+    "record": "170fe32f7f45023911b44778b160e515564a8f798bd0c4b1461cd630787f70ae",
+    "settings": "e866736459d850e18ccd0681b2f0abfd19a772a5146977baec58806113bd50c9"
+  },
+  "id": "04.second",
+  "key": "second",
+  "reader": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "schema": "gnn-study/v1"
+}

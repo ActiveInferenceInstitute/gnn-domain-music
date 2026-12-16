@@ -1,0 +1,355 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "pitch_classes",
+        "type": "float"
+      }
+    ],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "tonal_center",
+        ">",
+        "pitch_classes"
+      ],
+      [
+        "pitch_classes",
+        ">",
+        "key_estimate"
+      ],
+      [
+        "key_estimate",
+        ">",
+        "outcome"
+      ],
+      [
+        "tonal_center",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "pitch_classes",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "pitch_classes=observe(tonal_center)\nkey_estimate=decide(pitch_classes)\noutcome=score(tonal_center,key_estimate)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "bars": 36,
+      "detection": 0.93,
+      "modulation": 17,
+      "note_error": 0.13,
+      "relative_move": 0.72,
+      "retention": 0.76,
+      "tonic_rate": 0.4
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation? Discount older diatonic compatibility evidence to adapt to a modulation. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Harmonic inference after modulation",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 1,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 0,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "key_estimate": "Action",
+      "outcome": "Outcome",
+      "pitch_classes": "Observation",
+      "tonal_center": "HiddenState"
+    },
+    "passive_model": false,
+    "state_factors": [],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "tonal_center",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "key_estimate",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation? Discount older diatonic compatibility evidence to adapt to a modulation. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "tonal_center"
+        ],
+        "targets": [
+          "pitch_classes"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "pitch_classes"
+        ],
+        "targets": [
+          "key_estimate"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "key_estimate"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "tonal_center"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Harmonic inference after modulation",
+    "ontology": {
+      "key_estimate": "Action",
+      "outcome": "Outcome",
+      "pitch_classes": "Observation",
+      "tonal_center": "HiddenState"
+    },
+    "parameters": [
+      {
+        "name": "bars",
+        "section": "InitialParameterization",
+        "value": 36
+      },
+      {
+        "name": "modulation",
+        "section": "InitialParameterization",
+        "value": 17
+      },
+      {
+        "name": "relative_move",
+        "section": "InitialParameterization",
+        "value": 0.72
+      },
+      {
+        "name": "tonic_rate",
+        "section": "InitialParameterization",
+        "value": 0.4
+      },
+      {
+        "name": "note_error",
+        "section": "InitialParameterization",
+        "value": 0.13
+      },
+      {
+        "name": "detection",
+        "section": "InitialParameterization",
+        "value": 0.93
+      },
+      {
+        "name": "retention",
+        "section": "InitialParameterization",
+        "value": 0.76
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "pitch_classes=observe(tonal_center)\nkey_estimate=decide(pitch_classes)\noutcome=score(tonal_center,key_estimate)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "tonal_center",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "pitch_classes",
+        "var_type": "policy"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "key_estimate",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1213,
+    "name": "model.gnn.md",
+    "sha256": "sha256:132926fb89b3226bcaefbcccb86dfe3ec7706ab82296ac2fd868d2143abae0c4"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

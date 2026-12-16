@@ -1,0 +1,342 @@
+{
+  "finding": "Cues raised true-leader probability in all 20 performances, but lowered timing error in 7 of 10 duets and 1 of 10 quartets.",
+  "inputs": {
+    "ensemble_sizes": [
+      2,
+      4
+    ],
+    "matched_performances": {
+      "2": {
+        "0": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.5704000405460192,
+          "masked_minus_symmetric_error_ms": -0.06442538648047957,
+          "masked_true_role_probability": 0.5031074688872273,
+          "symmetric_error_ms": 3.634825427026499,
+          "visible_error_ms": 3.1610772779854415,
+          "visible_minus_masked_error_ms": -0.40932276256057776,
+          "visible_minus_masked_true_role_probability": 0.3063011765991933,
+          "visible_minus_symmetric_error_ms": -0.47374814904105733,
+          "visible_true_role_probability": 0.8094086454864207
+        },
+        "1": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.8101693069042994,
+          "masked_minus_symmetric_error_ms": 0.09830007060395474,
+          "masked_true_role_probability": 0.5381186040049821,
+          "symmetric_error_ms": 3.7118692363003447,
+          "visible_error_ms": 3.7210076436340387,
+          "visible_minus_masked_error_ms": -0.08916166327026076,
+          "visible_minus_masked_true_role_probability": 0.27562700413563823,
+          "visible_minus_symmetric_error_ms": 0.009138407333693976,
+          "visible_true_role_probability": 0.8137456081406204
+        },
+        "2": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.67899276858293,
+          "masked_minus_symmetric_error_ms": 0.020398884169026132,
+          "masked_true_role_probability": 0.56184632054209,
+          "symmetric_error_ms": 3.6585938844139037,
+          "visible_error_ms": 3.9578022819387115,
+          "visible_minus_masked_error_ms": 0.27880951335578175,
+          "visible_minus_masked_true_role_probability": 0.22047910141165128,
+          "visible_minus_symmetric_error_ms": 0.2992083975248079,
+          "visible_true_role_probability": 0.7823254219537413
+        },
+        "3": {
+          "forecast_count": 62,
+          "masked_error_ms": 4.553315739498316,
+          "masked_minus_symmetric_error_ms": -1.0223166749293,
+          "masked_true_role_probability": 0.5545370340702916,
+          "symmetric_error_ms": 5.575632414427616,
+          "visible_error_ms": 4.4491817952341535,
+          "visible_minus_masked_error_ms": -0.10413394426416289,
+          "visible_minus_masked_true_role_probability": 0.26182064219847456,
+          "visible_minus_symmetric_error_ms": -1.126450619193463,
+          "visible_true_role_probability": 0.8163576762687662
+        },
+        "4": {
+          "forecast_count": 62,
+          "masked_error_ms": 4.504867992769505,
+          "masked_minus_symmetric_error_ms": -0.46627420849699774,
+          "masked_true_role_probability": 0.5336808379592699,
+          "symmetric_error_ms": 4.9711422012665025,
+          "visible_error_ms": 4.716200737214194,
+          "visible_minus_masked_error_ms": 0.21133274444468952,
+          "visible_minus_masked_true_role_probability": 0.171293191959908,
+          "visible_minus_symmetric_error_ms": -0.2549414640523082,
+          "visible_true_role_probability": 0.7049740299191779
+        },
+        "5": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.1746196605193973,
+          "masked_minus_symmetric_error_ms": -0.8940477182546829,
+          "masked_true_role_probability": 0.4858516701414952,
+          "symmetric_error_ms": 4.06866737877408,
+          "visible_error_ms": 3.176934603301561,
+          "visible_minus_masked_error_ms": 0.002314942782163598,
+          "visible_minus_masked_true_role_probability": 0.19907016165659552,
+          "visible_minus_symmetric_error_ms": -0.8917327754725193,
+          "visible_true_role_probability": 0.6849218317980907
+        },
+        "6": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.943162395354193,
+          "masked_minus_symmetric_error_ms": -0.9148978015849707,
+          "masked_true_role_probability": 0.5580469074320861,
+          "symmetric_error_ms": 4.858060196939164,
+          "visible_error_ms": 3.834018133754398,
+          "visible_minus_masked_error_ms": -0.10914426159979485,
+          "visible_minus_masked_true_role_probability": 0.2164367899603804,
+          "visible_minus_symmetric_error_ms": -1.0240420631847655,
+          "visible_true_role_probability": 0.7744836973924665
+        },
+        "7": {
+          "forecast_count": 62,
+          "masked_error_ms": 4.694997564989933,
+          "masked_minus_symmetric_error_ms": 0.5805076975101997,
+          "masked_true_role_probability": 0.563897487819258,
+          "symmetric_error_ms": 4.114489867479733,
+          "visible_error_ms": 4.544678653711742,
+          "visible_minus_masked_error_ms": -0.15031891127819108,
+          "visible_minus_masked_true_role_probability": 0.22266387976873403,
+          "visible_minus_symmetric_error_ms": 0.4301887862320086,
+          "visible_true_role_probability": 0.786561367587992
+        },
+        "8": {
+          "forecast_count": 62,
+          "masked_error_ms": 2.9380035594490437,
+          "masked_minus_symmetric_error_ms": 0.4001927777696892,
+          "masked_true_role_probability": 0.5510102918640185,
+          "symmetric_error_ms": 2.5378107816793545,
+          "visible_error_ms": 2.6687325748609396,
+          "visible_minus_masked_error_ms": -0.26927098458810406,
+          "visible_minus_masked_true_role_probability": 0.20461183931734672,
+          "visible_minus_symmetric_error_ms": 0.13092179318158514,
+          "visible_true_role_probability": 0.7556221311813652
+        },
+        "9": {
+          "forecast_count": 62,
+          "masked_error_ms": 3.8405186832324034,
+          "masked_minus_symmetric_error_ms": -0.029290218965570602,
+          "masked_true_role_probability": 0.5097092810527263,
+          "symmetric_error_ms": 3.869808902197974,
+          "visible_error_ms": 3.3426843651991476,
+          "visible_minus_masked_error_ms": -0.49783431803325584,
+          "visible_minus_masked_true_role_probability": 0.28628387719984183,
+          "visible_minus_symmetric_error_ms": -0.5271245369988264,
+          "visible_true_role_probability": 0.7959931582525681
+        }
+      },
+      "4": {
+        "0": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.089395900546606,
+          "masked_minus_symmetric_error_ms": -0.13693257990962593,
+          "masked_true_role_probability": 0.3433440085670253,
+          "symmetric_error_ms": 3.2263284804562318,
+          "visible_error_ms": 3.1943097118801234,
+          "visible_minus_masked_error_ms": 0.10491381133351751,
+          "visible_minus_masked_true_role_probability": 0.37485605937955335,
+          "visible_minus_symmetric_error_ms": -0.032018768576108414,
+          "visible_true_role_probability": 0.7182000679465786
+        },
+        "1": {
+          "forecast_count": 372,
+          "masked_error_ms": 2.8201418561684477,
+          "masked_minus_symmetric_error_ms": -0.32865093089895936,
+          "masked_true_role_probability": 0.36037123385315606,
+          "symmetric_error_ms": 3.148792787067407,
+          "visible_error_ms": 3.4476011172373546,
+          "visible_minus_masked_error_ms": 0.6274592610689069,
+          "visible_minus_masked_true_role_probability": 0.41137497878703566,
+          "visible_minus_symmetric_error_ms": 0.29880833016994757,
+          "visible_true_role_probability": 0.7717462126401917
+        },
+        "2": {
+          "forecast_count": 372,
+          "masked_error_ms": 2.940503578512562,
+          "masked_minus_symmetric_error_ms": -0.17517674998839539,
+          "masked_true_role_probability": 0.375028896449385,
+          "symmetric_error_ms": 3.1156803285009573,
+          "visible_error_ms": 3.2098307626815767,
+          "visible_minus_masked_error_ms": 0.2693271841690148,
+          "visible_minus_masked_true_role_probability": 0.3202143448668764,
+          "visible_minus_symmetric_error_ms": 0.09415043418061941,
+          "visible_true_role_probability": 0.6952432413162614
+        },
+        "3": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.752616805450998,
+          "masked_minus_symmetric_error_ms": -0.0414056732215613,
+          "masked_true_role_probability": 0.391855722142856,
+          "symmetric_error_ms": 3.7940224786725594,
+          "visible_error_ms": 4.505032430393015,
+          "visible_minus_masked_error_ms": 0.7524156249420173,
+          "visible_minus_masked_true_role_probability": 0.37478976425373356,
+          "visible_minus_symmetric_error_ms": 0.711009951720456,
+          "visible_true_role_probability": 0.7666454863965896
+        },
+        "4": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.438916063259967,
+          "masked_minus_symmetric_error_ms": -0.3534673532603847,
+          "masked_true_role_probability": 0.35694560898041106,
+          "symmetric_error_ms": 3.7923834165203516,
+          "visible_error_ms": 3.4354838891497366,
+          "visible_minus_masked_error_ms": -0.003432174110230335,
+          "visible_minus_masked_true_role_probability": 0.24417639885984577,
+          "visible_minus_symmetric_error_ms": -0.35689952737061503,
+          "visible_true_role_probability": 0.6011220078402568
+        },
+        "5": {
+          "forecast_count": 372,
+          "masked_error_ms": 2.4148203834902233,
+          "masked_minus_symmetric_error_ms": -0.5402361837259377,
+          "masked_true_role_probability": 0.31891926460312114,
+          "symmetric_error_ms": 2.955056567216161,
+          "visible_error_ms": 2.675530674792526,
+          "visible_minus_masked_error_ms": 0.2607102913023027,
+          "visible_minus_masked_true_role_probability": 0.29660190336433445,
+          "visible_minus_symmetric_error_ms": -0.279525892423635,
+          "visible_true_role_probability": 0.6155211679674556
+        },
+        "6": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.3931061686080284,
+          "masked_minus_symmetric_error_ms": -0.4574157129791274,
+          "masked_true_role_probability": 0.389908837991219,
+          "symmetric_error_ms": 3.850521881587156,
+          "visible_error_ms": 3.669351644575272,
+          "visible_minus_masked_error_ms": 0.2762454759672437,
+          "visible_minus_masked_true_role_probability": 0.3374900019851991,
+          "visible_minus_symmetric_error_ms": -0.18117023701188373,
+          "visible_true_role_probability": 0.7273988399764181
+        },
+        "7": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.4849813087355415,
+          "masked_minus_symmetric_error_ms": -0.11206039120273203,
+          "masked_true_role_probability": 0.37638074746539163,
+          "symmetric_error_ms": 3.5970416999382735,
+          "visible_error_ms": 3.6782525266853554,
+          "visible_minus_masked_error_ms": 0.19327121794981394,
+          "visible_minus_masked_true_role_probability": 0.3659884506181046,
+          "visible_minus_symmetric_error_ms": 0.08121082674708191,
+          "visible_true_role_probability": 0.7423691980834962
+        },
+        "8": {
+          "forecast_count": 372,
+          "masked_error_ms": 2.806159321489872,
+          "masked_minus_symmetric_error_ms": -0.0364637049723342,
+          "masked_true_role_probability": 0.37367452293677955,
+          "symmetric_error_ms": 2.8426230264622063,
+          "visible_error_ms": 3.012902168940741,
+          "visible_minus_masked_error_ms": 0.2067428474508688,
+          "visible_minus_masked_true_role_probability": 0.2868292763462092,
+          "visible_minus_symmetric_error_ms": 0.1702791424785346,
+          "visible_true_role_probability": 0.6605037992829887
+        },
+        "9": {
+          "forecast_count": 372,
+          "masked_error_ms": 3.5010658446738034,
+          "masked_minus_symmetric_error_ms": 0.07302543615764989,
+          "masked_true_role_probability": 0.3494519699044379,
+          "symmetric_error_ms": 3.4280404085161535,
+          "visible_error_ms": 3.8871275323442376,
+          "visible_minus_masked_error_ms": 0.38606168767043414,
+          "visible_minus_masked_true_role_probability": 0.3669670875913062,
+          "visible_minus_symmetric_error_ms": 0.45908712382808403,
+          "visible_true_role_probability": 0.7164190574957441
+        }
+      }
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "limitation": "The matched seeds share a synthetic clock, role switch, and delay design.",
+  "outputs": {
+    "by_size": {
+      "2": {
+        "masked_minus_symmetric_error_median_ms": -0.04685780272302509,
+        "omit_one_seed_medians_ms": {
+          "0": -0.10413394426416289,
+          "1": -0.10914426159979485,
+          "2": -0.10914426159979485,
+          "3": -0.10914426159979485,
+          "4": -0.10914426159979485,
+          "5": -0.10914426159979485,
+          "6": -0.10413394426416289,
+          "7": -0.10413394426416289,
+          "8": -0.10413394426416289,
+          "9": -0.10413394426416289
+        },
+        "omit_one_seed_range_ms": [
+          -0.10914426159979485,
+          -0.10413394426416289
+        ],
+        "performance_count": 10,
+        "role_probability_gains": 10,
+        "timing_error_deteriorations": 3,
+        "timing_error_improvements": 7,
+        "timing_error_ties": 0,
+        "visible_minus_masked_error_median_ms": -0.10663910293197887,
+        "visible_minus_symmetric_error_median_ms": -0.3643448065466828
+      },
+      "4": {
+        "masked_minus_symmetric_error_median_ms": -0.15605466494901066,
+        "omit_one_seed_medians_ms": {
+          "0": 0.2693271841690148,
+          "1": 0.2607102913023027,
+          "2": 0.2607102913023027,
+          "3": 0.2607102913023027,
+          "4": 0.2693271841690148,
+          "5": 0.2693271841690148,
+          "6": 0.2607102913023027,
+          "7": 0.2693271841690148,
+          "8": 0.2693271841690148,
+          "9": 0.2607102913023027
+        },
+        "omit_one_seed_range_ms": [
+          0.2607102913023027,
+          0.2693271841690148
+        ],
+        "performance_count": 10,
+        "role_probability_gains": 10,
+        "timing_error_deteriorations": 9,
+        "timing_error_improvements": 1,
+        "timing_error_ties": 0,
+        "visible_minus_masked_error_median_ms": 0.26501873773565876,
+        "visible_minus_symmetric_error_median_ms": 0.08768063046385066
+      }
+    }
+  },
+  "panel": {
+    "caption": "Masking cues improved the quartet's median paired timing contrast with the symmetric filter.",
+    "labels": [
+      "Duet visible",
+      "Duet masked",
+      "Quartet visible",
+      "Quartet masked"
+    ],
+    "title": "Cue sensitivity of timing error",
+    "unit": "Error vs symmetric (ms)",
+    "values": [
+      -0.364,
+      -0.047,
+      0.088,
+      -0.156
+    ]
+  },
+  "question": "Do informative role cues consistently reduce next-onset prediction error?"
+}

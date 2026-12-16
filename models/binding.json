@@ -1,0 +1,23 @@
+{
+  "case": "04-ensemble-music",
+  "commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "fields": [
+    "prior_yes",
+    "emission_yes",
+    "emission_no",
+    "stay_yes",
+    "enter_yes"
+  ],
+  "reader_files": {
+    "gnn/parsers/common.py": "e63b6bded91b0c296aba183b45708aa60bcd369b9132c75fcee229707b1ef91d",
+    "gnn/parsers/converters.py": "e1ef9366ee5f3014fed75867f1b02c4f141b8496819b3bb47d6eaa5915fed9c0",
+    "gnn/parsers/frontmatter.py": "ff570ac6a83405c408f52272e666ba2fada8f763d762c66ad3bc74b876cee942",
+    "gnn/parsers/identifiers.py": "450f91df6f2414fef5d8ca4528693cb93bca9e3fe8430e492d5a03c9e0769bb6",
+    "gnn/parsers/markdown_parser.py": "f17b80e5dc3033590f4c808484a286484b81fb291d5cd2f4bac18158545b4942",
+    "gnn/parsers/markdown_parser_parameter.py": "4d2118a7c65b4dcff094f2db47f9724f525009f20ee665e626c5c837d1ea4fa9",
+    "gnn/schemas/matrix_literal.py": "1ab7885f952789e4f2982c25866c2dbdae8fdc6356c02a7fe258c6894f2f9c6c",
+    "gnn/types/definitions.py": "71b0876bc5d85fb2a501e6c0b793cc4eacea3aa63bd38f38fb37fb6cbf7d8386",
+    "gnn/utils/runtime_safety/safe_eval.py": "54dcec0a6cad18bf20d72f7d2f43ea5859a64f4f802f2789766b31001895c67c"
+  },
+  "repository": "gnn-ensemble-music"
+}

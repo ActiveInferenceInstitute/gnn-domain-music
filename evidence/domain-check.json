@@ -1,0 +1,3035 @@
+{
+  "finding": "The no-delivery arm erases all role and timing differences between cue settings. At 1200 ms versus 120 ms, role gains weaken at both sizes, while the mean absolute onset-error gain shrinks in the duet and grows in the quartet.",
+  "limitation": "Delay applies to the entire partner packet. This is an observation intervention on fixed synthetic playback, with a common tempo and role transition.",
+  "measures": {
+    "1200_minus_120": {
+      "2": {
+        "brier": {
+          "mean": 0.013718509071016407,
+          "se": 0.0012582755076887674
+        },
+        "handover_mae_ms": {
+          "mean": -0.1307986537738799,
+          "se": 0.05309187365713236
+        },
+        "mae_ms": {
+          "mean": 0.026794532562064766,
+          "se": 0.020035079640480798
+        }
+      },
+      "4": {
+        "brier": {
+          "mean": 0.04256872402953572,
+          "se": 0.0020847229536421524
+        },
+        "handover_mae_ms": {
+          "mean": -0.19996598112336772,
+          "se": 0.05171088534094091
+        },
+        "mae_ms": {
+          "mean": -0.12730770876426478,
+          "se": 0.016137914220876574
+        }
+      }
+    },
+    "cells": [
+      {
+        "delay_ms": 120,
+        "events_delivered": 1920,
+        "frames_with_changed_forecasts": 1920,
+        "mean_delta": {
+          "brier": -0.3270725918084103,
+          "handover_mae_ms": 0.10675365632974376,
+          "mae_ms": -0.04315688175378862
+        },
+        "paired_se": {
+          "brier": 0.010391168803663402,
+          "handover_mae_ms": 0.06728816649713021,
+          "mae_ms": 0.02877246234811934
+        },
+        "voices": 2,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.3178174821515051,
+              "handover_mae_ms": -0.11961520717545682,
+              "mae_ms": -0.2901233367697671
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.19831606723896944,
+              "handover_mae_ms": 0.37162347432740717,
+              "mae_ms": 0.11647457056342958
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.23978428971924365,
+              "handover_mae_ms": -0.25379557439305245,
+              "mae_ms": -0.17609401864652163
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.38599791563907276,
+              "handover_mae_ms": -0.0422329782709312,
+              "mae_ms": -0.27155080021956657
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.27916498413336677,
+              "handover_mae_ms": -0.017639050863067496,
+              "mae_ms": -0.074018921003427
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.3897103636155532,
+              "handover_mae_ms": -0.08861106728818413,
+              "mae_ms": 0.006692051037200386
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.26731811200278277,
+              "handover_mae_ms": -0.13521347839196096,
+              "mae_ms": -0.0972586147198875
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.39546191260792996,
+              "handover_mae_ms": 0.10473564940025426,
+              "mae_ms": -0.16963136367286502
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.27618181081908505,
+              "handover_mae_ms": -0.051320285511678776,
+              "mae_ms": -0.030286141892686302
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.37826745558541974,
+              "handover_mae_ms": 0.33174097400763003,
+              "mae_ms": 0.5011316610746253
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.27979013889840293,
+              "handover_mae_ms": 0.21650874303259116,
+              "mae_ms": -0.14088275270256645
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.3246082862305241,
+              "handover_mae_ms": -0.03949391968285454,
+              "mae_ms": -0.10395960410331462
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.38162304328199986,
+              "handover_mae_ms": 0.021479697094719086,
+              "mae_ms": -0.028078589072258353
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.3186373290819387,
+              "handover_mae_ms": -0.2507392557527055,
+              "mae_ms": -0.2803983191321855
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.30828820025884135,
+              "handover_mae_ms": -0.2944990562939438,
+              "mae_ms": -0.0025087219585593346
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.3367345784686837,
+              "handover_mae_ms": 0.495597566815718,
+              "mae_ms": 0.16334845420290733
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.3333909178249098,
+              "handover_mae_ms": 0.22000183925615602,
+              "mae_ms": -0.06065470470598733
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.2511600421435867,
+              "handover_mae_ms": 0.8048428683192697,
+              "mae_ms": 0.021340921696255677
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.3459195423648812,
+              "handover_mae_ms": 0.15766456990775168,
+              "mae_ms": -0.2432460228972566
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.38670003427628785,
+              "handover_mae_ms": 0.19032047112170858,
+              "mae_ms": -0.05500189111676512
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.26610652682580627,
+              "handover_mae_ms": 1.471308808290928,
+              "mae_ms": 0.21324772747668774
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.435877795333494,
+              "handover_mae_ms": 0.9140581238173127,
+              "mae_ms": -0.22080789648487809
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.39269205376466276,
+              "handover_mae_ms": 0.0998166988651974,
+              "mae_ms": -0.11592103389122954
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.3223098542659758,
+              "handover_mae_ms": 0.07480189218404121,
+              "mae_ms": -0.13219525067158422
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.348337187945148,
+              "handover_mae_ms": 0.041205425314046806,
+              "mae_ms": -0.07573217650715058
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.39491169139363397,
+              "handover_mae_ms": 0.23846831065634433,
+              "mae_ms": -0.012390523211252003
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.2786115809139778,
+              "handover_mae_ms": -0.1199790776466898,
+              "mae_ms": 0.054203374884084
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.22416655981082484,
+              "handover_mae_ms": -0.27310896898234205,
+              "mae_ms": 0.0022740304608923623
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.34485374827060256,
+              "handover_mae_ms": -0.2712774812976022,
+              "mae_ms": 0.07488608891136117
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.3050955991561457,
+              "handover_mae_ms": -0.14622459106556107,
+              "mae_ms": -0.0777465720197501
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.3717371664468448,
+              "handover_mae_ms": -0.10488995879472895,
+              "mae_ms": -0.05241850654344127
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.3867506673990291,
+              "handover_mae_ms": -0.1294181584485159,
+              "mae_ms": 0.17628666551422079
+            },
+            "events_delivered": 60,
+            "frames_with_changed_forecasts": 60,
+            "mean_event_age_beats": 1,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "events_delivered": 1856,
+        "frames_with_changed_forecasts": 1887,
+        "mean_delta": {
+          "brier": -0.32114076515316897,
+          "handover_mae_ms": 0.00141154584042269,
+          "mae_ms": -0.03398496898459308
+        },
+        "paired_se": {
+          "brier": 0.010205745118839054,
+          "handover_mae_ms": 0.06114619954584655,
+          "mae_ms": 0.03542764438212971
+        },
+        "voices": 2,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.30717669781606616,
+              "handover_mae_ms": -0.1854048688022658,
+              "mae_ms": -0.2552835151420254
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.19716069012427406,
+              "handover_mae_ms": 0.15301549620801325,
+              "mae_ms": 0.1102919558361215
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.23209061713308377,
+              "handover_mae_ms": -0.09529408871287615,
+              "mae_ms": -0.2734830198074949
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.37145753593747116,
+              "handover_mae_ms": 0.05505004892052057,
+              "mae_ms": -0.2581639939928877
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.27035032161808786,
+              "handover_mae_ms": -0.164269852255984,
+              "mae_ms": 0.01499241579611521
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.3917269192838947,
+              "handover_mae_ms": -0.3226993160268421,
+              "mae_ms": 0.010836244579303766
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.26088029620054787,
+              "handover_mae_ms": -0.0634913480960222,
+              "mae_ms": -0.042145194515658346
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.3946618093783127,
+              "handover_mae_ms": -0.10658899984036907,
+              "mae_ms": -0.22127830148560967
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.26740479403463674,
+              "handover_mae_ms": 0.11281083074197795,
+              "mae_ms": -0.09430391113593473
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.3685513195325083,
+              "handover_mae_ms": 0.07425389531908877,
+              "mae_ms": 0.5921118735632529
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.26718865729630387,
+              "handover_mae_ms": 0.11048075021335535,
+              "mae_ms": -0.16775595472080518
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.3221166003418201,
+              "handover_mae_ms": -0.37326117724740016,
+              "mae_ms": -0.1500674403071045
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.3713835472330473,
+              "handover_mae_ms": -0.014346288373189964,
+              "mae_ms": -0.008747283492381186
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.30334808339843494,
+              "handover_mae_ms": -0.04610896158203559,
+              "mae_ms": -0.3400892189276874
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 58,
+            "mean_event_age_beats": 1.7758620689655173,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.31781313502744674,
+              "handover_mae_ms": -0.2716826948584412,
+              "mae_ms": 0.01975158588468595
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.3302671978601657,
+              "handover_mae_ms": 0.3039845419646099,
+              "mae_ms": 0.23671888062358093
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.32317396022315137,
+              "handover_mae_ms": 0.0255431080300923,
+              "mae_ms": 0.0348894276459184
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.24627707284851902,
+              "handover_mae_ms": 0.5545577274772313,
+              "mae_ms": 0.1946211793875836
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.33062351877170354,
+              "handover_mae_ms": 0.018070194289293795,
+              "mae_ms": -0.18134946725063905
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.37848954053340006,
+              "handover_mae_ms": -0.1623725574306718,
+              "mae_ms": -0.11389126378710834
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.26014718332197106,
+              "handover_mae_ms": 1.3444676911192346,
+              "mae_ms": 0.319283349724401
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.42515698383620043,
+              "handover_mae_ms": 0.7573258117560044,
+              "mae_ms": -0.1180092797401251
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7586206896551724,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.38270196151844066,
+              "handover_mae_ms": -0.266696638331382,
+              "mae_ms": -0.22314686433365694
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.32742339686640043,
+              "handover_mae_ms": -0.12618483814571846,
+              "mae_ms": -0.17228429087616703
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.35443603675804075,
+              "handover_mae_ms": -0.2233443155284931,
+              "mae_ms": -0.07060216573451861
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7586206896551724,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.38209508172174356,
+              "handover_mae_ms": 0.02875437972045347,
+              "mae_ms": -0.05517116750223039
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.27592634964964197,
+              "handover_mae_ms": -0.37546095655443423,
+              "mae_ms": 0.09176034080957685
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.23175810461001456,
+              "handover_mae_ms": -0.23563656033127245,
+              "mae_ms": 0.07918493054490128
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.34631834208776696,
+              "handover_mae_ms": -0.26364806808942376,
+              "mae_ms": -0.13937988861238537
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.28851191646816465,
+              "handover_mae_ms": 0.026871816043126273,
+              "mae_ms": -0.09453129192021592
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.37238100733035867,
+              "handover_mae_ms": -0.1780804673152261,
+              "mae_ms": -0.10721549057648971
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7758620689655173,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.3775058061397875,
+              "handover_mae_ms": -0.04544482738742772,
+              "mae_ms": 0.2949378119587056
+            },
+            "events_delivered": 58,
+            "frames_with_changed_forecasts": 59,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 1200,
+        "events_delivered": 1792,
+        "frames_with_changed_forecasts": 1792,
+        "mean_delta": {
+          "brier": -0.3133540827373939,
+          "handover_mae_ms": -0.02404499744413613,
+          "mae_ms": -0.016362349191723857
+        },
+        "paired_se": {
+          "brier": 0.009934694383884113,
+          "handover_mae_ms": 0.03248238655398716,
+          "mae_ms": 0.0378298039574857
+        },
+        "voices": 2,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.3004168357850899,
+              "handover_mae_ms": -0.13738454964504854,
+              "mae_ms": -0.31636646376196786
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.19536712268694445,
+              "handover_mae_ms": -0.026274358289015254,
+              "mae_ms": 0.205249997659811
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.2353868757468266,
+              "handover_mae_ms": 0.015415464396028256,
+              "mae_ms": -0.24238129457015134
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.35900763148910236,
+              "handover_mae_ms": -0.15447351537943632,
+              "mae_ms": -0.14782485660529154
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.2652671763328631,
+              "handover_mae_ms": -0.09923180818191213,
+              "mae_ms": 0.07144118831944013
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.38441649367109143,
+              "handover_mae_ms": -0.1357032263885003,
+              "mae_ms": 0.12859692565763048
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.26234468969217556,
+              "handover_mae_ms": -0.14657909290667703,
+              "mae_ms": 0.008712037388846738
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.39011136789757034,
+              "handover_mae_ms": -0.011782797961018332,
+              "mae_ms": -0.15653669469489095
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.26236645730915487,
+              "handover_mae_ms": 0.17234364339196873,
+              "mae_ms": -0.1745062606805874
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.36116810049953574,
+              "handover_mae_ms": -0.0622132790285832,
+              "mae_ms": 0.6713684315215982
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.260811388796211,
+              "handover_mae_ms": -0.03286367417786096,
+              "mae_ms": -0.11044440498108443
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.3172639297154689,
+              "handover_mae_ms": -0.299390834557812,
+              "mae_ms": -0.12257680408353089
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.36425331490908786,
+              "handover_mae_ms": 0.05750059631589011,
+              "mae_ms": -0.025501712315282532
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.3103510488981666,
+              "handover_mae_ms": -0.03746788098771958,
+              "mae_ms": -0.3393270123044516
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.29704812281174,
+              "handover_mae_ms": 0.11911298042161889,
+              "mae_ms": 0.12568440423834382
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.32159444839212964,
+              "handover_mae_ms": 0.10692900136416483,
+              "mae_ms": 0.20802765615914787
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.31824064008665054,
+              "handover_mae_ms": -0.12184141515524516,
+              "mae_ms": 0.051351002875842156
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.24610127622458206,
+              "handover_mae_ms": 0.09663149882260313,
+              "mae_ms": 0.21402646264542646
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.3230815409903847,
+              "handover_mae_ms": -0.09890920140958315,
+              "mae_ms": -0.21479137746774235
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.3630721537481878,
+              "handover_mae_ms": -0.12882167506734277,
+              "mae_ms": -0.1573684866924765
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.26100868346667283,
+              "handover_mae_ms": 0.7065187828999342,
+              "mae_ms": 0.35672711515369926
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.42167312161617626,
+              "handover_mae_ms": 0.22228863689304035,
+              "mae_ms": -0.03541056700127143
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.3607522124460814,
+              "handover_mae_ms": -0.22219622402803907,
+              "mae_ms": -0.17797884487917948
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.3098670208029443,
+              "handover_mae_ms": 0.02409225703104312,
+              "mae_ms": -0.14109431112527382
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.3401673101092227,
+              "handover_mae_ms": -0.19847622030158618,
+              "mae_ms": -0.00756158412062824
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.37635853991665186,
+              "handover_mae_ms": -0.10745896719868142,
+              "mae_ms": -0.0881002051875086
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.26275577688266416,
+              "handover_mae_ms": -0.08975552147455801,
+              "mae_ms": 0.1408317375881598
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.2094587302823807,
+              "handover_mae_ms": -0.127883906390025,
+              "mae_ms": 0.04423522348094977
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.3308354055055963,
+              "handover_mae_ms": 0.03620075876062856,
+              "mae_ms": -0.27011200438997207
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.2819005256475527,
+              "handover_mae_ms": -0.0980192530983004,
+              "mae_ms": -0.06231281299061919
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.3581691130607359,
+              "handover_mae_ms": -0.1968383573215533,
+              "mae_ms": -0.1658315744342982
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.37671359217696276,
+              "handover_mae_ms": 0.20709222043922182,
+              "mae_ms": 0.2061799154621493
+            },
+            "events_delivered": 56,
+            "frames_with_changed_forecasts": 56,
+            "mean_event_age_beats": 3,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 20000,
+        "events_delivered": 0,
+        "frames_with_changed_forecasts": 0,
+        "mean_delta": {
+          "brier": 0.0,
+          "handover_mae_ms": 0.0,
+          "mae_ms": 0.0
+        },
+        "paired_se": {
+          "brier": 0.0,
+          "handover_mae_ms": 0.0,
+          "mae_ms": 0.0
+        },
+        "voices": 2,
+        "worlds": [
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 120,
+        "events_delivered": 11520,
+        "frames_with_changed_forecasts": 3840,
+        "mean_delta": {
+          "brier": -0.40502847007304466,
+          "handover_mae_ms": -0.24428864471490463,
+          "mae_ms": -0.03514641762880094
+        },
+        "paired_se": {
+          "brier": 0.011838737901040446,
+          "handover_mae_ms": 0.051810025127843586,
+          "mae_ms": 0.02263910721485466
+        },
+        "voices": 4,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.4107658249600478,
+              "handover_mae_ms": -0.3308287141482893,
+              "mae_ms": -0.06085108403019124
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.27184770174269696,
+              "handover_mae_ms": -0.17899040407377242,
+              "mae_ms": 0.1080633923487575
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.3554163888548215,
+              "handover_mae_ms": -0.49929075425420066,
+              "mae_ms": -0.14848218603309427
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.495102407131104,
+              "handover_mae_ms": -0.3778972266539249,
+              "mae_ms": -0.09148494700697007
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.33067840905544943,
+              "handover_mae_ms": -0.35190838137970104,
+              "mae_ms": -0.09268003116978285
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.437638439347669,
+              "handover_mae_ms": -0.5144024293854841,
+              "mae_ms": -0.061067789227960745
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.3313722646050308,
+              "handover_mae_ms": -0.35755000709796647,
+              "mae_ms": -0.07121860535500169
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.46232675545913543,
+              "handover_mae_ms": 0.09367687213926956,
+              "mae_ms": -0.041847970751396346
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.36041447874926263,
+              "handover_mae_ms": 0.3542819481584907,
+              "mae_ms": 0.014494632020383591
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.4824940527785566,
+              "handover_mae_ms": 0.14730002776716944,
+              "mae_ms": 0.2501743335427289
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.3855303031511589,
+              "handover_mae_ms": -0.13389749311215837,
+              "mae_ms": 0.04888116849588542
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.3916445605991306,
+              "handover_mae_ms": -0.2861719242275349,
+              "mae_ms": -0.14488965745909788
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.48356318101699364,
+              "handover_mae_ms": -0.1508060436892329,
+              "mae_ms": -0.012081061914418711
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.4211079843619375,
+              "handover_mae_ms": -0.5097619906192321,
+              "mae_ms": -0.028591406758547322
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.4226317105026767,
+              "handover_mae_ms": -0.018616922994169727,
+              "mae_ms": 0.21056793569820442
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.45071929475918304,
+              "handover_mae_ms": 0.14625737151427387,
+              "mae_ms": 0.1360952787812888
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.4041993795885134,
+              "handover_mae_ms": -0.02956993906739669,
+              "mae_ms": -0.08625884984730448
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.37564743689462526,
+              "handover_mae_ms": -0.12161902769431165,
+              "mae_ms": -0.08918062386340786
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.4305923500351228,
+              "handover_mae_ms": -0.12508095292071175,
+              "mae_ms": -0.12332728684123673
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.41546341256022734,
+              "handover_mae_ms": -0.9705441536376433,
+              "mae_ms": -0.23722767560699598
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.278590507914814,
+              "handover_mae_ms": 0.2655458384603335,
+              "mae_ms": 0.1763727998392426
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.5306755435071395,
+              "handover_mae_ms": 0.1511748134171107,
+              "mae_ms": -0.15723162654940737
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.4679547405727036,
+              "handover_mae_ms": -0.13647447861518458,
+              "mae_ms": -0.24201484552813923
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.3926176559401787,
+              "handover_mae_ms": -0.3460617531271737,
+              "mae_ms": -0.16625136541289898
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.43372977409079616,
+              "handover_mae_ms": -0.4480104149640951,
+              "mae_ms": -0.07117480905380447
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.4902090198682125,
+              "handover_mae_ms": -0.12744648773135125,
+              "mae_ms": 0.046389470779802267
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.357639616454442,
+              "handover_mae_ms": -0.618329653452065,
+              "mae_ms": -0.006746099210895196
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.2680452619495698,
+              "handover_mae_ms": -0.5927416775931142,
+              "mae_ms": 0.1263924078723253
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.39049294388175393,
+              "handover_mae_ms": -0.36933279383123363,
+              "mae_ms": -0.09944226517356736
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.33013473738193283,
+              "handover_mae_ms": -0.3117206743560814,
+              "mae_ms": -0.17274772999378918
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.47725122905172723,
+              "handover_mae_ms": -0.569266383686454,
+              "mae_ms": -0.1608371848327339
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.4244136755708153,
+              "handover_mae_ms": -0.49915282002111283,
+              "mae_ms": 0.12351831812039293
+            },
+            "events_delivered": 360,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "events_delivered": 11136,
+        "frames_with_changed_forecasts": 3806,
+        "mean_delta": {
+          "brier": -0.38418801855981477,
+          "handover_mae_ms": -0.4250738012692581,
+          "mae_ms": -0.11327350717765255
+        },
+        "paired_se": {
+          "brier": 0.0115665137815045,
+          "handover_mae_ms": 0.06272844464352641,
+          "mae_ms": 0.026738756506185787
+        },
+        "voices": 4,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.3841127244367147,
+              "handover_mae_ms": -0.2771919788795216,
+              "mae_ms": -0.21423352125790984
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.735632183908046,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.2520320851360591,
+              "handover_mae_ms": -0.3591582136560092,
+              "mae_ms": -0.015050983997889844
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1.7327586206896552,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.335107793717746,
+              "handover_mae_ms": -0.4769490359957054,
+              "mae_ms": -0.2701987358411113
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 120,
+            "mean_event_age_beats": 1.7241379310344827,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.4643107798833506,
+              "handover_mae_ms": -0.4182622198258059,
+              "mae_ms": -0.12347998833443086
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7385057471264367,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.307614111684792,
+              "handover_mae_ms": -0.44363456835338866,
+              "mae_ms": -0.10700508308552337
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7528735632183907,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.43520969152297884,
+              "handover_mae_ms": -0.7789670372479804,
+              "mae_ms": -0.17425053596229034
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.316158709113151,
+              "handover_mae_ms": -0.40101398930632826,
+              "mae_ms": -0.12675003354046233
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7557471264367817,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.43984179191652534,
+              "handover_mae_ms": -0.37189057132129477,
+              "mae_ms": -0.10996668732439296
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7327586206896552,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.3366103342064245,
+              "handover_mae_ms": 0.0660175102318803,
+              "mae_ms": -0.018954883646266296
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7327586206896552,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.4641661227444122,
+              "handover_mae_ms": -0.22896844982507858,
+              "mae_ms": 0.1853162224594378
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7298850574712643,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.35474418915581846,
+              "handover_mae_ms": -0.3540919900397057,
+              "mae_ms": -0.0592390553907336
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7385057471264367,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.37500943385359103,
+              "handover_mae_ms": -0.6189452390570835,
+              "mae_ms": -0.20177193979870545
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.4520422371297277,
+              "handover_mae_ms": -0.19789966962866856,
+              "mae_ms": -0.0778268654392793
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 118,
+            "mean_event_age_beats": 1.7442528735632183,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.399519901538245,
+              "handover_mae_ms": -0.3317685508136492,
+              "mae_ms": -0.14390355842291314
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 118,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.40741826373130996,
+              "handover_mae_ms": -0.2213277798525155,
+              "mae_ms": 0.1444547884059304
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 118,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.430179277022594,
+              "handover_mae_ms": -0.11179440791025996,
+              "mae_ms": 0.05103698771551102
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 118,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.3789806252953361,
+              "handover_mae_ms": -0.24826695155195466,
+              "mae_ms": -0.07554745056810752
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.36199279052225103,
+              "handover_mae_ms": -0.3527638306311829,
+              "mae_ms": -0.13156545752634408
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7298850574712643,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.4031743571315417,
+              "handover_mae_ms": -0.0978547617920853,
+              "mae_ms": -0.09925500517287134
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7327586206896552,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.39922643679149555,
+              "handover_mae_ms": -1.8091911177100215,
+              "mae_ms": -0.4673575989442327
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.2645883298936455,
+              "handover_mae_ms": 0.13235446086052605,
+              "mae_ms": 0.1791344016365155
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.5056802844585018,
+              "handover_mae_ms": -0.026467313750288213,
+              "mae_ms": -0.15337540829744611
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7471264367816093,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.44302517834273075,
+              "handover_mae_ms": -0.5541578290187914,
+              "mae_ms": -0.3038138135678903
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7471264367816093,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.3851529573296645,
+              "handover_mae_ms": -0.6228870527081085,
+              "mae_ms": -0.25564209700382357
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7270114942528736,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.42237317163824917,
+              "handover_mae_ms": -0.6962407418464309,
+              "mae_ms": -0.22162852592403226
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.4623697905625989,
+              "handover_mae_ms": -0.4847735464561893,
+              "mae_ms": -0.005836149019730286
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.735632183908046,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.3390580164385737,
+              "handover_mae_ms": -0.9209888938201161,
+              "mae_ms": -0.12876528615445082
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7241379310344827,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.25096084323283485,
+              "handover_mae_ms": -0.8013919165003713,
+              "mae_ms": 0.0413075166406589
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.3725610209107446,
+              "handover_mae_ms": -0.13429153367843583,
+              "mae_ms": -0.2761782630597054
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7471264367816093,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.30021854210183296,
+              "handover_mae_ms": -0.3092117021904741,
+              "mae_ms": -0.21073712311559767
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7413793103448276,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.45328756737215015,
+              "handover_mae_ms": -0.6992320925135118,
+              "mae_ms": -0.3520699431779928
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.7557471264367817,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.3972892350984802,
+              "handover_mae_ms": -0.45115062582770804,
+              "mae_ms": 0.09840184703119803
+            },
+            "events_delivered": 348,
+            "frames_with_changed_forecasts": 119,
+            "mean_event_age_beats": 1.735632183908046,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 1200,
+        "events_delivered": 10752,
+        "frames_with_changed_forecasts": 3584,
+        "mean_delta": {
+          "brier": -0.36245974604350895,
+          "handover_mae_ms": -0.44425462583827235,
+          "mae_ms": -0.16245412639306572
+        },
+        "paired_se": {
+          "brier": 0.011949760787060287,
+          "handover_mae_ms": 0.045053722924177024,
+          "mae_ms": 0.029561819961472953
+        },
+        "voices": 4,
+        "worlds": [
+          {
+            "delta": {
+              "brier": -0.36600850252644646,
+              "handover_mae_ms": -0.2882726960697646,
+              "mae_ms": -0.1980932374051516
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": -0.23758521300123803,
+              "handover_mae_ms": -0.6418257442299087,
+              "mae_ms": -0.10696442044444154
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": -0.33409821399637574,
+              "handover_mae_ms": -0.26943771465570165,
+              "mae_ms": -0.32585617720029525
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": -0.4357317662765356,
+              "handover_mae_ms": -0.6466301566837664,
+              "mae_ms": -0.18195326511893484
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": -0.2852195358627787,
+              "handover_mae_ms": -0.49025766745969435,
+              "mae_ms": -0.18127983704828132
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": -0.4228634494143612,
+              "handover_mae_ms": -0.41393393115348687,
+              "mae_ms": -0.10031416147601924
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": -0.28930422808836553,
+              "handover_mae_ms": -0.4399865959214466,
+              "mae_ms": -0.16860318473264613
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": -0.4321694788406661,
+              "handover_mae_ms": -0.4686292160835137,
+              "mae_ms": -0.17204155374183294
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": -0.3180032531908702,
+              "handover_mae_ms": -0.23816858643558092,
+              "mae_ms": -0.11209008937144382
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": -0.4451152815647107,
+              "handover_mae_ms": -0.4506475561503116,
+              "mae_ms": 0.15119893892669012
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": -0.3341339899733573,
+              "handover_mae_ms": -0.569470976982096,
+              "mae_ms": -0.15482462385320162
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": -0.36311926926447824,
+              "handover_mae_ms": -0.32634635192135875,
+              "mae_ms": -0.26755713520793734
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": -0.4352369541251328,
+              "handover_mae_ms": -0.16706689643190842,
+              "mae_ms": -0.1342368105878613
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": -0.39672027153719264,
+              "handover_mae_ms": -0.3943602999513587,
+              "mae_ms": -0.23274519355854295
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": -0.3850308840192882,
+              "handover_mae_ms": -0.104811885017984,
+              "mae_ms": 0.1227083900115673
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": -0.40951022328225756,
+              "handover_mae_ms": -0.5167579186950206,
+              "mae_ms": 0.003652151324523345
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": -0.3496559996182475,
+              "handover_mae_ms": -0.3557826910475015,
+              "mae_ms": -0.06604937494491381
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": -0.33812013001380653,
+              "handover_mae_ms": -0.5597418084660717,
+              "mae_ms": -0.2182809326977999
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": -0.3866474851998405,
+              "handover_mae_ms": 0.09871405591904292,
+              "mae_ms": -0.07166458459746217
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": -0.39401089570584513,
+              "handover_mae_ms": -1.3903324289903303,
+              "mae_ms": -0.652781372395248
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": -0.22604835213703078,
+              "handover_mae_ms": -0.3056485492671186,
+              "mae_ms": 0.08955869995025978
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": -0.48724684709258753,
+              "handover_mae_ms": -0.48484248457566537,
+              "mae_ms": -0.17809711883358226
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": -0.40881454883468227,
+              "handover_mae_ms": -0.5178221369865241,
+              "mae_ms": -0.3203437182267077
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": -0.3483749276860777,
+              "handover_mae_ms": -0.4928019980102185,
+              "mae_ms": -0.296118014484243
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": -0.395250775119355,
+              "handover_mae_ms": -0.568636530540914,
+              "mae_ms": -0.2360934813761819
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": -0.4411392375193877,
+              "handover_mae_ms": -0.5892905747341146,
+              "mae_ms": -0.11271945130070371
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": -0.30152969848895983,
+              "handover_mae_ms": -0.508713048031531,
+              "mae_ms": -0.1419750393954331
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": -0.22069018766508097,
+              "handover_mae_ms": -0.6389290015740308,
+              "mae_ms": -0.010455322400352074
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": -0.33345611220087634,
+              "handover_mae_ms": -0.29625714839107786,
+              "mae_ms": -0.3992979166758186
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": -0.27823633476913456,
+              "handover_mae_ms": -0.28751186427015085,
+              "mae_ms": -0.22618133301047116
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": -0.41681244987949667,
+              "handover_mae_ms": -0.7912764358948721,
+              "mae_ms": -0.418713879429486
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": -0.38282737649782184,
+              "handover_mae_ms": -0.10067118812073517,
+              "mae_ms": 0.11968100472384968
+            },
+            "events_delivered": 336,
+            "frames_with_changed_forecasts": 112,
+            "mean_event_age_beats": 3,
+            "seed": 351
+          }
+        ]
+      },
+      {
+        "delay_ms": 20000,
+        "events_delivered": 0,
+        "frames_with_changed_forecasts": 0,
+        "mean_delta": {
+          "brier": 0.0,
+          "handover_mae_ms": 0.0,
+          "mae_ms": 0.0
+        },
+        "paired_se": {
+          "brier": 0.0,
+          "handover_mae_ms": 0.0,
+          "mae_ms": 0.0
+        },
+        "voices": 4,
+        "worlds": [
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 320
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 321
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 322
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 323
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 324
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 325
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 326
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 327
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 328
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 329
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 330
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 331
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 332
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 333
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 334
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 335
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 336
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 337
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 338
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 339
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 340
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 341
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 342
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 343
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 344
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 345
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 346
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 347
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 348
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 349
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 350
+          },
+          {
+            "delta": {
+              "brier": 0.0,
+              "handover_mae_ms": 0.0,
+              "mae_ms": 0.0
+            },
+            "events_delivered": 0,
+            "frames_with_changed_forecasts": 0,
+            "mean_event_age_beats": null,
+            "seed": 351
+          }
+        ]
+      }
+    ],
+    "phase_gain": 0.6,
+    "seeds": [
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351
+    ]
+  },
+  "question": "How does delaying cue-bearing partner events change the cue effect on onset and role scores?",
+  "schema": "gnn-ensemble-music/cue-delivery-v1"
+}

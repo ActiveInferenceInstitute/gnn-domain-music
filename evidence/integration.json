@@ -1,0 +1,792 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "files": {
+    "models/acquisition.gnn.md": {
+      "graph": {
+        "annotations": {
+          "read": "Action",
+          "sensor": "LikelihoodMapping",
+          "signal": "Observation",
+          "state": "HiddenState",
+          "transition": "TransitionMatrix"
+        },
+        "axes": {
+          "belief": [
+            2
+          ],
+          "fee": [
+            2
+          ],
+          "read": [
+            2
+          ],
+          "risk": [
+            1
+          ],
+          "sensor": [
+            2,
+            2,
+            2
+          ],
+          "signal": [
+            2
+          ],
+          "state": [
+            2
+          ],
+          "transition": [
+            2,
+            2
+          ]
+        },
+        "edges": [
+          [
+            [
+              "state"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "read"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "sensor"
+            ],
+            "DIRECTED",
+            [
+              "signal"
+            ]
+          ],
+          [
+            [
+              "signal"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "transition"
+            ]
+          ],
+          [
+            [
+              "transition"
+            ],
+            "DIRECTED",
+            [
+              "state"
+            ]
+          ],
+          [
+            [
+              "fee"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "risk"
+            ],
+            "DIRECTED",
+            [
+              "read"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "04-ensemble-music optional sensing",
+        "parameters": {
+          "early_cost": 0.05,
+          "late_cost": 0.05,
+          "outcomes": 2,
+          "prior_yes": 0.3
+        }
+      },
+      "identifiers": {
+        "read": "term-action",
+        "sensor": "term-likelihood",
+        "signal": "term-observation",
+        "state": "term-hidden-state",
+        "transition": "term-transition"
+      },
+      "local_roles": [
+        "belief",
+        "fee",
+        "risk"
+      ],
+      "original_labels": {},
+      "sha256": "9be9b47034f624acb1c1d2fb574dd687b636bb32789020e97788978c1e1a667e"
+    },
+    "models/ensemble-timing.gnn.md": {
+      "graph": {
+        "annotations": {
+          "cue": "Observation",
+          "leader": "HiddenState",
+          "onset": "Observation"
+        },
+        "axes": {
+          "cost": [
+            31,
+            4
+          ],
+          "cue": [
+            32,
+            4
+          ],
+          "delivery": [
+            32,
+            4
+          ],
+          "leader": [
+            32
+          ],
+          "local_period": [
+            31,
+            4
+          ],
+          "onset": [
+            32,
+            4
+          ],
+          "phase": [
+            32,
+            4
+          ],
+          "prediction": [
+            31,
+            4,
+            4
+          ],
+          "pulse": [
+            32
+          ],
+          "recovery": [
+            1
+          ],
+          "role": [
+            31,
+            4,
+            4
+          ]
+        },
+        "edges": [
+          [
+            [
+              "pulse"
+            ],
+            "DIRECTED",
+            [
+              "onset"
+            ]
+          ],
+          [
+            [
+              "leader"
+            ],
+            "DIRECTED",
+            [
+              "phase"
+            ]
+          ],
+          [
+            [
+              "leader"
+            ],
+            "DIRECTED",
+            [
+              "cue"
+            ]
+          ],
+          [
+            [
+              "phase"
+            ],
+            "DIRECTED",
+            [
+              "onset"
+            ]
+          ],
+          [
+            [
+              "onset"
+            ],
+            "DIRECTED",
+            [
+              "delivery"
+            ]
+          ],
+          [
+            [
+              "delivery"
+            ],
+            "DIRECTED",
+            [
+              "local_period"
+            ]
+          ],
+          [
+            [
+              "delivery"
+            ],
+            "DIRECTED",
+            [
+              "role"
+            ]
+          ],
+          [
+            [
+              "cue"
+            ],
+            "DIRECTED",
+            [
+              "role"
+            ]
+          ],
+          [
+            [
+              "local_period"
+            ],
+            "DIRECTED",
+            [
+              "prediction"
+            ]
+          ],
+          [
+            [
+              "role"
+            ],
+            "DIRECTED",
+            [
+              "prediction"
+            ]
+          ],
+          [
+            [
+              "prediction"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "onset"
+            ],
+            "DIRECTED",
+            [
+              "recovery"
+            ]
+          ]
+        ],
+        "horizon": 32,
+        "name": "Online timing in delayed musical ensembles",
+        "parameters": {
+          "delay_ms": 120.0,
+          "ensemble_sizes": [
+            2,
+            4
+          ],
+          "follower_cue_probability": 0.18,
+          "impulse_beat": 12,
+          "impulse_ms": 60.0,
+          "impulse_player": 1,
+          "innovation_bound_ms": 2.0,
+          "leader_cue_probability": 0.7,
+          "leader_phase_ms": -6.0,
+          "new_period_ms": 470.0,
+          "period_gain": 0.25,
+          "period_ms": 500.0,
+          "phase_gain": 0.6,
+          "phase_retention": 0.65,
+          "recovery_limit_ms": 20.0,
+          "recovery_run": 3,
+          "role_hazard": 0.06,
+          "role_prior": "uniform",
+          "role_timing_scale_ms": 24.0,
+          "start_ms": 0.0,
+          "switch_beat": 17
+        }
+      },
+      "identifiers": {
+        "cue": "term-observation",
+        "leader": "term-hidden-state",
+        "onset": "term-observation"
+      },
+      "local_roles": [
+        "cost",
+        "delivery",
+        "local_period",
+        "phase",
+        "prediction",
+        "pulse",
+        "recovery",
+        "role"
+      ],
+      "original_labels": {},
+      "sha256": "87604cee935e929297012c585ec51364e554e7ad9fdfeea49d7df0d6978c8a67"
+    },
+    "models/reference.gnn.md": {
+      "graph": {
+        "annotations": {
+          "A": "LikelihoodMapping",
+          "B": "TransitionMatrix",
+          "C": "Preference",
+          "D": "Prior",
+          "o": "Observation",
+          "s": "HiddenState",
+          "t": "Time",
+          "u": "Action"
+        },
+        "axes": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            2,
+            2,
+            1
+          ],
+          "C": [
+            2
+          ],
+          "D": [
+            2
+          ],
+          "o": [
+            2
+          ],
+          "s": [
+            2
+          ],
+          "t": [
+            1
+          ],
+          "u": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "UNDIRECTED",
+            [
+              "o"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "B"
+            ]
+          ],
+          [
+            [
+              "u"
+            ],
+            "DIRECTED",
+            [
+              "B"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "From duet to quartet / two-step observation control",
+        "parameters": {
+          "emission_no": 0.14,
+          "emission_yes": 0.82,
+          "enter_yes": 0.08,
+          "prior_yes": 0.3,
+          "stay_yes": 0.9
+        }
+      },
+      "identifiers": {
+        "A": "term-likelihood",
+        "B": "term-transition",
+        "C": "term-preference",
+        "D": "term-prior",
+        "o": "term-observation",
+        "s": "term-hidden-state",
+        "t": "term-time",
+        "u": "term-action"
+      },
+      "local_roles": [],
+      "original_labels": {
+        "A": "LikelihoodMatrix",
+        "B": "TransitionMatrix",
+        "C": "LogPreferenceVector",
+        "D": "PriorOverHiddenStates",
+        "o": "Observation",
+        "s": "HiddenState",
+        "t": "Time",
+        "u": "Action"
+      },
+      "sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958"
+    },
+    "models/v2.gnn.md": {
+      "graph": {
+        "annotations": {
+          "beat": "Time",
+          "correction": "Action",
+          "cue": "Observation",
+          "leader": "HiddenState",
+          "tempo": "HiddenState",
+          "timing": "Observation"
+        },
+        "axes": {
+          "beat": [
+            36
+          ],
+          "correction": [
+            4
+          ],
+          "cue": [
+            4
+          ],
+          "cue_delivery": [
+            1
+          ],
+          "leader": [
+            4
+          ],
+          "leader_belief": [
+            4
+          ],
+          "onset": [
+            4
+          ],
+          "phase": [
+            4
+          ],
+          "pulse": [
+            1
+          ],
+          "spread": [
+            1
+          ],
+          "tempo": [
+            2
+          ],
+          "tempo_belief": [
+            2
+          ],
+          "timing": [
+            2
+          ],
+          "timing_delivery": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "tempo"
+            ],
+            "DIRECTED",
+            [
+              "timing"
+            ]
+          ],
+          [
+            [
+              "leader"
+            ],
+            "DIRECTED",
+            [
+              "cue"
+            ]
+          ],
+          [
+            [
+              "tempo"
+            ],
+            "DIRECTED",
+            [
+              "pulse"
+            ]
+          ],
+          [
+            [
+              "pulse"
+            ],
+            "DIRECTED",
+            [
+              "onset"
+            ]
+          ],
+          [
+            [
+              "phase"
+            ],
+            "DIRECTED",
+            [
+              "onset"
+            ]
+          ],
+          [
+            [
+              "onset"
+            ],
+            "DIRECTED",
+            [
+              "timing_delivery"
+            ]
+          ],
+          [
+            [
+              "timing"
+            ],
+            "DIRECTED",
+            [
+              "timing_delivery"
+            ]
+          ],
+          [
+            [
+              "cue"
+            ],
+            "DIRECTED",
+            [
+              "cue_delivery"
+            ]
+          ],
+          [
+            [
+              "beat"
+            ],
+            "DIRECTED",
+            [
+              "timing_delivery"
+            ]
+          ],
+          [
+            [
+              "beat"
+            ],
+            "DIRECTED",
+            [
+              "cue_delivery"
+            ]
+          ],
+          [
+            [
+              "timing_delivery"
+            ],
+            "DIRECTED",
+            [
+              "tempo_belief"
+            ]
+          ],
+          [
+            [
+              "cue_delivery"
+            ],
+            "DIRECTED",
+            [
+              "leader_belief"
+            ]
+          ],
+          [
+            [
+              "timing_delivery"
+            ],
+            "DIRECTED",
+            [
+              "correction"
+            ]
+          ],
+          [
+            [
+              "tempo_belief"
+            ],
+            "DIRECTED",
+            [
+              "correction"
+            ]
+          ],
+          [
+            [
+              "leader_belief"
+            ],
+            "DIRECTED",
+            [
+              "correction"
+            ]
+          ],
+          [
+            [
+              "correction"
+            ],
+            "DIRECTED",
+            [
+              "phase"
+            ]
+          ],
+          [
+            [
+              "onset"
+            ],
+            "DIRECTED",
+            [
+              "spread"
+            ]
+          ]
+        ],
+        "horizon": 36,
+        "name": "Switching ensemble with delayed evidence and bounded correction",
+        "parameters": {
+          "beats": 36,
+          "cue_accuracy": 0.91,
+          "fast_period": 465,
+          "gain": 0.48,
+          "impulse_beat": 12,
+          "impulse_size": 65,
+          "initial_period": 500,
+          "leader_refresh": 0.24,
+          "max_correction": 15,
+          "recovery_limit": 18,
+          "retention": 0.82,
+          "tempo_refresh": 0.16,
+          "timing_accuracy": 0.86
+        }
+      },
+      "identifiers": {
+        "beat": "term-time",
+        "correction": "term-action",
+        "cue": "term-observation",
+        "leader": "term-hidden-state",
+        "tempo": "term-hidden-state",
+        "timing": "term-observation"
+      },
+      "local_roles": [
+        "cue_delivery",
+        "leader_belief",
+        "onset",
+        "phase",
+        "pulse",
+        "spread",
+        "tempo_belief",
+        "timing_delivery"
+      ],
+      "original_labels": {},
+      "sha256": "dd778a59627d262853ea962d5371c256fa6b0292ca0f8040208804b6a0cb922e"
+    }
+  },
+  "finite_law": {
+    "comparison": "strict improvement greater than 1e-14 nats",
+    "first": {
+      "information_nats": 0.2187605857106,
+      "posterior": [
+        [
+          0.7151162790697674,
+          0.28488372093023256
+        ],
+        [
+          0.08231707317073172,
+          0.9176829268292682
+        ]
+      ],
+      "predictive": [
+        0.344,
+        0.656
+      ]
+    },
+    "last": {
+      "information_nats": 0.2187605857106,
+      "posterior": [
+        [
+          0.7151162790697674,
+          0.28488372093023256
+        ],
+        [
+          0.08231707317073172,
+          0.9176829268292682
+        ]
+      ],
+      "predictive": [
+        0.344,
+        0.656
+      ]
+    },
+    "last_posterior": 0.2948281183908178,
+    "reachable_checks": 18,
+    "scales": 6,
+    "transition_next_previous_action": [
+      [
+        [
+          0.9
+        ],
+        [
+          0.08
+        ]
+      ],
+      [
+        [
+          0.09999999999999998
+        ],
+        [
+          0.92
+        ]
+      ]
+    ],
+    "zero_mass_policy": "no contribution"
+  },
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

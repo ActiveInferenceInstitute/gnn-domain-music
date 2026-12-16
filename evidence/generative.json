@@ -1,0 +1,155 @@
+{
+  "gnn_sha256": "dd778a59627d262853ea962d5371c256fa6b0292ca0f8040208804b6a0cb922e",
+  "implementation_sha256": "cdba599402689aef9d96e21dcac5a2f0d622a6599e2160ddc8f61bcb67004bb6",
+  "ledger": {
+    "evaluator.jsonl": "12a7c4de582c60693e63392be88af242297be428ab9022aba1ac14188a21ec06",
+    "trials.jsonl": "8c8b33adfc072abfb7823bef81a971c1c2b7ca2a06079c809034813fb5fb904b"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "corrected_spread_ms": 12.0,
+    "delivery_dated_probability": 0.8,
+    "emission_dated_probability": 0.725
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 5,
+        "favorable": 59,
+        "max": 0.2181227447,
+        "mean": -0.19794688495,
+        "min": -0.5631149943,
+        "se": 0.019568013213,
+        "ties": 0
+      },
+      "n": 64,
+      "recovery": {
+        "delivery_control": {
+          "max": 4,
+          "mean": 2.828125,
+          "min": 2,
+          "se": 0.061215723726
+        },
+        "emission_control": {
+          "max": 4,
+          "mean": 2.65625,
+          "min": 2,
+          "se": 0.071195676868
+        },
+        "fixed_playback": {
+          "max": 9,
+          "mean": 6.96875,
+          "min": 5,
+          "se": 0.10903788751
+        }
+      },
+      "scores": {
+        "delivery_control": {
+          "max": 7.45856425,
+          "mean": 5.6049779124,
+          "min": 4.3707609888,
+          "se": 0.075262571395
+        },
+        "emission_control": {
+          "max": 7.2881066692,
+          "mean": 5.4070310275,
+          "min": 4.2914570404,
+          "se": 0.073689756504
+        },
+        "fixed_playback": {
+          "max": 13.676719764,
+          "mean": 10.824531984,
+          "min": 8.7149770619,
+          "se": 0.13499386805
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 49,
+        "favorable": 65,
+        "max": 0.333128887,
+        "mean": -0.015791615998,
+        "min": -0.5160525737,
+        "se": 0.012223151951,
+        "ties": 14
+      },
+      "n": 128,
+      "recovery": {
+        "delivery_control": {
+          "max": 9,
+          "mean": 4.296875,
+          "min": 3,
+          "se": 0.12219257534
+        },
+        "emission_control": {
+          "max": 9,
+          "mean": 4.59375,
+          "min": 3,
+          "se": 0.14352730096
+        },
+        "fixed_playback": {
+          "max": 11,
+          "mean": 7.625,
+          "min": 6,
+          "se": 0.08150890005
+        }
+      },
+      "scores": {
+        "delivery_control": {
+          "max": 11.734017862,
+          "mean": 9.5127252722,
+          "min": 7.3586975111,
+          "se": 0.07746643886
+        },
+        "emission_control": {
+          "max": 11.734017862,
+          "mean": 9.4969336562,
+          "min": 7.1816807956,
+          "se": 0.081049936828
+        },
+        "fixed_playback": {
+          "max": 15.195068362,
+          "mean": 12.770599476,
+          "min": 10.561278692,
+          "se": 0.074522760439
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "delivery_control",
+    "development": "delayed_duet",
+    "direction": "min",
+    "finding": "Matched ensembles separate delayed inference, forecast quality, and physical recovery.",
+    "heldout": "lossy_quartet",
+    "limitation": "Synthetic score-aligned ensemble with independent tempo and leader chains and idealized broadcast observations.",
+    "parameters": {
+      "beats": 36,
+      "cue_accuracy": 0.91,
+      "fast_period": 465,
+      "gain": 0.48,
+      "impulse_beat": 12,
+      "impulse_size": 65,
+      "initial_period": 500,
+      "leader_refresh": 0.24,
+      "max_correction": 15,
+      "recovery_limit": 18,
+      "retention": 0.82,
+      "tempo_refresh": 0.16,
+      "timing_accuracy": 0.86
+    },
+    "proposal": "emission_control",
+    "question": "Does dating observations at their emission beat improve bounded ensemble correction?",
+    "roles": {
+      "beat": "Time",
+      "correction": "Action",
+      "cue": "Observation",
+      "leader": "HiddenState",
+      "tempo": "HiddenState",
+      "timing": "Observation"
+    },
+    "unit": "milliseconds of mean within-beat spread"
+  }
+}

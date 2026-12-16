@@ -1,0 +1,17 @@
+{
+  "development": {
+    "cue_loss": 0.27,
+    "late_delay": 3,
+    "shock": 42
+  },
+  "mechanism": {
+    "cue_loss": 0.42,
+    "late_delay": 5,
+    "shock": 55
+  },
+  "stress": {
+    "cue_loss": 0.6,
+    "late_delay": 7,
+    "shock": 75
+  }
+}

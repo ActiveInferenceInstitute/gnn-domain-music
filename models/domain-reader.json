@@ -1,0 +1,77 @@
+[
+  {
+    "axes": {
+      "cost": [
+        31,
+        4
+      ],
+      "cue": [
+        32,
+        4
+      ],
+      "delivery": [
+        32,
+        4
+      ],
+      "leader": [
+        32
+      ],
+      "local_period": [
+        31,
+        4
+      ],
+      "onset": [
+        32,
+        4
+      ],
+      "phase": [
+        32,
+        4
+      ],
+      "prediction": [
+        31,
+        4,
+        4
+      ],
+      "pulse": [
+        32
+      ],
+      "recovery": [
+        1
+      ],
+      "role": [
+        31,
+        4,
+        4
+      ]
+    },
+    "edge_count": 12,
+    "file": "models/ensemble-timing.gnn.md",
+    "model": "Online timing in delayed musical ensembles",
+    "parameter_names": [
+      "ensemble_sizes",
+      "period_ms",
+      "new_period_ms",
+      "switch_beat",
+      "impulse_beat",
+      "impulse_player",
+      "impulse_ms",
+      "phase_retention",
+      "innovation_bound_ms",
+      "leader_phase_ms",
+      "delay_ms",
+      "leader_cue_probability",
+      "follower_cue_probability",
+      "period_gain",
+      "phase_gain",
+      "role_hazard",
+      "role_timing_scale_ms",
+      "recovery_limit_ms",
+      "recovery_run",
+      "start_ms",
+      "role_prior"
+    ],
+    "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+    "source_sha256": "87604cee935e929297012c585ec51364e554e7ad9fdfeea49d7df0d6978c8a67"
+  }
+]

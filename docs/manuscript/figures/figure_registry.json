@@ -1,0 +1,77 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "The bars show the median of the ten duet performance medians for each filter.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "ms. Fixed 4.4658, Symmetric 3.9692, Switching 3.7775."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "The bars show the median of the ten quartet performance medians for each filter.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "ms. Fixed 4.0398, Symmetric 3.3272, Switching 3.4415."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "The switching filter assigns the simulated leader more probability when cue symbols are visible.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "probability. Duet cues 0.77244, Duet masked 0.53598, Quartet cues 0.70152, Quartet masked 0.36359."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "The mean paired increase in quartet spread peaks at the injected onset and then decays.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "ms. Beat 11 0, Beat 12 58.462, Beat 13 37.74, Beat 14 23.727, Beat 15 14.923, Beat 16 8.3347, Beat 17 2.0922."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Masking cues improved the quartet's median paired timing contrast with the symmetric filter.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "Error vs symmetric (ms). Duet visible −0.364, Duet masked −0.047, Quartet visible 0.088, Quartet masked −0.156."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Visible minus masked cue error. Labels show the phase target of the generated leader relative to followers. Positive values indicate higher error with cues.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "mean difference in absolute error (ms). -6 ms −0.077558, +0 ms 0.089679, +6 ms 1.0148."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean milliseconds of mean within-beat spread across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "milliseconds of mean within-beat spread. delivery control 9.5127, emission control 9.4969, fixed playback 12.771."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "paired.png",
+      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "label": "fig:paired",
+      "metadata": {
+        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "case": "04-ensemble-music",
+  "connections": 5,
+  "horizon": 2,
+  "name": "From duet to quartet / two-step observation control",
+  "parameters": {
+    "emission_no": 0.14,
+    "emission_yes": 0.82,
+    "enter_yes": 0.08,
+    "prior_yes": 0.3,
+    "stay_yes": 0.9
+  },
+  "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "repository": "gnn-ensemble-music",
+  "sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958",
+  "shapes": {
+    "A": [
+      2,
+      2
+    ],
+    "B": [
+      2,
+      2,
+      1
+    ],
+    "C": [
+      2
+    ],
+    "D": [
+      2
+    ],
+    "o": [
+      2
+    ],
+    "s": [
+      2
+    ],
+    "t": [
+      1
+    ],
+    "u": [
+      1
+    ]
+  }
+}

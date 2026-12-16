@@ -1,0 +1,13 @@
+{
+  "id": "04",
+  "repository": "gnn-domain-music",
+  "historical": "gnn-ensemble-music",
+  "branch": "codex/04-ensemble-music",
+  "case": "04-ensemble-music",
+  "baseline": "d9892ef4ed64e9f706358fed9fb5ac4b94a8baf2",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

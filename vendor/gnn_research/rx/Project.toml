@@ -1,0 +1,14 @@
+[deps]
+RxInfer = "86711068-29c9-4ff7-b620-ae75d7495b3d"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+
+[compat]
+RxInfer = "=6.2.0"
+JSON = "=1.13.4"
+julia = "=1.13.4"
+
+[preferences.RxInfer]
+enable_using_rxinfer_telemetry = false
+automatic_session_sharing = false
+enable_session_logging = false
+share_source_code = false

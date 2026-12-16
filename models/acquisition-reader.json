@@ -1,0 +1,42 @@
+{
+  "axes": {
+    "belief": [
+      2
+    ],
+    "fee": [
+      2
+    ],
+    "read": [
+      2
+    ],
+    "risk": [
+      1
+    ],
+    "sensor": [
+      2,
+      2,
+      2
+    ],
+    "signal": [
+      2
+    ],
+    "state": [
+      2
+    ],
+    "transition": [
+      2,
+      2
+    ]
+  },
+  "edge_count": 9,
+  "file": "models/acquisition.gnn.md",
+  "model": "04-ensemble-music optional sensing",
+  "parameter_names": [
+    "prior_yes",
+    "early_cost",
+    "late_cost",
+    "outcomes"
+  ],
+  "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "source_sha256": "9be9b47034f624acb1c1d2fb574dd687b636bb32789020e97788978c1e1a667e"
+}

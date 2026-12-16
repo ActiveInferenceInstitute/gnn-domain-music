@@ -1,0 +1,33 @@
+{
+  "files": {
+    "FEP-LICENSE": "f32d813f7c6c5dcb85ee1713942b7b14a581526bf46a6be6950c02aaf33a467e",
+    "GNN-LICENSE": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+    "LICENSE": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+    "NOTICE": "8e101c99d0ac5125d41189ecbf4316d17d5f4cb3e049f9b9ce685d20855a5cb4",
+    "ontology.json": "7d1ef87d4f26e06fc0ce9837ec212f6b09bcf3b9bcd7cbe261f929763533841f",
+    "src/fep_formal/_paths.py": "0f2f2addcc8c73447226e8ed17d691501e5d8764dd8179660313c08a60833aa3",
+    "src/fep_formal/methods/probes.py": "56279a3979842fc7417c5aa050905720ef68984858d5a24dc58ffc5ae4a2d103",
+    "src/gnn/ontology/active_inference_ontology_terms.json": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "src/gnn/ontology/bridge.py": "b219661af607f643c825f1f1aa0d61b49ff49600e4a44feabfb50766458df137",
+    "src/gnn/ontology/ontology-pin.json": "9d2cae67664fb30a96f3ac7b36dd9ebb6be6ec6aab924fdeebc6ea25cc916cc9",
+    "src/gnn/parsers/base_serializer.py": "c48286a356dd4a523d71866de68bd9d10066005daa27d63a891c295d19757bc8",
+    "src/gnn/parsers/common.py": "832642af9d19a2329266e6b7639af857655c017a42952c815a5e2f1bab58d60c",
+    "src/gnn/parsers/converters.py": "e1ef9366ee5f3014fed75867f1b02c4f141b8496819b3bb47d6eaa5915fed9c0",
+    "src/gnn/parsers/frontmatter.py": "ff570ac6a83405c408f52272e666ba2fada8f763d762c66ad3bc74b876cee942",
+    "src/gnn/parsers/identifiers.py": "450f91df6f2414fef5d8ca4528693cb93bca9e3fe8430e492d5a03c9e0769bb6",
+    "src/gnn/parsers/line_grammar.py": "e126a8b0b48dc2a5985f736af135bb5359d54bc9e583ac71f17b10bde4c216e6",
+    "src/gnn/parsers/markdown_parser.py": "93044fbb09100c3eb78913e318dbf497ff2ec1dd3dbc21c1bf14a3ee1b48742e",
+    "src/gnn/parsers/markdown_parser_parameter.py": "64e62bc3efd655ec064dfdd52d4a3e026262d293805fe0ae7f3e401befcd4983",
+    "src/gnn/parsers/markdown_serializer.py": "f2f97bfef6ed469121a03305d8268750abf0fc9a23349356fe8d0a8b26122465",
+    "src/gnn/parsers/model_blocks.py": "f477735e84ea0947744bbad9b0ca4235f66e20314a245cfc3f46cf74a4291277",
+    "src/gnn/schemas/matrix_literal.py": "aa4150ba0247dcf062da3c39dd85d36f9162ac2d259dcc9541c7088c61466a5e",
+    "src/gnn/types/definitions.py": "4f111ea643d2106a633816b7e6bfa2430fd7ff825ae13bb3f616db6476a55d37",
+    "src/gnn/types/syntax.py": "c84f107c16582d500123f7135fb660235b885a62538cb597dd4dce6b98e0f402",
+    "src/gnn/utils/runtime_safety/safe_eval.py": "54dcec0a6cad18bf20d72f7d2f43ea5859a64f4f802f2789766b31001895c67c"
+  },
+  "revisions": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Cite the software commit used for the calculation. The working manuscript
+  is a separate draft.
+title: gnn-domain-music — Timing and tonal inference in changing musical ensembles
+type: software
+authors:
+- name: Active Inference Institute
+license: Apache-2.0
+version: 2026.12.16.dev10
+abstract: Two related questions motivate the simulations. Does emission-aware cue
+  weighting improve period forecasts across delay, cue loss and tempo shocks? Can
+  discounting old pitch-class evidence improve tonal-center estimates after unannounced
+  modulation? When tempo and leadership can switch independently, a late packet describes
+  the state at its emission beat. We compare an emission-dated Bayesian filter with
+  a receipt-dated approximation and distinguish fixed playback from closed-loop timing
+  correction. In 64 delayed duets, emission dating reduced mean within-beat spread
+  by 0.198 ms relative to the receipt-dated controller (paired standard error 0.020
+  ms). In 128 held-out lossy quartets the difference was −0.016 ms (0.012 ms). Emission
+  dating improved joint state log loss in both generator settings. In the quartets
+  it gave slower post-impulse recovery on average than receipt dating, even though
+  both controllers recovered faster than passive playback. A finite delayed-update
+  identity and a no-delay contraction bound distinguish correct evidence dating from
+  the behavior of an actuator using stale observations. No human performance data
+  enter the study. In the second experiment, the proposed rule changes the mean stress
+  score by -0.1083 fraction of chord events assigned the wrong tonal center relative
+  to the comparator (paired standard error 0.019).
+
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"

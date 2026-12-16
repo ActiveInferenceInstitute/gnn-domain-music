@@ -1,0 +1,18 @@
+[project]
+name = "gnn-domain-music"
+description = "Tempo, delayed cues and changing leadership in musical ensembles"
+version = "2026.12.16.dev10"
+requires-python = ">=3.14"
+dependencies = []
+license = "Apache-2.0"
+readme = "README.md"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["B", "I"]

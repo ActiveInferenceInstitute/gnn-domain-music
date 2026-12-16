@@ -1,0 +1,13 @@
+{
+  "case": "04-ensemble-music",
+  "metrics": {
+    "first_posterior": 0.71511627907,
+    "last_posterior": 0.294828118391,
+    "prediction": 0.666395348837,
+    "sequence_probability": 0.1399568
+  },
+  "repository": "gnn-ensemble-music",
+  "schema": "gnn-research/reference-v1",
+  "source_sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958",
+  "stage": "synthetic"
+}

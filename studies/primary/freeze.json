@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "delivery_recency",
+    "emission_recency"
+  ],
+  "design": "68ec6c9028e165bf46398f189140b2ce0c0dcd878260f6c529efc48329b51654",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "milliseconds of next beat period error",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "559addbc2b23349636162b45ac12ec5a41ec779595824f6de00374f40102ebd2",
+  "preregistration": "6d058e6fb7a1c4eae01040d6fe95c79b42d0a9d7d49ecc236797e1998beb5941",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "04.primary",
+  "validator": "0cfa56264d7faf84864e116e6b0116549899573a0f12721da5dcbab8271df2fc"
+}

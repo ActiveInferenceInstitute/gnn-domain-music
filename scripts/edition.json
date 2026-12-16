@@ -1,0 +1,14 @@
+{
+  "id": "04",
+  "series": "Musical coordination",
+  "motif": "Four voices over 32 beats with a change at beat 17",
+  "color": "#A72D59",
+  "light": "#FFACC4",
+  "interpretation": [
+    "Only a prediction issued before an onset can score against that onset. A smaller absolute error means a closer forecast.",
+    "The forecasts share one playback stream. Changing a predictor cannot improve the timing of the simulated players.",
+    "The simulator supplies the role label for evaluation. Masking the cue removes that signal from the predictor.",
+    "Each point compares the same part of the score with and without the impulse. The time order matters."
+  ],
+  "paper_title": "Timing and tonal inference in changing musical ensembles"
+}

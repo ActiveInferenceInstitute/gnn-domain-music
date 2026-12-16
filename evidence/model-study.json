@@ -1,0 +1,713 @@
+{
+  "finding": "Cues reduced categorical Brier loss in 20 of 20 performances. With correction disabled the paired onset differences vanished at both sizes.",
+  "limitation": "Only the forecast gain changed. Playback, cue probabilities and delay are fixed.",
+  "performances": [
+    {
+      "brier_delta": -0.47194419826196315,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.326557756638067,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.326557756638067
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.289946624406184,
+          "timing_delta_ms": 0.07388884258125472,
+          "visible_ms": 3.363835466987439
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.5704000405460192,
+          "timing_delta_ms": -0.40932276256057776,
+          "visible_ms": 3.1610772779854415
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.415213960301344,
+          "timing_delta_ms": -0.5904163788866299,
+          "visible_ms": 3.824797581414714
+        }
+      ],
+      "masked_brier": 0.6872963405483727,
+      "seed": 0,
+      "visible_brier": 0.2153521422864096,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.36624876600483447,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.671834665856295,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.671834665856295
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.2684284457450303,
+          "timing_delta_ms": 0.1024975185086987,
+          "visible_ms": 3.370925964253729
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.8101693069042994,
+          "timing_delta_ms": -0.08916166327026076,
+          "visible_ms": 3.7210076436340387
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 5.26297685798383,
+          "timing_delta_ms": 0.8102154754494961,
+          "visible_ms": 6.073192333433326
+        }
+      ],
+      "masked_brier": 0.6049944669852393,
+      "seed": 1,
+      "visible_brier": 0.23874570098040482,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.29290936978817483,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.1600577113745487,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.1600577113745487
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.1520457265767448,
+          "timing_delta_ms": -0.017077744445487042,
+          "visible_ms": 3.1349679821312577
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.67899276858293,
+          "timing_delta_ms": 0.27880951335578175,
+          "visible_ms": 3.9578022819387115
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.996373064788941,
+          "timing_delta_ms": 1.6137806482709038,
+          "visible_ms": 6.6101537130598444
+        }
+      ],
+      "masked_brier": 0.5725753276783301,
+      "seed": 2,
+      "visible_brier": 0.27966595789015525,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.38560655067112387,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 4.077971677979576,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 4.077971677979576
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 4.379129364702749,
+          "timing_delta_ms": -0.19509860447567462,
+          "visible_ms": 4.184030760227074
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 4.553315739498316,
+          "timing_delta_ms": -0.10413394426416289,
+          "visible_ms": 4.4491817952341535
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 6.387472346757477,
+          "timing_delta_ms": -0.017067553228116594,
+          "visible_ms": 6.37040479352936
+        }
+      ],
+      "masked_brier": 0.594910200113919,
+      "seed": 3,
+      "visible_brier": 0.20930364944279517,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.2601490070158239,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.559225101484458,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.559225101484458
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.967172068603702,
+          "timing_delta_ms": 0.24599245716973428,
+          "visible_ms": 4.213164525773436
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 4.504867992769505,
+          "timing_delta_ms": 0.21133274444468952,
+          "visible_ms": 4.716200737214194
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 5.724232651784405,
+          "timing_delta_ms": 0.4779332428856833,
+          "visible_ms": 6.202165894670088
+        }
+      ],
+      "masked_brier": 0.63160904043461,
+      "seed": 4,
+      "visible_brier": 0.3714600334187861,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.2627781634096469,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.0485857016496993,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.0485857016496993
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.099533680601212,
+          "timing_delta_ms": -0.21951876833145434,
+          "visible_ms": 2.8800149122697576
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.1746196605193973,
+          "timing_delta_ms": 0.002314942782163598,
+          "visible_ms": 3.176934603301561
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.9420810531796633,
+          "timing_delta_ms": 0.539138167519468,
+          "visible_ms": 4.481219220699131
+        }
+      ],
+      "masked_brier": 0.7037802377280249,
+      "seed": 5,
+      "visible_brier": 0.441002074318378,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.32394549642360254,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.18260021685262,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.18260021685262
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.889755289206164,
+          "timing_delta_ms": -0.23828594942312975,
+          "visible_ms": 3.6514693397830342
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.943162395354193,
+          "timing_delta_ms": -0.10914426159979485,
+          "visible_ms": 3.834018133754398
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 5.587026637413942,
+          "timing_delta_ms": 0.3840765938558661,
+          "visible_ms": 5.971103231269808
+        }
+      ],
+      "masked_brier": 0.5839318684993129,
+      "seed": 6,
+      "visible_brier": 0.25998637207571035,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.31111458285776017,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.924257316382409,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.924257316382409
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.5994402309296447,
+          "timing_delta_ms": -0.049274613476086415,
+          "visible_ms": 3.5501656174535583
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 4.694997564989933,
+          "timing_delta_ms": -0.15031891127819108,
+          "visible_ms": 4.544678653711742
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 6.347409931340621,
+          "timing_delta_ms": -0.20792387401968426,
+          "visible_ms": 6.139486057320937
+        }
+      ],
+      "masked_brier": 0.5907644619505884,
+      "seed": 7,
+      "visible_brier": 0.27964987909282824,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.24284200340730128,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.7533490511029868,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.7533490511029868
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.5154999948131262,
+          "timing_delta_ms": -0.07677139556471957,
+          "visible_ms": 2.4387285992484067
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 2.9380035594490437,
+          "timing_delta_ms": -0.26927098458810406,
+          "visible_ms": 2.6687325748609396
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.8543250492170955,
+          "timing_delta_ms": 0.6173891554394686,
+          "visible_ms": 4.471714204656564
+        }
+      ],
+      "masked_brier": 0.5751786063945359,
+      "seed": 8,
+      "visible_brier": 0.3323366029872346,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.4213562970876244,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 3.375064225642973,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 3.375064225642973
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.7654999128353666,
+          "timing_delta_ms": -0.522641636258868,
+          "visible_ms": 3.2428582765764986
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.8405186832324034,
+          "timing_delta_ms": -0.49783431803325584,
+          "visible_ms": 3.3426843651991476
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.059008693451915,
+          "timing_delta_ms": 0.45425983468021514,
+          "visible_ms": 4.51326852813213
+        }
+      ],
+      "masked_brier": 0.6778561323384139,
+      "seed": 9,
+      "visible_brier": 0.2564998352507895,
+      "voices": 2
+    },
+    {
+      "brier_delta": -0.511490805463053,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.576514735609635,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.576514735609635
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.0234417201240547,
+          "timing_delta_ms": -0.13134738247478595,
+          "visible_ms": 2.8920943376492687
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.089395900546606,
+          "timing_delta_ms": 0.10491381133351751,
+          "visible_ms": 3.1943097118801234
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.882961795682604,
+          "timing_delta_ms": -0.15538082819170995,
+          "visible_ms": 3.727580967490894
+        }
+      ],
+      "masked_brier": 0.8059373113134067,
+      "seed": 0,
+      "visible_brier": 0.2944465058503537,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.44440023800124195,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.65767944889285,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.65767944889285
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.5561111065976547,
+          "timing_delta_ms": 0.11530618400001913,
+          "visible_ms": 2.671417290597674
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 2.8201418561684477,
+          "timing_delta_ms": 0.6274592610689069,
+          "visible_ms": 3.4476011172373546
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.868865078678027,
+          "timing_delta_ms": 1.9298772667962112,
+          "visible_ms": 5.798742345474238
+        }
+      ],
+      "masked_brier": 0.7052081967129072,
+      "seed": 1,
+      "visible_brier": 0.2608079587116653,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.3495622974628108,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.8904498547444746,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.8904498547444746
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.835543807626891,
+          "timing_delta_ms": -0.12249094663371807,
+          "visible_ms": 2.713052860993173
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 2.940503578512562,
+          "timing_delta_ms": 0.2693271841690148,
+          "visible_ms": 3.2098307626815767
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.6785750363626732,
+          "timing_delta_ms": 0.8435668643412271,
+          "visible_ms": 4.5221419007039
+        }
+      ],
+      "masked_brier": 0.6958746729376383,
+      "seed": 2,
+      "visible_brier": 0.34631237547482746,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.4358965866233013,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.7692787740843414,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.7692787740843414
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.0564142929522404,
+          "timing_delta_ms": 0.18569947138598764,
+          "visible_ms": 3.242113764338228
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.752616805450998,
+          "timing_delta_ms": 0.7524156249420173,
+          "visible_ms": 4.505032430393015
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.949972744188926,
+          "timing_delta_ms": 1.272511531131272,
+          "visible_ms": 6.222484275320198
+        }
+      ],
+      "masked_brier": 0.702716359791115,
+      "seed": 3,
+      "visible_brier": 0.26681977316781375,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.2859938507360583,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.8115617463331546,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.8115617463331546
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.8920200190491414,
+          "timing_delta_ms": -0.002589568122402852,
+          "visible_ms": 2.8894304509267386
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.438916063259967,
+          "timing_delta_ms": -0.003432174110230335,
+          "visible_ms": 3.4354838891497366
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.507268058186895,
+          "timing_delta_ms": 0.40496944841848403,
+          "visible_ms": 4.912237506605379
+        }
+      ],
+      "masked_brier": 0.7329336024659088,
+      "seed": 4,
+      "visible_brier": 0.44693975172985045,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.2512019474398276,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.7122592161365446,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.7122592161365446
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.42660509661755,
+          "timing_delta_ms": -0.19580840018068102,
+          "visible_ms": 2.230796696436869
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 2.4148203834902233,
+          "timing_delta_ms": 0.2607102913023027,
+          "visible_ms": 2.675530674792526
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 2.978931940739585,
+          "timing_delta_ms": 0.7228302325672757,
+          "visible_ms": 3.701762173306861
+        }
+      ],
+      "masked_brier": 0.7579271770105105,
+      "seed": 5,
+      "visible_brier": 0.5067252295706829,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.4002366269375935,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.862546782321033,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.862546782321033
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 3.1200181317506974,
+          "timing_delta_ms": -0.14599609112892153,
+          "visible_ms": 2.974022040621776
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.3931061686080284,
+          "timing_delta_ms": 0.2762454759672437,
+          "visible_ms": 3.669351644575272
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.534580791245958,
+          "timing_delta_ms": 0.6833892949256324,
+          "visible_ms": 5.21797008617159
+        }
+      ],
+      "masked_brier": 0.6849390430854001,
+      "seed": 6,
+      "visible_brier": 0.2847024161478066,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.4247982740983589,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.7314091137664036,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.7314091137664036
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.831934962942796,
+          "timing_delta_ms": 0.047188650748921646,
+          "visible_ms": 2.8791236136917178
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.4849813087355415,
+          "timing_delta_ms": 0.19327121794981394,
+          "visible_ms": 3.6782525266853554
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.644689667925206,
+          "timing_delta_ms": 0.20104812229436675,
+          "visible_ms": 4.845737790219573
+        }
+      ],
+      "masked_brier": 0.7189070244676076,
+      "seed": 7,
+      "visible_brier": 0.29410875036924866,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.2738310509803855,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.486888933533919,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.486888933533919
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.431046949000347,
+          "timing_delta_ms": 0.05984442538624535,
+          "visible_ms": 2.4908913743865924
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 2.806159321489872,
+          "timing_delta_ms": 0.2067428474508688,
+          "visible_ms": 3.012902168940741
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 3.499756702703962,
+          "timing_delta_ms": 0.8323099861470666,
+          "visible_ms": 4.332066688851029
+        }
+      ],
+      "masked_brier": 0.6779121267994767,
+      "seed": 8,
+      "visible_brier": 0.40408107581909114,
+      "voices": 4
+    },
+    {
+      "brier_delta": -0.4522895256636137,
+      "contrasts": [
+        {
+          "gain": 0.0,
+          "masked_ms": 2.7442848898608645,
+          "timing_delta_ms": 0.0,
+          "visible_ms": 2.7442848898608645
+        },
+        {
+          "gain": 0.3,
+          "masked_ms": 2.990593564158644,
+          "timing_delta_ms": 0.06899574929070695,
+          "visible_ms": 3.059589313449351
+        },
+        {
+          "gain": 0.6,
+          "masked_ms": 3.5010658446738034,
+          "timing_delta_ms": 0.38606168767043414,
+          "visible_ms": 3.8871275323442376
+        },
+        {
+          "gain": 1.0,
+          "masked_ms": 4.573320443281773,
+          "timing_delta_ms": 0.45042189084279016,
+          "visible_ms": 5.023742334124563
+        }
+      ],
+      "masked_brier": 0.7764194085743872,
+      "seed": 9,
+      "visible_brier": 0.3241298829107735,
+      "voices": 4
+    }
+  ],
+  "question": "Can cues improve role estimates without improving the forecasts they inform?",
+  "summary": {
+    "2": {
+      "gains": [
+        {
+          "gain": 0.0,
+          "median_delta_ms": 0.0
+        },
+        {
+          "gain": 0.3,
+          "median_delta_ms": -0.06302300452040299
+        },
+        {
+          "gain": 0.6,
+          "median_delta_ms": -0.10663910293197887
+        },
+        {
+          "gain": 1.0,
+          "median_delta_ms": 0.4660965387829492
+        }
+      ],
+      "lower_brier": 10,
+      "mean_brier_delta": -0.33388944349278554
+    },
+    "4": {
+      "gains": [
+        {
+          "gain": 0.0,
+          "median_delta_ms": 0.0
+        },
+        {
+          "gain": 0.3,
+          "median_delta_ms": 0.022299541313259397
+        },
+        {
+          "gain": 0.6,
+          "median_delta_ms": 0.26501873773565876
+        },
+        {
+          "gain": 1.0,
+          "median_delta_ms": 0.7031097637464541
+        }
+      ],
+      "lower_brier": 10,
+      "mean_brier_delta": -0.38297012034062444
+    }
+  }
+}

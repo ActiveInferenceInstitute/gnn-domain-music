@@ -1,0 +1,44 @@
+{
+  "action": "period_forecast",
+  "baseline": "delivery_recency",
+  "direction": "min",
+  "latent": "beat_period",
+  "limitation": "A shared external pulse and period cues model forecasting rather than closed-loop synchronization.",
+  "mechanism": "Discount a delivered cue by elapsed beats since its emission instead of its delivery.",
+  "name": "Tempo forecasting under delayed and missing cues",
+  "observation": "period_reports",
+  "parameters": {
+    "beats": 32,
+    "cue_loss": 0.42,
+    "decay": 0.65,
+    "drift": 3.0,
+    "jitter": 15.0,
+    "late_delay": 5,
+    "nominal": 500,
+    "prior_weight": 0.24,
+    "shock": 55,
+    "shock_beat": 13
+  },
+  "proposal": "emission_recency",
+  "question": "Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?",
+  "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+  "settings": {
+    "development": {
+      "cue_loss": 0.27,
+      "late_delay": 3,
+      "shock": 42
+    },
+    "mechanism": {
+      "cue_loss": 0.42,
+      "late_delay": 5,
+      "shock": 55
+    },
+    "stress": {
+      "cue_loss": 0.6,
+      "late_delay": 7,
+      "shock": 75
+    }
+  },
+  "stress": "Cross long delays, cue loss and abrupt tempo changes independently.",
+  "unit": "milliseconds of next beat period error"
+}

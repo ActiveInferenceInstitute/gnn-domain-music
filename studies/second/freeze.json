@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "cumulative_key",
+    "adaptive_key"
+  ],
+  "design": "7970faca1eace62f1547eba541b84cfbd7dc645a789b39abce27b166cdcb2158",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "fraction of chord events assigned the wrong tonal center",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "e640ffdebde7538a20e2c5bf34bf1eaebede5149babdc2b0a4278e048e2f81d1",
+  "preregistration": "a9e7b9adcdad814b2701857fb858755cfb13f55d8c8666437a8841eca152f4c4",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "04.second",
+  "validator": "fcbc9353811beb6e93235c313cc09bb4ab43bbdeb7d92840e6cbd2ce8fec7414"
+}

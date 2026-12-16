@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "assumptions": "(now emitted delay : ℕ) (z : delay = 0)",
+    "model": "4ccb0b5a4bc9b9eb4bc9472f152691630fdbce97be4ce50e31b1cc96888c00e2",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationMusic.instant_weight"
+    ]
+  },
+  "second": {
+    "assumptions": "(pitch tonic shift : ℤ)",
+    "model": "132926fb89b3226bcaefbcccb86dfe3ec7706ab82296ac2fd868d2143abae0c4",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationMusic.transposed_interval"
+    ]
+  }
+}

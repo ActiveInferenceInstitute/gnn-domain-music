@@ -1,0 +1,5 @@
+Unmodified source extracts from ActiveInferenceInstitute, including the Python parser, serializer and finite-law probes, distributed with their upstream licenses.
+GNN, Daniel Ari Friedman, https://doi.org/10.5281/zenodo.7803313 (Apache-2.0)
+FEP Formal, Daniel Ari Friedman, https://doi.org/10.5281/zenodo.23196891 (CC BY 4.0)
+Active Inference Ontology v5, Active Inference Institute, https://doi.org/10.5281/zenodo.7972289 (CC BY 4.0)
+The local annotation overlay and checks are separate original additions. See sources.json for exact upstream revisions.

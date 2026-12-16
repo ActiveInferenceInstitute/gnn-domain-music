@@ -1,0 +1,39 @@
+{
+  "action": "key_estimate",
+  "baseline": "cumulative_key",
+  "direction": "min",
+  "latent": "tonal_center",
+  "limitation": "Major triads and unordered pitch classes simplify harmonic function and tonal ambiguity.",
+  "mechanism": "Discount older diatonic compatibility evidence to adapt to a modulation.",
+  "name": "Harmonic inference after modulation",
+  "observation": "pitch_classes",
+  "parameters": {
+    "bars": 36,
+    "detection": 0.93,
+    "modulation": 17,
+    "note_error": 0.13,
+    "relative_move": 0.72,
+    "retention": 0.76,
+    "tonic_rate": 0.4
+  },
+  "proposal": "adaptive_key",
+  "question": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation?",
+  "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+  "settings": {
+    "development": {
+      "note_error": 0.07,
+      "relative_move": 0.56
+    },
+    "mechanism": {
+      "note_error": 0.13,
+      "relative_move": 0.72
+    },
+    "stress": {
+      "detection": 0.78,
+      "note_error": 0.23,
+      "relative_move": 0.91
+    }
+  },
+  "stress": "Observe shared diatonic chords, chromatic corruption and competing modulation intervals.",
+  "unit": "fraction of chord events assigned the wrong tonal center"
+}

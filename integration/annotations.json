@@ -1,0 +1,32 @@
+{
+  "models/acquisition.gnn.md": {
+    "read": "Action",
+    "sensor": "LikelihoodMapping",
+    "signal": "Observation",
+    "state": "HiddenState",
+    "transition": "TransitionMatrix"
+  },
+  "models/ensemble-timing.gnn.md": {
+    "cue": "Observation",
+    "leader": "HiddenState",
+    "onset": "Observation"
+  },
+  "models/reference.gnn.md": {
+    "A": "LikelihoodMapping",
+    "B": "TransitionMatrix",
+    "C": "Preference",
+    "D": "Prior",
+    "o": "Observation",
+    "s": "HiddenState",
+    "t": "Time",
+    "u": "Action"
+  },
+  "models/v2.gnn.md": {
+    "beat": "Time",
+    "correction": "Action",
+    "cue": "Observation",
+    "leader": "HiddenState",
+    "tempo": "HiddenState",
+    "timing": "Observation"
+  }
+}
