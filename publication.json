@@ -1,0 +1,20 @@
+{
+  "alt": "Paired mean gains with standard errors for Period error avoided and Tonal error avoided under two alternative settings.",
+  "category": "Musical coordination",
+  "components": {
+    "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
+    "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
+    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
+    "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
+    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+  },
+  "doi": "10.5281/zenodo.25247867",
+  "heading": "Memory for beats and tonal changes",
+  "previous": "430ea8e2cfe0cd78047dea37b2a3c6d30312b943",
+  "studies": [
+    "Period error avoided",
+    "Tonal error avoided"
+  ],
+  "title": "Timing and tonal inference in changing musical ensembles",
+  "version": "2026.12.16"
+}

@@ -1,0 +1,180 @@
+{
+  "primary": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 283,
+          "excess": "48478804560170929/562949953421312",
+          "removed": "179187144523090663/1125899906842624",
+          "status": "erasable",
+          "survives": 282,
+          "threshold": "290563729338335/1125899906842624",
+          "total": "178938118491392687/1125899906842624",
+          "witness_sha256": "1233b1f5a3fdde23b18944bd605f9c4a0df5370c630336fda4d7c492df246592"
+        },
+        "gain": "178938118491392687/576460752303423488",
+        "recovery": "-424399162504367827/288230376151711744",
+        "recovery_deletion": {
+          "count": 446,
+          "excess": "306034349191954113/562949953421312",
+          "removed": "424623161055499057/562949953421312",
+          "status": "erasable",
+          "survives": 445,
+          "threshold": "33236774625433/70368744177664",
+          "total": "424399162504367827/562949953421312",
+          "witness_sha256": "d4818ff3b9de38593e18052f99f5193539f07184eb602af63b3b08289a8b5177"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_primary_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 415,
+          "excess": "309471358383050459/1125899906842624",
+          "removed": "453531676425500739/1125899906842624",
+          "status": "erasable",
+          "survives": 414,
+          "threshold": "43391662060979/140737488355328",
+          "total": "453494262357489975/1125899906842624",
+          "witness_sha256": "ae74c3050bb55212b7b9d740c5cd7eab7e9ca54bc0feedef94756239b8c56c7e"
+        },
+        "gain": "453494262357489975/576460752303423488",
+        "recovery": "-90336525224166499/36028797018963968",
+        "recovery_deletion": {
+          "count": 464,
+          "excess": "67772041747951289/70368744177664",
+          "removed": "90356820445656661/70368744177664",
+          "status": "erasable",
+          "survives": 463,
+          "threshold": "194696368083667/281474976710656",
+          "total": "90336525224166499/70368744177664",
+          "witness_sha256": "7c41cfe641737922e14f040434c561b68a65bc52f3a0b7566dc5990adce50b2d"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_primary_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 394,
+          "excess": "298814190986954917/1125899906842624",
+          "removed": "425469204371609229/1125899906842624",
+          "status": "erasable",
+          "survives": 393,
+          "threshold": "80364856208537/281474976710656",
+          "total": "212597884972268223/562949953421312",
+          "witness_sha256": "048fb5d0bae0cda3f8f7f1d7bbe48d06fbd308b2298cf6d348292854986581f9"
+        },
+        "gain": "212597884972268223/288230376151711744",
+        "recovery": "-41288935707257597/18014398509481984",
+        "recovery_deletion": {
+          "count": 454,
+          "excess": "247587094430871567/281474976710656",
+          "removed": "330463527147585863/281474976710656",
+          "status": "erasable",
+          "survives": 453,
+          "threshold": "45636802156781/70368744177664",
+          "total": "41288935707257597/35184372088832",
+          "witness_sha256": "4221d5d20cfa05be8c8303666a1f67fd2cdf01a198051aaccd032531c4aaaef1"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_primary_stress"
+      }
+    },
+    "question": "Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?",
+    "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+    "study": "04.primary",
+    "unit": "milliseconds of next beat period error"
+  },
+  "second": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 402,
+          "excess": "702061141911200473/9007199254740992",
+          "removed": "1104382708622964961/9007199254740992",
+          "status": "erasable",
+          "survives": 401,
+          "threshold": "250199979298361/2251799813685248",
+          "total": "551941154332184121/4503599627370496",
+          "witness_sha256": "15c1d5b38812b7ff8b35302dd817023634ddf54cfda89d32aa8e4c2668c4ae9e"
+        },
+        "gain": "551941154332184121/2305843009213693952",
+        "recovery": "-1047/2048",
+        "recovery_deletion": {
+          "count": 446,
+          "excess": "206",
+          "removed": "1047/4",
+          "status": "erasable",
+          "survives": 445,
+          "threshold": "1/8",
+          "total": "1047/4",
+          "witness_sha256": "b7d3eadbc0573f91693b05e6aca2b64054d70fc687a966d79164874d7bd4b0b4"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_second_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 332,
+          "excess": "476380760584079283/9007199254740992",
+          "removed": "891712726219358211/9007199254740992",
+          "status": "erasable",
+          "survives": 331,
+          "threshold": "312749974122951/2251799813685248",
+          "total": "890962126281463129/9007199254740992",
+          "witness_sha256": "1d0ecc3481ce68f8c5763336de6a332b1d8f13b4d67a35d800eaf60a97bc313c"
+        },
+        "gain": "890962126281463129/4611686018427387904",
+        "recovery": "-1911/4096",
+        "recovery_deletion": {
+          "count": 381,
+          "excess": "575/4",
+          "removed": "239",
+          "status": "erasable",
+          "survives": 380,
+          "threshold": "1/4",
+          "total": "1911/8",
+          "witness_sha256": "f1802b59718144cc383995ac5f8f0d83a168809a19eb8541bda77800b85bfdec"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_second_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 162,
+          "excess": "139861788427783919/9007199254740992",
+          "removed": "464120961598459451/9007199254740992",
+          "status": "erasable",
+          "survives": 161,
+          "threshold": "1000799917193443/4503599627370496",
+          "total": "231184780871685467/4503599627370496",
+          "witness_sha256": "5a5b613bbb68680eb3b025a479dbf23408483e47e921b4bcc9cbb49a8b32a747"
+        },
+        "gain": "231184780871685467/2305843009213693952",
+        "recovery": "-675/2048",
+        "recovery_deletion": {
+          "count": 280,
+          "excess": "395/4",
+          "removed": "675/4",
+          "status": "erasable",
+          "survives": 279,
+          "threshold": "1/4",
+          "total": "675/4",
+          "witness_sha256": "1cd1aa92bd84f64f8edf81639b75b6c4527d136b28ffdd7937374be7bf85eb74"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.music_second_stress"
+      }
+    },
+    "question": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation?",
+    "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+    "study": "04.second",
+    "unit": "fraction of chord events assigned the wrong tonal center"
+  }
+}

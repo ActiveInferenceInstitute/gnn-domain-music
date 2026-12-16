@@ -32,10 +32,14 @@ The additional Lean checks address instant weight and transposed interval. The o
 
 ## Public protocol and evidence
 
-Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-domain-music). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover is reserved.
+Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-domain-music). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover identifies this preprint. The public repository retains a dated copy of the original reservation.
 
 The [registration commit](https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/1ead0fabe0277023c367a506633330f7583f801e) fixes both protocols. Run `sh run.sh round verify --all` to regenerate the public paired ledgers. Select `--sample registered` for posterior inference. A separate JAX replay checks actions against the reference policy. RxInfer fits the decisive and conditional rates for each setting. A conditional rate with no decisive outcomes retains its prior.
 
-## AI assistance and review status
+## Sensitivity analysis and source access
 
-Daniel Ari Friedman is the proposed author. Codex and Sol assisted with code, analysis, figures and writing. This public working draft awaits author and subject review.
+Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/v2026.12.16) to reproduce the figures. The `exploratory` directory records the additional analysis. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier experiments retain their own labels, protocols and numerical checks.
+
+## Authorship and AI assistance
+
+Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalization, literature review, figures and writing. This is a preprint. The computational checks do not constitute independent peer review.
