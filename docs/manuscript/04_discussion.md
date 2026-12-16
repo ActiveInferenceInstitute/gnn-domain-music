@@ -187,3 +187,99 @@ Reducing note corruption nearly doubled the gain from adaptive key inference in 
 ## Limits of the comparison
 
 The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+## Period error avoided
+
+Does restoring cues matter when delayed cues arrive after only two beats?
+
+The proposal `emission_recency` competes with `delivery_recency`. Gain is measured in milliseconds of next beat period error. The two gain columns vary `late_delay`.
+
+| Cue loss | Original 7, gain (SE) | Alternate 2, gain (SE) |
+| --- | --- | --- |
+| 0.6 | 0.7376 (0.025395) | 0.11379 (0.0087142) |
+| 0.555 | 0.74709 (0.025329) | 0.1114 (0.0084282) |
+| 0.51 | 0.76208 (0.025273) | 0.1127 (0.0082873) |
+| 0.465 | 0.77532 (0.024915) | 0.11303 (0.0082572) |
+| 0.42 | 0.78669 (0.024795) | 0.1139 (0.0081208) |
+
+The original endpoint change was 0.04909 (0.011071). The alternative change was 0.00011545 (0.0044735). Their paired interaction was **-0.048975 (0.011873)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 512 and the pair of scores for 512. The gain changed for 512 labels. The winning policy switched strictly for 29. A policy output can include a probability even when the terminal action stays the same.
+
+Shortening the delay bound from seven beats to two nearly removes the benefit of restoring lost cues. The remaining gain from weighting by emission time is positive at every tested setting. A listening experiment would need distinct emission and arrival timestamps to identify this interaction.
+
+## Tonal error avoided
+
+Do cleaner notes still help when older harmony has more weight?
+
+The proposal `adaptive_key` competes with `cumulative_key`. Gain is measured in fraction of chord events assigned the wrong tonal center. The two gain columns vary `retention`.
+
+| Note error | Original 0.76, gain (SE) | Alternate 0.93, gain (SE) |
+| --- | --- | --- |
+| 0.23 | 0.10026 (0.0086846) | 0.12619 (0.0058854) |
+| 0.205 | 0.12381 (0.0085868) | 0.14019 (0.0058163) |
+| 0.18 | 0.14567 (0.0085305) | 0.15278 (0.0059574) |
+| 0.155 | 0.16802 (0.0085656) | 0.15853 (0.0061393) |
+| 0.13 | 0.1932 (0.0079362) | 0.16428 (0.0057149) |
+
+The original endpoint change was 0.092936 (0.0072807). The alternative change was 0.038086 (0.0060076). Their paired interaction was **-0.05485 (0.0059153)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 509 and the pair of scores for 502. The gain changed for 492 labels. The winning policy switched strictly for 95. A policy output can include a probability even when the terminal action stays the same.
+
+Reducing pitch error favors the adaptive rule throughout the sampled grid. Stronger retention narrows its improvement from cleaner observations. The two retention settings change order as noise falls. Estimate persistence using transitions as well as stationary passages.
+
+The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+| Setting | Study I omissions | Study II omissions |
+|:---|---:|---:|
+| Mechanism | 283 | 402 |
+| Stress | 394 | 162 |
+| Restored | 415 | 332 |
+
+In the mechanism setting, erasing the period forecast advantage requires 283 targeted omissions, compared with 402 for the tonal center advantage. Under stress these counts become 394 and 162. The stronger dependence of the latter result on particular sequences would be lost in a comparison of mean gains alone.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## Does the listener recover a clock or follow a leader?
+
+Wing and colleagues estimated how players corrected timing relative to one another and found different correction patterns in two quartets [@wing2014]. That distinction matters for interpreting delayed cues. A player who follows one reliable partner can appear to discount old messages if that partner also tends to arrive first. The period error alone cannot distinguish those strategies.
+
+A prospective listening study could replay the same performances with cue delays assigned separately from instrument identity. Preserve original onset times, record the delivered audio times, and compare a partner-specific correction model with the age-sensitive predictor. Hold out entire ensembles and evaluate forecasts before each next onset. A gain confined to one leader assignment would weaken the explanation based on cue age. Period prediction and the spread of performed onsets should be reported separately because correcting phase can narrow that spread even when a period estimate is inaccurate.
+
+For tonal inference, annotate modulation boundaries independently of the model and retain disagreements between annotators. Pair each transition with a passage containing a brief chromatic departure that returns to the original key. Measure detection delay on sustained changes and false changes on returning passages. An apparent reduction in delay bought entirely by extra false changes would support a lower switching threshold as a competing explanation. Compare models at matched false-change rates on scores withheld by composition.

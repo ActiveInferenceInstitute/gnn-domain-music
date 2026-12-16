@@ -1,0 +1,406 @@
+{
+  "arms": [
+    "cumulative_key",
+    "adaptive_key"
+  ],
+  "cells": [
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.76,
+      "decisive": 493,
+      "gain": [
+        0.10026041666666667,
+        0.00868461034755383
+      ],
+      "rows_sha256": "d1a214c10683e0c641a13b33679cbfd7f9ceba903151de46472f517b8f99096c",
+      "value": 0.23,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.76,
+      "decisive": 499,
+      "gain": [
+        0.12380642361111112,
+        0.008586797747999161
+      ],
+      "rows_sha256": "e6d6ce52949182dc177714785ebb2ea3907fc6643bbc9bcd4bbc2a00f05adf48",
+      "value": 0.205,
+      "within_context": {
+        "changed": {
+          "gain": 329,
+          "observation": 456,
+          "output": 389,
+          "output_without_score": 50,
+          "score": 339,
+          "score_without_gain": 10,
+          "score_without_output": 0,
+          "strict_rank_flip": 35,
+          "world": 456
+        },
+        "delta": [
+          0.023546006944444444,
+          0.004073394340350605
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.76,
+      "decisive": 494,
+      "gain": [
+        0.14567057291666666,
+        0.008530531568087866
+      ],
+      "rows_sha256": "06036270861b48f92ed420a5ee4b2579f4a8c62931eb598c496dce912685591e",
+      "value": 0.18,
+      "within_context": {
+        "changed": {
+          "gain": 435,
+          "observation": 506,
+          "output": 475,
+          "output_without_score": 32,
+          "score": 443,
+          "score_without_gain": 8,
+          "score_without_output": 0,
+          "strict_rank_flip": 64,
+          "world": 506
+        },
+        "delta": [
+          0.04541015625,
+          0.006060643304450004
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.76,
+      "decisive": 500,
+      "gain": [
+        0.16802300347222224,
+        0.008565601663431273
+      ],
+      "rows_sha256": "873dafd9c1879b635b63df85444d02fa9f7b4b93598387a4aa72736f76fe427b",
+      "value": 0.155,
+      "within_context": {
+        "changed": {
+          "gain": 481,
+          "observation": 512,
+          "output": 502,
+          "output_without_score": 12,
+          "score": 490,
+          "score_without_gain": 9,
+          "score_without_output": 0,
+          "strict_rank_flip": 90,
+          "world": 512
+        },
+        "delta": [
+          0.06776258680555555,
+          0.006977517225966047
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.76,
+      "decisive": 491,
+      "gain": [
+        0.19319661458333334,
+        0.007936183247204631
+      ],
+      "rows_sha256": "50e935b8f17664ca5edd3c93fd3a19a73bda0e509a3a5bf38569bb5392a61af5",
+      "value": 0.13,
+      "within_context": {
+        "changed": {
+          "gain": 492,
+          "observation": 512,
+          "output": 509,
+          "output_without_score": 7,
+          "score": 502,
+          "score_without_gain": 10,
+          "score_without_output": 0,
+          "strict_rank_flip": 95,
+          "world": 512
+        },
+        "delta": [
+          0.09293619791666667,
+          0.0072806834390053456
+        ]
+      }
+    },
+    {
+      "arms_differ": 497,
+      "between_contexts": {
+        "changed": {
+          "gain": 470,
+          "observation": 0,
+          "output": 507,
+          "output_without_score": 37,
+          "score": 470,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 94,
+          "world": 0
+        },
+        "delta": [
+          0.02593315972222222,
+          0.0066714733795022185
+        ]
+      },
+      "context": 0.93,
+      "decisive": 472,
+      "gain": [
+        0.1261935763888889,
+        0.005885448859308532
+      ],
+      "rows_sha256": "974488bc5117f8a6aa7434bc4b915b0fd810f21c211c9aef5ff33c8dcce29d0e",
+      "value": 0.23,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 500,
+      "between_contexts": {
+        "changed": {
+          "gain": 468,
+          "observation": 0,
+          "output": 507,
+          "output_without_score": 39,
+          "score": 468,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 83,
+          "world": 0
+        },
+        "delta": [
+          0.016384548611111112,
+          0.006615121242645985
+        ]
+      },
+      "context": 0.93,
+      "decisive": 480,
+      "gain": [
+        0.14019097222222224,
+        0.005816347453924783
+      ],
+      "rows_sha256": "60a3baf136c0948767cb26fa1ee3c91588546ae604212cd595b36d69561b60de",
+      "value": 0.205,
+      "within_context": {
+        "changed": {
+          "gain": 265,
+          "observation": 456,
+          "output": 307,
+          "output_without_score": 26,
+          "score": 281,
+          "score_without_gain": 16,
+          "score_without_output": 0,
+          "strict_rank_flip": 21,
+          "world": 456
+        },
+        "delta": [
+          0.013997395833333336,
+          0.0034492096706488984
+        ]
+      }
+    },
+    {
+      "arms_differ": 499,
+      "between_contexts": {
+        "changed": {
+          "gain": 474,
+          "observation": 0,
+          "output": 506,
+          "output_without_score": 32,
+          "score": 474,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 74,
+          "world": 0
+        },
+        "delta": [
+          0.007107204861111113,
+          0.0065008077196224276
+        ]
+      },
+      "context": 0.93,
+      "decisive": 477,
+      "gain": [
+        0.1527777777777778,
+        0.0059574042685328595
+      ],
+      "rows_sha256": "e6d44055d72e02ec617dc2199c539993b6e3106e7e27c74e9ca0824dcdf10ea0",
+      "value": 0.18,
+      "within_context": {
+        "changed": {
+          "gain": 385,
+          "observation": 506,
+          "output": 432,
+          "output_without_score": 26,
+          "score": 406,
+          "score_without_gain": 21,
+          "score_without_output": 0,
+          "strict_rank_flip": 37,
+          "world": 506
+        },
+        "delta": [
+          0.02658420138888889,
+          0.005188776603076016
+        ]
+      }
+    },
+    {
+      "arms_differ": 500,
+      "between_contexts": {
+        "changed": {
+          "gain": 474,
+          "observation": 0,
+          "output": 511,
+          "output_without_score": 37,
+          "score": 474,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 63,
+          "world": 0
+        },
+        "delta": [
+          -0.009494357638888888,
+          0.006277324305911066
+        ]
+      },
+      "context": 0.93,
+      "decisive": 485,
+      "gain": [
+        0.15852864583333334,
+        0.006139293905483091
+      ],
+      "rows_sha256": "48ee3be1c32fc7565e0001f32717a80c53c9bd77cf988752bd1d877ff7305d80",
+      "value": 0.155,
+      "within_context": {
+        "changed": {
+          "gain": 430,
+          "observation": 512,
+          "output": 471,
+          "output_without_score": 18,
+          "score": 453,
+          "score_without_gain": 23,
+          "score_without_output": 0,
+          "strict_rank_flip": 53,
+          "world": 512
+        },
+        "delta": [
+          0.03233506944444445,
+          0.006139813670603973
+        ]
+      }
+    },
+    {
+      "arms_differ": 496,
+      "between_contexts": {
+        "changed": {
+          "gain": 470,
+          "observation": 0,
+          "output": 510,
+          "output_without_score": 40,
+          "score": 470,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 52,
+          "world": 0
+        },
+        "delta": [
+          -0.02891710069444444,
+          0.005877697744925637
+        ]
+      },
+      "context": 0.93,
+      "decisive": 480,
+      "gain": [
+        0.1642795138888889,
+        0.0057148997654360625
+      ],
+      "rows_sha256": "e6d74cb32406d8f80bed189f21e4bcc5972d22b636539bd43060ea335f8cbc68",
+      "value": 0.13,
+      "within_context": {
+        "changed": {
+          "gain": 457,
+          "observation": 512,
+          "output": 498,
+          "output_without_score": 16,
+          "score": 482,
+          "score_without_gain": 25,
+          "score_without_output": 0,
+          "strict_rank_flip": 51,
+          "world": 512
+        },
+        "delta": [
+          0.0380859375,
+          0.006007562289038288
+        ]
+      }
+    }
+  ],
+  "contexts": [
+    0.76,
+    0.93
+  ],
+  "direction": "min",
+  "exploratory": true,
+  "factor": "note_error",
+  "interaction": [
+    -0.054850260416666664,
+    0.005915342547424848
+  ],
+  "labels": "35686d65ab3fbb20ab0b8d060667654ccb91d83f6565086038651b161d6dc521",
+  "levels": [
+    0.23,
+    0.205,
+    0.18,
+    0.155,
+    0.13
+  ],
+  "n": 512,
+  "nuisance": "retention",
+  "protocol": "b41dedb58d5ebd3e3874ccf300271a91118eaa2a35f2ea2bdd9b6b2f0494b402",
+  "question": "Do cleaner notes still help when older harmony has more weight?",
+  "registration": "1ead0fabe0277023c367a506633330f7583f801e",
+  "schema": "gnn-exploratory-sensitivity/v1",
+  "smoke": false,
+  "study": "04.second",
+  "unit": "fraction of chord events assigned the wrong tonal center"
+}
