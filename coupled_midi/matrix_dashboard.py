@@ -25,9 +25,13 @@ TAKES = {
     "cycle": "Two-bar timing",
     "four_bar": "Four-bar timing",
     "eight_bar": "Eight-bar timing",
+    "sixteen_bar": "Sixteen-bar control",
+    "contextual": "Contextual symbolic",
+    "soft_eight_bar": "Soft eight-bar alignment",
+    "uncertain_dwell": "Uncertain dwell",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell")}
 
 
 def public_link(url):
@@ -115,6 +119,7 @@ def trace_data(trace, folder):
         ("two-bar", "score_cycle_phase_quarters", "score_cycle_length_quarters"),
         ("four-bar", "score_four_bar_phase_quarters", "score_four_bar_length_quarters"),
         ("eight-bar", "score_eight_bar_phase_quarters", "score_eight_bar_length_quarters"),
+        ("sixteen-bar", "score_sixteen_bar_phase_quarters", "score_sixteen_bar_length_quarters"),
     ):
         if phase_key in trace or length_key in trace:
             origin = trace.get(phase_key)
@@ -124,13 +129,26 @@ def trace_data(trace, folder):
                     or not math.isfinite(length) or not 0 <= origin < length):
                 raise ValueError(f"Publisher {label} phase requires a rate order and an offset inside its cycle")
 
+    if "entry_rule_by_pulse" in trace:
+        rules = trace["entry_rule_by_pulse"]
+        if not isinstance(rules, list) or len(rules) != len(ticks) or any(not isinstance(r, str) for r in rules):
+            raise ValueError("entry_rule_by_pulse must give one explanation string per pulse")
+    if "abstention_summary" in trace and not isinstance(trace["abstention_summary"], dict):
+        raise ValueError("abstention_summary must be a JSON object")
+    if "dwell_posterior" in trace:
+        dp = trace["dwell_posterior"]
+        if not isinstance(dp, dict) or any(type(v) not in (int, float) or not math.isfinite(v) or v < 0 for v in dp.values()):
+            raise ValueError("dwell_posterior must map duration labels to nonnegative finite probabilities")
+
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
             "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
             "score_rate_order", "score_rate_gap", "score_excursion_quarters", "score_excursion_phase",
             "score_bar_phase_quarters", "score_bar_cycle_quarters",
             "score_cycle_phase_quarters", "score_cycle_length_quarters",
             "score_four_bar_phase_quarters", "score_four_bar_length_quarters",
-            "score_eight_bar_phase_quarters", "score_eight_bar_length_quarters", "summary")
+            "score_eight_bar_phase_quarters", "score_eight_bar_length_quarters",
+            "score_sixteen_bar_phase_quarters", "score_sixteen_bar_length_quarters",
+            "entry_rule_by_pulse", "abstention_summary", "dwell_posterior", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
@@ -149,7 +167,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]
@@ -202,6 +220,7 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
 <title>Tempo matrices by score pulse</title>
 <style>
 :root {color-scheme:light;--ink:#172825;--accent:#125b54;--paper:#f6f4ec;--line:#b6c8be}
@@ -561,6 +580,7 @@ function render() {
     ["Metrical gate", trace.gate?.[pulse]],
     ["Tempo cue re-entry", reentryAt(trace, pulse)],
     ["Change-regime posterior", trace.change_probability?.[pulse]],
+    ["Entry rule", trace.entry_rule_by_pulse?.[pulse]],
   ];
   $("context").textContent = readings.filter(([,value]) => value !== undefined).map(([name, value]) => name + " " + describeValue(value)).join(" · ");
   currentMatrix = matrixAt(trace);

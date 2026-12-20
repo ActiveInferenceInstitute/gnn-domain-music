@@ -1,0 +1,666 @@
+{
+  "schema": "gnn-domain-music/beyond-eight-bar-enrollment-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "Source proofs and mask geometries checked before native inference.",
+  "works": [
+    {
+      "work": "bach-bwv651",
+      "sequence_cue": {
+        "source_proof": "takt_marker_bar_count",
+        "voice_start_line": 55,
+        "meter_source_line": 50,
+        "initial_rate_source_line": 643,
+        "rest_multiplier_line": 58,
+        "takt_marker_lines": [
+          67,
+          78,
+          89,
+          100,
+          111,
+          122,
+          133,
+          144,
+          155,
+          166
+        ],
+        "music_bar_lines": [
+          59,
+          60,
+          62,
+          64,
+          65,
+          66,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          167,
+          168,
+          169,
+          170,
+          171
+        ],
+        "expected_full_bars": 104,
+        "source_line": 174,
+        "source_start_line": 55,
+        "source_end_line": 174,
+        "bar_meter": [
+          4,
+          4
+        ],
+        "rates_bpm": [
+          72,
+          68,
+          64
+        ],
+        "source_rates_bpm": [
+          72,
+          68,
+          64
+        ],
+        "dwell_quarters": [
+          0.5
+        ],
+        "pickup_quarters": 0.0,
+        "phase_quarters": 0.5,
+        "bar_phase_quarters": 1.5,
+        "score_cycle_phase_quarters": 1.5,
+        "four_bar_phase_quarters": 1.5,
+        "eight_bar_phase_quarters": 1.5,
+        "sixteen_bar_phase_quarters": 33.5
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            147648,
+            147840
+          ],
+          "visible_right": 160704,
+          "candidate_count": 65,
+          "two_bar_compatible_entry_ticks": [
+            148032,
+            151104,
+            154176,
+            157248,
+            160320
+          ],
+          "four_bar_compatible_entry_ticks": [
+            148032,
+            154176,
+            160320
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            148032,
+            160320
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            160320
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            147456,
+            147648
+          ],
+          "visible_right": 160704,
+          "candidate_count": 66,
+          "two_bar_compatible_entry_ticks": [
+            148032,
+            151104,
+            154176,
+            157248,
+            160320
+          ],
+          "four_bar_compatible_entry_ticks": [
+            148032,
+            154176,
+            160320
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            148032,
+            160320
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            160320
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            147264,
+            147456
+          ],
+          "visible_right": 160704,
+          "candidate_count": 67,
+          "two_bar_compatible_entry_ticks": [
+            148032,
+            151104,
+            154176,
+            157248,
+            160320
+          ],
+          "four_bar_compatible_entry_ticks": [
+            148032,
+            154176,
+            160320
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            148032,
+            160320
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            160320
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "bach-bwv847",
+      "sequence_cue": {
+        "source_proof": "repeat_unfold_bars",
+        "voice_start_line": 31,
+        "meter_source_line": 32,
+        "initial_rate_source_line": 186,
+        "source_tempo_command_lines": [
+          70,
+          77,
+          85
+        ],
+        "bar_marker_lines": {
+          "5": 43,
+          "10": 49,
+          "15": 55,
+          "20": 60,
+          "25": 66,
+          "30": 73
+        },
+        "bars_before_first_cut": 33,
+        "dwell_bars": [
+          1
+        ],
+        "source_line": 77,
+        "source_start_line": 31,
+        "source_end_line": 85,
+        "bar_meter": [
+          4,
+          4
+        ],
+        "rates_bpm": [
+          160,
+          40,
+          96
+        ],
+        "source_rates_bpm": [
+          160,
+          40,
+          96
+        ],
+        "dwell_quarters": [
+          4
+        ],
+        "pickup_quarters": 0.0,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 4.0,
+        "four_bar_phase_quarters": 4.0,
+        "eight_bar_phase_quarters": 4.0,
+        "sixteen_bar_phase_quarters": 4.0
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            44160,
+            44352
+          ],
+          "visible_right": 52608,
+          "candidate_count": 34,
+          "two_bar_compatible_entry_ticks": [
+            44544,
+            47616,
+            50688
+          ],
+          "four_bar_compatible_entry_ticks": [
+            44544,
+            50688
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            43968,
+            44160
+          ],
+          "visible_right": 52800,
+          "candidate_count": 36,
+          "two_bar_compatible_entry_ticks": [
+            44544,
+            47616,
+            50688
+          ],
+          "four_bar_compatible_entry_ticks": [
+            44544,
+            50688
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            43776,
+            43968
+          ],
+          "visible_right": 52992,
+          "candidate_count": 38,
+          "two_bar_compatible_entry_ticks": [
+            44544,
+            47616,
+            50688
+          ],
+          "four_bar_compatible_entry_ticks": [
+            44544,
+            50688
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            50688
+          ],
+          "meter": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "chopin-op28-4",
+      "sequence_cue": {
+        "source_proof": "midi_dynamics_pickup",
+        "voice_start_line": 508,
+        "meter_source_line": 52,
+        "partial_source_line": 53,
+        "initial_rate_source_line": 633,
+        "tempo_token_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source_line": 515,
+        "source_start_line": 508,
+        "source_end_line": 548,
+        "bar_meter": [
+          2,
+          2
+        ],
+        "rates_bpm": [
+          48,
+          46,
+          44,
+          45,
+          47
+        ],
+        "source_rates_bpm": [
+          48,
+          46,
+          44,
+          45,
+          47
+        ],
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "pickup_quarters": 1.0,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 2.0,
+        "score_cycle_phase_quarters": 2.0,
+        "four_bar_phase_quarters": 2.0,
+        "eight_bar_phase_quarters": 2.0,
+        "sixteen_bar_phase_quarters": 34.0
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            384,
+            576
+          ],
+          "visible_right": 14016,
+          "candidate_count": 66,
+          "two_bar_compatible_entry_ticks": [
+            768,
+            3840,
+            6912,
+            9984,
+            13056
+          ],
+          "four_bar_compatible_entry_ticks": [
+            768,
+            6912,
+            13056
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            768,
+            13056
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            13056
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            192,
+            384
+          ],
+          "visible_right": 14208,
+          "candidate_count": 68,
+          "two_bar_compatible_entry_ticks": [
+            768,
+            3840,
+            6912,
+            9984,
+            13056
+          ],
+          "four_bar_compatible_entry_ticks": [
+            768,
+            6912,
+            13056
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            768,
+            13056
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            13056
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            0,
+            192
+          ],
+          "visible_right": 14400,
+          "candidate_count": 70,
+          "two_bar_compatible_entry_ticks": [
+            768,
+            3840,
+            6912,
+            9984,
+            13056
+          ],
+          "four_bar_compatible_entry_ticks": [
+            768,
+            6912,
+            13056
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            768,
+            13056
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            13056
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "sequence_cue": {
+        "source_proof": "midi_dynamics_pickup",
+        "voice_start_line": 508,
+        "meter_source_line": 52,
+        "partial_source_line": 53,
+        "initial_rate_source_line": 633,
+        "tempo_token_indices": [
+          29,
+          30
+        ],
+        "source_line": 544,
+        "source_start_line": 508,
+        "source_end_line": 548,
+        "bar_meter": [
+          2,
+          2
+        ],
+        "rates_bpm": [
+          42,
+          36,
+          42
+        ],
+        "source_rates_bpm": [
+          42,
+          36,
+          42
+        ],
+        "dwell_quarters": [
+          2.0
+        ],
+        "pickup_quarters": 1.0,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 3.0,
+        "score_cycle_phase_quarters": 3.0,
+        "four_bar_phase_quarters": 11.0,
+        "eight_bar_phase_quarters": 27.0,
+        "sixteen_bar_phase_quarters": 27.0
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            34176,
+            34368
+          ],
+          "visible_right": 36096,
+          "candidate_count": 4,
+          "two_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "four_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            34176,
+            34368
+          ],
+          "visible_right": 36288,
+          "candidate_count": 5,
+          "two_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "four_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            34176,
+            34368
+          ],
+          "visible_right": 36480,
+          "candidate_count": 6,
+          "two_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "four_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            34944
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}
