@@ -57,5 +57,22 @@ For score-aligned MIDI with explicitly marked missing data:
 python3.15 -m real_midi.repair input.mid gaps.json output/refined --refined
 ```
 
+## Conservative onset follow-up
+
+The first fresh test retained attack gains and introduced extra false
+attacks. The follow-up leaves the native duration and tempo inference in
+place and adds a [guarded note decision](models/guarded_attack.gnn.md).
+It charges more for starting a pitch in silence and rewards sustain
+continuity only where visible boundary cues support it. It uses a
+[separately frozen reserve cohort](../real_midi/reserve/README.md).
+The first fresh corpus was available during guard calibration, so the
+reserve supplies the independent measurement for that policy.
+
+```sh
+python3.15 real_midi/reserve/fetch.py --check
+python3.15 -m coupled_midi.guarded_benchmark output/guarded-reserve
+python3.15 -m real_midi.repair input.mid gaps.json output/guarded --guarded
+```
+
 [RxInfer batch inference](https://docs.rxinfer.com/stable/manuals/inference/static/)
 · [Mutopia public-domain terms](https://www.mutopiaproject.org/legal.html)
