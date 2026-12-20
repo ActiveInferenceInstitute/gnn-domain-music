@@ -8,6 +8,10 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
 
+## Listen to state-space inference
+
+[Run the playable models](playback/README.md) to infer chords, lead notes, and rhythmic pocket from cue sequences or score-aligned MIDI. Compare five playable takes in an offline listening page, export editable Standard MIDI, and reproduce the synthetic recovery study.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?
