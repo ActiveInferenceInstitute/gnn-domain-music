@@ -328,8 +328,11 @@ function renderScoreView() {
   publisherText.textContent = "";
   if (publisherRates) {
     const printBpm = new Intl.NumberFormat(undefined, {maximumFractionDigits: 3});
+    const duration = trace.score_excursion_quarters;
+    const durationText = duration === undefined ? "" : " Publisher excursion length: "
+      + printBpm.format(duration) + (duration === 1 ? " quarter note." : " quarter notes.");
     publisherText.textContent = publisherRates.map(bpm => printBpm.format(bpm)).join(" → ")
-      + " BPM. The publisher supplies the order. RxInfer estimates the change positions.";
+      + " BPM." + durationText + " RxInfer estimates the change positions.";
     if (trace.score_rate_gap) {
       const [start, stop] = trace.score_rate_gap;
       publisherText.textContent += " Recovery window: score tick " + start + " to " + stop + " (end excluded).";
