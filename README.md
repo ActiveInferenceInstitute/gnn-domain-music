@@ -12,6 +12,10 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Run the playable models](playback/README.md) to infer chords, lead notes, and rhythmic pocket from cue sequences or score-aligned MIDI. Compare five playable takes in an offline listening page, export editable Standard MIDI, and reproduce the synthetic recovery study.
 
+## Recover public-domain polyphonic MIDI
+
+[Run the public-score example](real_midi/README.md) to infer missing polyphonic notes, tempo, and meter on publisher-supplied Mutopia MIDI. Compare the source, degraded input, and recovered performance and export editable MIDI.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

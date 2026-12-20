@@ -115,7 +115,7 @@ def load_coupling(path, bars):
     return assignments(sections["InitialParameterization"]), digest
 
 
-def posterior_check(model, posterior, filtered=None):
+def posterior_check(model, posterior, filtered=None, *, tolerance=1e-10):
     """Independent normalized forward/backward recursion on the same finite HMM."""
     p, t, e, cues = (model[key] for key in ("prior", "transition", "emission", "cues"))
     n = len(p)
@@ -147,8 +147,8 @@ def posterior_check(model, posterior, filtered=None):
             sum(t[j][k] * likelihoods[i][j] * backwards[j] for j in range(n))
             for k in range(n)
         ])
-    if any(not math.isfinite(error) or error > 1e-10 for error in errors):
-        raise ValueError("RxInfer and forward/backward recursion disagree")
+    if any(not math.isfinite(error) or error > tolerance for error in errors):
+        raise ValueError(f"RxInfer and forward/backward recursion disagree (max error {max(errors):.3g})")
     return max(errors)
 
 
