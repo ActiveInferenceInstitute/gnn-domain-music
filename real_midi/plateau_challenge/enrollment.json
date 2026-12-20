@@ -1,0 +1,225 @@
+{
+  "schema": "gnn-domain-music/tempo-plateau-enrollment-v1",
+  "status": "Prospective source and evidence geometry only. No inference used.",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "works": [
+    {
+      "work": "schubert-d531",
+      "score_quarter_bpm": [
+        100.0,
+        92.0,
+        36.0
+      ],
+      "source_directive_order": [
+        "TEMPOBASE",
+        "TEMPOA",
+        "TEMPOD",
+        "TEMPOBASE",
+        "TEMPOB",
+        "TEMPOC",
+        "TEMPOE"
+      ],
+      "admit_monotone": true,
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            64512,
+            64704,
+            64896,
+            65088,
+            65280
+          ],
+          "left_pulses": [
+            64128,
+            64320
+          ],
+          "right_pulse": 65472,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            64320,
+            64512,
+            64704,
+            64896,
+            65088,
+            65280
+          ],
+          "left_pulses": [
+            63936,
+            64128
+          ],
+          "right_pulse": 65472,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            64512,
+            64704,
+            64896,
+            65088,
+            65280,
+            65472
+          ],
+          "left_pulses": [
+            64128,
+            64320
+          ],
+          "right_pulse": 65664,
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d983a",
+      "score_quarter_bpm": [
+        70.0,
+        60.0,
+        40.0
+      ],
+      "source_directive_order": [
+        "TEMPOFERMATA",
+        "TEMPOBASE",
+        "TEMPOFINA",
+        "TEMPOFINB",
+        "TEMPOFINC"
+      ],
+      "admit_monotone": true,
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            23424,
+            23616
+          ],
+          "left_pulses": [
+            23040,
+            23232
+          ],
+          "right_pulse": 23808,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            23424,
+            23616
+          ],
+          "left_pulses": [
+            23040,
+            23232
+          ],
+          "right_pulse": 23808,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            23424,
+            23616
+          ],
+          "left_pulses": [
+            23040,
+            23232
+          ],
+          "right_pulse": 23808,
+          "meter": [
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d259",
+      "score_quarter_bpm": [
+        60.0,
+        36.0,
+        60.0
+      ],
+      "source_directive_order": [
+        "TEMPOBASE",
+        "TEMPOFIN",
+        "TEMPOBASE"
+      ],
+      "admit_monotone": false,
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            30720,
+            30912,
+            31104
+          ],
+          "left_pulses": [
+            30336,
+            30528
+          ],
+          "right_pulse": 31296,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            30528,
+            30720,
+            30912,
+            31104
+          ],
+          "left_pulses": [
+            30144,
+            30336
+          ],
+          "right_pulse": 31296,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            30720,
+            30912,
+            31104,
+            31296
+          ],
+          "left_pulses": [
+            30336,
+            30528
+          ],
+          "right_pulse": 31488,
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}
