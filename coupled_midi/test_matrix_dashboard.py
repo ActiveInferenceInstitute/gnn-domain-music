@@ -18,7 +18,7 @@ def entry():
         "variants": {
             key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
                   "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
-            for i, key in enumerate(TAKES)
+            for i, key in enumerate(TAKES) if key != "recovery"
         },
         "matrix_trace": {
             "ticks": [0, 480, 960],
@@ -81,6 +81,67 @@ class MatrixDashboardTests(unittest.TestCase):
                 sample = entry()
                 sample["variants"]["observed"][key] = value
                 with self.assertRaises(ValueError):
+                    write_dashboard(Path(temp) / "dashboard.html", [sample])
+
+    def test_keeps_legacy_five_take_input_and_labels(self):
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [entry()])
+            output = payload(path.read_text())
+        self.assertEqual(list(output["takes"]), ["original", "observed", "coupled", "capped", "gate"])
+        self.assertNotIn("matrix_variants", output["works"][0])
+
+    def test_inlines_both_model_traces_and_accepts_distinct_axes(self):
+        with TemporaryDirectory() as temp:
+            sample = entry()
+            folder = Path(temp)
+            gate = sample.pop("matrix_trace")
+            recovery = gate | {
+                "state_labels": ["60 steady", "60 changing"],
+                "rate_labels": ["60 BPM"],
+                "transition": [[0.8, 0.2], [0.2, 0.8]],
+                "emission": [[[0.2, 0.7], [0.8, 0.3]]] * 3,
+                "posterior": [[[0.8], [0.2]]] * 3,
+                "summary": "Native recovery",
+            }
+            (folder / "recovery.json").write_text(json.dumps(recovery))
+            sample["matrix_variants"] = {"gate": gate, "recovery": "recovery.json"}
+            sample["variants"]["recovery"] = {
+                "midi": "recovery.mid", "audio": "recovery.mp3", "pulse_seconds": [0, 1.2, 2.4],
+            }
+            path = folder / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            output = payload(path.read_text())
+            self.assertEqual(output["takes"]["recovery"], "Tempo recovery")
+            self.assertEqual(output["works"][0]["trace"], gate)
+            self.assertEqual(output["works"][0]["matrix_variants"]["recovery"], recovery)
+            self.assertEqual(output["works"][0]["variants"]["recovery"]["pulse_seconds"], [0, 1.2, 2.4])
+            self.assertNotIn("recovery", output["works"][1]["variants"])
+
+    def test_inlines_optional_capped_model_with_its_own_native_trace(self):
+        with TemporaryDirectory() as temp:
+            sample = entry()
+            folder = Path(temp)
+            gate = sample["matrix_trace"]
+            capped = gate | {
+                "posterior": [[[0.05, 0.85], [0.05, 0.05]]] * 3,
+                "summary": "Previous capped graph",
+            }
+            (folder / "capped.json").write_text(json.dumps(capped))
+            sample["matrix_variants"] = {"capped": "capped.json", "gate": gate}
+            path = folder / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            output = payload(path.read_text())
+            self.assertEqual(output["models"]["capped"], "Previous capped model")
+            self.assertEqual(output["works"][0]["matrix_variants"]["capped"], capped)
+            self.assertNotIn("matrix_variants", output["works"][1])
+
+    def test_refuses_model_comparison_across_different_pulse_ticks(self):
+        for model in ("capped", "recovery"):
+            with self.subTest(model=model), TemporaryDirectory() as temp:
+                sample = entry()
+                sample["matrix_variants"] = {model: sample["matrix_trace"] | {"ticks": [0, 500, 960]}}
+                with self.assertRaisesRegex(ValueError, "share score pulse ticks"):
                     write_dashboard(Path(temp) / "dashboard.html", [sample])
 
     def test_reentry_admission_validates_witnesses_and_length(self):
