@@ -1,0 +1,38 @@
+{
+  "schema": "gnn-domain-music/beyond-eight-bar-protocol-v1",
+  "parent_protocol": "coupled_midi/eight-bar-protocol.json",
+  "parent_protocol_sha256": "6e8a9fa575890bf36f55f635b945873bb5dca580b849b4acd6fd524fb7db16b5",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/eight-bar-protocol.json": "6e8a9fa575890bf36f55f635b945873bb5dca580b849b4acd6fd524fb7db16b5",
+    "coupled_midi/beyond_eight_bar_benchmark.py": "a0908f8139abbba98dea8165db8300b7329380b7596769ed27d184c9cd65c6ed",
+    "coupled_midi/beyond_eight_bar_source.py": "b27f550fc8ed7179aae504fc8e786880a10d4de90f1d7cdc2698310ef25e9e65",
+    "coupled_midi/beyond_eight_bar.py": "8df03520c85577045a66a7c435c00264aae99fc2b7ea6d00925e02e894c0e666",
+    "coupled_midi/contextual_disambiguation.py": "65c9224c5d2fcfbe23f80b76cf36f4e61cd3689aa71771a3ddefcff10e56db32",
+    "coupled_midi/uncertain_alignment.py": "5c9a6fd04c48f674a05407b364da906b14f443e36129d8a6f8bf497d25972d3d",
+    "coupled_midi/uncertain_dwell.py": "d6347a34a6d8cdb6f04eb33d38df886b2fa19c68099475a7226afb4f1a79a930",
+    "coupled_midi/eight_bar_infer.jl": "5d200776cab13a799cf4f1b5974c91e9b5420c9e00d5a6f719d1a91228f2b492",
+    "vendor/gnn_research/rx/Project.toml": "48cee2db896f9a5411a137c95ec594bd4cb3714a748f3482923944ed0237c738",
+    "vendor/gnn_research/rx/Manifest.toml": "89e5eee20824ea346a798c375b3d54b9e1b5b2d37303c3a828a37a51dbca449a",
+    "real_midi/beyond_eight_bar/provenance.json": "7c89f62d0a8c2bbec593de3f0e25e5ad1778da065669fa2f70434f5ee304baa7",
+    "real_midi/beyond_eight_bar/enrollment.json": "7fff998072cdaeb5bb9e31fb44ee677ecc2fb847982bc9740c282cc5b667f17c",
+    "real_midi/beyond_eight_bar/screening.json": "b5ab0e01b3c019e831af06197582c4090fb8840f60100301a39127d1f95e33fe",
+    "real_midi/beyond_eight_bar/README.md": "19daec35717b6567f713d509a82f5329da4cf6fd7cc1db870aaa32e9abaef269",
+    "real_midi/beyond_eight_bar/bach-bwv651.ly": "a1324bc148766253c294e168bd032047610f5506f21b6b65783073d90ababc64",
+    "real_midi/beyond_eight_bar/bach-bwv651.mid": "d76783b538813e76860ae9d076d47ba3804eefff4e112bad53b840876fc9cddd",
+    "real_midi/beyond_eight_bar/bach-bwv847.ly": "d65780c1cfc248ee2e05e524ac58ce4fbff9405d6b797dce7924f2aa8a60dafb",
+    "real_midi/beyond_eight_bar/bach-bwv847.mid": "9e29d5b640d875bcfa93824cc963a4d9419ce2139cfd4e786148d45127e602d8",
+    "real_midi/beyond_eight_bar/chopin-op28-4.ly": "50fa57494333b8a8013784d93bc1b5fa1f9f1af1c1aa2109abe49ed5162f7964",
+    "real_midi/beyond_eight_bar/chopin-op28-4.mid": "b19f8e0d783915e80e33cc4f622ef9623994ab89f114a53983c3f628265b798b",
+    "coupled_midi/models/eight_bar_boundary.gnn.md": "a9f509f6e4fb0c3d53e508076f0cd4729bc345a19f02b02c08eeb1f1504aa0a0",
+    "coupled_midi/models/sixteen_bar.gnn.md": "47df8cb1834a0d2dda1b1ab0ff624a92a3d8d90d121ae09012a502580f65f08c",
+    "coupled_midi/models/contextual_onset.gnn.md": "3c99bafdba05f649360d4a27843fd685c396193f66be4c115e96ef5a48cac73f",
+    "coupled_midi/models/soft_phase_alignment.gnn.md": "f02cc7636a85e5f671c69b29478b17c60aa4865604788615e930d42db7f43436",
+    "coupled_midi/models/uncertain_dwell.gnn.md": "190c554ca0cf312a95a6f5adf43cc4d2cf6d7734b3c530113c7c28a5722a8ae7",
+    "coupled_midi/models/offquarter_sequence.gnn.md": "63f2d609692fe019478d0a9f9546fe5d5fc4e3c048a88664e619e966289531f4"
+  }
+}

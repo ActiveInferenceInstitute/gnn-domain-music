@@ -20,7 +20,7 @@ def _curves(matrix, cut_states):
 
 def _pairs(trial, arms):
     baseline, phase = (trial["metrics"][arm]["tempo"]["target_changes"] for arm in arms)
-    ordinal = arms[1] in ("cycle", "four_bar", "eight_bar")
+    ordinal = arms[1] in ("cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell")
     rendered = [trial[arm]["cut_ticks"] for arm in arms] if ordinal else None
     if ordinal and any(len(cuts) != len(baseline) for cuts in rendered):
         raise ValueError("Ordered timing arms must render every registered cut")
@@ -82,7 +82,19 @@ def add_evidence_panel(path, entries, reports):
         has_cycle = {"bar", "cycle"} <= paths.keys()
         has_four_bar = {"cycle", "four_bar"} <= paths.keys()
         has_eight_bar = {"four_bar", "eight_bar"} <= paths.keys()
-        if has_eight_bar:
+        has_sixteen_bar = {"eight_bar", "sixteen_bar"} <= paths.keys()
+        has_contextual = {"eight_bar", "contextual"} <= paths.keys()
+        has_soft_eight = {"eight_bar", "soft_eight_bar"} <= paths.keys()
+        has_uncertain_dwell = {"eight_bar", "uncertain_dwell"} <= paths.keys()
+        if has_sixteen_bar:
+            arms, labels, support_key = ("eight_bar", "sixteen_bar"), ("Eight-bar timing", "Sixteen-bar control"), "eight_bar_starts"
+        elif has_contextual:
+            arms, labels, support_key = ("eight_bar", "contextual"), ("Eight-bar timing", "Contextual symbolic"), "eight_bar_starts"
+        elif has_soft_eight:
+            arms, labels, support_key = ("eight_bar", "soft_eight_bar"), ("Eight-bar timing", "Soft eight-bar alignment"), "four_bar_starts"
+        elif has_uncertain_dwell:
+            arms, labels, support_key = ("eight_bar", "uncertain_dwell"), ("Eight-bar timing", "Uncertain dwell"), "eight_bar_starts"
+        elif has_eight_bar:
             arms, labels, support_key = ("four_bar", "eight_bar"), ("Four-bar timing", "Eight-bar timing"), "four_bar_starts"
         elif has_four_bar:
             arms, labels, support_key = ("cycle", "four_bar"), ("Two-bar timing", "Four-bar timing"), "cycle_starts"
@@ -101,7 +113,10 @@ def add_evidence_panel(path, entries, reports):
                 for label, report in reports for trial in report["trials"] if trial["work"] == demo["work"] and set(arms) <= trial["metrics"].keys()]
         matrices = [_read(base / paths[model]) for model in arms]
         activation = demo.get("activation", {})
-        support_sets = [activation.get(key) for key in (support_key, "supported_starts")]
+        if has_sixteen_bar and isinstance(matrices[1].get("supported_starts"), list):
+            support_sets = [activation.get("eight_bar_starts"), matrices[1]["supported_starts"]]
+        else:
+            support_sets = [activation.get(key) for key in (support_key, "supported_starts")]
         exact_support = support_key is not None and all(isinstance(starts, list) for starts in support_sets)
         if exact_support:
             support = [len(starts) for starts in support_sets]
@@ -118,6 +133,7 @@ def add_evidence_panel(path, entries, reports):
         onset_states = eight_bar.get("cut_state_starts", [])
         first_change_column = onset_states[0] + 1 if onset_states else None
         period = matrices[1].get("score_eight_bar_length_quarters") if has_eight_bar else None
+        entry_rules = matrices[1].get("entry_rule_by_pulse") or matrices[0].get("entry_rule_by_pulse")
         evidence.append({
             "arms": arms, "labels": labels,
             "seed": demo["seed"], "reference": [cut["tick"] for cut in pair], "estimated": estimates,
@@ -128,6 +144,14 @@ def add_evidence_panel(path, entries, reports):
             "support": support, "support_pulses": support_sets if exact_support else None,
             **({"local_phase": local_phase, "phase_period": period, "first_change_column": first_change_column}
                if local_phase is not None and period else {}),
+            **({"abstention": matrices[1]["abstention_summary"]} if "abstention_summary" in matrices[1] else {}),
+            **({"dwell_posterior": matrices[1]["dwell_posterior"]} if "dwell_posterior" in matrices[1] else {}),
+            **({"entry_rules": entry_rules} if entry_rules else {}),
+            **({"rates": matrices[1].get("score_rate_order")} if matrices[1].get("score_rate_order") else {}),
+            **({"duration_seconds": entry.get("variants", {}).get(arms[1], {}).get("duration_seconds")}
+               if entry.get("variants", {}).get(arms[1], {}).get("duration_seconds") is not None else {}),
+            **({"peak_dbfs": entry.get("assets", {}).get(arms[1], {}).get("peak_dbfs")}
+               if entry.get("assets", {}).get(arms[1], {}).get("peak_dbfs") is not None else {}),
         })
     page = destination.read_text(encoding="utf-8")
     if 'id="phase-evidence-data"' in page or 'id="matrix-data"' not in page:
@@ -192,6 +216,8 @@ PANEL = """
   <button type="button" id="ev-entry-emission" aria-controls="matrix-panel" hidden>Inspect eight-bar first-entry emission</button>
  </div>
  <div id="ev-native-grid" class="ev-grid"></div>
+ <div id="ev-boundary-scales" class="ev-statline" aria-label="Distinct inference, tempo, and audibility scales" hidden></div>
+ <div id="ev-dwell-chart" class="ev-scroll" aria-label="Posterior over intermediate dwell durations" hidden></div>
  <p class="ev-caption" id="ev-native-caption">Lines read the RxInfer change-regime occupancy at each score pulse at the entry state for each plotted cut. The shaded band identifies the masked interval. The fixed dwell durations link the rendered cuts. Markers identify the reference, rendered cuts, and current player position. Click a colored cut marker to seek.</p>
 </section>
 """
@@ -208,6 +234,10 @@ SCRIPT = r"""
     cycle: ["from bar phase to two-bar timing", "bar only", "bar and two-bar"],
     four_bar: ["from two-bar phase to four-bar timing", "two-bar only", "two-bar and four-bar"],
     eight_bar: ["from four-bar phase to eight-bar timing", "four-bar only", "four-bar and eight-bar"],
+    sixteen_bar: ["from eight-bar timing to sixteen-bar control", "eight-bar only", "eight-bar and sixteen-bar"],
+    contextual: ["with symbolic contextual weighting", "eight-bar only", "retained"],
+    soft_eight_bar: ["hard eight-bar vs. soft kernel", "hard-zeroed", "retained"],
+    uncertain_dwell: ["with branching dwell states", "eight-bar only", "retained"],
   };
   const svgNode = (name, attrs = {}, content = null) => {
     const node = document.createElementNS("http://www.w3.org/2000/svg", name);
@@ -241,7 +271,7 @@ SCRIPT = r"""
     const common = rows.filter(row=>row.cut.error.every(x=>x!==null));
     const mean = index => new Intl.NumberFormat(undefined,{maximumFractionDigits:1})
                            .format(common.reduce((total,row)=>total+Math.abs(row.cut.error[index]),0)/common.length);
-    const ordinal = ["cycle", "four_bar", "eight_bar"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell"].includes(item.arms[1]);
     const paired = common.length ? `${mean(0)} → ${mean(1)} ticks` : "No shared matches";
     const cards = [[`${baseline} → ${next} of ${rows.length}`,`Exact cuts, ${item.labels.join(" → ")}`],
                    [paired,`Mean absolute error on ${common.length} ${ordinal ? "ordered cut pairs" : "paired matches"}`],
@@ -262,7 +292,7 @@ SCRIPT = r"""
     const chosen = ui("ev-cut-select").value;
     const rows = item.rows.flatMap(cuts).filter(x=>chosen==="all" || x.kind===chosen);
     const w=630,x0=125,x1=600,h=Math.max(100,rows.length*25+64),bottom=h-40;
-    const ordinal = ["cycle", "four_bar", "eight_bar"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell"].includes(item.arms[1]);
     ui("ev-residual-caption").textContent = ordinal
       ? "Each rendered cut is paired to the reference by sequence order, even outside the benchmark matching tolerance. Signed residuals are in MIDI ticks. Zero is exact, negative is early. Repeated masks on one work are dependent."
       : "Signed error is matched MIDI cut minus reference cut. Zero is exact, negative is early. Residuals are in MIDI ticks. A blank marker means the benchmark found no match within its timing and rate tolerance. Repeated masks on one work are dependent.";
@@ -376,19 +406,79 @@ SCRIPT = r"""
   }
   function showSelectedSupport(item) {
     const caption = ui("ev-selected-support");
-    caption.hidden = item?.local_phase == null;
-    ui("ev-entry-emission").hidden = caption.hidden || item.first_change_column == null
+    const hasLocal = item?.local_phase != null;
+    const rule = item?.entry_rules?.[pulse];
+    caption.hidden = !hasLocal && !rule;
+    ui("ev-entry-emission").hidden = !hasLocal || item.first_change_column == null
       || !chosenWork().score_trace || !item.support_pulses[0].includes(pulse);
     if (caption.hidden) return;
-    const [baseline, conditioned] = item.support_pulses;
     const tick = item.ticks[pulse];
-    const phase = (tick / item.ppq) % item.phase_period;
-    const quarter = value => new Intl.NumberFormat(undefined, {maximumFractionDigits: 4}).format(value);
-    const entry = conditioned.includes(pulse) ? "First-entry support retained in both models."
-      : baseline.includes(pulse) ? "First-entry emission weight set to zero by the eight-bar cue."
-      : "Outside the four-bar first-entry support.";
-    caption.textContent = `Tick ${tick} · ${quarter(phase)} quarters into the ${quarter(item.phase_period)}-quarter cycle from excerpt start. `
-      + `Publisher onset residue on the excerpt clock: ${quarter(item.local_phase)} quarters. ${entry}`;
+    if (hasLocal) {
+      const [baseline, conditioned] = item.support_pulses;
+      const phase = (tick / item.ppq) % item.phase_period;
+      const quarter = value => new Intl.NumberFormat(undefined, {maximumFractionDigits: 4}).format(value);
+      const entry = conditioned.includes(pulse) ? "First-entry support retained in both models."
+        : baseline.includes(pulse) ? "First-entry emission weight set to zero by the eight-bar cue."
+        : "Outside the four-bar first-entry support.";
+      caption.textContent = `Tick ${tick} · ${quarter(phase)} quarters into the ${quarter(item.phase_period)}-quarter cycle from excerpt start. `
+        + `Publisher onset residue on the excerpt clock: ${quarter(item.local_phase)} quarters. ${entry}`;
+      if (rule) caption.textContent += ` Rule: ${rule}`;
+    } else {
+      caption.textContent = `Tick ${tick} · Rule: ${rule}`;
+    }
+  }
+  function showBoundaryScales(item) {
+    const box = ui("ev-boundary-scales");
+    const dwellBox = ui("ev-dwell-chart");
+    if (!item || (!item.abstention && !item.dwell_posterior && !item.rates)) {
+      box.hidden = true; dwellBox.hidden = true; return;
+    }
+    box.replaceChildren();
+    const cards = [];
+    if (item.abstention) {
+      const a = item.abstention;
+      const status = a.abstained ? "ABSTAINED" : "DECIDED";
+      cards.push([
+        `${status} · ${a.surviving_mode_count} mode(s)`,
+        `Uncertainty scale · top mass ${Number(a.top_mode_mass).toFixed(3)} · H=${Number(a.onset_entropy_bits).toFixed(3)} bits`
+      ]);
+    }
+    if (item.rates && item.estimated?.[1]?.length) {
+      cards.push([
+        `${item.rates.map(r => Math.round(r * 10) / 10).join(" → ")} BPM`,
+        `Exported tempo scale · MIDI cut ticks [${item.estimated[1].join(", ")}]`
+      ]);
+    }
+    if (item.duration_seconds !== undefined || item.peak_dbfs !== undefined) {
+      const parts = [];
+      if (item.duration_seconds !== undefined) parts.push(`${Number(item.duration_seconds).toFixed(2)} s`);
+      if (item.peak_dbfs !== undefined) parts.push(`peak ${Number(item.peak_dbfs).toFixed(1)} dBFS`);
+      cards.push([parts.join(" · "), "Audibility scale · synthesized playback timeline"]);
+    }
+    for (const [value, label] of cards) {
+      const card = document.createElement("div");
+      const b = document.createElement("b"); b.textContent = value;
+      const span = document.createElement("span"); span.textContent = label;
+      card.append(b, span); box.append(card);
+    }
+    box.hidden = cards.length === 0;
+    if (item.dwell_posterior && Object.keys(item.dwell_posterior).length) {
+      const entries = Object.entries(item.dwell_posterior);
+      const w = 480, h = 148, x0 = 42, y0 = 112, barW = Math.min(54, Math.floor(380 / entries.length) - 8);
+      const svg = chart(dwellBox, w, h, "Intermediate dwell posterior probability");
+      line(svg, x0, y0, w - 20, y0, {class: "ev-axis"});
+      txt(svg, x0, 14, "Dwell posterior (probability mass over candidate durations)");
+      entries.forEach(([label, prob], i) => {
+        const bx = x0 + 18 + i * ((w - x0 - 40) / entries.length);
+        const bh = Math.max(1, prob * 84);
+        append(svg, "rect", {x: bx, y: y0 - bh, width: barW, height: bh, fill: palette[1], rx: 2});
+        txt(svg, bx + barW / 2, y0 - bh - 5, Number(prob).toFixed(2), "middle");
+        txt(svg, bx + barW / 2, y0 + 17, label + "q", "middle");
+      });
+      dwellBox.hidden = false;
+    } else {
+      dwellBox.hidden = true;
+    }
   }
   let shown = -1;
   function renderEvidence() {
@@ -404,7 +494,7 @@ SCRIPT = r"""
         ui("ev-"+prefix+"-column").textContent=item.labels[i]+" tick (error)";
         ui(playButtons[i]).textContent="Play "+item.labels[i].toLowerCase();
       }
-      showCounts(item);showResidual(item);showNative(item);
+      showCounts(item);showResidual(item);showNative(item);showBoundaryScales(item);
       refreshPlaybackControls();
     }
     showSelectedSupport(item);
