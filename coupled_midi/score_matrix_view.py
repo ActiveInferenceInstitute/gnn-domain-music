@@ -347,8 +347,12 @@ function renderScoreView() {
     const fourBarText = fourBarPhase === undefined ? "" : " Publisher four-bar onset phase: "
       + printBpm.format(fourBarPhase) + " quarters into a " + printBpm.format(trace.score_four_bar_length_quarters)
       + "-quarter cycle from source MIDI tick zero.";
+    const eightBarPhase = trace.score_eight_bar_phase_quarters;
+    const eightBarText = eightBarPhase === undefined ? "" : " Publisher eight-bar onset phase: "
+      + printBpm.format(eightBarPhase) + " quarters into a " + printBpm.format(trace.score_eight_bar_length_quarters)
+      + "-quarter cycle from source MIDI tick zero.";
     publisherText.textContent = publisherRates.map(bpm => printBpm.format(bpm)).join(" → ")
-      + " BPM." + durationText + phaseText + barText + cycleText + fourBarText + " RxInfer estimates the change positions.";
+      + " BPM." + durationText + phaseText + barText + cycleText + fourBarText + eightBarText + " RxInfer estimates the change positions.";
     if (trace.score_rate_gap) {
       const [start, stop] = trace.score_rate_gap;
       publisherText.textContent += " Recovery window: score tick " + start + " to " + stop + " (end excluded).";

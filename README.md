@@ -50,6 +50,8 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Resolve tempo starts two bars apart](docs/manuscript/four_bar_supplement.md) with a verified longer score-clock residue and native A/B.
 
+[Resolve tempo starts four bars apart](docs/manuscript/eight_bar_handoff.md) with an eight-bar score cue, zero-preserving RxInfer message passing and an offline score-to-matrix A/B.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

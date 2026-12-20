@@ -20,7 +20,7 @@ def entry():
         "variants": {
             key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
                   "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
-            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar")
+            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar")
         },
         "matrix_trace": {
             "ticks": [0, 480, 960],
@@ -269,6 +269,30 @@ class MatrixDashboardTests(unittest.TestCase):
                     sample["matrix_variants"]["four_bar"] |= {"score_four_bar_phase_quarters": phase,
                                                          "score_four_bar_length_quarters": cycle}
                     write_dashboard(path, [sample])
+
+    def test_eight_bar_take_preserves_the_conditioned_matrix_and_its_audio_mapping(self):
+        sample = entry()
+        four_bar = sample["matrix_trace"] | {"score_rate_order": [60, 50, 40],
+                                             "score_four_bar_phase_quarters": 1,
+                                             "score_four_bar_length_quarters": 8}
+        eight_bar = four_bar | {"score_eight_bar_phase_quarters": 9,
+                               "score_eight_bar_length_quarters": 16}
+        sample["matrix_variants"] = {"four_bar": four_bar, "eight_bar": eight_bar}
+        for role, seconds in (("four_bar", [0, .5, 1]), ("eight_bar", [0, .6, 1.2])):
+            sample["variants"][role] = {"audio": role + ".mp3", "midi": role + ".mid",
+                                        "pulse_seconds": seconds}
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            result = payload(path.read_text())
+            self.assertEqual(result["takes"]["eight_bar"], "Eight-bar timing")
+            self.assertEqual(result["models"]["eight_bar"], "Eight-bar timing")
+            self.assertEqual(result["works"][0]["matrix_variants"], sample["matrix_variants"])
+            self.assertEqual(result["works"][0]["variants"]["eight_bar"], sample["variants"]["eight_bar"])
+            self.assertNotIn("eight_bar", result["works"][1]["variants"])
+            eight_bar["score_eight_bar_phase_quarters"] = 16
+            with self.assertRaisesRegex(ValueError, "eight-bar phase"):
+                write_dashboard(path, [sample])
 
     def test_rejects_invalid_publisher_excursion_phase(self):
         for phase in (-0.01, 1, "0.5", float("nan"), float("inf"), False):

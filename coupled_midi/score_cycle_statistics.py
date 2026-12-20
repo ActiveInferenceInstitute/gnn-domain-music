@@ -11,7 +11,10 @@ ARMS = ("bar", "cycle")
 
 
 def summarize(report):
-    arms = ("cycle", "four_bar") if report.get("schema") == "gnn-domain-music/four-bar-sequence-v1" else ARMS
+    arms = {
+        "gnn-domain-music/four-bar-sequence-v1": ("cycle", "four_bar"),
+        "gnn-domain-music/eight-bar-sequence-v1": ("four_bar", "eight_bar"),
+    }.get(report.get("schema"), ARMS)
     baseline, conditioned = arms
     works = {row["id"]: row for row in report["provenance"]["works"]}
     rows, masks = [], []
