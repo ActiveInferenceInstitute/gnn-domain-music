@@ -331,8 +331,11 @@ function renderScoreView() {
     const duration = trace.score_excursion_quarters;
     const durationText = duration === undefined ? "" : " Publisher excursion length: "
       + printBpm.format(duration) + (duration === 1 ? " quarter note." : " quarter notes.");
+    const phase = trace.score_excursion_phase;
+    const phaseText = phase === undefined ? "" : " Publisher excursion onset phase: "
+      + (phase === 0 ? "on the quarter-note grid." : printBpm.format(phase) + " quarter notes after the grid line.");
     publisherText.textContent = publisherRates.map(bpm => printBpm.format(bpm)).join(" → ")
-      + " BPM." + durationText + " RxInfer estimates the change positions.";
+      + " BPM." + durationText + phaseText + " RxInfer estimates the change positions.";
     if (trace.score_rate_gap) {
       const [start, stop] = trace.score_rate_gap;
       publisherText.textContent += " Recovery window: score tick " + start + " to " + stop + " (end excluded).";

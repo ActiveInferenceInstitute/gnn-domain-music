@@ -20,9 +20,10 @@ TAKES = {
     "plateau": "Intermediate-tempo recovery",
     "return": "Return-tempo recovery",
     "timing": "Return timing",
+    "phase": "Score-phase timing",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase")}
 
 
 def public_link(url):
@@ -99,9 +100,15 @@ def trace_data(trace, folder):
                 or not math.isfinite(duration) or duration <= 0):
             raise ValueError("Publisher excursion duration requires a rate order and positive quarter-note length")
 
+    if "score_excursion_phase" in trace:
+        phase = trace["score_excursion_phase"]
+        if ("score_rate_order" not in trace or type(phase) not in (int, float)
+                or not math.isfinite(phase) or not 0 <= phase < 1):
+            raise ValueError("Publisher excursion phase requires a rate order and a fractional quarter-note offset")
+
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
             "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
-            "score_rate_order", "score_rate_gap", "score_excursion_quarters", "summary")
+            "score_rate_order", "score_rate_gap", "score_excursion_quarters", "score_excursion_phase", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
@@ -120,7 +127,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return", "timing") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]
