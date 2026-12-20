@@ -16,6 +16,10 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Run the public-score example](real_midi/README.md) to infer missing polyphonic notes, tempo, and meter on publisher-supplied Mutopia MIDI. Compare the source, degraded input, and recovered performance and export editable MIDI.
 
+## Compare coupled recovery on held-out scores
+
+[Run the coupled benchmark](coupled_midi/README.md) to measure missing note attacks and tempo changes against the published public-MIDI baseline on four different works. Listen to four matched takes per excerpt and download their editable MIDI files.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?
