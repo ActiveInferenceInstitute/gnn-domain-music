@@ -278,7 +278,9 @@ function periodAt(seconds, time) {
   let lo = 0, hi = seconds.length;
   while (lo < hi) {
     const mid = (lo + hi) >>> 1;
-    if (seconds[mid] <= time) lo = mid + 1;
+    // Chrome can report a seek just below a pulse by one media microsecond.
+    const tolerance = mid ? Math.min(0.00001, (seconds[mid] - seconds[mid - 1]) / 4) : 0;
+    if (seconds[mid] <= time + tolerance) lo = mid + 1;
     else hi = mid;
   }
   return Math.max(0, lo - 1);
@@ -359,7 +361,7 @@ audio.addEventListener("loadedmetadata", () => {
 });
 audio.addEventListener("timeupdate", () => {
   if (pendingSeek !== null) return;
-  const next = periodAt(asset().pulse_seconds, audio.currentTime + 0.0000001);
+  const next = periodAt(asset().pulse_seconds, audio.currentTime);
   if (next !== pulse) {
     pulse = next;
     render();

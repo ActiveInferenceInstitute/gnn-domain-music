@@ -3,10 +3,12 @@
 import json
 from pathlib import Path
 import re
+import shutil
+import subprocess
 from tempfile import TemporaryDirectory
 import unittest
 
-from coupled_midi.matrix_dashboard import TAKES, write_dashboard
+from coupled_midi.matrix_dashboard import PAGE, TAKES, write_dashboard
 
 
 def entry():
@@ -143,6 +145,16 @@ class MatrixDashboardTests(unittest.TestCase):
                 sample["matrix_variants"] = {model: sample["matrix_trace"] | {"ticks": [0, 500, 960]}}
                 with self.assertRaisesRegex(ValueError, "share score pulse ticks"):
                     write_dashboard(Path(temp) / "dashboard.html", [sample])
+
+    @unittest.skipUnless(shutil.which("node"), "Node is required for the transport behavior check")
+    def test_browser_seek_rounding_does_not_drop_to_previous_pulse(self):
+        script = re.search(r"^function periodAt\(seconds, time\) \{.*?^\}", PAGE, re.M | re.S).group()
+        output = subprocess.check_output(["node", "-e", script + """
+          const pulses = [0, 0.3571425, 0.714285, 1.0714275, 1.42857];
+          console.log(JSON.stringify([periodAt(pulses, 1.071427), periodAt(pulses, 1.071),
+            periodAt([0, 0.000004], 0.000002)]));
+        """], text=True)
+        self.assertEqual(json.loads(output), [3, 2, 0])
 
     def test_reentry_admission_validates_witnesses_and_length(self):
         for bad in ([True, True, True], [False, False], [False, False, 1]):
