@@ -74,5 +74,21 @@ python3.15 -m coupled_midi.guarded_benchmark output/guarded-reserve
 python3.15 -m real_midi.repair input.mid gaps.json output/guarded --guarded
 ```
 
+## Published-onset cap
+
+The [capped decision](models/capped_attack.gnn.md) keeps only masked
+attack locations admitted by the published, rendered MIDI. It can reject
+published proposals and alter sustain durations. A post-export check
+verifies that the reimported candidate MIDI has no new masked attack cells.
+This bounds false attacks by construction and can also remove true attacks;
+measure both effects on the independently frozen
+[audit cohort](../real_midi/audit/README.md).
+
+```sh
+python3.15 real_midi/audit/fetch.py --check
+python3.15 -m coupled_midi.capped_benchmark output/capped-audit
+python3.15 -m real_midi.repair input.mid gaps.json output/capped --capped
+```
+
 [RxInfer batch inference](https://docs.rxinfer.com/stable/manuals/inference/static/)
 · [Mutopia public-domain terms](https://www.mutopiaproject.org/legal.html)
