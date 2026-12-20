@@ -14,7 +14,10 @@ TAKES = {
     "coupled": "Published coupled model",
     "capped": "Previous capped model",
     "gate": "Metrical gate",
+    "recovery": "Tempo recovery",
 }
+
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery")}
 
 
 def public_link(url):
@@ -27,8 +30,7 @@ def public_link(url):
         return None
 
 
-def trace_data(entry, folder):
-    trace = entry.get("trace", entry.get("matrix_trace"))
+def trace_data(trace, folder):
     if isinstance(trace, (str, Path)):
         local_url(trace)
         resolved = (folder / trace).resolve()
@@ -74,14 +76,28 @@ def trace_data(entry, folder):
         raise ValueError("An admitted re-entry cue must be witnessed")
 
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
-            "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row")
+            "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
+            "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
 def prepare_entry(entry, folder):
-    trace = trace_data(entry, folder)
+    matrix_sources = entry.get("matrix_variants", {})
+    if matrix_sources.keys() - MODELS.keys():
+        raise ValueError("Matrix model must be capped, gate or recovery")
+    trace = trace_data(matrix_sources.get("gate", entry.get("trace", entry.get("matrix_trace"))), folder)
+    matrices = {}
+    for key in ("capped", "recovery"):
+        if key not in matrix_sources:
+            continue
+        variant = trace_data(matrix_sources[key], folder)
+        if variant["ticks"] != trace["ticks"]:
+            raise ValueError("Matrix models must share score pulse ticks")
+        matrices[key] = variant
     variants = {}
     for key in TAKES:
+        if key == "recovery" and key not in entry["variants"]:
+            continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]
         if (len(seconds) != len(trace["ticks"])
@@ -100,6 +116,7 @@ def prepare_entry(entry, folder):
         "summary": entry.get("summary", ""),
         "variants": variants,
         "trace": trace,
+        **({"matrix_variants": matrices} if matrices else {}),
     }
 
 
@@ -109,7 +126,10 @@ def write_dashboard(path, entries):
     works = [prepare_entry(entry, destination.parent) for entry in entries]
     if not works:
         raise ValueError("The dashboard requires at least one work")
-    payload = json.dumps({"works": works, "takes": TAKES}, allow_nan=False, separators=(",", ":"))
+    available_takes = {key: label for key, label in TAKES.items()
+                       if any(key in work["variants"] for work in works)}
+    payload = json.dumps({"works": works, "takes": available_takes, "models": MODELS},
+                         allow_nan=False, separators=(",", ":"))
     destination.write_text(PAGE.replace("<!-- MATRIX DATA -->", payload.replace("<", r"\u003c")), encoding="utf-8")
 
 
@@ -128,6 +148,7 @@ h1,h2 {font-family:Georgia,serif;line-height:1.14;margin:0 0 .5rem}
 h1 {font-size:clamp(2rem,5vw,3.5rem)} h2 {font-size:1.45rem}
 p {margin:.3rem 0 .8rem}
 section {margin-top:1.1rem}
+[hidden] {display:none!important}
 .card {background:#fff;border:1px solid var(--line);border-radius:.55rem;padding:1rem}
 .choices,.transport,.tabs {display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
 .choice {display:grid;gap:.25rem;min-width:min(16rem,100%);flex:1}
@@ -159,7 +180,7 @@ summary {cursor:pointer}
 <main>
 <header>
 <h1>Tempo matrices by score pulse</h1>
-<p>Listen to each take against the same score positions. The matrices describe the metrical-gate model, whichever take is playing.</p>
+<p>Listen to each take against the same score positions and inspect the model's probabilities at each pulse.</p>
 </header>
 <section class="card" aria-labelledby="listen-heading">
 <h2 id="listen-heading">Audition</h2>
@@ -181,6 +202,10 @@ summary {cursor:pointer}
 </section>
 <section class="card" aria-labelledby="matrix-title">
 <h2 id="matrix-title">Model matrices</h2>
+<div class="choices" id="model-choice" hidden>
+<div class="choice"><label for="model">Matrix model</label><select id="model"></select></div>
+</div>
+<p id="model-description"></p>
 <div id="tabs" class="tabs" role="tablist" aria-label="Matrix">
 <button id="tab-transition" role="tab" type="button" aria-controls="matrix-panel" aria-selected="true">Transition</button>
 <button id="tab-effective" role="tab" type="button" aria-controls="matrix-panel" aria-selected="false" tabindex="-1">Cue-weighted transition</button>
@@ -225,10 +250,12 @@ const paint = document.createElement("canvas");
 const base = paint.getContext("2d");
 const browserTabs = [...$("tabs").querySelectorAll('[role="tab"]')];
 const viewKeys = ["transition", "effective", "emission", "posterior"];
-let workIndex = 0, pulse = 0, tab = "transition", row = 0, col = 0;
+let workIndex = 0, pulse = 0, tab = "transition", model = "gate", row = 0, col = 0;
 let currentMatrix, pendingSeek = null;
 const chosenWork = () => data.works[workIndex];
 const asset = () => chosenWork().variants[$("take").value];
+const traceFor = () => model === "gate" ? chosenWork().trace : chosenWork().matrix_variants[model];
+const hasModel = key => key === "gate" || Object.hasOwn(chosenWork().matrix_variants ?? {}, key);
 const number = p => p !== 0 && Math.abs(p) < 0.0001 ? p.toExponential(5) : p.toPrecision(7);
 
 function addOption(select, value, label) {
@@ -239,8 +266,13 @@ function addOption(select, value, label) {
 }
 
 data.works.forEach((work, i) => addOption($("work"), i, work.title));
-Object.entries(data.takes).forEach(([key, title]) => addOption($("take"), key, title));
-$("take").value = "gate";
+
+function chooseModel(key) {
+  const next = hasModel(key) ? key : "gate";
+  if (next !== model) row = col = 0;
+  model = next;
+  $("model").value = model;
+}
 
 function periodAt(seconds, time) {
   let lo = 0, hi = seconds.length;
@@ -265,6 +297,8 @@ function seekToPulse() {
 }
 
 function setTake(resume) {
+  const take = $("take").value;
+  if (Object.hasOwn(data.models, take)) chooseModel(take);
   audio.pause();
   audio.src = asset().audio;
   $("midi").href = asset().midi;
@@ -278,6 +312,18 @@ function setWork() {
   workIndex = Number($("work").value);
   pulse = row = col = 0;
   const work = chosenWork();
+  const previousTake = $("take").value;
+  $("take").replaceChildren();
+  Object.entries(data.takes).forEach(([key, title]) => {
+    if (Object.hasOwn(work.variants, key)) addOption($("take"), key, title);
+  });
+  $("take").value = Object.hasOwn(work.variants, previousTake) ? previousTake : "gate";
+  $("model").replaceChildren();
+  Object.entries(data.models).forEach(([key, title]) => {
+    if (hasModel(key)) addOption($("model"), key, title);
+  });
+  $("model-choice").hidden = $("model").options.length < 2;
+  chooseModel(model);
   $("pulse").max = work.trace.ticks.length;
   $("credit").textContent = work.attribution;
   if (work.source_url) {
@@ -298,6 +344,10 @@ function setPulse(next) {
 
 $("work").addEventListener("change", setWork);
 $("take").addEventListener("change", () => setTake(!audio.paused));
+$("model").addEventListener("change", () => {
+  chooseModel($("model").value);
+  render();
+});
 $("pulse").addEventListener("input", event => setPulse(Number(event.target.value) - 1));
 $("previous").addEventListener("click", () => setPulse(pulse - 1));
 $("next").addEventListener("click", () => setPulse(pulse + 1));
@@ -431,7 +481,9 @@ function reentryAt(trace, index) {
 }
 
 function render() {
-  const trace = chosenWork().trace;
+  const trace = traceFor();
+  $("model-description").textContent = data.models[model] + " matrix trace. "
+    + (trace.summary ?? "Choose a take independently of the matrix model to compare the same score pulse.");
   $("pulse").value = pulse + 1;
   $("previous").disabled = pulse === 0;
   $("next").disabled = pulse === trace.ticks.length - 1;
@@ -473,12 +525,12 @@ canvas.addEventListener("keydown", event => {
 });
 $("row-details").addEventListener("toggle", updateCell);
 $("matrix-json").addEventListener("click", () => {
-  const info = {work: chosenWork().title, model: "metrical gate", matrix: tab,
-    pulse: pulse + 1, tick: chosenWork().trace.ticks[pulse], rows: currentMatrix.rows,
+  const info = {work: chosenWork().title, model: data.models[model], matrix: tab,
+    pulse: pulse + 1, tick: traceFor().ticks[pulse], rows: currentMatrix.rows,
     columns: currentMatrix.cols, values: currentMatrix.values};
   const url = URL.createObjectURL(new Blob([JSON.stringify(info, null, 2)], {type: "application/json"}));
   const link = document.createElement("a");
-  link.href = url; link.download = "pulse-" + (pulse + 1) + "-" + tab + ".json"; link.click();
+  link.href = url; link.download = model + "-pulse-" + (pulse + 1) + "-" + tab + ".json"; link.click();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 });
 setWork();

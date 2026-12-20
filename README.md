@@ -28,6 +28,10 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Run the meter-gated comparison](coupled_midi/TEMPO_GATE.md) for synchronized MIDI-derived audio, editable exports, and a time-varying RxInfer matrix dashboard.
 
+## Recover tempo at the edge of a missing interval
+
+[Run the gate-activation challenge](coupled_midi/TEMPO_RECOVERY.md) to compare native tempo inference and audible MIDI recovery on fresh, prospectively selected public-domain scores.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

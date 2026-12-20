@@ -1,0 +1,101 @@
+{
+  "schema": "gnn-domain-music/gate-activation-v1",
+  "corpus_sha256": "26f08c4923973dcbf22dfa9e1dbf5710e83c2cacc66097e411bb65d388f92199",
+  "gnn_sha256": {
+    "tempo_boundary": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4",
+    "refined_tempo": "78778cc5b275e0ad4c6505bc038d8c4187a541469486dbd9143a5ebc28712698",
+    "tempo_gate": "50f629eff69d33b949f9ed08868fee446a75d7d530300a7a1691d7503f63ccf6"
+  },
+  "profile": "asymmetric-change-gap-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "cases": [
+    {
+      "work": "mozart594",
+      "seed": 11,
+      "active_pitch_lanes": 47,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            44928
+          ],
+          "applied": false
+        }
+      ]
+    },
+    {
+      "work": "mozart594",
+      "seed": 29,
+      "active_pitch_lanes": 47,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            44928
+          ],
+          "applied": false
+        }
+      ]
+    },
+    {
+      "work": "mozart594",
+      "seed": 47,
+      "active_pitch_lanes": 47,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            44928
+          ],
+          "applied": false
+        }
+      ]
+    },
+    {
+      "work": "egmont",
+      "seed": 11,
+      "active_pitch_lanes": 25,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            55680
+          ],
+          "applied": false
+        }
+      ]
+    },
+    {
+      "work": "egmont",
+      "seed": 29,
+      "active_pitch_lanes": 25,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            55488
+          ],
+          "applied": false
+        }
+      ]
+    },
+    {
+      "work": "egmont",
+      "seed": 47,
+      "active_pitch_lanes": 25,
+      "runs": [
+        {
+          "status": "meter change",
+          "witness_ticks": [
+            55488
+          ],
+          "applied": false
+        }
+      ]
+    }
+  ]
+}
