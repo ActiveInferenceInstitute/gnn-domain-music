@@ -341,8 +341,7 @@ function renderScoreView() {
       publisherText.textContent += " Recovery window: score tick " + start + " to " + stop + " (end excluded).";
     }
   }
-  const rateAxis = publisherRates && new Set(publisherRates).size < publisherRates.length
-    ? " ordered tempo stages × " : " tempo rates × ";
+  const rateAxis = publisherRates ? " ordered tempo stages × " : " tempo rates × ";
   $("score-candidates").textContent = trace.rate_labels.length + rateAxis + trace.regimes.join(" / ")
     + " = " + trace.state_labels.length + " tempo–regime states. Metrical phase and the meter gate are separate evidence, where available.";
   if (scoreStateSource !== trace) {

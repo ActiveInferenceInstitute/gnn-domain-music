@@ -83,10 +83,10 @@ def trace_data(trace, folder):
 
     if "score_rate_order" in trace:
         rates_in_order = trace["score_rate_order"]
-        if (not isinstance(rates_in_order, list) or len(rates_in_order) != 3
+        if (not isinstance(rates_in_order, list) or not 3 <= len(rates_in_order) <= 8
                 or any(type(bpm) not in (int, float) or not math.isfinite(bpm) or bpm <= 0
                        for bpm in rates_in_order)):
-            raise ValueError("Publisher playback order must contain three positive BPM values")
+            raise ValueError("Publisher playback order must contain three to eight positive BPM values")
     if "score_rate_gap" in trace:
         gap = trace["score_rate_gap"]
         if ("score_rate_order" not in trace or not isinstance(gap, list) or len(gap) != 2
