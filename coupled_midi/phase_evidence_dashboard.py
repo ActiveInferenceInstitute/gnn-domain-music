@@ -20,7 +20,7 @@ def _curves(matrix, cut_states):
 
 def _pairs(trial, arms):
     baseline, phase = (trial["metrics"][arm]["tempo"]["target_changes"] for arm in arms)
-    ordinal = arms[1] in ("cycle", "four_bar")
+    ordinal = arms[1] in ("cycle", "four_bar", "eight_bar")
     rendered = [trial[arm]["cut_ticks"] for arm in arms] if ordinal else None
     if ordinal and any(len(cuts) != len(baseline) for cuts in rendered):
         raise ValueError("Ordered timing arms must render every registered cut")
@@ -81,7 +81,10 @@ def add_evidence_panel(path, entries, reports):
         has_bar = {"phase", "bar"} <= paths.keys()
         has_cycle = {"bar", "cycle"} <= paths.keys()
         has_four_bar = {"cycle", "four_bar"} <= paths.keys()
-        if has_four_bar:
+        has_eight_bar = {"four_bar", "eight_bar"} <= paths.keys()
+        if has_eight_bar:
+            arms, labels, support_key = ("four_bar", "eight_bar"), ("Four-bar timing", "Eight-bar timing"), "four_bar_starts"
+        elif has_four_bar:
             arms, labels, support_key = ("cycle", "four_bar"), ("Two-bar timing", "Four-bar timing"), "cycle_starts"
         elif has_cycle:
             arms, labels, support_key = ("bar", "cycle"), ("Bar-phase timing", "Two-bar timing"), "bar_starts"
@@ -102,7 +105,7 @@ def add_evidence_panel(path, entries, reports):
         exact_support = support_key is not None and all(isinstance(starts, list) for starts in support_sets)
         if exact_support:
             support = [len(starts) for starts in support_sets]
-        elif has_cycle or has_four_bar:
+        elif has_cycle or has_four_bar or has_eight_bar:
             support = None
         elif has_bar:
             support = _bar_support(*matrices, entry["ppq"])
@@ -110,6 +113,11 @@ def add_evidence_panel(path, entries, reports):
             support = _support(matrices[1], entry["ppq"])
         estimates = [demo.get(model, {}).get("cut_ticks") or [cut["matched"][index] for cut in pair]
                      for index, model in enumerate(arms)]
+        eight_bar = demo.get("eight_bar", {}) if has_eight_bar and exact_support else {}
+        local_phase = eight_bar.get("local_eight_bar_phase_quarters")
+        onset_states = eight_bar.get("cut_state_starts", [])
+        first_change_column = onset_states[0] + 1 if onset_states else None
+        period = matrices[1].get("score_eight_bar_length_quarters") if has_eight_bar else None
         evidence.append({
             "arms": arms, "labels": labels,
             "seed": demo["seed"], "reference": [cut["tick"] for cut in pair], "estimated": estimates,
@@ -118,6 +126,8 @@ def add_evidence_panel(path, entries, reports):
             "curves": [_curves(matrix, demo.get(model, {}).get("cut_state_starts", []))
                        for model, matrix in zip(arms, matrices, strict=True)],
             "support": support, "support_pulses": support_sets if exact_support else None,
+            **({"local_phase": local_phase, "phase_period": period, "first_change_column": first_change_column}
+               if local_phase is not None and period else {}),
         })
     page = destination.read_text(encoding="utf-8")
     if 'id="phase-evidence-data"' in page or 'id="matrix-data"' not in page:
@@ -177,6 +187,10 @@ PANEL = """
  </div>
  <div id="ev-native-label" class="ev-caption"></div>
  <div class="ev-controls" id="ev-support-pulses" aria-label="Feasible entrance positions" hidden></div>
+ <div class="ev-controls">
+  <p id="ev-selected-support" class="ev-caption" hidden></p>
+  <button type="button" id="ev-entry-emission" aria-controls="matrix-panel" hidden>Inspect eight-bar first-entry emission</button>
+ </div>
  <div id="ev-native-grid" class="ev-grid"></div>
  <p class="ev-caption" id="ev-native-caption">Lines read the RxInfer change-regime occupancy at each score pulse at the entry state for each plotted cut. The shaded band identifies the masked interval. The fixed dwell durations link the rendered cuts. Markers identify the reference, rendered cuts, and current player position. Click a colored cut marker to seek.</p>
 </section>
@@ -189,6 +203,12 @@ SCRIPT = r"""
   const ui = id => document.getElementById(id);
   const palette = ["#a5450a","#006e67"];
   const playButtons = ["ev-play-timing", "ev-play-phase"];
+  const phaseSupportLabels = {
+    bar: ["from quarter to bar phase", "quarter only", "quarter and bar"],
+    cycle: ["from bar phase to two-bar timing", "bar only", "bar and two-bar"],
+    four_bar: ["from two-bar phase to four-bar timing", "two-bar only", "two-bar and four-bar"],
+    eight_bar: ["from four-bar phase to eight-bar timing", "four-bar only", "four-bar and eight-bar"],
+  };
   const svgNode = (name, attrs = {}, content = null) => {
     const node = document.createElementNS("http://www.w3.org/2000/svg", name);
     for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -221,7 +241,7 @@ SCRIPT = r"""
     const common = rows.filter(row=>row.cut.error.every(x=>x!==null));
     const mean = index => new Intl.NumberFormat(undefined,{maximumFractionDigits:1})
                            .format(common.reduce((total,row)=>total+Math.abs(row.cut.error[index]),0)/common.length);
-    const ordinal = ["cycle", "four_bar"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar"].includes(item.arms[1]);
     const paired = common.length ? `${mean(0)} → ${mean(1)} ticks` : "No shared matches";
     const cards = [[`${baseline} → ${next} of ${rows.length}`,`Exact cuts, ${item.labels.join(" → ")}`],
                    [paired,`Mean absolute error on ${common.length} ${ordinal ? "ordered cut pairs" : "paired matches"}`],
@@ -242,7 +262,7 @@ SCRIPT = r"""
     const chosen = ui("ev-cut-select").value;
     const rows = item.rows.flatMap(cuts).filter(x=>chosen==="all" || x.kind===chosen);
     const w=630,x0=125,x1=600,h=Math.max(100,rows.length*25+64),bottom=h-40;
-    const ordinal = ["cycle", "four_bar"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar"].includes(item.arms[1]);
     ui("ev-residual-caption").textContent = ordinal
       ? "Each rendered cut is paired to the reference by sequence order, even outside the benchmark matching tolerance. Signed residuals are in MIDI ticks. Zero is exact, negative is early. Repeated masks on one work are dependent."
       : "Signed error is matched MIDI cut minus reference cut. Zero is exact, negative is early. Residuals are in MIDI ticks. A blank marker means the benchmark found no match within its timing and rate tolerance. Repeated masks on one work are dependent.";
@@ -275,7 +295,11 @@ SCRIPT = r"""
   function showNative(item) {
     cursor.length=0;
     ui("ev-native-label").textContent=`Seed ${item.seed} · Dotted line: reference · Colored marks: rendered model cuts · Dark line: player pulse`;
-    if (item.support) ui("ev-native-label").textContent += ` · Feasible onsets ${item.support[0]} → ${item.support[1]} ${item.arms[1]==="four_bar"?"from two-bar phase to four-bar timing":item.arms[1]==="cycle"?"from bar phase to two-bar timing":item.arms[1]==="bar"?"from quarter to bar phase":"after phase support"}`;
+    const phaseLabels = phaseSupportLabels[item.arms[1]];
+    if (item.support) {
+      const detail = phaseLabels?.[0] ?? "after phase support";
+      ui("ev-native-label").textContent += ` · Feasible onsets ${item.support[0]} → ${item.support[1]} ${detail}`;
+    }
     const supportControl = ui("ev-support-pulses");
     supportControl.replaceChildren();
     supportControl.hidden = !item.support_pulses;
@@ -285,14 +309,12 @@ SCRIPT = r"""
       label.textContent = "Seek to an admissible entrance";
       supportControl.append(label);
       const [baseline, conditioned] = item.support_pulses;
-      const phases = item.arms[1] === "four_bar" ? ["two-bar only", "two-bar and four-bar"]
-        : item.arms[1] === "cycle" ? ["bar only", "bar and two-bar"] : ["quarter only", "quarter and bar"];
       for (const i of baseline) {
         const button = document.createElement("button");
         button.type = "button";
         const retained = conditioned.includes(i);
         button.className = retained ? "ev-new" : "ev-old";
-        button.textContent = `${item.ticks[i]} · ${phases[Number(retained)]}`;
+        button.textContent = `${item.ticks[i]} · ${phaseLabels[retained ? 2 : 1]}`;
         button.addEventListener("click", () => setPulse(i));
         supportControl.append(button);
       }
@@ -352,6 +374,22 @@ SCRIPT = r"""
       cursor.push({needle,x,ticks});
     }
   }
+  function showSelectedSupport(item) {
+    const caption = ui("ev-selected-support");
+    caption.hidden = item?.local_phase == null;
+    ui("ev-entry-emission").hidden = caption.hidden || item.first_change_column == null
+      || !chosenWork().score_trace || !item.support_pulses[0].includes(pulse);
+    if (caption.hidden) return;
+    const [baseline, conditioned] = item.support_pulses;
+    const tick = item.ticks[pulse];
+    const phase = (tick / item.ppq) % item.phase_period;
+    const quarter = value => new Intl.NumberFormat(undefined, {maximumFractionDigits: 4}).format(value);
+    const entry = conditioned.includes(pulse) ? "First-entry support retained in both models."
+      : baseline.includes(pulse) ? "First-entry emission weight set to zero by the eight-bar cue."
+      : "Outside the four-bar first-entry support.";
+    caption.textContent = `Tick ${tick} · ${quarter(phase)} quarters into the ${quarter(item.phase_period)}-quarter cycle from excerpt start. `
+      + `Publisher onset residue on the excerpt clock: ${quarter(item.local_phase)} quarters. ${entry}`;
+  }
   let shown = -1;
   function renderEvidence() {
     const next = Number(ui("work").value);
@@ -360,7 +398,7 @@ SCRIPT = r"""
       shown=next;
       ui("phase-evidence").hidden=!item;
       if (ui("ev-jump-link")) ui("ev-jump-link").hidden=!item;
-      if (!item) {cursor.length=0;return;}
+      if (!item) {cursor.length=0;showSelectedSupport(item);return;}
       for (const [i, prefix] of ["old", "new"].entries()) {
         ui("ev-"+prefix+"-legend").textContent=item.labels[i];
         ui("ev-"+prefix+"-column").textContent=item.labels[i]+" tick (error)";
@@ -369,6 +407,7 @@ SCRIPT = r"""
       showCounts(item);showResidual(item);showNative(item);
       refreshPlaybackControls();
     }
+    showSelectedSupport(item);
     for(const {needle,x,ticks} of cursor) {
       needle.setAttribute("x1",x(ticks[pulse]));needle.setAttribute("x2",x(ticks[pulse]));
     }
@@ -395,6 +434,15 @@ SCRIPT = r"""
     });
   }
   ui("ev-pause").addEventListener("click",()=>sound.pause());
+  ui("ev-entry-emission").addEventListener("click", () => {
+    const item = all[shown];
+    chooseModel(item.arms[1]);
+    render();
+    ui("score-state").value = item.first_change_column;
+    ui("score-state").dispatchEvent(new Event("change"));
+    ui("score-audio-jump").click();
+    ui("heatmap").focus({preventScroll:true});
+  });
   for (const event of ["play","pause","ended"]) sound.addEventListener(event,refreshPlaybackControls);
   take.addEventListener("change",refreshPlaybackControls);
   ui("work").addEventListener("change",refreshPlaybackControls);

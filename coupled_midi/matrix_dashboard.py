@@ -24,9 +24,10 @@ TAKES = {
     "bar": "Bar-phase timing",
     "cycle": "Two-bar timing",
     "four_bar": "Four-bar timing",
+    "eight_bar": "Eight-bar timing",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar")}
 
 
 def public_link(url):
@@ -113,6 +114,7 @@ def trace_data(trace, folder):
         ("bar", "score_bar_phase_quarters", "score_bar_cycle_quarters"),
         ("two-bar", "score_cycle_phase_quarters", "score_cycle_length_quarters"),
         ("four-bar", "score_four_bar_phase_quarters", "score_four_bar_length_quarters"),
+        ("eight-bar", "score_eight_bar_phase_quarters", "score_eight_bar_length_quarters"),
     ):
         if phase_key in trace or length_key in trace:
             origin = trace.get(phase_key)
@@ -127,7 +129,8 @@ def trace_data(trace, folder):
             "score_rate_order", "score_rate_gap", "score_excursion_quarters", "score_excursion_phase",
             "score_bar_phase_quarters", "score_bar_cycle_quarters",
             "score_cycle_phase_quarters", "score_cycle_length_quarters",
-            "score_four_bar_phase_quarters", "score_four_bar_length_quarters", "summary")
+            "score_four_bar_phase_quarters", "score_four_bar_length_quarters",
+            "score_eight_bar_phase_quarters", "score_eight_bar_length_quarters", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
@@ -146,7 +149,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]
@@ -212,7 +215,7 @@ section {margin-top:1.1rem}
 [hidden] {display:none!important}
 .card {background:#fff;border:1px solid var(--line);border-radius:.55rem;padding:1rem}
 .choices,.transport,.tabs {display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
-.choice {display:grid;gap:.25rem;min-width:min(16rem,100%);flex:1}
+.choice {display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;min-width:min(16rem,100%);flex:1}
 label {font-weight:650}
 select,button,input {font:inherit}
 select,button {padding:.4rem .65rem;border:1px solid #829a91;border-radius:.3rem;color:var(--ink);background:#fff}

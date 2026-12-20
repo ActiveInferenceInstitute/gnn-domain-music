@@ -129,5 +129,40 @@ class PhaseEvidenceDashboardTests(unittest.TestCase):
             self.assertIn('"threshold_error":[null,0]', html)
 
 
+    def test_eight_bar_case_prefers_the_newest_nested_pair_and_preserves_source_residue(self):
+        before = {"reference_tick": 216, "masked_at_change": True,
+                  "matched_tick": None, "error_ticks": None}
+        after = before | {"matched_tick": 216, "error_ticks": 0}
+        trial = {"work": "eight-bar-work", "seed": 12,
+                 "four_bar": {"cut_ticks": [24]},
+                 "eight_bar": {"cut_ticks": [216], "local_eight_bar_phase_quarters": 9, "cut_state_starts": [2]},
+                 "activation": {"four_bar_starts": [1, 9], "supported_starts": [9]},
+                 "metrics": {"four_bar": {"tempo": {"target_changes": [before]}},
+                             "eight_bar": {"tempo": {"target_changes": [after]}}}}
+        matrix = {"ticks": list(range(0, 241, 24)), "score_excursion_quarters": .5,
+                  "score_rate_gap": [0, 240], "rate_labels": ["initial", "middle", "final"],
+                  "regimes": ["steady", "change"],
+                  "posterior": [[[.5, .1, .1], [.0, .2, .1]]] * 11}
+        conditioned = matrix | {"score_eight_bar_length_quarters": 16}
+        with tempfile.TemporaryDirectory() as temporary:
+            folder = Path(temporary)
+            page = folder / "index.html"
+            page.write_text('<html><head></head><body><main></main><script id="matrix-data"></script></body></html>')
+            (folder / "trace.json").write_text(json.dumps({"trial": trial}))
+            matrices = {"cycle": matrix, "four_bar": matrix, "eight_bar": conditioned}
+            paths = {}
+            for role, content in matrices.items():
+                paths[role] = role + ".json"
+                (folder / paths[role]).write_text(json.dumps(content))
+            add_evidence_panel(page, [{"ppq": 24, "matrix_variants": paths}], [("Fresh", {"trials": [trial]})])
+            html = page.read_text()
+            self.assertIn('"arms":["four_bar","eight_bar"]', html)
+            self.assertIn('"labels":["Four-bar timing","Eight-bar timing"]', html)
+            self.assertIn('"support_pulses":[[1,9],[9]]', html)
+            self.assertIn('"local_phase":9,"phase_period":16,"first_change_column":3', html)
+            self.assertIn('"error":[-192,0]', html)
+            self.assertIn('"threshold_error":[null,0]', html)
+
+
 if __name__ == "__main__":
     unittest.main()
