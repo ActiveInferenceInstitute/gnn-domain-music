@@ -21,9 +21,12 @@ TAKES = {
     "return": "Return-tempo recovery",
     "timing": "Return timing",
     "phase": "Score-phase timing",
+    "bar": "Bar-phase timing",
+    "cycle": "Two-bar timing",
+    "four_bar": "Four-bar timing",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar")}
 
 
 def public_link(url):
@@ -106,9 +109,25 @@ def trace_data(trace, folder):
                 or not math.isfinite(phase) or not 0 <= phase < 1):
             raise ValueError("Publisher excursion phase requires a rate order and a fractional quarter-note offset")
 
+    for label, phase_key, length_key in (
+        ("bar", "score_bar_phase_quarters", "score_bar_cycle_quarters"),
+        ("two-bar", "score_cycle_phase_quarters", "score_cycle_length_quarters"),
+        ("four-bar", "score_four_bar_phase_quarters", "score_four_bar_length_quarters"),
+    ):
+        if phase_key in trace or length_key in trace:
+            origin = trace.get(phase_key)
+            length = trace.get(length_key)
+            if ("score_rate_order" not in trace or type(origin) not in (int, float)
+                    or type(length) not in (int, float) or not math.isfinite(origin)
+                    or not math.isfinite(length) or not 0 <= origin < length):
+                raise ValueError(f"Publisher {label} phase requires a rate order and an offset inside its cycle")
+
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
             "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
-            "score_rate_order", "score_rate_gap", "score_excursion_quarters", "score_excursion_phase", "summary")
+            "score_rate_order", "score_rate_gap", "score_excursion_quarters", "score_excursion_phase",
+            "score_bar_phase_quarters", "score_bar_cycle_quarters",
+            "score_cycle_phase_quarters", "score_cycle_length_quarters",
+            "score_four_bar_phase_quarters", "score_four_bar_length_quarters", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
@@ -127,7 +146,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]

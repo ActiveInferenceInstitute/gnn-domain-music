@@ -1,0 +1,175 @@
+{
+  "schema": "gnn-domain-music/bar-phase-ordered-clock-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d720",
+      "file": "schubert-d720.mid",
+      "title": "Suleika I, D. 720",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1584",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1584",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D720/SchubertF-D720-Suleika-1/SchubertF-D720-Suleika-1.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "ca3d355916d3eeceb62a60922859270039ff2c139206b01b1ea37d765e1eaf83",
+      "bytes": 29836,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D720/SchubertF-D720-Suleika-1/SchubertF-D720-Suleika-1-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D720/SchubertF-D720-Suleika-1/SchubertF-D720-Suleika-1.ly",
+      "score_source_file": "schubert-d720.ly",
+      "score_source_sha256": "3c098fe82c5b7c831197869854f3a498de47b479eecee2e6bf8befc189bfed01",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          110,
+          100,
+          70,
+          110
+        ],
+        "source_rates_bpm": [
+          110,
+          100,
+          70,
+          110
+        ],
+        "dwell_quarters": [
+          3,
+          3
+        ],
+        "source_line": 976,
+        "source_start_line": 972,
+        "source_end_line": 977,
+        "voice_start_line": 970,
+        "phase_quarters": 0.0,
+        "preroll_source_line": 1159,
+        "bar_phase_quarters": 0.0,
+        "bar_meter": [
+          3,
+          4
+        ],
+        "meter_source_line": 85
+      },
+      "excerpt": [
+        1920,
+        8064
+      ],
+      "change_ticks": {
+        "tempo": [
+          4608,
+          5760,
+          6912
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            4224,
+            7104
+          ]
+        ],
+        "29": [
+          [
+            4608,
+            7488
+          ]
+        ],
+        "47": [
+          [
+            4224,
+            7488
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d764",
+      "file": "schubert-d764.mid",
+      "title": "Der Musensohn, D. 764",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1558",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1558",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D764/SchubertF-D764-DerMusensohn/SchubertF-D764-DerMusensohn.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "50a29ba4579b984c24b2e13ec4fafb08c468c6c5db6bd9313d9134b00cf8e8c9",
+      "bytes": 17987,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D764/SchubertF-D764-DerMusensohn/SchubertF-D764-DerMusensohn-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D764/SchubertF-D764-DerMusensohn/SchubertF-D764-DerMusensohn.ly",
+      "score_source_file": "schubert-d764.ly",
+      "score_source_sha256": "f7db9d801a7f6afd291db7788f968052827ec00a3cf74f47800fe79ad83d3096",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          160,
+          120,
+          160
+        ],
+        "source_rates_bpm": [
+          160,
+          120,
+          160
+        ],
+        "dwell_quarters": [
+          3
+        ],
+        "source_line": 348,
+        "source_start_line": 312,
+        "source_end_line": 349,
+        "voice_start_line": 341,
+        "phase_quarters": 0.0,
+        "preroll_source_line": 793,
+        "bar_phase_quarters": 0.0,
+        "bar_meter": [
+          6,
+          8
+        ],
+        "meter_source_line": 80,
+        "prefix_voice_start_lines": [
+          310,
+          317,
+          329
+        ],
+        "composition_line": 355
+      },
+      "excerpt": [
+        121728,
+        127872
+      ],
+      "change_ticks": {
+        "tempo": [
+          124416,
+          125568
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            124032,
+            125760
+          ]
+        ],
+        "29": [
+          [
+            124416,
+            126144
+          ]
+        ],
+        "47": [
+          [
+            124032,
+            126144
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -20,7 +20,7 @@ def entry():
         "variants": {
             key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
                   "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
-            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau", "return", "timing", "phase")
+            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar")
         },
         "matrix_trace": {
             "ticks": [0, 480, 960],
@@ -200,6 +200,75 @@ class MatrixDashboardTests(unittest.TestCase):
                 self.assertEqual(first["matrix_variants"]["timing"], timing)
                 self.assertEqual(first["variants"]["phase"]["midi"], "phase.mid")
                 self.assertNotIn("phase", second["variants"])
+
+    def test_bar_take_retains_cue_only_on_its_matrix(self):
+        sample = entry()
+        trace = sample["matrix_trace"] | {"score_rate_order": [60, 36, 60], "score_excursion_phase": .5}
+        bar = trace | {"score_bar_phase_quarters": 2.5, "score_bar_cycle_quarters": 4}
+        sample["matrix_variants"] = {"phase": trace, "bar": bar}
+        for role in ("phase", "bar"):
+            sample["variants"][role] = {"audio": role + ".mp3", "midi": role + ".mid",
+                                        "pulse_seconds": [0, .5, 1]}
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            result = payload(path.read_text())
+            self.assertEqual(result["takes"]["bar"], "Bar-phase timing")
+            self.assertEqual(result["models"]["bar"], "Bar-phase timing")
+            self.assertEqual(result["works"][0]["matrix_variants"]["phase"], trace)
+            self.assertEqual(result["works"][0]["matrix_variants"]["bar"], bar)
+            self.assertNotIn("bar", result["works"][1]["variants"])
+            for phase, cycle in [(-.5, 3), (3, 3), (.5, 0), (.5, None), (.5, float("inf"))]:
+                with self.subTest(phase=phase, cycle=cycle), self.assertRaisesRegex(ValueError, "bar phase"):
+                    sample["matrix_variants"]["bar"] |= {"score_bar_phase_quarters": phase,
+                                                         "score_bar_cycle_quarters": cycle}
+                    write_dashboard(path, [sample])
+
+    def test_cycle_take_retains_cue_only_on_its_matrix(self):
+        sample = entry()
+        trace = sample["matrix_trace"] | {"score_rate_order": [60, 36, 60], "score_excursion_phase": .5}
+        cycle_trace = trace | {"score_cycle_phase_quarters": 2.5, "score_cycle_length_quarters": 4}
+        sample["matrix_variants"] = {"bar": trace, "cycle": cycle_trace}
+        for role in ("bar", "cycle"):
+            sample["variants"][role] = {"audio": role + ".mp3", "midi": role + ".mid",
+                                        "pulse_seconds": [0, .5, 1]}
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            result = payload(path.read_text())
+            self.assertEqual(result["takes"]["cycle"], "Two-bar timing")
+            self.assertEqual(result["models"]["cycle"], "Two-bar timing")
+            self.assertEqual(result["works"][0]["matrix_variants"]["bar"], trace)
+            self.assertEqual(result["works"][0]["matrix_variants"]["cycle"], cycle_trace)
+            self.assertNotIn("cycle", result["works"][1]["variants"])
+            for phase, cycle in [(-.5, 3), (3, 3), (.5, 0), (.5, None), (.5, float("inf"))]:
+                with self.subTest(phase=phase, cycle=cycle), self.assertRaisesRegex(ValueError, "two-bar phase"):
+                    sample["matrix_variants"]["cycle"] |= {"score_cycle_phase_quarters": phase,
+                                                         "score_cycle_length_quarters": cycle}
+                    write_dashboard(path, [sample])
+
+    def test_four_bar_take_retains_cue_only_on_its_matrix(self):
+        sample = entry()
+        trace = sample["matrix_trace"] | {"score_rate_order": [60, 36, 60], "score_excursion_phase": .5}
+        four_bar_trace = trace | {"score_four_bar_phase_quarters": 2.5, "score_four_bar_length_quarters": 4}
+        sample["matrix_variants"] = {"cycle": trace, "four_bar": four_bar_trace}
+        for role in ("cycle", "four_bar"):
+            sample["variants"][role] = {"audio": role + ".mp3", "midi": role + ".mid",
+                                        "pulse_seconds": [0, .5, 1]}
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            result = payload(path.read_text())
+            self.assertEqual(result["takes"]["four_bar"], "Four-bar timing")
+            self.assertEqual(result["models"]["four_bar"], "Four-bar timing")
+            self.assertEqual(result["works"][0]["matrix_variants"]["cycle"], trace)
+            self.assertEqual(result["works"][0]["matrix_variants"]["four_bar"], four_bar_trace)
+            self.assertNotIn("four_bar", result["works"][1]["variants"])
+            for phase, cycle in [(-.5, 3), (3, 3), (.5, 0), (.5, None), (.5, float("inf"))]:
+                with self.subTest(phase=phase, cycle=cycle), self.assertRaisesRegex(ValueError, "four-bar phase"):
+                    sample["matrix_variants"]["four_bar"] |= {"score_four_bar_phase_quarters": phase,
+                                                         "score_four_bar_length_quarters": cycle}
+                    write_dashboard(path, [sample])
 
     def test_rejects_invalid_publisher_excursion_phase(self):
         for phase in (-0.01, 1, "0.5", float("nan"), float("inf"), False):
