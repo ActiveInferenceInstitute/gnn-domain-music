@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from real_midi.audition import local_url
+from coupled_midi import score_matrix_view
 
 
 TAKES = {
@@ -15,9 +16,11 @@ TAKES = {
     "capped": "Previous capped model",
     "gate": "Metrical gate",
     "recovery": "Tempo recovery",
+    "anchor": "Anchor-cell recovery",
+    "plateau": "Intermediate-tempo recovery",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau")}
 
 
 def public_link(url):
@@ -75,20 +78,33 @@ def trace_data(trace, folder):
     ):
         raise ValueError("An admitted re-entry cue must be witnessed")
 
+    if "score_rate_order" in trace:
+        rates_in_order = trace["score_rate_order"]
+        if (not isinstance(rates_in_order, list) or len(rates_in_order) != 3
+                or any(type(bpm) not in (int, float) or not math.isfinite(bpm) or bpm <= 0
+                       for bpm in rates_in_order)):
+            raise ValueError("Publisher playback order must contain three positive BPM values")
+    if "score_rate_gap" in trace:
+        gap = trace["score_rate_gap"]
+        if ("score_rate_order" not in trace or not isinstance(gap, list) or len(gap) != 2
+                or any(type(tick) is not int for tick in gap)
+                or gap[0] not in ticks or gap[1] <= gap[0]):
+            raise ValueError("Publisher playback gap must identify an increasing score tick interval")
+
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
             "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
-            "summary")
+            "score_rate_order", "score_rate_gap", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
 def prepare_entry(entry, folder):
     matrix_sources = entry.get("matrix_variants", {})
     if matrix_sources.keys() - MODELS.keys():
-        raise ValueError("Matrix model must be capped, gate or recovery")
+        raise ValueError("Unknown matrix model. Choose from " + ", ".join(MODELS))
     trace = trace_data(matrix_sources.get("gate", entry.get("trace", entry.get("matrix_trace"))), folder)
     matrices = {}
-    for key in ("capped", "recovery"):
-        if key not in matrix_sources:
+    for key in MODELS:
+        if key == "gate" or key not in matrix_sources:
             continue
         variant = trace_data(matrix_sources[key], folder)
         if variant["ticks"] != trace["ticks"]:
@@ -96,7 +112,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key == "recovery" and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]
@@ -109,6 +125,13 @@ def prepare_entry(entry, folder):
             "midi": local_url(asset["midi"]),
             "pulse_seconds": seconds,
         }
+    score = None
+    if entry.get("score_trace") is not None:
+        score = score_matrix_view.prepare_score_trace(
+            entry["score_trace"], folder, trace["ticks"],
+            engraving_url=entry.get("engraving_url"), source_score_url=entry.get("source_score_url"),
+            engraving_page=entry.get("engraving_page"), engraving_caption=entry.get("engraving_caption"),
+        )
     return {
         "title": entry["title"],
         "attribution": entry["attribution"],
@@ -117,6 +140,7 @@ def prepare_entry(entry, folder):
         "variants": variants,
         "trace": trace,
         **({"matrix_variants": matrices} if matrices else {}),
+        **({"score_trace": score} if score is not None else {}),
     }
 
 
@@ -130,7 +154,10 @@ def write_dashboard(path, entries):
                        if any(key in work["variants"] for work in works)}
     payload = json.dumps({"works": works, "takes": available_takes, "models": MODELS},
                          allow_nan=False, separators=(",", ":"))
-    destination.write_text(PAGE.replace("<!-- MATRIX DATA -->", payload.replace("<", r"\u003c")), encoding="utf-8")
+    page = PAGE.replace("/* SCORE STYLE */", score_matrix_view.STYLE)
+    page = page.replace("<!-- SCORE VIEW -->", score_matrix_view.SECTION)
+    page = page.replace("// SCORE SCRIPT", score_matrix_view.SCRIPT)
+    destination.write_text(page.replace("<!-- MATRIX DATA -->", payload.replace("<", r"\u003c")), encoding="utf-8")
 
 
 PAGE = """<!doctype html>
@@ -173,6 +200,7 @@ canvas {display:block;width:100%;max-width:38rem;height:auto;border:1px solid #6
 table {border-collapse:collapse;width:100%;font-size:.9rem}
 th,td {padding:.22rem .4rem;border-bottom:1px solid #d2ddd5;text-align:left}
 summary {cursor:pointer}
+/* SCORE STYLE */
 @media(max-width:49rem) {.inspect{grid-template-columns:1fr}.choice{min-width:100%}}
 </style>
 </head>
@@ -200,6 +228,7 @@ summary {cursor:pointer}
 </div>
 <p id="context"></p>
 </section>
+<!-- SCORE VIEW -->
 <section class="card" aria-labelledby="matrix-title">
 <h2 id="matrix-title">Model matrices</h2>
 <div class="choices" id="model-choice" hidden>
@@ -502,6 +531,7 @@ function render() {
   row = Math.min(row, currentMatrix.rows.length - 1);
   col = Math.min(col, currentMatrix.cols.length - 1);
   paintMatrix(); drawCells(); updateCell();
+  renderScoreView();
 }
 
 function selectCell(r,c) {
@@ -509,6 +539,7 @@ function selectCell(r,c) {
   c = Math.max(0, Math.min(currentMatrix.cols.length - 1, c));
   if (r === row && c === col) return;
   row = r; col = c; drawCells(); updateCell();
+  if (tab !== "posterior") updateScoreEmission(col);
 }
 
 function pointer(event) {
@@ -535,6 +566,7 @@ $("matrix-json").addEventListener("click", () => {
   link.href = url; link.download = model + "-pulse-" + (pulse + 1) + "-" + tab + ".json"; link.click();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
 });
+// SCORE SCRIPT
 setWork();
 </script>
 </body>

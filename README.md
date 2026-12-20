@@ -32,6 +32,10 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Run the gate-activation challenge](coupled_midi/TEMPO_RECOVERY.md) to compare native tempo inference and audible MIDI recovery on fresh, prospectively selected public-domain scores.
 
+[Inspect single-anchor tempo recovery](coupled_midi/TEMPO_ANCHOR.md) to trace an engraved score through MIDI note cells and the pulse-specific GNN and RxInfer matrices.
+
+[Recover an intermediate tempo plateau](coupled_midi/TEMPO_PLATEAU.md) with ordered publisher playback cues and RxInfer change-time estimates.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

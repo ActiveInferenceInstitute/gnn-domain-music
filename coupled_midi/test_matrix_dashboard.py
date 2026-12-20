@@ -20,7 +20,7 @@ def entry():
         "variants": {
             key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
                   "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
-            for i, key in enumerate(TAKES) if key != "recovery"
+            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau")
         },
         "matrix_trace": {
             "ticks": [0, 480, 960],
