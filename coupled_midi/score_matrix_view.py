@@ -334,8 +334,21 @@ function renderScoreView() {
     const phase = trace.score_excursion_phase;
     const phaseText = phase === undefined ? "" : " Publisher excursion onset phase: "
       + (phase === 0 ? "on the quarter-note grid." : printBpm.format(phase) + " quarter notes after the grid line.");
+    const barPhase = trace.score_bar_phase_quarters;
+    const barCycle = trace.score_bar_cycle_quarters;
+    const barText = barPhase === undefined ? "" : " Publisher bar-cycle onset phase: "
+      + printBpm.format(barPhase) + " quarters into a " + printBpm.format(barCycle)
+      + "-quarter cycle measured from source MIDI tick zero.";
+    const cyclePhase = trace.score_cycle_phase_quarters;
+    const cycleText = cyclePhase === undefined ? "" : " Publisher two-bar onset phase: "
+      + printBpm.format(cyclePhase) + " quarters into a " + printBpm.format(trace.score_cycle_length_quarters)
+      + "-quarter cycle from source MIDI tick zero.";
+    const fourBarPhase = trace.score_four_bar_phase_quarters;
+    const fourBarText = fourBarPhase === undefined ? "" : " Publisher four-bar onset phase: "
+      + printBpm.format(fourBarPhase) + " quarters into a " + printBpm.format(trace.score_four_bar_length_quarters)
+      + "-quarter cycle from source MIDI tick zero.";
     publisherText.textContent = publisherRates.map(bpm => printBpm.format(bpm)).join(" → ")
-      + " BPM." + durationText + phaseText + " RxInfer estimates the change positions.";
+      + " BPM." + durationText + phaseText + barText + cycleText + fourBarText + " RxInfer estimates the change positions.";
     if (trace.score_rate_gap) {
       const [start, stop] = trace.score_rate_gap;
       publisherText.textContent += " Recovery window: score tick " + start + " to " + stop + " (end excluded).";

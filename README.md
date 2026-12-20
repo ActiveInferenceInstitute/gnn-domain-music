@@ -44,6 +44,12 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Evaluate off-quarter phase on fresh scores](docs/manuscript/offquarter_supplement.md) with an ordered native dwell model and an illustrated evidence companion.
 
+[Disambiguate starts that share quarter phase](docs/manuscript/bar_phase_supplement.md) with a verified longer score cycle and native matrix A/B.
+
+[Resolve tempo starts a whole bar apart](docs/manuscript/score_cycle_supplement.md) with a verified two-bar score coordinate and playable native A/B.
+
+[Resolve tempo starts two bars apart](docs/manuscript/four_bar_supplement.md) with a verified longer score-clock residue and native A/B.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?
