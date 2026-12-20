@@ -19,9 +19,10 @@ TAKES = {
     "anchor": "Anchor-cell recovery",
     "plateau": "Intermediate-tempo recovery",
     "return": "Return-tempo recovery",
+    "timing": "Return timing",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing")}
 
 
 def public_link(url):
@@ -92,9 +93,15 @@ def trace_data(trace, folder):
                 or gap[0] not in ticks or gap[1] <= gap[0]):
             raise ValueError("Publisher playback gap must identify an increasing score tick interval")
 
+    if "score_excursion_quarters" in trace:
+        duration = trace["score_excursion_quarters"]
+        if ("score_rate_order" not in trace or type(duration) not in (int, float)
+                or not math.isfinite(duration) or duration <= 0):
+            raise ValueError("Publisher excursion duration requires a rate order and positive quarter-note length")
+
     keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
             "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row",
-            "score_rate_order", "score_rate_gap", "summary")
+            "score_rate_order", "score_rate_gap", "score_excursion_quarters", "summary")
     return {key: trace[key] for key in keys if key in trace}
 
 
@@ -113,7 +120,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]

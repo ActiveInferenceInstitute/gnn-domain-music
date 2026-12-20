@@ -38,6 +38,8 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Recover a temporary tempo change and return](coupled_midi/TEMPO_RETURN.md) from an unplaced publisher tempo sequence and matched MIDI evidence.
 
+[Place a tempo excursion using its score duration](coupled_midi/TEMPO_RETURN_TIMING.md) and compare synchronized MIDI takes with the native timing matrices.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

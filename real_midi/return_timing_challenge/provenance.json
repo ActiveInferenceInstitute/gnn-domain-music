@@ -1,0 +1,220 @@
+{
+  "schema": "gnn-domain-music/tempo-return-timing-corpus-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d493",
+      "file": "schubert-d493.mid",
+      "title": "Der Wanderer, D. 493",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1556",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1556",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D493/SchubertF-D493_DerWanderer/SchubertF-D493_DerWanderer.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "7c0a1bf40690aff2c2043a37b9501392615803f2de0f53e11c1b15ce94274023",
+      "bytes": 17622,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D493/SchubertF-D493_DerWanderer/SchubertF-D493_DerWanderer-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D493/SchubertF-D493_DerWanderer/SchubertF-D493_DerWanderer.ly",
+      "score_source_file": "schubert-d493.ly",
+      "score_source_sha256": "dc82ee904905758bb83e80a1b71219ca72d2673f19698a7da8022322daebd0ed",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOA",
+        "TEMPOBASE"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            63,
+            42,
+            63
+          ],
+          "duration_quarters": 1.5,
+          "source_line": 730,
+          "source_end_line": 730,
+          "source_text": "s2 \\TEMPOA s4. \\TEMPOBASE s8"
+        }
+      ],
+      "excerpt": [
+        31872,
+        37248
+      ],
+      "change_ticks": {
+        "tempo": [
+          34560,
+          35136
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            34560,
+            35328
+          ]
+        ],
+        "29": [
+          [
+            34368,
+            35328
+          ]
+        ],
+        "47": [
+          [
+            34560,
+            35520
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d983b",
+      "file": "schubert-d983b.mid",
+      "title": "Zum Rundetanz, D. 983B",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1560",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1560",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983B_ZumRundetanz/SchubertF-D983B_ZumRundetanz.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "ebc088930a90e761986609e728238e33abaec08752d29a45282510a94f9f4b5c",
+      "bytes": 7942,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983B_ZumRundetanz/SchubertF-D983B_ZumRundetanz-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983B_ZumRundetanz/SchubertF-D983B_ZumRundetanz.ly",
+      "score_source_file": "schubert-d983b.ly",
+      "score_source_sha256": "4a985932ba47b793d92cd3ff9751689a0359bd65cc3b492e1ac0f29fb7d5b20e",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFERMATA",
+        "TEMPOBASE"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            110,
+            90,
+            110
+          ],
+          "duration_quarters": 3.0,
+          "source_line": 232,
+          "source_end_line": 233,
+          "source_text": "\\TEMPOFERMATA s2 s4\\ppppp\n\\TEMPOBASE s2.\\ff"
+        }
+      ],
+      "excerpt": [
+        3072,
+        8448
+      ],
+      "change_ticks": {
+        "tempo": [
+          5760,
+          6912
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            5760,
+            7104
+          ]
+        ],
+        "29": [
+          [
+            5568,
+            7104
+          ]
+        ],
+        "47": [
+          [
+            5760,
+            7296
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d777",
+      "file": "schubert-d777.mid",
+      "title": "Lachen und Weinen, D. 777",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1588",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1588",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "82fe72723e2d5bb8739050e0076f1cd0495a5a551239bc9fd1d035c7ec34ac4a",
+      "bytes": 9383,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen.ly",
+      "score_source_file": "schubert-d777.ly",
+      "score_source_sha256": "1afe68085630ea4d112f57ab4bb8a19dd0a800c9f5804ffbce730bb92ad73d5f",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPORALENTI",
+        "TEMPOBASE"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            120,
+            100,
+            120
+          ],
+          "duration_quarters": 5.0,
+          "source_line": 817,
+          "source_end_line": 820,
+          "source_text": "\\TEMPORALENTI s2\ns2\n%--- 31\ns4 \\TEMPOBASE s4\\mf"
+        }
+      ],
+      "excerpt": [
+        19584,
+        25152
+      ],
+      "change_ticks": {
+        "tempo": [
+          22464,
+          24384
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            22464,
+            24576
+          ]
+        ],
+        "29": [
+          [
+            22272,
+            24576
+          ]
+        ],
+        "47": [
+          [
+            22464,
+            24768
+          ]
+        ]
+      }
+    }
+  ]
+}
