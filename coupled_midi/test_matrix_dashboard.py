@@ -1,0 +1,103 @@
+"""Check dashboard matrices, score alignment, and offline data encoding."""
+
+import json
+from pathlib import Path
+import re
+from tempfile import TemporaryDirectory
+import unittest
+
+from coupled_midi.matrix_dashboard import TAKES, write_dashboard
+
+
+def entry():
+    return {
+        "title": "<script>Test & score",
+        "attribution": "Author",
+        "source_url": "https://example.test/edition",
+        "summary": "Synthetic test only",
+        "variants": {
+            key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
+                  "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
+            for i, key in enumerate(TAKES)
+        },
+        "matrix_trace": {
+            "ticks": [0, 480, 960],
+            "state_labels": ["60 steady", "90 steady", "60 changing", "90 changing"],
+            "rate_labels": ["60 BPM", "90 BPM"],
+            "regimes": ["Steady", "Changing"],
+            "transition": [[0.1, 0.2, 0.3, 0.4]] * 4,
+            "emission": [[[0.8, 0.3, 0.4, 0.9], [0.2, 0.7, 0.6, 0.1]]] * 3,
+            "posterior": [[[0.2, 0.3], [0.4, 0.1]]] * 3,
+            "gate": [False, True, False],
+            "reentry": [False, True, True],
+            "reentry_applied": [False, False, True],
+            "change_probability": [0.2, 0.6, 0.3],
+            "observed_row": [0, 0, 1],
+        },
+    }
+
+
+def payload(html):
+    content = re.search(r'id="matrix-data" type="application/json">(.*?)</script>', html).group(1)
+    return json.loads(content)
+
+
+class MatrixDashboardTests(unittest.TestCase):
+    def test_inlines_exact_trace_and_escaped_local_media(self):
+        sample = entry()
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample])
+            html = path.read_text()
+        output = payload(html)["works"][0]
+        self.assertEqual(output["title"], sample["title"])
+        self.assertNotIn("<script>Test", html)
+        self.assertEqual(output["trace"], sample["matrix_trace"])
+        self.assertEqual(output["variants"]["gate"]["audio"], "score%20excerpt/gate.mp3")
+        self.assertEqual(output["variants"]["gate"]["midi"], "score%20excerpt/gate.mid")
+        self.assertEqual(output["variants"]["gate"]["pulse_seconds"], [0, 0.9, 1.65])
+        self.assertEqual(html.count('role="tab" type="button"'), 4)
+
+    def test_external_trace_is_inlined(self):
+        with TemporaryDirectory() as temp:
+            sample = entry()
+            folder = Path(temp)
+            trace = sample["matrix_trace"]
+            (folder / "trace.json").write_text(json.dumps(trace))
+            sample["matrix_trace"] = "trace.json"
+            path = folder / "dashboard.html"
+            write_dashboard(path, [sample])
+            self.assertEqual(payload(path.read_text())["works"][0]["trace"], trace)
+
+    def test_rejects_bad_synchronization_and_remote_assets(self):
+        cases = [
+            ("pulse_seconds", [0, 0.5, 0.5]),
+            ("pulse_seconds", [0, 0.5]),
+            ("midi", "../hidden.mid"),
+            ("audio", "https://example.test/remote.mp3"),
+        ]
+        for key, value in cases:
+            with self.subTest(key=key, value=value), TemporaryDirectory() as temp:
+                sample = entry()
+                sample["variants"]["observed"][key] = value
+                with self.assertRaises(ValueError):
+                    write_dashboard(Path(temp) / "dashboard.html", [sample])
+
+    def test_reentry_admission_validates_witnesses_and_length(self):
+        for bad in ([True, True, True], [False, False], [False, False, 1]):
+            with self.subTest(bad=bad), TemporaryDirectory() as temp:
+                sample = entry()
+                sample["matrix_trace"]["reentry_applied"] = bad
+                with self.assertRaisesRegex(ValueError, "re-entry|reentry"):
+                    write_dashboard(Path(temp) / "dashboard.html", [sample])
+
+    def test_rejects_mismatched_matrix_axes(self):
+        with TemporaryDirectory() as temp:
+            sample = entry()
+            sample["matrix_trace"]["emission"][2] = [[0.5], [0.5]]
+            with self.assertRaisesRegex(ValueError, "emission"):
+                write_dashboard(Path(temp) / "dashboard.html", [sample])
+
+
+if __name__ == "__main__":
+    unittest.main()

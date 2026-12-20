@@ -88,6 +88,7 @@ def main():
     model_choice.add_argument("--coupled", action="store_true", help="Use the published coupled models")
     model_choice.add_argument("--refined", action="store_true", help="Use duration-aware notes and re-entry-aware tempo")
     model_choice.add_argument("--guarded", action="store_true", help="Use the conservative onset and sustain-anchor policy")
+    model_choice.add_argument("--capped", action="store_true", help="Restrict masked attacks to published onset candidates")
     args = parser.parse_args()
 
     source = read_score(args.input)
@@ -97,7 +98,7 @@ def main():
     case = prepare_observed(source, specs, gap_map)
     native = infer_batch(case.models)
     observed, recovered, evidence = finish(case, native["results"])
-    if args.coupled or args.refined or args.guarded:
+    if args.coupled or args.refined or args.guarded or args.capped:
         if not __package__:
             sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
         from coupled_midi.model import finish_pair, load_coupled_models, prepare_pair
@@ -108,8 +109,12 @@ def main():
         if native["runtime"] != paired_native["runtime"]:
             raise ValueError("RxInfer runtime changed between coupled stages")
         observed, recovered, evidence = finish_pair(candidate, paired_native["results"])
-        if args.refined or args.guarded:
-            if args.guarded:
+        if args.refined or args.guarded or args.capped:
+            if args.capped:
+                from coupled_midi.capped import finish_capped as final_decision
+                from coupled_midi.capped import load_capped_models as load_final
+                from coupled_midi.capped import prepare_capped as prepare_final
+            elif args.guarded:
                 from coupled_midi.guarded import finish_guarded as final_decision
                 from coupled_midi.guarded import load_guarded_models as load_final
                 from coupled_midi.guarded import prepare_guarded as prepare_final
@@ -158,8 +163,9 @@ def main():
         "midi_sha256": sha256(args.input.read_bytes()).hexdigest(),
         "gap_sha256": sha256(gap_bytes).hexdigest(),
         "models": {name: spec["sha256"] for name, spec in specs.items()},
-        "coupled": args.coupled or args.refined or args.guarded,
-        "refined": args.refined or args.guarded, "guarded": args.guarded,
+        "coupled": args.coupled or args.refined or args.guarded or args.capped,
+        "refined": args.refined or args.guarded or args.capped,
+        "guarded": args.guarded, "capped": args.capped,
         "runtime": native["runtime"], "evidence": evidence,
     }
     (args.output / "repair.json").write_text(json.dumps(receipt, indent=2, allow_nan=False) + "\n")

@@ -1,0 +1,488 @@
+"""Write a portable, score-synchronized viewer for tempo-model matrices."""
+
+import json
+import math
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from real_midi.audition import local_url
+
+
+TAKES = {
+    "original": "Reference",
+    "observed": "Degraded input",
+    "coupled": "Published coupled model",
+    "capped": "Previous capped model",
+    "gate": "Metrical gate",
+}
+
+
+def public_link(url):
+    if not isinstance(url, str) or not url:
+        return None
+    try:
+        source = urlsplit(url)
+        return url if source.scheme in ("http", "https") and source.hostname else None
+    except ValueError:
+        return None
+
+
+def trace_data(entry, folder):
+    trace = entry.get("trace", entry.get("matrix_trace"))
+    if isinstance(trace, (str, Path)):
+        local_url(trace)
+        resolved = (folder / trace).resolve()
+        if not resolved.is_relative_to(folder.resolve()):
+            raise ValueError("Trace must stay inside the dashboard bundle")
+        trace = json.loads(resolved.read_bytes())
+    ticks = trace["ticks"]
+    states, rates, regimes = (len(trace[k]) for k in ("state_labels", "rate_labels", "regimes"))
+    if not ticks or any(a >= b for a, b in zip(ticks, ticks[1:])):
+        raise ValueError("Trace ticks must be increasing")
+    if not rates or regimes != 2 or states != rates * regimes:
+        raise ValueError("Trace axes must identify rates and two regimes")
+
+    def check_matrix(matrix, rows, columns, name):
+        if len(matrix) != rows or any(len(row) != columns for row in matrix):
+            raise ValueError(f"Invalid {name} matrix dimensions")
+
+    check_matrix(trace["transition"], states, states, "transition")
+    for name, columns in (("emission", states), ("posterior", rates)):
+        matrices = trace[name]
+        if len(matrices) != len(ticks):
+            raise ValueError(f"{name} trace must contain one matrix per pulse")
+        for matrix in matrices:
+            check_matrix(matrix, regimes, columns, name)
+
+    observed = trace.get("observed_row", 0)
+    if isinstance(observed, list):
+        if len(observed) != len(ticks) or any(row not in (0, 1) for row in observed):
+            raise ValueError("Observed cue rows must match the pulse count")
+    elif observed not in (0, 1):
+        raise ValueError("Observed cue row must be zero or one")
+
+    for key in ("reentry", "reentry_applied"):
+        if key in trace:
+            values = trace[key]
+            if (not isinstance(values, list) or len(values) != len(ticks)
+                    or any(type(value) is not bool for value in values)):
+                raise ValueError(f"{key} must give one boolean per pulse")
+    if "reentry_applied" in trace and (
+        "reentry" not in trace or any(applied and not witnessed for witnessed, applied in
+                                    zip(trace["reentry"], trace["reentry_applied"], strict=True))
+    ):
+        raise ValueError("An admitted re-entry cue must be witnessed")
+
+    keys = ("ticks", "transition", "emission", "posterior", "state_labels", "rate_labels",
+            "regimes", "gate", "reentry", "reentry_applied", "change_probability", "observed_row")
+    return {key: trace[key] for key in keys if key in trace}
+
+
+def prepare_entry(entry, folder):
+    trace = trace_data(entry, folder)
+    variants = {}
+    for key in TAKES:
+        asset = entry["variants"][key]
+        seconds = asset["pulse_seconds"]
+        if (len(seconds) != len(trace["ticks"])
+                or any(not math.isfinite(s) or s < 0 for s in seconds)
+                or any(a >= b for a, b in zip(seconds, seconds[1:]))):
+            raise ValueError(f"{key} audio must map every pulse to increasing seconds")
+        variants[key] = {
+            "audio": local_url(asset["audio"]),
+            "midi": local_url(asset["midi"]),
+            "pulse_seconds": seconds,
+        }
+    return {
+        "title": entry["title"],
+        "attribution": entry["attribution"],
+        "source_url": public_link(entry.get("source_url")),
+        "summary": entry.get("summary", ""),
+        "variants": variants,
+        "trace": trace,
+    }
+
+
+def write_dashboard(path, entries):
+    """Render a self-contained viewer with local, adjacent audio and MIDI."""
+    destination = Path(path)
+    works = [prepare_entry(entry, destination.parent) for entry in entries]
+    if not works:
+        raise ValueError("The dashboard requires at least one work")
+    payload = json.dumps({"works": works, "takes": TAKES}, allow_nan=False, separators=(",", ":"))
+    destination.write_text(PAGE.replace("<!-- MATRIX DATA -->", payload.replace("<", r"\u003c")), encoding="utf-8")
+
+
+PAGE = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo matrices by score pulse</title>
+<style>
+:root {color-scheme:light;--ink:#172825;--accent:#125b54;--paper:#f6f4ec;--line:#b6c8be}
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.52 system-ui,sans-serif}
+main {max-width:83rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+h1,h2 {font-family:Georgia,serif;line-height:1.14;margin:0 0 .5rem}
+h1 {font-size:clamp(2rem,5vw,3.5rem)} h2 {font-size:1.45rem}
+p {margin:.3rem 0 .8rem}
+section {margin-top:1.1rem}
+.card {background:#fff;border:1px solid var(--line);border-radius:.55rem;padding:1rem}
+.choices,.transport,.tabs {display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.choice {display:grid;gap:.25rem;min-width:min(16rem,100%);flex:1}
+label {font-weight:650}
+select,button,input {font:inherit}
+select,button {padding:.4rem .65rem;border:1px solid #829a91;border-radius:.3rem;color:var(--ink);background:#fff}
+button {cursor:pointer}
+button:disabled {cursor:default;color:#526760;border-color:#c4cfca}
+[aria-selected=true] {background:var(--accent);border-color:var(--accent);color:white}
+a {color:var(--accent);text-underline-offset:.16em}
+audio {display:block;width:100%;margin:.8rem 0}
+input[type=range] {flex:1;min-width:9rem;accent-color:var(--accent)}
+output {font-variant-numeric:tabular-nums}
+:focus-visible {outline:3px solid #177665;outline-offset:3px}
+.inspect {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(15rem,.65fr);gap:1rem;margin-top:.7rem}
+.scale {display:flex;gap:.5rem;align-items:center;font-size:.87rem}
+.gradient {width:8rem;height:.65rem;border-radius:1rem;background:linear-gradient(to right,#f0f4ec,#53696c,#122f37)}
+canvas {display:block;width:100%;max-width:38rem;height:auto;border:1px solid #668178;user-select:none;cursor:crosshair}
+.cell {background:#e8f0eb;border-radius:.3rem;padding:.65rem;margin-bottom:.6rem}
+.cell dt {font-weight:650} .cell dd {margin:0 0 .3rem;overflow-wrap:anywhere}
+.values {max-height:18rem;overflow:auto}
+table {border-collapse:collapse;width:100%;font-size:.9rem}
+th,td {padding:.22rem .4rem;border-bottom:1px solid #d2ddd5;text-align:left}
+summary {cursor:pointer}
+@media(max-width:49rem) {.inspect{grid-template-columns:1fr}.choice{min-width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Tempo matrices by score pulse</h1>
+<p>Listen to each take against the same score positions. The matrices describe the metrical-gate model, whichever take is playing.</p>
+</header>
+<section class="card" aria-labelledby="listen-heading">
+<h2 id="listen-heading">Audition</h2>
+<div class="choices">
+<div class="choice"><label for="work">Work</label><select id="work"></select></div>
+<div class="choice"><label for="take">Take</label><select id="take"></select></div>
+</div>
+<p id="credit"></p>
+<p id="notes"></p>
+<audio id="audio" controls preload="metadata" aria-label="Selected MIDI take audio preview"></audio>
+<a id="midi" download>Download editable MIDI for this take</a>
+<div class="transport">
+<button id="previous" type="button" aria-label="Previous score pulse">Previous</button>
+<label for="pulse">Score pulse</label><input id="pulse" type="range" step="1" min="1" value="1">
+<button id="next" type="button" aria-label="Next score pulse">Next</button>
+<output id="position" for="pulse"></output>
+</div>
+<p id="context"></p>
+</section>
+<section class="card" aria-labelledby="matrix-title">
+<h2 id="matrix-title">Model matrices</h2>
+<div id="tabs" class="tabs" role="tablist" aria-label="Matrix">
+<button id="tab-transition" role="tab" type="button" aria-controls="matrix-panel" aria-selected="true">Transition</button>
+<button id="tab-effective" role="tab" type="button" aria-controls="matrix-panel" aria-selected="false" tabindex="-1">Cue-weighted transition</button>
+<button id="tab-emission" role="tab" type="button" aria-controls="matrix-panel" aria-selected="false" tabindex="-1">Emission</button>
+<button id="tab-posterior" role="tab" type="button" aria-controls="matrix-panel" aria-selected="false" tabindex="-1">Posterior</button>
+</div>
+<div id="matrix-panel" role="tabpanel" aria-labelledby="tab-transition">
+<p id="matrix-description"></p>
+<div class="inspect">
+<div>
+<canvas id="heatmap" tabindex="0" role="img" aria-label="Matrix heatmap" aria-describedby="matrix-description instructions"></canvas>
+<p class="scale" aria-label="Probability color scale from zero to one">0 <span class="gradient"></span> 1</p>
+<p id="instructions">Hover or select a cell to inspect its value. Focus the heatmap and use the arrow keys to move between cells.</p>
+</div>
+<div>
+<dl id="cell" class="cell" aria-live="polite">
+<dt id="row-title">Row</dt><dd id="row-label"></dd>
+<dt id="column-title">Column</dt><dd id="column-label"></dd>
+<dt>Probability</dt><dd id="probability"></dd>
+</dl>
+<details id="row-details">
+<summary>Inspect the selected row as a table</summary>
+<div class="values">
+<table><caption id="row-caption"></caption><thead><tr><th scope="col">Column</th><th scope="col">Probability</th></tr></thead><tbody id="row-values"></tbody></table>
+</div>
+</details>
+<button type="button" id="matrix-json">Download this matrix as JSON</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<script id="matrix-data" type="application/json"><!-- MATRIX DATA --></script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("matrix-data").textContent);
+const $ = id => document.getElementById(id);
+const audio = $("audio");
+const canvas = $("heatmap");
+const draw = canvas.getContext("2d");
+const paint = document.createElement("canvas");
+const base = paint.getContext("2d");
+const browserTabs = [...$("tabs").querySelectorAll('[role="tab"]')];
+const viewKeys = ["transition", "effective", "emission", "posterior"];
+let workIndex = 0, pulse = 0, tab = "transition", row = 0, col = 0;
+let currentMatrix, pendingSeek = null;
+const chosenWork = () => data.works[workIndex];
+const asset = () => chosenWork().variants[$("take").value];
+const number = p => p !== 0 && Math.abs(p) < 0.0001 ? p.toExponential(5) : p.toPrecision(7);
+
+function addOption(select, value, label) {
+  const option = document.createElement("option");
+  option.value = value;
+  option.textContent = label;
+  select.append(option);
+}
+
+data.works.forEach((work, i) => addOption($("work"), i, work.title));
+Object.entries(data.takes).forEach(([key, title]) => addOption($("take"), key, title));
+$("take").value = "gate";
+
+function periodAt(seconds, time) {
+  let lo = 0, hi = seconds.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (seconds[mid] <= time) lo = mid + 1;
+    else hi = mid;
+  }
+  return Math.max(0, lo - 1);
+}
+
+function currentSeconds() {
+  return asset().pulse_seconds[pulse];
+}
+
+function seekToPulse() {
+  pendingSeek = currentSeconds();
+  if (audio.readyState >= 1) {
+    audio.currentTime = pendingSeek;
+    pendingSeek = null;
+  }
+}
+
+function setTake(resume) {
+  audio.pause();
+  audio.src = asset().audio;
+  $("midi").href = asset().midi;
+  pendingSeek = currentSeconds();
+  audio.load();
+  render();
+  if (resume) audio.play().catch(() => {});
+}
+
+function setWork() {
+  workIndex = Number($("work").value);
+  pulse = row = col = 0;
+  const work = chosenWork();
+  $("pulse").max = work.trace.ticks.length;
+  $("credit").textContent = work.attribution;
+  if (work.source_url) {
+    const link = document.createElement("a");
+    link.href = work.source_url;
+    link.textContent = "Score and source";
+    $("credit").append(" · ", link);
+  }
+  $("notes").textContent = work.summary;
+  setTake(false);
+}
+
+function setPulse(next) {
+  pulse = Math.max(0, Math.min(chosenWork().trace.ticks.length - 1, next));
+  seekToPulse();
+  render();
+}
+
+$("work").addEventListener("change", setWork);
+$("take").addEventListener("change", () => setTake(!audio.paused));
+$("pulse").addEventListener("input", event => setPulse(Number(event.target.value) - 1));
+$("previous").addEventListener("click", () => setPulse(pulse - 1));
+$("next").addEventListener("click", () => setPulse(pulse + 1));
+audio.addEventListener("loadedmetadata", () => {
+  if (pendingSeek !== null) {
+    audio.currentTime = pendingSeek;
+    pendingSeek = null;
+  }
+});
+audio.addEventListener("timeupdate", () => {
+  if (pendingSeek !== null) return;
+  const next = periodAt(asset().pulse_seconds, audio.currentTime + 0.0000001);
+  if (next !== pulse) {
+    pulse = next;
+    render();
+  }
+});
+
+function changeTab(index, focus) {
+  tab = viewKeys[index];
+  row = col = 0;
+  browserTabs.forEach((button, i) => {
+    button.setAttribute("aria-selected", i === index);
+    button.tabIndex = i === index ? 0 : -1;
+  });
+  $("matrix-panel").setAttribute("aria-labelledby", browserTabs[index].id);
+  if (focus) browserTabs[index].focus();
+  render();
+}
+
+browserTabs.forEach((button, index) => {
+  button.addEventListener("click", () => changeTab(index, false));
+  button.addEventListener("keydown", event => {
+    const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
+    let next;
+    if (direction) next = (index + direction + viewKeys.length) % viewKeys.length;
+    else if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = viewKeys.length - 1;
+    else return;
+    event.preventDefault();
+    changeTab(next, true);
+  });
+});
+
+function matrixAt(trace) {
+  const observed = Array.isArray(trace.observed_row) ? trace.observed_row[pulse] : (trace.observed_row ?? 0);
+  const states = trace.state_labels;
+  if (tab === "emission") {
+    return {values: trace.emission[pulse], rows: [0, 1].map(i => i === observed ? "Observed binary cue " + i : "Other binary cue " + i),
+      cols: states, rowTitle: "Cue", colTitle: "State",
+      description: "Native emission matrix at this pulse. Each column gives the binary cue probabilities for one tempo–regime state."};
+  }
+  if (tab === "posterior") {
+    return {values: trace.posterior[pulse], rows: trace.regimes, cols: trace.rate_labels,
+      rowTitle: "Regime", colTitle: "Tempo",
+      description: "Native smoothed state probabilities from RxInfer. All cells together sum to one."};
+  }
+  if (tab === "effective") {
+    const weights = trace.emission[pulse][observed];
+    const weighted = trace.transition.map((values, i) => values.map(p => p * weights[i]));
+    const totals = weights.map((_, j) => weighted.reduce((sum, values) => sum + values[j], 0));
+    const normalized = weighted.map(values => values.map((p, j) => totals[j] ? p / totals[j] : 0));
+    return {values: normalized, rows: states, cols: states, rowTitle: "Destination state", colTitle: "Previous state",
+      description: "Derived one-step kernel for the observed cue. Each destination row is weighted by its cue likelihood, then each predecessor column is normalized. Pulse 1 uses the same kernel for inspection; native inference starts from the prior."};
+  }
+  return {values: trace.transition, rows: states, cols: states, rowTitle: "Destination state", colTitle: "Previous state",
+    description: "Native transition matrix shared across score pulses. Each predecessor column gives the distribution over destination states."};
+}
+
+function describeValue(value) {
+  if (value === undefined || value === null) return "—";
+  if (typeof value === "boolean") return value ? "yes" : "no";
+  return typeof value === "number" ? number(value) : String(value);
+}
+
+function color(p) {
+  const f = Math.sqrt(Math.max(0, Math.min(1, p)));
+  return "rgb(" + [240 - 222*f, 244 - 197*f, 236 - 181*f].map(Math.round).join(",") + ")";
+}
+
+function paintMatrix() {
+  const nr = currentMatrix.rows.length, nc = currentMatrix.cols.length;
+  const size = Math.max(6, Math.min(30, Math.floor(640 / nc)));
+  paint.width = canvas.width = nc * size;
+  paint.height = canvas.height = nr * size;
+  for (let i = 0; i < nr; i++) {
+    for (let j = 0; j < nc; j++) {
+      base.fillStyle = color(currentMatrix.values[i][j]);
+      base.fillRect(j * size, i * size, size, size);
+    }
+  }
+}
+
+function drawCells() {
+  draw.drawImage(paint, 0, 0);
+  const size = canvas.width / currentMatrix.cols.length;
+  draw.strokeStyle = "#ffffff"; draw.lineWidth = 3;
+  draw.strokeRect(col * size + 1.5, row * size + 1.5, size - 3, size - 3);
+  draw.strokeStyle = "#172825"; draw.lineWidth = 1;
+  draw.strokeRect(col * size + .5, row * size + .5, size - 1, size - 1);
+}
+
+function updateCell() {
+  $("row-title").textContent = currentMatrix.rowTitle;
+  $("column-title").textContent = currentMatrix.colTitle;
+  $("row-label").textContent = currentMatrix.rows[row];
+  $("column-label").textContent = currentMatrix.cols[col];
+  $("probability").textContent = number(currentMatrix.values[row][col]);
+  if ($("row-details").open) {
+    $("row-caption").textContent = currentMatrix.rowTitle + " · " + currentMatrix.rows[row];
+    const fragment = document.createDocumentFragment();
+    currentMatrix.cols.forEach((label, j) => {
+      const tr = document.createElement("tr");
+      const th = document.createElement("th");
+      th.scope = "row"; th.textContent = label;
+      const td = document.createElement("td");
+      td.textContent = number(currentMatrix.values[row][j]);
+      tr.append(th, td); fragment.append(tr);
+    });
+    $("row-values").replaceChildren(fragment);
+  }
+}
+
+function reentryAt(trace, index) {
+  const witnessed = trace.reentry?.[index];
+  const applied = trace.reentry_applied?.[index];
+  if (witnessed === undefined) return undefined;
+  if (!witnessed) return "not witnessed";
+  if (applied === undefined) return "witnessed";
+  return applied ? "witnessed / admitted" : "witnessed / suppressed";
+}
+
+function render() {
+  const trace = chosenWork().trace;
+  $("pulse").value = pulse + 1;
+  $("previous").disabled = pulse === 0;
+  $("next").disabled = pulse === trace.ticks.length - 1;
+  $("position").textContent = "Pulse " + (pulse + 1) + " of " + trace.ticks.length
+    + " · MIDI tick " + trace.ticks[pulse] + " · " + currentSeconds().toFixed(2) + " s";
+  const readings = [
+    ["Metrical gate", trace.gate?.[pulse]],
+    ["Tempo cue re-entry", reentryAt(trace, pulse)],
+    ["Change-regime posterior", trace.change_probability?.[pulse]],
+  ];
+  $("context").textContent = readings.filter(([,value]) => value !== undefined).map(([name, value]) => name + " " + describeValue(value)).join(" · ");
+  currentMatrix = matrixAt(trace);
+  $("matrix-description").textContent = currentMatrix.description;
+  row = Math.min(row, currentMatrix.rows.length - 1);
+  col = Math.min(col, currentMatrix.cols.length - 1);
+  paintMatrix(); drawCells(); updateCell();
+}
+
+function selectCell(r,c) {
+  r = Math.max(0, Math.min(currentMatrix.rows.length - 1, r));
+  c = Math.max(0, Math.min(currentMatrix.cols.length - 1, c));
+  if (r === row && c === col) return;
+  row = r; col = c; drawCells(); updateCell();
+}
+
+function pointer(event) {
+  const rect = canvas.getBoundingClientRect();
+  selectCell(Math.floor((event.clientY - rect.top) * currentMatrix.rows.length / rect.height),
+             Math.floor((event.clientX - rect.left) * currentMatrix.cols.length / rect.width));
+}
+
+canvas.addEventListener("pointermove", pointer);
+canvas.addEventListener("click", pointer);
+canvas.addEventListener("keydown", event => {
+  const delta = {ArrowUp:[-1,0], ArrowDown:[1,0], ArrowLeft:[0,-1], ArrowRight:[0,1]}[event.key];
+  if (!delta) return;
+  event.preventDefault();
+  selectCell(row + delta[0], col + delta[1]);
+});
+$("row-details").addEventListener("toggle", updateCell);
+$("matrix-json").addEventListener("click", () => {
+  const info = {work: chosenWork().title, model: "metrical gate", matrix: tab,
+    pulse: pulse + 1, tick: chosenWork().trace.ticks[pulse], rows: currentMatrix.rows,
+    columns: currentMatrix.cols, values: currentMatrix.values};
+  const url = URL.createObjectURL(new Blob([JSON.stringify(info, null, 2)], {type: "application/json"}));
+  const link = document.createElement("a");
+  link.href = url; link.download = "pulse-" + (pulse + 1) + "-" + tab + ".json"; link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+});
+setWork();
+</script>
+</body>
+</html>
+"""
