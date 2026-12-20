@@ -20,6 +20,10 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Run the coupled benchmark](coupled_midi/README.md) to measure missing note attacks and tempo changes against the published public-MIDI baseline on four different works. Listen to four matched takes per excerpt and download their editable MIDI files.
 
+## Refine note duration and tempo re-entry
+
+[Run the fresh held-out comparison](coupled_midi/REFINED.md) to benchmark duration-aware note decisions and witnessed-rest tempo cues against both published models.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?
