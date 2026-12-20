@@ -18,9 +18,10 @@ TAKES = {
     "recovery": "Tempo recovery",
     "anchor": "Anchor-cell recovery",
     "plateau": "Intermediate-tempo recovery",
+    "return": "Return-tempo recovery",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return")}
 
 
 def public_link(url):
@@ -112,7 +113,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]

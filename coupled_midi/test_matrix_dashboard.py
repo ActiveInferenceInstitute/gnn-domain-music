@@ -20,7 +20,7 @@ def entry():
         "variants": {
             key: {"audio": f"score excerpt/{key}.mp3", "midi": f"score excerpt/{key}.mid",
                   "pulse_seconds": [0, 0.5 + i / 10, 1.25 + i / 10]}
-            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau")
+            for i, key in enumerate(TAKES) if key not in ("recovery", "anchor", "plateau", "return")
         },
         "matrix_trace": {
             "ticks": [0, 480, 960],
@@ -119,6 +119,35 @@ class MatrixDashboardTests(unittest.TestCase):
             self.assertEqual(output["works"][0]["matrix_variants"]["recovery"], recovery)
             self.assertEqual(output["works"][0]["variants"]["recovery"]["pulse_seconds"], [0, 1.2, 2.4])
             self.assertNotIn("recovery", output["works"][1]["variants"])
+
+    def test_return_take_keeps_repeated_rates_and_distinct_ordered_stages(self):
+        with TemporaryDirectory() as temp:
+            sample = entry()
+            gate = sample["matrix_trace"]
+            labels = ["Initial 60 BPM", "36 BPM", "Returned 60 BPM"]
+            returned = gate | {
+                "rate_labels": labels,
+                "state_labels": [f"{label} · {regime}" for label in labels for regime in gate["regimes"]],
+                "transition": [[float(row == column) for column in range(6)] for row in range(6)],
+                "emission": [[[0.6] * 6, [0.4] * 6]] * 3,
+                "posterior": [[[0.2, 0.4, 0.3], [0.01, 0.04, 0.05]]] * 3,
+                "score_rate_order": [60, 36, 60],
+                "score_rate_gap": [480, 1440],
+            }
+            sample["matrix_variants"] = {"gate": gate, "return": returned}
+            sample["variants"]["return"] = {
+                "midi": "return.mid", "audio": "return.mp3", "pulse_seconds": [0, 1.0, 2.7],
+            }
+            path = Path(temp) / "dashboard.html"
+            write_dashboard(path, [sample, entry()])
+            output = payload(path.read_text())
+        first, second = output["works"]
+        self.assertEqual(output["takes"]["return"], "Return-tempo recovery")
+        self.assertEqual(output["models"]["return"], "Return-tempo recovery")
+        self.assertEqual(first["matrix_variants"]["return"], returned)
+        self.assertEqual(first["variants"]["return"]["midi"], "return.mid")
+        self.assertNotIn("return", second["variants"])
+        self.assertNotIn("matrix_variants", second)
 
     def test_inlines_optional_capped_model_with_its_own_native_trace(self):
         with TemporaryDirectory() as temp:
