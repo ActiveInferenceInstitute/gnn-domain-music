@@ -383,19 +383,29 @@ def finish(case, results):
     errors = [posterior_check(model, posterior, tolerance=AUDIT_TOLERANCE)
               for model, posterior in zip(case.models, posteriors, strict=True)]
     decoded = dict(zip(case.active_lanes, posteriors[:-2], strict=True))
-    baseline = {lane: [value or 0 for value in values] for lane, values in case.cues.items()}
     repaired = {
         lane: [value if value is not None else pick(decoded[lane][i]) if lane in decoded else 0
                for i, value in enumerate(values)]
         for lane, values in case.cues.items()
     }
     tempo = [case.tempo_candidates[pick(p)] for p in posteriors[-2]]
-    meter = []
-    for posterior in posteriors[-1]:
+    meter = [max(beliefs, key=beliefs.get)
+             for beliefs in meter_marginals(case, posteriors[-1])]
+    return materialize(case, repaired, tempo, meter, max(errors))
+
+
+def meter_marginals(case, posteriors):
+    distributions = []
+    for posterior in posteriors:
         beliefs = defaultdict(float)
         for signature, probability in zip(case.meter_states, posterior, strict=True):
             beliefs[signature] += probability
-        meter.append(max(beliefs, key=beliefs.get))
+        distributions.append(dict(beliefs))
+    return distributions
+
+
+def materialize(case, repaired, tempo, meter, max_error):
+    baseline = {lane: [value or 0 for value in values] for lane, values in case.cues.items()}
 
     def realize(notes, tempo_estimates, meter_estimates):
         return replace(case.score, notes=realize_notes(case, notes),
@@ -427,7 +437,7 @@ def finish(case, results):
         return stringify({lane: cells.get(lane, [0] * case.notes.size) for lane in case.truth})
 
     report = {
-        "native_max_error": max(errors),
+        "native_max_error": max_error,
         "note": {"step_per_quarter": case.notes.steps, "truth": stringify(case.truth),
                  "observed": stringify(case.cues), "baseline": projected(observed),
                  "recovered": projected(recovered)},

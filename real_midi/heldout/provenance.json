@@ -1,0 +1,110 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "mozart-fantasia",
+      "title": "Fantasy in D minor, K. 397",
+      "file": "mozart-fantasia.mid",
+      "composer": "Wolfgang Amadeus Mozart",
+      "edition": "Mozart Album: Zongorára, Zeneműkiadó Vállalat, Budapest, 1951",
+      "typesetter": "Andrés Necochea",
+      "mutopia_id": "Mutopia-2015/07/09-2034",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2034",
+      "midi_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV397/Fantasia/Fantasia.mid",
+      "sha256": "22a84b967a00f9d7cf6bec68f6d4e9c0578c1275ad0eb7fc8e30979d375e58cb",
+      "ppq": 384,
+      "bytes": 13485,
+      "excerpt": [
+        89088,
+        101376
+      ],
+      "change_ticks": {
+        "tempo": [
+          93648
+        ],
+        "meter": [
+          93648
+        ]
+      }
+    },
+    {
+      "id": "mozart-guitar-duo",
+      "title": "Ah vous dirai-je, Maman, guitar-duo variations, K. 265",
+      "file": "mozart-guitar-duo.mid",
+      "composer": "Wolfgang Amadeus Mozart",
+      "edition": "Paris: Porro, n.d., plate 79",
+      "typesetter": "Jeffrey Olson",
+      "mutopia_id": "Mutopia-2018/12/07-2236",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2236",
+      "midi_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV265/guitar-duo-complete/guitar-duo-complete.mid",
+      "sha256": "f6c92ab2c25184bc848fb47b4235c27fb4616b91124aec2bd7129b63b9350969",
+      "ppq": 384,
+      "bytes": 21710,
+      "excerpt": [
+        190464,
+        202752
+      ],
+      "change_ticks": {
+        "tempo": [
+          195072
+        ],
+        "meter": [
+          195072
+        ]
+      }
+    },
+    {
+      "id": "lutkin-brass",
+      "title": "The Lord Bless You and Keep You, brass quartet",
+      "file": "lutkin-brass.mid",
+      "composer": "Peter C. Lutkin",
+      "edition": "Chicago: Clayton F. Summy Company",
+      "typesetter": "Jeffrey Olson",
+      "mutopia_id": "Mutopia-2018/12/11-2239",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2239",
+      "midi_url": "https://www.mutopiaproject.org/ftp/LutkinPC/TheLordBlessYou/brass-quartet/brass-quartet.mid",
+      "sha256": "0bfe666d74f276e81fcb8c037c5562e4449e3fc0dc59ab10383d39af746996b7",
+      "ppq": 384,
+      "bytes": 3899,
+      "excerpt": [
+        22656,
+        35712
+      ],
+      "change_ticks": {
+        "tempo": [
+          24960,
+          28032,
+          32640
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-d935-4",
+      "title": "Impromptu in F minor, D. 935 No. 4",
+      "file": "schubert-d935-4.mid",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Simon Otten",
+      "mutopia_id": "Mutopia-2009/07/16-1689",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1689",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-4-Impromptu/SchubertF-D935-4-Impromptu.mid",
+      "sha256": "4f61e34b78fb2d3e0f91830769b914147c71aee379466ccaad4dd7228925177a",
+      "ppq": 384,
+      "bytes": 39298,
+      "excerpt": [
+        276480,
+        290304
+      ],
+      "change_ticks": {
+        "tempo": [
+          281685
+        ],
+        "meter": []
+      }
+    }
+  ]
+}

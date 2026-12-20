@@ -4,6 +4,7 @@ from dataclasses import replace
 from hashlib import sha256
 import json
 from pathlib import Path
+import sys
 
 if __package__:
     from .audition import write_listening_page, write_wav
@@ -83,6 +84,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--models", type=Path, default=Path(__file__).resolve().parent / "models")
     parser.add_argument("--midi-only", action="store_true")
+    parser.add_argument("--coupled", action="store_true", help="Use the coupled note-attack and tempo models")
     args = parser.parse_args()
 
     source = read_score(args.input)
@@ -92,6 +94,17 @@ def main():
     case = prepare_observed(source, specs, gap_map)
     native = infer_batch(case.models)
     observed, recovered, evidence = finish(case, native["results"])
+    if args.coupled:
+        if not __package__:
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from coupled_midi.model import finish_pair, load_coupled_models, prepare_pair
+
+        paired_specs = load_coupled_models(baseline_specs=specs)
+        candidate = prepare_pair(case, native["results"], paired_specs)
+        paired_native = infer_batch(candidate.models)
+        if native["runtime"] != paired_native["runtime"]:
+            raise ValueError("RxInfer runtime changed between coupled stages")
+        observed, recovered, evidence = finish_pair(candidate, paired_native["results"])
     # The degraded take discards input note fragments inside explicit gaps.
     observed = splice_note_gaps(source, replace(observed, notes=()), gap_map.get("notes", []))
     recovered = splice_note_gaps(source, recovered, gap_map.get("notes", []))
@@ -127,6 +140,7 @@ def main():
         "midi_sha256": sha256(args.input.read_bytes()).hexdigest(),
         "gap_sha256": sha256(gap_bytes).hexdigest(),
         "models": {name: spec["sha256"] for name, spec in specs.items()},
+        "coupled": args.coupled,
         "runtime": native["runtime"], "evidence": evidence,
     }
     (args.output / "repair.json").write_text(json.dumps(receipt, indent=2, allow_nan=False) + "\n")
