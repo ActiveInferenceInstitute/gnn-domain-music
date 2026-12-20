@@ -1,0 +1,238 @@
+{
+  "schema": "gnn-domain-music/tempo-return-enrollment-v1",
+  "status": "Prospective publisher score and cue geometry only. No inference or scoring.",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "works": [
+    {
+      "work": "schubert-d983c",
+      "score_quarter_bpm": [
+        34,
+        20,
+        34
+      ],
+      "source_order": [
+        34.0,
+        20.0,
+        34.0,
+        20.0,
+        34.0,
+        20.0,
+        34.0,
+        10.0,
+        30.0,
+        25.0
+      ],
+      "design": "reversible-positive",
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            22656,
+            22848,
+            23040
+          ],
+          "left_pulses": [
+            22272,
+            22464
+          ],
+          "right_pulse": 23232,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            22464,
+            22656,
+            22848,
+            23040
+          ],
+          "left_pulses": [
+            22080,
+            22272
+          ],
+          "right_pulse": 23232,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            22656,
+            22848,
+            23040,
+            23232
+          ],
+          "left_pulses": [
+            22272,
+            22464
+          ],
+          "right_pulse": 23424,
+          "meter": [
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d983-1",
+      "score_quarter_bpm": [
+        120,
+        40,
+        120
+      ],
+      "source_order": [
+        120.0,
+        120.0,
+        40.0,
+        120.0,
+        40.0,
+        120.0,
+        100.0,
+        90.0
+      ],
+      "design": "reversible-positive",
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            16128,
+            16320,
+            16512
+          ],
+          "left_pulses": [
+            15744,
+            15936
+          ],
+          "right_pulse": 16704,
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            15936,
+            16128,
+            16320,
+            16512
+          ],
+          "left_pulses": [
+            15552,
+            15744
+          ],
+          "right_pulse": 16704,
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            16128,
+            16320,
+            16512,
+            16704
+          ],
+          "left_pulses": [
+            15744,
+            15936
+          ],
+          "right_pulse": 16896,
+          "meter": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d120",
+      "score_quarter_bpm": [
+        120,
+        80,
+        120
+      ],
+      "source_order": [
+        120.0,
+        80.0,
+        120.0,
+        110.0,
+        100.0,
+        90.0,
+        70.0,
+        80.0
+      ],
+      "design": "reversible-positive",
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            9216,
+            9408,
+            9600,
+            9792
+          ],
+          "left_pulses": [
+            8832,
+            9024
+          ],
+          "right_pulse": 9984,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            9024,
+            9216,
+            9408,
+            9600,
+            9792
+          ],
+          "left_pulses": [
+            8640,
+            8832
+          ],
+          "right_pulse": 9984,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            9216,
+            9408,
+            9600,
+            9792,
+            9984
+          ],
+          "left_pulses": [
+            8832,
+            9024
+          ],
+          "right_pulse": 10176,
+          "meter": [
+            6,
+            8
+          ]
+        }
+      ]
+    }
+  ]
+}

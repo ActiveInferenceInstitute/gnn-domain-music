@@ -36,6 +36,8 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Recover an intermediate tempo plateau](coupled_midi/TEMPO_PLATEAU.md) with ordered publisher playback cues and RxInfer change-time estimates.
 
+[Recover a temporary tempo change and return](coupled_midi/TEMPO_RETURN.md) from an unplaced publisher tempo sequence and matched MIDI evidence.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?
