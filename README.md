@@ -42,6 +42,8 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Recover off-quarter tempo changes](coupled_midi/TEMPO_RETURN_PHASE.md) from verified score phase and show the exact native A/B matrices.
 
+[Evaluate off-quarter phase on fresh scores](docs/manuscript/offquarter_supplement.md) with an ordered native dwell model and an illustrated evidence companion.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

@@ -69,7 +69,7 @@ class ScoreMatrixTests(unittest.TestCase):
             data = payload(html)
             for rates in ([68], [80, 0, 40], [80, True, 40], [80, float("inf"), 40]):
                 sample["matrix_variants"]["plateau"]["score_rate_order"] = rates
-                with self.subTest(rates=rates), self.assertRaisesRegex(ValueError, "three positive BPM values"):
+                with self.subTest(rates=rates), self.assertRaisesRegex(ValueError, "three to eight positive BPM values"):
                     write_dashboard(path, [sample])
             sample["matrix_variants"]["plateau"] |= order
             for gap in ([480, 480], [481, 960], [480, 960.1], [480]):
