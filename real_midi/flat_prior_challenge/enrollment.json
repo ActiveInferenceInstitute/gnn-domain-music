@@ -1,0 +1,175 @@
+{
+  "schema": "gnn-domain-music/flat-prior-enrollment-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "Source proof and sub-grid sixteenth-note mask geometries verified before native inference.",
+  "works": [
+    {
+      "work": "schumann-op48-5",
+      "sequence_cue": {
+        "source_proof": "linear_bar_checks_with_pickup",
+        "voice_start_line": 67,
+        "meter_source_line": 68,
+        "partial_source_line": 69,
+        "initial_rate_source_line": 34,
+        "bar_check_lines": [
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ],
+        "expected_full_bars": 19,
+        "source_line": 90,
+        "second_cut_line": 91,
+        "bar_number_check_line": 93,
+        "expected_bar_number_check": 23,
+        "bar_meter": [
+          2,
+          4
+        ],
+        "pickup_quarters": 0.25,
+        "rates_bpm": [
+          55,
+          48,
+          42,
+          37
+        ],
+        "source_rates_bpm": [
+          55,
+          48,
+          42,
+          37
+        ],
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "phase_quarters": 0.75,
+        "bar_phase_quarters": 1.75,
+        "score_cycle_phase_quarters": 3.75,
+        "four_bar_phase_quarters": 7.75,
+        "eight_bar_phase_quarters": 7.75,
+        "sixteen_bar_phase_quarters": 7.75
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "steps_per_quarter": 4,
+          "visible_left": [
+            8928,
+            9024
+          ],
+          "visible_right": 16416,
+          "candidate_count": 68,
+          "two_bar_compatible_entry_ticks": [
+            9120,
+            10656,
+            12192,
+            13728,
+            15264
+          ],
+          "four_bar_compatible_entry_ticks": [
+            9120,
+            12192,
+            15264
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            9120,
+            15264
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            15264
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "steps_per_quarter": 4,
+          "visible_left": [
+            8832,
+            8928
+          ],
+          "visible_right": 16512,
+          "candidate_count": 70,
+          "two_bar_compatible_entry_ticks": [
+            9120,
+            10656,
+            12192,
+            13728,
+            15264
+          ],
+          "four_bar_compatible_entry_ticks": [
+            9120,
+            12192,
+            15264
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            9120,
+            15264
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            15264
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "steps_per_quarter": 4,
+          "visible_left": [
+            8736,
+            8832
+          ],
+          "visible_right": 16608,
+          "candidate_count": 72,
+          "two_bar_compatible_entry_ticks": [
+            9120,
+            10656,
+            12192,
+            13728,
+            15264
+          ],
+          "four_bar_compatible_entry_ticks": [
+            9120,
+            12192,
+            15264
+          ],
+          "eight_bar_compatible_entry_ticks": [
+            9120,
+            15264
+          ],
+          "sixteen_bar_compatible_entry_ticks": [
+            15264
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

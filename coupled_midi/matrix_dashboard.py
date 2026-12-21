@@ -29,9 +29,13 @@ TAKES = {
     "contextual": "Contextual symbolic",
     "soft_eight_bar": "Soft eight-bar alignment",
     "uncertain_dwell": "Uncertain dwell",
+    "flat_eight_bar": "Flat-prior eight-bar",
+    "flat_contextual": "Flat-prior contextual",
+    "flat_soft_eight_bar": "Flat-prior soft alignment",
+    "calibrated_dwell": "Calibrated uncertain dwell",
 }
 
-MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell")}
+MODELS = {key: TAKES[key] for key in ("capped", "gate", "recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell", "flat_eight_bar", "flat_contextual", "flat_soft_eight_bar", "calibrated_dwell")}
 
 
 def public_link(url):
@@ -167,7 +171,7 @@ def prepare_entry(entry, folder):
         matrices[key] = variant
     variants = {}
     for key in TAKES:
-        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell") and key not in entry["variants"]:
+        if key in ("recovery", "anchor", "plateau", "return", "timing", "phase", "bar", "cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell", "flat_eight_bar", "flat_contextual", "flat_soft_eight_bar", "calibrated_dwell") and key not in entry["variants"]:
             continue
         asset = entry["variants"][key]
         seconds = asset["pulse_seconds"]

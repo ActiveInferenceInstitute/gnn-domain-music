@@ -1,0 +1,38 @@
+{
+  "schema": "gnn-domain-music/flat-prior-protocol-v1",
+  "parent_protocols": [
+    {
+      "path": "coupled_midi/eight-bar-protocol.json",
+      "sha256": "6e8a9fa575890bf36f55f635b945873bb5dca580b849b4acd6fd524fb7db16b5"
+    },
+    {
+      "path": "coupled_midi/beyond-eight-bar-protocol.json",
+      "sha256": "118ed06f56d6098599ebc1efcd0d0f97d624ab764564d90b8a2e6fd6c99a7998"
+    }
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/eight-bar-protocol.json": "6e8a9fa575890bf36f55f635b945873bb5dca580b849b4acd6fd524fb7db16b5",
+    "coupled_midi/beyond-eight-bar-protocol.json": "118ed06f56d6098599ebc1efcd0d0f97d624ab764564d90b8a2e6fd6c99a7998",
+    "coupled_midi/flat_prior_benchmark.py": "4237ab0cf5219b01dc05ccc0f9ad02c4b16c468580716e5d22256961102a2b2a",
+    "coupled_midi/flat_prior_source.py": "48890edc3c95cea57ab64576b6806dad0dea7d310202a2ead9c4eea9cdcafdfb",
+    "coupled_midi/flat_prior.py": "61bd89e27035e4d5e2a5b2c9ed14f0679360d243f8592e9e5c24fb81f010c27b",
+    "coupled_midi/calibrated_dwell.py": "ff6a630df9f5557e2b085ca2436c21bad51a082232b33d64aeaf4cf536359914",
+    "coupled_midi/semi_markov_infer.jl": "305230792924d24e7cbd6184e427fb8a96134f86fa36b912f6a03c46f8b30e1e",
+    "coupled_midi/models/flat_onset_prior.gnn.md": "eb6a97db4e9e4c7638c35fc7ebd20724b6d69c820ce96673d6ff43b44f92286b",
+    "coupled_midi/models/flat_soft_alignment.gnn.md": "432de0a8688b2806b2aa8d25eea79e911cb98aaf63e0afc09ba0e8a1617ad3d8",
+    "coupled_midi/models/calibrated_dwell.gnn.md": "b34ba1f0562f66dcc734edcf694814ed28ff91399efdc8051f62acd1996d65fd",
+    "vendor/gnn_research/rx/Project.toml": "48cee2db896f9a5411a137c95ec594bd4cb3714a748f3482923944ed0237c738",
+    "vendor/gnn_research/rx/Manifest.toml": "89e5eee20824ea346a798c375b3d54b9e1b5b2d37303c3a828a37a51dbca449a",
+    "real_midi/flat_prior_challenge/provenance.json": "49574641cac399df3aee367a85164b7b1a04c2d720df3691b33c31c94aedb288",
+    "real_midi/flat_prior_challenge/enrollment.json": "2e00a5cd2e1f0448d0b6f8c4be63943dcd22132de686bfceeea213fca32589a2",
+    "real_midi/flat_prior_challenge/screening.json": "9ed0791bf67d988cbae3df74e06e4be6981f021069a7e4c8c24ead469e852132",
+    "real_midi/flat_prior_challenge/README.md": "0818f8589a1472fe629b91b25a19eac758f74f39d5c1687fbceb90f1e95febde",
+    "real_midi/flat_prior_challenge/schumann-op48-5.ly": "0076da50073e0d023c478ff7fa413e96ec1744819af49c58ee1443970b6ff793",
+    "real_midi/flat_prior_challenge/schumann-op48-5.mid": "7b2de1254869caf46a3c04ac4c3d3d5b01347329533f0967a565e20da74a8984"
+  }
+}

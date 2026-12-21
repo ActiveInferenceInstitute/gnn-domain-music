@@ -20,7 +20,7 @@ def _curves(matrix, cut_states):
 
 def _pairs(trial, arms):
     baseline, phase = (trial["metrics"][arm]["tempo"]["target_changes"] for arm in arms)
-    ordinal = arms[1] in ("cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell")
+    ordinal = arms[1] in ("cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell", "flat_eight_bar", "flat_contextual", "flat_soft_eight_bar", "calibrated_dwell")
     rendered = [trial[arm]["cut_ticks"] for arm in arms] if ordinal else None
     if ordinal and any(len(cuts) != len(baseline) for cuts in rendered):
         raise ValueError("Ordered timing arms must render every registered cut")
@@ -86,7 +86,16 @@ def add_evidence_panel(path, entries, reports):
         has_contextual = {"eight_bar", "contextual"} <= paths.keys()
         has_soft_eight = {"eight_bar", "soft_eight_bar"} <= paths.keys()
         has_uncertain_dwell = {"eight_bar", "uncertain_dwell"} <= paths.keys()
-        if has_sixteen_bar:
+        has_flat_ctx = {"flat_eight_bar", "flat_contextual"} <= paths.keys()
+        has_flat_soft = {"flat_eight_bar", "flat_soft_eight_bar"} <= paths.keys()
+        has_cal_dwell = {"flat_eight_bar", "calibrated_dwell"} <= paths.keys()
+        if has_flat_ctx:
+            arms, labels, support_key = ("flat_eight_bar", "flat_contextual"), ("Flat-prior eight-bar", "Flat-prior contextual"), "eight_bar_starts"
+        elif has_flat_soft:
+            arms, labels, support_key = ("flat_eight_bar", "flat_soft_eight_bar"), ("Flat-prior eight-bar", "Flat-prior soft alignment"), "four_bar_starts"
+        elif has_cal_dwell:
+            arms, labels, support_key = ("flat_eight_bar", "calibrated_dwell"), ("Flat-prior eight-bar", "Calibrated uncertain dwell"), "eight_bar_starts"
+        elif has_sixteen_bar:
             arms, labels, support_key = ("eight_bar", "sixteen_bar"), ("Eight-bar timing", "Sixteen-bar control"), "eight_bar_starts"
         elif has_contextual:
             arms, labels, support_key = ("eight_bar", "contextual"), ("Eight-bar timing", "Contextual symbolic"), "eight_bar_starts"
@@ -238,6 +247,9 @@ SCRIPT = r"""
     contextual: ["with symbolic contextual weighting", "eight-bar only", "retained"],
     soft_eight_bar: ["hard eight-bar vs. soft kernel", "hard-zeroed", "retained"],
     uncertain_dwell: ["with branching dwell states", "eight-bar only", "retained"],
+    flat_contextual: ["with flat onset prior + symbolic cues", "eight-bar only", "retained"],
+    flat_soft_eight_bar: ["flat prior + soft alignment kernel", "hard-zeroed", "retained"],
+    calibrated_dwell: ["flat prior + calibrated dwell", "eight-bar only", "retained"],
   };
   const svgNode = (name, attrs = {}, content = null) => {
     const node = document.createElementNS("http://www.w3.org/2000/svg", name);
@@ -271,7 +283,7 @@ SCRIPT = r"""
     const common = rows.filter(row=>row.cut.error.every(x=>x!==null));
     const mean = index => new Intl.NumberFormat(undefined,{maximumFractionDigits:1})
                            .format(common.reduce((total,row)=>total+Math.abs(row.cut.error[index]),0)/common.length);
-    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell", "flat_eight_bar", "flat_contextual", "flat_soft_eight_bar", "calibrated_dwell"].includes(item.arms[1]);
     const paired = common.length ? `${mean(0)} → ${mean(1)} ticks` : "No shared matches";
     const cards = [[`${baseline} → ${next} of ${rows.length}`,`Exact cuts, ${item.labels.join(" → ")}`],
                    [paired,`Mean absolute error on ${common.length} ${ordinal ? "ordered cut pairs" : "paired matches"}`],
@@ -292,7 +304,7 @@ SCRIPT = r"""
     const chosen = ui("ev-cut-select").value;
     const rows = item.rows.flatMap(cuts).filter(x=>chosen==="all" || x.kind===chosen);
     const w=630,x0=125,x1=600,h=Math.max(100,rows.length*25+64),bottom=h-40;
-    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell"].includes(item.arms[1]);
+    const ordinal = ["cycle", "four_bar", "eight_bar", "sixteen_bar", "contextual", "soft_eight_bar", "uncertain_dwell", "flat_eight_bar", "flat_contextual", "flat_soft_eight_bar", "calibrated_dwell"].includes(item.arms[1]);
     ui("ev-residual-caption").textContent = ordinal
       ? "Each rendered cut is paired to the reference by sequence order, even outside the benchmark matching tolerance. Signed residuals are in MIDI ticks. Zero is exact, negative is early. Repeated masks on one work are dependent."
       : "Signed error is matched MIDI cut minus reference cut. Zero is exact, negative is early. Residuals are in MIDI ticks. A blank marker means the benchmark found no match within its timing and rate tolerance. Repeated masks on one work are dependent.";
