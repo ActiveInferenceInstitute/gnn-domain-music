@@ -1,0 +1,20 @@
+{
+  "schema": "gnn-domain-music/conditioned-dwell-protocol-v1",
+  "parent_protocol": {
+    "path": "coupled_midi/multi-cut-protocol.json",
+    "sha256": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/multi-cut-protocol.json": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f",
+    "coupled_midi/conditioned_dwell_benchmark.py": "c2a90a2f1252a2ff529196e35372a203ebff359d6b8d6cc50cc42e60d5266531",
+    "coupled_midi/conditioned_dwell.py": "95e15201973fc5df757e99bc169a27358a79df45d6c4ab7250bd53d7786b681b",
+    "coupled_midi/multi_cut_dwell.py": "e487c8e65ab3fea110b08535a21973a7273e1dee88f43ec86f43d3b1d442a1f7",
+    "coupled_midi/models/conditioned_sparse_dwell.gnn.md": "fb29ae5160b86512bbb52104cfe910465a782fc6c96c920401630de1777db23f"
+  }
+}
