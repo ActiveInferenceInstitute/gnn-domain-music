@@ -8,4 +8,4 @@ From this repository with the exact upstream checkout available, run
 python3 -I bind.py ../Generalized_Notation_Notation
 ```
 
-For an intentional parameter edit, run the same command with `--write`, inspect the [record](../models/record.json) diff and recompute the independent expected values before editing tests. The `reference` job in `.github/workflows/ci.yml` exercises offline replay, not the upstream parser. A parsed equation is documentation until a tested adapter implements it. The complete pipeline and other backends have separate qualification requirements.
+For an intentional parameter edit, run the same command with `--write`, inspect the [record](../models/record.json) diff and recompute the independent expected values before editing tests. The offline replay is run manually with `sh run.sh check`; it is not automated in CI. A parsed equation is documentation until a tested adapter implements it. The complete pipeline and other backends have separate qualification requirements.
