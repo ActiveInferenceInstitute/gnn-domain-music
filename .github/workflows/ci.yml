@@ -25,4 +25,4 @@ jobs:
           version: "0.13.12"
           python-version: ${{ matrix.python-version }}
       - run: uv lock --check
-      - run: PYTHON=python${{ matrix.python-version }} sh run.sh check
+      - run: PYTHON="$(uv python find ${{ matrix.python-version }})" sh run.sh check
