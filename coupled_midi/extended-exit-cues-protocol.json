@@ -1,0 +1,19 @@
+{
+  "schema": "gnn-domain-music/extended-exit-cues-protocol-v1",
+  "parent_protocol": {
+    "path": "coupled_midi/learned-weights-protocol.json",
+    "sha256": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+    "coupled_midi/extended_exit_cues_benchmark.py": "6fe259c1633a81367e11c05cedc926a91a112e007db9270f0b883ea03051461c",
+    "coupled_midi/extended_exit_cues.py": "0aa974361171e4498b09cac5e49f7c29f153af8be8685110a8e0374db8833719",
+    "coupled_midi/models/extended_exit_cues.gnn.md": "8132ed1c20c9a4689646518d9b96a2068ee2eca7ab7ccdb31ecf81127321f415"
+  }
+}
