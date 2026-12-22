@@ -1,0 +1,32 @@
+{
+  "schema": "gnn-domain-music/extended-onset-context-protocol-v1",
+  "parent_protocols": [
+    {
+      "path": "learned-weights-protocol.json",
+      "sha256": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86"
+    },
+    {
+      "path": "long-dwell-protocol.json",
+      "sha256": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086"
+    },
+    {
+      "path": "extended-exit-cues-protocol.json",
+      "sha256": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842"
+    }
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+    "coupled_midi/long-dwell-protocol.json": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086",
+    "coupled_midi/extended-exit-cues-protocol.json": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842",
+    "coupled_midi/extended_onset_context_benchmark.py": "4ba05f57b3541c58cbffb91d055ade5f19e234073a792175818c26f86ab67039",
+    "coupled_midi/extended_onset_context.py": "325dbdb60d2661acf1181fa2bad87845f55b0eca556cd0fb63f196a53d802557",
+    "coupled_midi/extended_exit_cues.py": "0aa974361171e4498b09cac5e49f7c29f153af8be8685110a8e0374db8833719",
+    "coupled_midi/models/extended_onset_context.gnn.md": "7a613b12688c1a593bfad1b9922b3910a3dc2dcf889fbd70ad93077bb34150a2"
+  }
+}
