@@ -7,25 +7,32 @@
   "email": "daniel@activeinference.institute",
   "orcid": "0000-0001-6232-9096",
   "date": "2026-12-23",
-  "doi_status": "unreleased_no_new_doi_assigned",
+  "doi_status": "published",
+  "doi": "10.5281/zenodo.25579147",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579147",
+  "version": "2026.12.23",
+  "release_tag": "v2026.12.23",
+  "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23",
+  "existing_release_tag": "v2026.12.16",
+  "original_paper_doi": "10.5281/zenodo.25247867",
   "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
   "template_commit": "0fe518f39b79bd35e257d4f6ff518053d563a88a",
   "template_tree": "30248e8722ff73227b3c090829a57e913ef517f6",
   "project_name_used_in_render": "gnn-domain-music-continuation",
   "source_dir": "continuation/",
-  "rendered_from_commit": "ca1d9e0529add90719b744af4bdf36f0c1d2eb3c",
-  "source_file_count": 101,
-  "source_manifest_sha256": "8cb8c70e5b87214ae5577e77158faaabf834a02bd5a6b7ffd06ce7b11d3145f3",
-  "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all tracked continuation/ files",
-  "source_date_epoch": 1798052002,
+  "rendered_from_commit": "6b82f08f473101d5380d334ffd47155beec291ae",
+  "source_file_count": 106,
+  "source_manifest_sha256": "7c8cfe82a6e40c3db001ea07e2adcc9ee5b07d76aab6ed67bdfabd13afa8b08d",
+  "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all source files under continuation/ excluding ignored output/",
+  "source_date_epoch": 1798054350,
   "pdf": "continuation-manuscript.pdf",
-  "pdf_sha256": "f6a2d6e6bdc6c7dea82dc6ff014eb515cb6b07da409f46dde8c3a6851a54db9a",
-  "pdf_bytes": 3283823,
-  "pdf_pages": 39,
+  "pdf_sha256": "b9fc0c6a34ba54301e6eb022b62194e01df773aab061bd5c23d34081d27722fa",
+  "pdf_bytes": 3568738,
+  "pdf_pages": 42,
   "html": "continuation-manuscript.html",
   "html_kind": "self-contained offline edition derived from Template HTML (images inlined, scripts removed, full author block inserted)",
-  "html_sha256": "f30bd47fe9181d9f63975c197ddb8ae965c4ce636c2b8e82856dc5211c9a9a03",
-  "html_bytes": 4056724,
+  "html_sha256": "f50b86c25a44925ec67824426e67e433f37262ca5656ab32f38daaa94a5489e2",
+  "html_bytes": 4430648,
   "validation": {
     "all_passed": true,
     "passed": 9,
@@ -41,8 +48,8 @@
       "Project design overlays": true,
       "Transmission bookends": true
     },
-    "timestamp": "2026-12-23T18:53:22Z",
-    "evidence_registry_fact_count": 98727
+    "timestamp": "2026-12-23T19:32:30Z",
+    "evidence_registry_fact_count": 100468
   },
   "cover": {
     "page": 1,
@@ -56,20 +63,20 @@
     ],
     "cover_art": "docs/manuscript/figures/cover.png",
     "frontmatter_plates": 3,
-    "tables": 8,
-    "figures": 15,
+    "tables": 9,
+    "figures": 16,
     "references": 44
   },
   "formalism_counts": {
-    "definitions": 10,
-    "propositions": 12,
-    "theorems": 1,
-    "lemmas": 2,
-    "corollaries": 3,
-    "axioms": 1,
-    "examples": 4,
-    "remarks": 3,
-    "equations": 17
+    "definition": 10,
+    "proposition": 12,
+    "theorem": 1,
+    "lemma": 2,
+    "corollary": 3,
+    "axiom": 1,
+    "example": 4,
+    "remark": 3,
+    "equations": 19
   },
   "proof_extensions": {
     "extension_i": {
@@ -97,9 +104,13 @@
     }
   },
   "publication": {
-    "release_status": "unreleased",
-    "doi_assigned": false,
+    "release_status": "published",
+    "doi_assigned": true,
+    "doi": "10.5281/zenodo.25579147",
+    "version": "2026.12.23",
     "existing_release_tag": "v2026.12.16",
-    "github_release_created": false
+    "github_release_tag": "v2026.12.23",
+    "github_release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23",
+    "github_release_created": true
   }
 }
