@@ -1,7 +1,7 @@
 {
   "schema": "gnn-domain-music/continuation-paper-receipt-v1",
   "title": "Hearable State-Space Music Inference in RxInfer.jl",
-  "subtitle": "Exact GNN state-space inference, run-length dwell compression, nested symbolic calibration, and proof-bound MIDI clocks in a continuation program",
+  "subtitle": "Exact GNN state-space inference, run-length dwell compression, feasibility-conditioned multi-cut paths, nested symbolic calibration, decision analysis, and proof-bound MIDI clocks in a continuation program",
   "author": "Daniel Ari Friedman",
   "affiliation": "Active Inference Institute",
   "email": "daniel@activeinference.institute",
@@ -13,19 +13,19 @@
   "template_tree": "30248e8722ff73227b3c090829a57e913ef517f6",
   "project_name_used_in_render": "gnn-domain-music-continuation",
   "source_dir": "continuation/",
-  "rendered_from_commit": "4d5ad5a7c103e62960b530cfe66f438e6dd70faf",
-  "source_file_count": 97,
-  "source_manifest_sha256": "d32b1ee019d5806548b4b3db59a1619d86f5896e2d00d03c97e58c283e05c79f",
+  "rendered_from_commit": "ca1d9e0529add90719b744af4bdf36f0c1d2eb3c",
+  "source_file_count": 101,
+  "source_manifest_sha256": "8cb8c70e5b87214ae5577e77158faaabf834a02bd5a6b7ffd06ce7b11d3145f3",
   "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all tracked continuation/ files",
-  "source_date_epoch": 1798049759,
+  "source_date_epoch": 1798052002,
   "pdf": "continuation-manuscript.pdf",
-  "pdf_sha256": "93b33363faa31664c61e2e510ecbaf9d6b750ffb5083ccf6c1483d07c28d1b3f",
-  "pdf_bytes": 2446623,
-  "pdf_pages": 27,
+  "pdf_sha256": "f6a2d6e6bdc6c7dea82dc6ff014eb515cb6b07da409f46dde8c3a6851a54db9a",
+  "pdf_bytes": 3283823,
+  "pdf_pages": 39,
   "html": "continuation-manuscript.html",
   "html_kind": "self-contained offline edition derived from Template HTML (images inlined, scripts removed, full author block inserted)",
-  "html_sha256": "4e16c4e936f2a7d42a183b450ec802aac9263ce212d7c83d4b79524f416d5ac8",
-  "html_bytes": 3050673,
+  "html_sha256": "f30bd47fe9181d9f63975c197ddb8ae965c4ce636c2b8e82856dc5211c9a9a03",
+  "html_bytes": 4056724,
   "validation": {
     "all_passed": true,
     "passed": 9,
@@ -41,8 +41,8 @@
       "Project design overlays": true,
       "Transmission bookends": true
     },
-    "timestamp": "2026-12-23T18:15:59Z",
-    "evidence_registry_fact_count": 98671
+    "timestamp": "2026-12-23T18:53:22Z",
+    "evidence_registry_fact_count": 98727
   },
   "cover": {
     "page": 1,
@@ -56,16 +56,20 @@
     ],
     "cover_art": "docs/manuscript/figures/cover.png",
     "frontmatter_plates": 3,
-    "tables": 5,
-    "figures": 11,
-    "references": 32
+    "tables": 8,
+    "figures": 15,
+    "references": 44
   },
   "formalism_counts": {
-    "definitions": 8,
-    "propositions": 9,
+    "definitions": 10,
+    "propositions": 12,
+    "theorems": 1,
+    "lemmas": 2,
+    "corollaries": 3,
     "axioms": 1,
-    "remarks": 1,
-    "equations": 9
+    "examples": 4,
+    "remarks": 3,
+    "equations": 17
   },
   "proof_extensions": {
     "extension_i": {

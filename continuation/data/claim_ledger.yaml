@@ -325,3 +325,14 @@ claims:
     artifact_path: data/evidence/meter-change-proof-extension-iii/verification.json
     source_tier: project_source
     freshness: active
+
+  - claim_id: coupled-midi-tests-167
+    kind: number
+    value: 167
+    source: >-
+      Full coupled_midi unittest discovery count with additive proof
+      extensions I-III on Python 3.14 and 3.15 (parent 150 plus 8 extension I,
+      5 extension II and 4 extension III tests = 167/167 OK).
+    artifact_path: data/evidence/meter-change-proof-extension-iii/verification.json
+    source_tier: data_source
+    freshness: active
