@@ -1,0 +1,193 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-ii-verification-v1",
+  "branch": "research/2026-12-23-meter-proof-extension-ii",
+  "parent_commit": "932898a5cb93d9552b23d69273b5e09ad167dde9",
+  "parent_tree": "f702d679fb74915c86d2912564e498490c648a44",
+  "protocol_sha256": "4fa8a3b621955d6ab8390c7d78e3c2a90d82eb5f35aa5aed6ec37b55072499a8",
+  "parent_registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+  "parent_extension_i_registry_sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+  "parent_registry_unchanged": true,
+  "parent_extension_i_unchanged": true,
+  "counts": {
+    "parent_screening_verified": 4,
+    "parent_screening_blocked": 8,
+    "extension_i_additional_tracked_verified": 1,
+    "extension_ii_verified": 4,
+    "extension_ii_entries_total": 4,
+    "screening_entry_count": 12,
+    "screening_verified": 8,
+    "screening_blocked": 4,
+    "additional_tracked_verified": 1,
+    "total_verified": 9
+  },
+  "verified_works": [
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "total_quarters": "277",
+      "tempo_events": 16,
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "grace_tempo_event": {
+        "tempo_line": 1881,
+        "grace_line": 1914,
+        "grace_note": "es",
+        "times_ratio": [
+          2,
+          3
+        ],
+        "carried_duration": "8",
+        "actual_quarters": "1/3",
+        "midi_grace_factor": "1/4",
+        "performed_offset_quarters": "1/12",
+        "main_beat_quarters": "806/3",
+        "performed_position_quarters": "3223/12"
+      }
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "total_quarters": "277",
+      "tempo_events": 16,
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "grace_tempo_event": {
+        "tempo_line": 655,
+        "grace_line": 688,
+        "grace_note": "es",
+        "times_ratio": [
+          2,
+          3
+        ],
+        "carried_duration": "8",
+        "actual_quarters": "1/3",
+        "midi_grace_factor": "1/4",
+        "performed_offset_quarters": "1/12",
+        "main_beat_quarters": "806/3",
+        "performed_position_quarters": "3223/12"
+      }
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "total_quarters": "277",
+      "tempo_events": 16,
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "grace_tempo_event": {
+        "tempo_line": 1877,
+        "grace_line": 1910,
+        "grace_note": "es",
+        "times_ratio": [
+          2,
+          3
+        ],
+        "carried_duration": "8",
+        "actual_quarters": "1/3",
+        "midi_grace_factor": "1/4",
+        "performed_offset_quarters": "1/12",
+        "main_beat_quarters": "806/3",
+        "performed_position_quarters": "3223/12"
+      }
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "total_quarters": "277",
+      "tempo_events": 16,
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "links": "277"
+      },
+      "absent_macros": [
+        "pedal"
+      ],
+      "grace_tempo_event": {
+        "tempo_line": 613,
+        "grace_line": 646,
+        "grace_note": "es",
+        "times_ratio": [
+          2,
+          3
+        ],
+        "carried_duration": "8",
+        "actual_quarters": "1/3",
+        "midi_grace_factor": "1/4",
+        "performed_offset_quarters": "1/12",
+        "main_beat_quarters": "806/3",
+        "performed_position_quarters": "3223/12"
+      }
+    }
+  ],
+  "remaining_blocked_work_ids": [
+    "SchubertF-D965-DerHirtAufDemFelsen",
+    "morceau-de-concert",
+    "chp-10-05-a4",
+    "chp-10-05-let"
+  ],
+  "midi_cross_check": {
+    "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+    "matched_work_count": 4,
+    "work_count": 4,
+    "all_matched": true,
+    "tolerance_quarters": 0.06,
+    "tolerance_bpm": 0.05,
+    "max_abs_quarter_error": 0.005208,
+    "max_abs_bpm_error": 0.0006
+  },
+  "grace_semantics": {
+    "lilypond_rule": "Each grace note in MIDI output has length 1/4 of its actual notated duration (LilyPond Notation Reference, Grace notes).",
+    "source_grace_duration_carried": "8th = 1/2q",
+    "times_ratio": "2/3",
+    "actual_grace_quarters": "1/3",
+    "midi_grace_length_quarters": "1/12",
+    "main_beat_quarters": "806/3",
+    "performed_tempo_position_quarters": "3223/12",
+    "publisher_midi_quarters": 268.578125,
+    "delta_quarters": -0.005208
+  },
+  "unit_tests": {
+    "coupled_midi_all_py315": "163/163 OK",
+    "coupled_midi_all_py314": "163/163 OK",
+    "meter_change_extension_ii_py315": "5/5 OK",
+    "meter_change_extension_ii_py314": "5/5 OK",
+    "root_run_sh_check_py315": "96/96 OK + synthetic reference",
+    "root_run_sh_check_py314": "96/96 OK + synthetic reference"
+  },
+  "preflight": {
+    "parent_verified": 4,
+    "extension_i_verified": 1,
+    "extension_ii_verified": 4,
+    "screening_verified": 8,
+    "screening_blocked": 4,
+    "total_verified": 9
+  },
+  "artifacts": {
+    "proof_verification_sha256": "e5eda57b4ea3486b9bfe9c623b827d3c898aa91e55b927bf3d18b743b5ec9ca9",
+    "midi_cross_check_sha256": "892a1f4c0e4a41ca6c6ff65657a2b055f46f1276b7b9088d39b6682e2d3ff8f9",
+    "protocol_sha256": "4fa8a3b621955d6ab8390c7d78e3c2a90d82eb5f35aa5aed6ec37b55072499a8",
+    "preflight_sha256": "bf15f302f4510cb1017cd7cc2ef23ce9a49061d592d8c6b1c1dd7a3c9111299b",
+    "results_md_sha256": "95bd4d69d25df3b6f88014ce6c5c12ea3c8abe6035cda80f940973c2c64dd55e",
+    "registry_extension_ii_sha256": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20"
+  }
+}

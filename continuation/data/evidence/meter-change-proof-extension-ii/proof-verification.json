@@ -1,0 +1,1102 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-ii-verification-v1",
+  "parent": {
+    "registry": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "verified_entry_count": 4,
+    "still_unsupported_entry_count": 8,
+    "receipts": [
+      {
+        "work_id": "SchubertF-D965-DerHirtAufDemFelsen",
+        "mutopia_pid": "1554",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "Multi-section Schubert D. 965 with nine tempo macros and 3/4->2/1->2/4 meter changes across a dense song voice; macro-invocation timeline not yet registered."
+      },
+      {
+        "work_id": "schubert-d210",
+        "mutopia_pid": "1579",
+        "proof_status": "verified_meter_change_proof",
+        "verified": true,
+        "proof_kind": "meter_constant_macro_silence",
+        "elapsed_quarters": "2",
+        "dwell_quarters": [
+          "40"
+        ],
+        "rates_bpm": [
+          60.0,
+          30.0,
+          15.0
+        ],
+        "cut_quarters": [
+          "2",
+          "42"
+        ],
+        "total_quarters": "44",
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              2,
+              4
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1
+        }
+      },
+      {
+        "work_id": "carcassi-method-preludes",
+        "mutopia_pid": "2209",
+        "proof_status": "verified_meter_change_proof",
+        "verified": true,
+        "proof_kind": "meter_change_macro_concat_16_preludes",
+        "total_quarters": "636",
+        "tempo_events": [
+          {
+            "line": 839,
+            "position_quarters": "0",
+            "bpm": 90
+          },
+          {
+            "line": 842,
+            "position_quarters": "36",
+            "bpm": 60
+          },
+          {
+            "line": 845,
+            "position_quarters": "72",
+            "bpm": 60
+          },
+          {
+            "line": 848,
+            "position_quarters": "104",
+            "bpm": 60
+          },
+          {
+            "line": 851,
+            "position_quarters": "131",
+            "bpm": 60
+          },
+          {
+            "line": 854,
+            "position_quarters": "167",
+            "bpm": 72
+          },
+          {
+            "line": 857,
+            "position_quarters": "218",
+            "bpm": 60
+          },
+          {
+            "line": 860,
+            "position_quarters": "245",
+            "bpm": 60
+          },
+          {
+            "line": 863,
+            "position_quarters": "281",
+            "bpm": 60
+          },
+          {
+            "line": 866,
+            "position_quarters": "317",
+            "bpm": 120
+          },
+          {
+            "line": 869,
+            "position_quarters": "383",
+            "bpm": 60
+          },
+          {
+            "line": 872,
+            "position_quarters": "410",
+            "bpm": 60
+          },
+          {
+            "line": 875,
+            "position_quarters": "462",
+            "bpm": 120
+          },
+          {
+            "line": 878,
+            "position_quarters": "516",
+            "bpm": 90
+          },
+          {
+            "line": 881,
+            "position_quarters": "570",
+            "bpm": 60
+          },
+          {
+            "line": 884,
+            "position_quarters": "606",
+            "bpm": 60
+          }
+        ],
+        "preludes": {
+          "One": {
+            "duration_quarters": "32",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 8
+          },
+          "Two": {
+            "duration_quarters": "32",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 8
+          },
+          "Three": {
+            "duration_quarters": "28",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 7
+          },
+          "Four": {
+            "duration_quarters": "24",
+            "meter": [
+              6,
+              8
+            ],
+            "bars": 8
+          },
+          "Five": {
+            "duration_quarters": "32",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 8
+          },
+          "Six": {
+            "duration_quarters": "48",
+            "meter": [
+              3,
+              4
+            ],
+            "bars": 16
+          },
+          "Seven": {
+            "duration_quarters": "24",
+            "meter": [
+              6,
+              8
+            ],
+            "bars": 8
+          },
+          "Eight": {
+            "duration_quarters": "33",
+            "meter": [
+              3,
+              4
+            ],
+            "bars": 11
+          },
+          "Nine": {
+            "duration_quarters": "32",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 8
+          },
+          "Ten": {
+            "duration_quarters": "60",
+            "meter": [
+              12,
+              8
+            ],
+            "bars": 10
+          },
+          "Eleven": {
+            "duration_quarters": "24",
+            "meter": [
+              6,
+              8
+            ],
+            "bars": 8
+          },
+          "Twelve": {
+            "duration_quarters": "48",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 12
+          },
+          "Thirteen": {
+            "duration_quarters": "48",
+            "meter": [
+              12,
+              8
+            ],
+            "bars": 8
+          },
+          "Fourteen": {
+            "duration_quarters": "48",
+            "meter": [
+              12,
+              8
+            ],
+            "bars": 8
+          },
+          "Fifteen": {
+            "duration_quarters": "32",
+            "meter": [
+              4,
+              4
+            ],
+            "bars": 8
+          },
+          "Sixteen": {
+            "duration_quarters": "30",
+            "meter": [
+              3,
+              4
+            ],
+            "bars": 10
+          }
+        }
+      },
+      {
+        "work_id": "morceau-de-concert",
+        "mutopia_pid": "27",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "Concatenated \\themeAndVarations/\\adagio/\\finale multi-voice score with section ordering differing from definition order and nested simultaneous voices; section-level proof not yet registered."
+      },
+      {
+        "work_id": "a4-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered."
+      },
+      {
+        "work_id": "a4-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered."
+      },
+      {
+        "work_id": "letter-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered."
+      },
+      {
+        "work_id": "letter-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered."
+      },
+      {
+        "work_id": "grieg-op65-6",
+        "mutopia_pid": "781",
+        "proof_status": "verified_meter_change_proof",
+        "verified": true,
+        "proof_kind": "meter_change_linear_repeat_unfold",
+        "elapsed_quarters": "224",
+        "dwell_quarters": [
+          "164"
+        ],
+        "rates_bpm": [
+          120.0,
+          90.0,
+          120.0
+        ],
+        "cut_quarters": [
+          "224",
+          "388"
+        ],
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              4,
+              4
+            ]
+          },
+          {
+            "position_quarters": "224",
+            "meter": [
+              2,
+              4
+            ]
+          },
+          {
+            "position_quarters": "388",
+            "meter": [
+              4,
+              4
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "upperrepeated_4_4_bars": 52,
+          "dwell_2_4_bars": 70
+        }
+      },
+      {
+        "work_id": "chp-10-05-a4",
+        "mutopia_pid": "926",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source with edition macros; no linear single-voice proof registered yet."
+      },
+      {
+        "work_id": "chp-10-05-let",
+        "mutopia_pid": "926",
+        "proof_status": "still_unsupported_no_registered_proof",
+        "verified": false,
+        "blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source (letter edition); no linear single-voice proof registered yet."
+      },
+      {
+        "work_id": "naujalis-op7-popule",
+        "mutopia_pid": "970",
+        "proof_status": "verified_meter_change_proof",
+        "verified": true,
+        "proof_kind": "meter_change_partial_make_moment",
+        "elapsed_quarters": "152",
+        "dwell_quarters": [
+          "140"
+        ],
+        "rates_bpm": [
+          70.0,
+          100.0,
+          70.0
+        ],
+        "cut_quarters": [
+          "152",
+          "292"
+        ],
+        "total_quarters": "336",
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              4,
+              4
+            ]
+          },
+          {
+            "position_quarters": "78",
+            "meter": [
+              3,
+              4
+            ]
+          },
+          {
+            "position_quarters": "87",
+            "meter": [
+              4,
+              4
+            ]
+          },
+          {
+            "position_quarters": "95",
+            "meter": [
+              3,
+              4
+            ]
+          },
+          {
+            "position_quarters": "104",
+            "meter": [
+              4,
+              4
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "opening_4_4_bars": 18
+        }
+      }
+    ]
+  },
+  "extension_i": {
+    "registry": "real_midi/meter_change_proofs_extension/registry-extension.json",
+    "sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "verified_entry_count": 1,
+    "entry_receipts": [
+      {
+        "work_id": "schubert-d828",
+        "mutopia_pid": "1549",
+        "proof_status": "verified_meter_change_proof_extension",
+        "verified": true,
+        "proof_kind": "meter_constant_tremolo_macro_silence",
+        "elapsed_quarters": "3",
+        "dwell_quarters": [
+          "558"
+        ],
+        "rates_bpm": [
+          60.0,
+          120.0,
+          90.0
+        ],
+        "cut_quarters": [
+          "3",
+          "561"
+        ],
+        "total_quarters": "567",
+        "initial_rate_bpm": 60.0,
+        "tempo_events": [
+          {
+            "line": 695,
+            "position_quarters": "3",
+            "bpm": 120
+          },
+          {
+            "line": 780,
+            "position_quarters": "561",
+            "bpm": 90
+          }
+        ],
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              12,
+              8
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1,
+          "body_full_12_8_bars": 94,
+          "tempo_change_bar_indices": [
+            0,
+            93
+          ],
+          "final_regime_bars": 1,
+          "silence_pickup_quarters": "3",
+          "voice_totals_whole_bars": 4
+        },
+        "voice_quarters": {
+          "chant": "564",
+          "pianoHaut": "564",
+          "pianoBas": "564",
+          "dynMidiPiano": "564",
+          "SILENCE": "3"
+        },
+        "repeat_tremolo_blocks": 165
+      }
+    ]
+  },
+  "extension_ii": {
+    "registry": "registry-extension-ii.json",
+    "sha256": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20",
+    "entries_total": 4,
+    "verified_entry_count": 4,
+    "receipts": [
+      {
+        "work_id": "a4-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_status": "verified_meter_change_proof_extension_ii",
+        "verified": true,
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "total_quarters": "277",
+        "initial_rate_bpm": 224.0,
+        "tempo_events": [
+          {
+            "line": 3199,
+            "position_quarters": "0",
+            "quarter_bpm": 224,
+            "notated_bpm": 112
+          },
+          {
+            "line": 1830,
+            "position_quarters": "261",
+            "quarter_bpm": 220,
+            "notated_bpm": 110
+          },
+          {
+            "line": 1836,
+            "position_quarters": "784/3",
+            "quarter_bpm": 216,
+            "notated_bpm": 108
+          },
+          {
+            "line": 1841,
+            "position_quarters": "785/3",
+            "quarter_bpm": 210,
+            "notated_bpm": 105
+          },
+          {
+            "line": 1843,
+            "position_quarters": "262",
+            "quarter_bpm": 204,
+            "notated_bpm": 102
+          },
+          {
+            "line": 1845,
+            "position_quarters": "787/3",
+            "quarter_bpm": 196,
+            "notated_bpm": 98
+          },
+          {
+            "line": 1847,
+            "position_quarters": "788/3",
+            "quarter_bpm": 188,
+            "notated_bpm": 94
+          },
+          {
+            "line": 1849,
+            "position_quarters": "263",
+            "quarter_bpm": 180,
+            "notated_bpm": 90
+          },
+          {
+            "line": 1852,
+            "position_quarters": "790/3",
+            "quarter_bpm": 170,
+            "notated_bpm": 85
+          },
+          {
+            "line": 1854,
+            "position_quarters": "791/3",
+            "quarter_bpm": 160,
+            "notated_bpm": 80
+          },
+          {
+            "line": 1856,
+            "position_quarters": "264",
+            "quarter_bpm": 150,
+            "notated_bpm": 75
+          },
+          {
+            "line": 1859,
+            "position_quarters": "793/3",
+            "quarter_bpm": 140,
+            "notated_bpm": 70
+          },
+          {
+            "line": 1862,
+            "position_quarters": "794/3",
+            "quarter_bpm": 130,
+            "notated_bpm": 65
+          },
+          {
+            "line": 1878,
+            "position_quarters": "805/3",
+            "quarter_bpm": 70,
+            "notated_bpm": 35
+          },
+          {
+            "line": 1881,
+            "position_quarters": "3223/12",
+            "quarter_bpm": 20,
+            "notated_bpm": 10
+          },
+          {
+            "line": 1925,
+            "position_quarters": "269",
+            "quarter_bpm": 100,
+            "notated_bpm": 50
+          }
+        ],
+        "voice_quarters": {
+          "global": "277",
+          "rechts": "277",
+          "keile": "277",
+          "pedal": "277",
+          "links": "277"
+        },
+        "absent_macros": [],
+        "grace_tempo_event": {
+          "tempo_line": 1881,
+          "grace_line": 1914,
+          "grace_note": "es",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "carried_duration": "8",
+          "actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "performed_offset_quarters": "1/12",
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12"
+        },
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              2,
+              2
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1,
+          "pickup_quarters": "1",
+          "full_2_2_bars": 69,
+          "voice_totals_whole_bars": 5,
+          "partial_directives": 1
+        }
+      },
+      {
+        "work_id": "a4-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_status": "verified_meter_change_proof_extension_ii",
+        "verified": true,
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "total_quarters": "277",
+        "initial_rate_bpm": 224.0,
+        "tempo_events": [
+          {
+            "line": 1304,
+            "position_quarters": "0",
+            "quarter_bpm": 224,
+            "notated_bpm": 112
+          },
+          {
+            "line": 624,
+            "position_quarters": "261",
+            "quarter_bpm": 220,
+            "notated_bpm": 110
+          },
+          {
+            "line": 628,
+            "position_quarters": "784/3",
+            "quarter_bpm": 216,
+            "notated_bpm": 108
+          },
+          {
+            "line": 631,
+            "position_quarters": "785/3",
+            "quarter_bpm": 210,
+            "notated_bpm": 105
+          },
+          {
+            "line": 633,
+            "position_quarters": "262",
+            "quarter_bpm": 204,
+            "notated_bpm": 102
+          },
+          {
+            "line": 635,
+            "position_quarters": "787/3",
+            "quarter_bpm": 196,
+            "notated_bpm": 98
+          },
+          {
+            "line": 637,
+            "position_quarters": "788/3",
+            "quarter_bpm": 188,
+            "notated_bpm": 94
+          },
+          {
+            "line": 639,
+            "position_quarters": "263",
+            "quarter_bpm": 180,
+            "notated_bpm": 90
+          },
+          {
+            "line": 641,
+            "position_quarters": "790/3",
+            "quarter_bpm": 170,
+            "notated_bpm": 85
+          },
+          {
+            "line": 643,
+            "position_quarters": "791/3",
+            "quarter_bpm": 160,
+            "notated_bpm": 80
+          },
+          {
+            "line": 645,
+            "position_quarters": "264",
+            "quarter_bpm": 150,
+            "notated_bpm": 75
+          },
+          {
+            "line": 647,
+            "position_quarters": "793/3",
+            "quarter_bpm": 140,
+            "notated_bpm": 70
+          },
+          {
+            "line": 649,
+            "position_quarters": "794/3",
+            "quarter_bpm": 130,
+            "notated_bpm": 65
+          },
+          {
+            "line": 653,
+            "position_quarters": "805/3",
+            "quarter_bpm": 70,
+            "notated_bpm": 35
+          },
+          {
+            "line": 655,
+            "position_quarters": "3223/12",
+            "quarter_bpm": 20,
+            "notated_bpm": 10
+          },
+          {
+            "line": 698,
+            "position_quarters": "269",
+            "quarter_bpm": 100,
+            "notated_bpm": 50
+          }
+        ],
+        "voice_quarters": {
+          "global": "277",
+          "rechts": "277",
+          "keile": "277",
+          "pedal": "277",
+          "links": "277"
+        },
+        "absent_macros": [],
+        "grace_tempo_event": {
+          "tempo_line": 655,
+          "grace_line": 688,
+          "grace_note": "es",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "carried_duration": "8",
+          "actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "performed_offset_quarters": "1/12",
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12"
+        },
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              2,
+              2
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1,
+          "pickup_quarters": "1",
+          "full_2_2_bars": 69,
+          "voice_totals_whole_bars": 5,
+          "partial_directives": 1
+        }
+      },
+      {
+        "work_id": "letter-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_status": "verified_meter_change_proof_extension_ii",
+        "verified": true,
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "total_quarters": "277",
+        "initial_rate_bpm": 224.0,
+        "tempo_events": [
+          {
+            "line": 3194,
+            "position_quarters": "0",
+            "quarter_bpm": 224,
+            "notated_bpm": 112
+          },
+          {
+            "line": 1826,
+            "position_quarters": "261",
+            "quarter_bpm": 220,
+            "notated_bpm": 110
+          },
+          {
+            "line": 1832,
+            "position_quarters": "784/3",
+            "quarter_bpm": 216,
+            "notated_bpm": 108
+          },
+          {
+            "line": 1837,
+            "position_quarters": "785/3",
+            "quarter_bpm": 210,
+            "notated_bpm": 105
+          },
+          {
+            "line": 1839,
+            "position_quarters": "262",
+            "quarter_bpm": 204,
+            "notated_bpm": 102
+          },
+          {
+            "line": 1841,
+            "position_quarters": "787/3",
+            "quarter_bpm": 196,
+            "notated_bpm": 98
+          },
+          {
+            "line": 1843,
+            "position_quarters": "788/3",
+            "quarter_bpm": 188,
+            "notated_bpm": 94
+          },
+          {
+            "line": 1845,
+            "position_quarters": "263",
+            "quarter_bpm": 180,
+            "notated_bpm": 90
+          },
+          {
+            "line": 1848,
+            "position_quarters": "790/3",
+            "quarter_bpm": 170,
+            "notated_bpm": 85
+          },
+          {
+            "line": 1850,
+            "position_quarters": "791/3",
+            "quarter_bpm": 160,
+            "notated_bpm": 80
+          },
+          {
+            "line": 1852,
+            "position_quarters": "264",
+            "quarter_bpm": 150,
+            "notated_bpm": 75
+          },
+          {
+            "line": 1855,
+            "position_quarters": "793/3",
+            "quarter_bpm": 140,
+            "notated_bpm": 70
+          },
+          {
+            "line": 1858,
+            "position_quarters": "794/3",
+            "quarter_bpm": 130,
+            "notated_bpm": 65
+          },
+          {
+            "line": 1874,
+            "position_quarters": "805/3",
+            "quarter_bpm": 70,
+            "notated_bpm": 35
+          },
+          {
+            "line": 1877,
+            "position_quarters": "3223/12",
+            "quarter_bpm": 20,
+            "notated_bpm": 10
+          },
+          {
+            "line": 1921,
+            "position_quarters": "269",
+            "quarter_bpm": 100,
+            "notated_bpm": 50
+          }
+        ],
+        "voice_quarters": {
+          "global": "277",
+          "rechts": "277",
+          "keile": "277",
+          "pedal": "277",
+          "links": "277"
+        },
+        "absent_macros": [],
+        "grace_tempo_event": {
+          "tempo_line": 1877,
+          "grace_line": 1910,
+          "grace_note": "es",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "carried_duration": "8",
+          "actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "performed_offset_quarters": "1/12",
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12"
+        },
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              2,
+              2
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1,
+          "pickup_quarters": "1",
+          "full_2_2_bars": 69,
+          "voice_totals_whole_bars": 5,
+          "partial_directives": 1
+        }
+      },
+      {
+        "work_id": "letter-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_status": "verified_meter_change_proof_extension_ii",
+        "verified": true,
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "total_quarters": "277",
+        "initial_rate_bpm": 224.0,
+        "tempo_events": [
+          {
+            "line": 1170,
+            "position_quarters": "0",
+            "quarter_bpm": 224,
+            "notated_bpm": 112
+          },
+          {
+            "line": 582,
+            "position_quarters": "261",
+            "quarter_bpm": 220,
+            "notated_bpm": 110
+          },
+          {
+            "line": 586,
+            "position_quarters": "784/3",
+            "quarter_bpm": 216,
+            "notated_bpm": 108
+          },
+          {
+            "line": 589,
+            "position_quarters": "785/3",
+            "quarter_bpm": 210,
+            "notated_bpm": 105
+          },
+          {
+            "line": 591,
+            "position_quarters": "262",
+            "quarter_bpm": 204,
+            "notated_bpm": 102
+          },
+          {
+            "line": 593,
+            "position_quarters": "787/3",
+            "quarter_bpm": 196,
+            "notated_bpm": 98
+          },
+          {
+            "line": 595,
+            "position_quarters": "788/3",
+            "quarter_bpm": 188,
+            "notated_bpm": 94
+          },
+          {
+            "line": 597,
+            "position_quarters": "263",
+            "quarter_bpm": 180,
+            "notated_bpm": 90
+          },
+          {
+            "line": 599,
+            "position_quarters": "790/3",
+            "quarter_bpm": 170,
+            "notated_bpm": 85
+          },
+          {
+            "line": 601,
+            "position_quarters": "791/3",
+            "quarter_bpm": 160,
+            "notated_bpm": 80
+          },
+          {
+            "line": 603,
+            "position_quarters": "264",
+            "quarter_bpm": 150,
+            "notated_bpm": 75
+          },
+          {
+            "line": 605,
+            "position_quarters": "793/3",
+            "quarter_bpm": 140,
+            "notated_bpm": 70
+          },
+          {
+            "line": 607,
+            "position_quarters": "794/3",
+            "quarter_bpm": 130,
+            "notated_bpm": 65
+          },
+          {
+            "line": 611,
+            "position_quarters": "805/3",
+            "quarter_bpm": 70,
+            "notated_bpm": 35
+          },
+          {
+            "line": 613,
+            "position_quarters": "3223/12",
+            "quarter_bpm": 20,
+            "notated_bpm": 10
+          },
+          {
+            "line": 654,
+            "position_quarters": "269",
+            "quarter_bpm": 100,
+            "notated_bpm": 50
+          }
+        ],
+        "voice_quarters": {
+          "global": "277",
+          "rechts": "277",
+          "keile": "277",
+          "links": "277"
+        },
+        "absent_macros": [
+          "pedal"
+        ],
+        "grace_tempo_event": {
+          "tempo_line": 613,
+          "grace_line": 646,
+          "grace_note": "es",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "carried_duration": "8",
+          "actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "performed_offset_quarters": "1/12",
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12"
+        },
+        "meter_timeline": [
+          {
+            "position_quarters": "0",
+            "meter": [
+              2,
+              2
+            ]
+          }
+        ],
+        "bar_checks_verified": {
+          "constant_meter_directives": 1,
+          "pickup_quarters": "1",
+          "full_2_2_bars": 69,
+          "voice_totals_whole_bars": 4,
+          "partial_directives": 1
+        }
+      }
+    ]
+  },
+  "screening_entry_count": 12,
+  "screening_verified_entry_count": 8,
+  "screening_blocked_entry_count": 4,
+  "additional_tracked_verified_entry_count": 1,
+  "additional_tracked_blocked_entry_count": 0,
+  "total_verified_entry_count": 9,
+  "superseded_extension_i_diagnostic_work_ids": [
+    "a4-PS-chopin-25-02-i",
+    "a4-chopin-25-02-wfp",
+    "letter-PS-chopin-25-02-i",
+    "letter-chopin-25-02-wfp"
+  ]
+}
