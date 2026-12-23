@@ -119,32 +119,32 @@ def plate_frame(plt, num: int, kicker: str, title: str, subtitle: str, interpret
     from matplotlib.lines import Line2D
     import textwrap
 
-    fig = plt.figure(figsize=(12.0, 8.8), dpi=150)
+    fig = plt.figure(figsize=(9.2, 6.75), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
     fig.add_artist(
         Line2D([0.035, 0.965], [0.955, 0.955], color=BERRY, lw=3.2, transform=fig.transFigure)
     )
-    fig.text(0.04, 0.912, kicker.upper(), color=BERRY, weight="bold", fontsize=11.5)
+    fig.text(0.04, 0.910, kicker.upper(), color=BERRY, weight="bold", fontsize=11.5)
     fig.text(
         0.96,
-        0.912,
+        0.910,
         f"{num:02d} / 04",
         ha="right",
         color=INK,
         fontsize=11.5,
         family="DejaVu Sans Mono",
     )
-    fig.text(0.04, 0.835, title, color=INK, weight="bold", fontsize=21)
-    fig.text(0.04, 0.792, subtitle, color=BERRY, fontsize=12.5)
+    fig.text(0.04, 0.832, title, color=INK, weight="bold", fontsize=21)
+    fig.text(0.04, 0.787, subtitle, color=BERRY, fontsize=12.5)
     fig.add_artist(
-        Line2D([0.04, 0.96], [0.162, 0.162], color=RULE, lw=1.0, transform=fig.transFigure)
+        Line2D([0.04, 0.96], [0.178, 0.178], color=RULE, lw=1.0, transform=fig.transFigure)
     )
-    fig.text(0.04, 0.132, "WHAT THIS SHOWS", color=BERRY, weight="bold", fontsize=10.5)
-    lines = textwrap.wrap(interpretation, width=92)
+    fig.text(0.04, 0.150, "WHAT THIS SHOWS", color=BERRY, weight="bold", fontsize=10.5)
+    lines = textwrap.wrap(interpretation, width=88)
     if len(lines) > 3:
         raise ValueError(f"Plate interpretation too long: {interpretation}")
     for i, line in enumerate(lines):
-        fig.text(0.04, 0.098 - i * 0.026, line, color=INK, fontsize=11.5)
+        fig.text(0.04, 0.112 - i * 0.031, line, color=INK, fontsize=11.5)
     return fig
 
 
@@ -185,14 +185,21 @@ def plate_1_and_2(which: int):
     fig.text(
         0.04,
         0.705,
-        f"n = {len(episodes)} performances × {count} directed forecasts per filter   ·   "
-        f"Switching − symmetric median = {diff:+.3f} ms (seed range {lo:+.3f} to {hi:+.3f} ms)",
-        fontsize=10.5,
+        f"n = {len(episodes)} performances × {count} directed forecasts per filter",
+        fontsize=10.0,
+        color=MUTED,
+    )
+    signed = lambda v: f"{v:+.3f}".replace("-", "−")
+    fig.text(
+        0.04,
+        0.676,
+        f"Switching − symmetric median = {signed(diff)} ms (seed range {signed(lo)} to {signed(hi)} ms)",
+        fontsize=10.0,
         color=MUTED,
     )
     fig.text(
         0.04,
-        0.676,
+        0.648,
         "Bars and diamonds: group medians · dots: individual performance medians",
         fontsize=9.5,
         color=MUTED,
@@ -272,7 +279,7 @@ def plate_3():
         3,
         kicker,
         title,
-        "Mean probability assigned to the simulated leader · cues visible vs masked · n = 10 paired performances per size",
+        "Mean probability on the simulated leader · cues visible vs masked · n = 10 paired per size",
         interpretation,
     )
     ax = fig.add_axes([0.115, 0.285, 0.80, 0.43])
@@ -394,7 +401,7 @@ def plate_4():
     ax.annotate(
         f"Beat {beats[peak_i]}: +{mean_vals[peak_i]:.1f} ms mean",
         xy=(beats[peak_i], mean_vals[peak_i]),
-        xytext=(beats[peak_i] + 0.55, mean_vals[peak_i] + 4),
+        xytext=(beats[peak_i] + 0.42, mean_vals[peak_i] + 7.0),
         arrowprops=dict(arrowstyle="-", color=INK, lw=0.9),
         fontsize=10.5,
         color=INK,
@@ -410,15 +417,15 @@ def plate_4():
     )
     rec = PILOT["summary_by_size"]["Quartet"]["recovery_beats"]
     ax.text(
-        0.55,
-        0.955,
+        0.59,
+        0.965,
         f"Impulse: +{PILOT['design']['impulse_ms']:.0f} ms on one voice at beat {impulse_beat}\n"
         f"Recovery criterion: {PILOT['design']['recovery_run']} consecutive beats ≤ {PILOT['design']['recovery_limit_ms']:.0f} ms\n"
         f"Median recovery latency: {statistics.median(rec):.0f} beats (range {min(rec):.0f}–{max(rec):.0f})",
         transform=ax.transAxes,
         va="top",
         ha="left",
-        fontsize=10.0,
+        fontsize=9.7,
         color=MUTED,
         linespacing=1.35,
     )
@@ -458,7 +465,7 @@ def plate_4():
 
 def panel_5():
     plt = style_mpl()
-    fig, ax = plt.subplots(figsize=(12.0, 6.6), dpi=150)
+    fig, ax = plt.subplots(figsize=(9.0, 4.95), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
     fig.subplots_adjust(left=0.10, right=0.96, top=0.72, bottom=0.23)
     by_size = ROBUST["outputs"]["by_size"]
@@ -515,10 +522,10 @@ def panel_5():
     fig.text(
         0.10,
         0.045,
-        f"Duet: cues lowered timing error in {d2['timing_error_improvements']}/{d2['performance_count']} performances "
-        f"(role probability higher in {d2['role_probability_gains']}/{d2['performance_count']}) · "
-        f"Quartet: {d4['timing_error_improvements']}/{d4['performance_count']} "
-        f"(role probability higher in {d4['role_probability_gains']}/{d4['performance_count']})",
+        f"Timing improved with cues: duet {d2['timing_error_improvements']}/{d2['performance_count']}, "
+        f"quartet {d4['timing_error_improvements']}/{d4['performance_count']} · "
+        f"role probability higher: {d2['role_probability_gains']}/{d2['performance_count']} and "
+        f"{d4['role_probability_gains']}/{d4['performance_count']} · n = 10 paired per size",
         fontsize=9.4,
         color=MUTED,
     )
@@ -528,9 +535,9 @@ def panel_5():
 
 def panel_6():
     plt = style_mpl()
-    fig, ax = plt.subplots(figsize=(12.0, 6.2), dpi=150)
+    fig, ax = plt.subplots(figsize=(9.0, 4.70), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
-    fig.subplots_adjust(left=0.16, right=0.69, top=0.78, bottom=0.20)
+    fig.subplots_adjust(left=0.14, right=0.63, top=0.76, bottom=0.22)
     rows = sorted([s for s in EXT["series"] if s["voices"] == 4], key=lambda s: s["offset_ms"])
     labels = [f"{int(r['offset_ms']):+d} ms" for r in rows]
     values = [r["mean_delta"]["mae_ms"] for r in rows]
@@ -544,14 +551,15 @@ def panel_6():
         color = BERRY if val > 0 else TEAL
         ax.errorbar([val], [i], xerr=[[val - lo], [hi - val]], fmt="o", color=color, ecolor=color, capsize=4, lw=2.2, ms=7)
         ax.scatter([val], [i], s=85, facecolor=color, edgecolor=PAPERWHITE, linewidth=1.2, zorder=4)
+        signed = lambda v: f"{v:+.3f}".replace("-", "−")
         ax.text(
-            1.035,
+            1.03,
             i,
-            f"{plus(val, 3)} ms [{plus(lo, 3)}, {plus(hi, 3)}]\nTiming better in {win}/{n_each} · role better in {rwin}/{n_each}",
+            f"{signed(val)} ms [{signed(lo)}, {signed(hi)}]\nTiming better {win}/{n_each} · role better {rwin}/{n_each}",
             transform=ax.get_yaxis_transform(),
             va="center",
             ha="left",
-            fontsize=9.8,
+            fontsize=9.4,
             color=INK,
             linespacing=1.35,
         )
@@ -571,9 +579,9 @@ def panel_6():
     ax.text(
         0.0,
         1.035,
-        "Leader phase target relative to followers; positive = higher error with cues; whiskers = 95% paired bootstrap intervals",
+        "Phase target relative to followers; positive = higher error with cues; whiskers: 95% paired bootstrap intervals",
         transform=ax.transAxes,
-        fontsize=10.0,
+        fontsize=9.8,
         color=MUTED,
         va="bottom",
     )
@@ -582,9 +590,9 @@ def panel_6():
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
     fig.text(
-        0.16,
+        0.14,
         0.055,
-        f"n = {n_each} paired synthetic quartet performances per phase; roles scored by categorical Brier loss, timing by mean absolute onset error",
+        f"n = {n_each} paired synthetic quartets per phase; roles scored by Brier loss, timing by mean absolute onset error",
         fontsize=9.6,
         color=MUTED,
     )
@@ -602,11 +610,11 @@ def panel_7():
     spread = [held["scores"][a] for a in arms]
     recovery = [held["recovery"][a] for a in arms]
     contrast = held["contrast"]
-    fig = plt.figure(figsize=(12.0, 6.6), dpi=150)
+    fig = plt.figure(figsize=(9.0, 5.4), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
-    fig.subplots_adjust(left=0.17, right=0.96, top=0.77, bottom=0.17, wspace=0.32)
-    ax1 = fig.add_axes([0.16, 0.24, 0.35, 0.52])
-    ax2 = fig.add_axes([0.60, 0.24, 0.34, 0.52])
+    fig.subplots_adjust(left=0.17, right=0.96, top=0.72, bottom=0.27, wspace=0.32)
+    ax1 = fig.add_axes([0.20, 0.27, 0.31, 0.45])
+    ax2 = fig.add_axes([0.575, 0.27, 0.345, 0.45])
     for ax, data, title, unit in (
         (ax1, spread, "A · Mean within-beat spread", "Milliseconds (lower is better)"),
         (ax2, recovery, "B · Recovery latency", "Beats after impulse (lower is better)"),
@@ -629,18 +637,19 @@ def panel_7():
         vals = [d["mean"] for d in data]
         maxv = max(v + 1.96 * d["se"] for v, d in zip(vals, data))
         ax.set_xlim(0, maxv * 1.30)
-    fig.text(0.04, 0.90, "Held-out performance · lossy quartet", fontsize=17, weight="bold", color=INK)
+    fig.text(0.04, 0.935, "Held-out performance · lossy quartet", fontsize=17, weight="bold", color=INK)
     fig.text(
         0.04,
-        0.845,
-        f"n = {n} matched synthetic worlds; bars show means, whiskers ±1.96 standard errors; paired contrast emission minus receipt",
+        0.878,
+        f"n = {n} matched synthetic worlds; bars: means; whiskers: ±1.96 SE; paired contrast emission minus receipt",
         fontsize=10.5,
         color=MUTED,
     )
+    mean_txt = format(contrast["mean"], ".5f").replace("-", "−")
     fig.text(
-        0.60,
-        0.055,
-        f"Spread: {contrast['mean']:.5f} ms (SE {contrast['se']:.5f})\n"
+        0.575,
+        0.045,
+        f"Spread: {mean_txt} ms (SE {contrast['se']:.5f})\n"
         f"{contrast['favorable']} favorable · {contrast['adverse']} adverse · {contrast['ties']} ties\n"
         "No censored recoveries in either arm",
         fontsize=10.0,
@@ -657,7 +666,7 @@ def panel_7():
 
 def paired():
     plt = style_mpl()
-    fig = plt.figure(figsize=(12.0, 7.6), dpi=150)
+    fig = plt.figure(figsize=(9.0, 6.3), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
     panels = [
         ("primary", PRIMARY, "A  Study I · tempo forecasting", "next-beat period error avoided (ms)"),
@@ -726,14 +735,14 @@ def paired():
     fig.text(
         0.035,
         0.925,
-        "Squares: initial paired studies (128 worlds per setting) · circles: independent validation (512 fresh labels per setting) · whiskers: ±1.96 paired SE",
+        "Squares: initial studies (128 worlds) · circles: independent validation (512 fresh labels) · whiskers: ±1.96 paired SE",
         fontsize=9.8,
         color=MUTED,
     )
     fig.text(
         0.035,
         0.025,
-        "Mechanism and stress reuse the same labels within each sample, so rows are paired rather than independent; Study I and Study II use different labels",
+        "Mechanism and stress reuse labels within each sample (rows paired, not independent); Study I and Study II use different labels.",
         fontsize=9.3,
         color=MUTED,
     )
@@ -743,7 +752,7 @@ def paired():
 
 def sensitivity():
     plt = style_mpl()
-    fig, axes = plt.subplots(1, 2, figsize=(12.0, 6.6), dpi=150)
+    fig, axes = plt.subplots(1, 2, figsize=(9.0, 5.2), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
     fig.subplots_adjust(left=0.085, right=0.94, top=0.76, bottom=0.22, wspace=0.34)
     datasets = [
@@ -786,7 +795,7 @@ def sensitivity():
             )
         ax.axhline(0, color=INK, lw=0.9)
         ax.set_xticks(x, [f"{v:g}" for v in levels], fontsize=10)
-        ax.set_xlim(-0.22, len(levels) - 0.28)
+        ax.set_xlim(-0.22, len(levels) - 0.16)
         ax.set_xlabel(xlabel, fontsize=11, labelpad=6)
         ax.set_ylabel(ylabel, fontsize=10.5, labelpad=6)
         ax.set_title(title, loc="left", fontsize=12.5, weight="bold", color=INK, pad=18)
@@ -794,30 +803,44 @@ def sensitivity():
         ax.set_axisbelow(True)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
-        ax.legend(
-            title=legend_title,
-            loc="center right" if "Period" in title else "lower right",
-            frameon=True,
-            facecolor=PAPERWHITE,
-            edgecolor=RULE,
-            fontsize=8.8,
-            title_fontsize=8.8,
-        )
+        if "Period" in title:
+            ax.legend(
+                title=legend_title,
+                loc="center right",
+                bbox_to_anchor=(0.985, 0.28),
+                frameon=True,
+                facecolor=PAPERWHITE,
+                edgecolor=RULE,
+                fontsize=8.8,
+                title_fontsize=8.8,
+            )
+        else:
+            ax.legend(
+                title=legend_title,
+                loc="lower right",
+                frameon=True,
+                facecolor=PAPERWHITE,
+                edgecolor=RULE,
+                fontsize=8.8,
+                title_fontsize=8.8,
+            )
         last_cells = {c["context"]: c for c in data["cells"] if c["value"] == levels[-1]}
         ctx0, ctx1 = data["contexts"]
         d0 = last_cells[ctx0]["within_context"]["delta"]
         d1 = last_cells[ctx1]["within_context"]["delta"]
         inter = data["interaction"]
+        name = "delay" if "Period" in title else "retention"
+        show = lambda v, fmt: format(v, fmt).replace("-", "−")
         lines = [
             f"n = {data['n']} shared public labels per cell",
             f"Endpoint change ({levels[0]:g} → {levels[-1]:g}):",
-            f"  {legend_title.lower()} {ctx0:g}: {d0[0]:.5g} (SE {d0[1]:.4g})",
-            f"  {legend_title.lower()} {ctx1:g}: {d1[0]:.5g} (SE {d1[1]:.4g})",
-            f"Paired interaction: {inter[0]:.5g} (SE {inter[1]:.4g}) {unit}",
+            f"  {name} {ctx0:g}: {show(d0[0], '.5g')} (SE {show(d0[1], '.4g')})",
+            f"  {name} {ctx1:g}: {show(d1[0], '.5g')} (SE {show(d1[1], '.4g')})",
+            f"Interaction: {show(inter[0], '.5g')} (SE {show(inter[1], '.4g')}) {unit}",
         ]
         ymin, ymax = ax.get_ylim()
         span = ymax - ymin
-        ax.set_ylim(ymin - span * 0.02, ymax + span * 0.48)
+        ax.set_ylim(ymin - span * 0.02, ymax + span * 0.62)
         ax.text(
             0.02,
             0.985,
@@ -825,17 +848,17 @@ def sensitivity():
             transform=ax.transAxes,
             va="top",
             ha="left",
-            fontsize=8.5,
+            fontsize=8.4,
             color=MUTED,
-            linespacing=1.36,
+            linespacing=1.30,
             bbox=dict(facecolor=PAPERWHITE, edgecolor="none", alpha=0.92, pad=1.5),
         )
     fig.text(0.04, 0.955, "Exploratory two-factor sensitivity grids", fontsize=15, weight="bold", color=INK)
     fig.text(
         0.04,
         0.915,
-        "Chosen after registered outcomes and reusing the 512 public labels · points are paired cell gains ±1 SE · positive favors the proposed rule",
-        fontsize=9.6,
+        "Chosen after registered outcomes and reusing the 512 public labels · paired cell gains ±1 SE · positive favors the proposed rule",
+        fontsize=9.4,
         color=MUTED,
     )
     fig.text(
@@ -851,7 +874,7 @@ def sensitivity():
 
 def replication():
     plt = style_mpl()
-    fig = plt.figure(figsize=(12.0, 7.6), dpi=150)
+    fig = plt.figure(figsize=(9.0, 6.3), dpi=210)
     fig.patch.set_facecolor(PAPERWHITE)
     n_labels = PUBLIC["studies"]["primary"]["phases"]["stress"]["n"]
     fig.text(
@@ -865,17 +888,17 @@ def replication():
     fig.text(
         0.04,
         0.918,
-        "Points: paired gains, whiskers ±1.96 paired SE; restored setting reuses the stress labels and restores one factor; primary estimate is stress gain",
+        "Points: paired gains, whiskers ±1.96 paired SE; restored reuses stress labels; primary estimate is stress gain",
         fontsize=9.5,
         color=MUTED,
     )
     specs = [
-        ("A · Study I · tempo forecasting", "Next-beat period error avoided (ms)", "primary", 0.605),
-        ("B · Study II · harmonic inference", "Wrong-key chord fraction avoided", "second", 0.115),
+        ("A · Study I · tempo forecasting", "Next-beat period error avoided (ms)", "primary", 0.62),
+        ("B · Study II · harmonic inference", "Wrong-key chord fraction avoided", "second", 0.17),
     ]
     for title, unit, key, bottom in specs:
         study = PUBLIC["studies"][key]
-        ax = fig.add_axes([0.17, bottom, 0.43, 0.205])
+        ax = fig.add_axes([0.15, bottom, 0.38, 0.195])
         phases = ["mechanism", "stress", "restored"]
         labels = ["Mechanism", "Stress (primary)", "Restored"]
         colors = [SLATE, BERRY, TEAL]
@@ -914,9 +937,9 @@ def replication():
         shift = study["shift"]
         rest = study["restoration"]
         fig.text(
-            0.17,
-            bottom - 0.075,
-            f"Stress − mechanism: {shift[0]:+.4g} (SE {shift[1]:.3g}) · Restoration − stress: {rest[0]:+.4g} (SE {rest[1]:.3g}) · changed ties: {study['phases']['stress']['changed_ties']}",
+            0.15,
+            bottom - 0.10,
+            f"Stress − mechanism: {format(shift[0], '+.4g').replace('-', '−')} (SE {shift[1]:.3g}) · Restoration − stress: {format(rest[0], '+.4g').replace('-', '−')} (SE {rest[1]:.3g}) · changed ties: {study['phases']['stress']['changed_ties']}",
             fontsize=8.8,
             color=MUTED,
         )
@@ -999,14 +1022,14 @@ def _errorbar(draw, x0, x1, y, color, width=5, cap=8):
 def design_flow():
     from PIL import Image, ImageDraw
 
-    W, H = 1920, 1024
+    W, H = 1920, 1080
     im = Image.new("RGB", (W, H), PAPERWHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 46, 1856, 50), fill=BERRY)
-    _text(d, (64, 82), "GNN  /  " + SPEC["series"].upper(), 26, BERRY, mono=True)
-    _text(d, (1856, 82), "PAPER " + SPEC["id"] + "  ·  " + EDITION["version"], 26, INK, mono=True, anchor="ra")
-    _text(d, (64, 132), "Design and evidence flow", 44, INK, bold=True)
-    _text(d, (64, 190), "Four synthetic evidence layers plus a closed-loop comparison; no human performance data", 21, MUTED)
+    _text(d, (64, 78), "GNN  /  " + SPEC["series"].upper(), 27, BERRY, mono=True)
+    _text(d, (1856, 78), "PAPER " + SPEC["id"] + "  ·  " + EDITION["version"], 27, INK, mono=True, anchor="ra")
+    _text(d, (64, 128), "Design and evidence flow", 48, INK, bold=True)
+    _text(d, (64, 188), "Four synthetic evidence layers plus a closed-loop comparison; no human performance data", 23, MUTED)
 
     n_seeds = len(PILOT["design"]["seeds"])
     n_voices = len(PILOT["design"]["voices"])
@@ -1040,12 +1063,12 @@ def design_flow():
         (
             64, SLATE, "Original development control",
             [
-                "Question: do switching leadership and role cues improve delayed forecasts?",
-                f"{n_perf} matched performances: {n_seeds} seeds × {n_voices} ensemble sizes (duets and quartets)",
-                f"{duet_fc} duet and {quartet_fc} quartet directed forecasts per performance",
-                f"Role probability with vs without cues: {dec(duet['mean_true_role_probability_with_cues'], 3)} vs {dec(duet['mean_true_role_probability_masked'], 3)} in duets; "
-                f"{dec(quartet['mean_true_role_probability_with_cues'], 3)} vs {dec(quartet['mean_true_role_probability_masked'], 3)} in quartets",
-                f"Timing contrast, switching minus symmetric: {dec(duet['median_paired_switching_minus_symmetric_ms'], 3, True)} ms (duet), "
+                "Question: do switching filters and role cues improve forecasts?",
+                f"{n_perf} matched performances: {n_seeds} seeds × {n_voices} ensemble sizes",
+                f"{duet_fc} duet and {quartet_fc} quartet directed forecasts each",
+                f"Leader probability with vs without cues: {dec(duet['mean_true_role_probability_with_cues'], 3)} vs {dec(duet['mean_true_role_probability_masked'], 3)} (duet); "
+                f"{dec(quartet['mean_true_role_probability_with_cues'], 3)} vs {dec(quartet['mean_true_role_probability_masked'], 3)} (quartet)",
+                f"Switching − symmetric: {dec(duet['median_paired_switching_minus_symmetric_ms'], 3, True)} ms (duet), "
                 f"{dec(quartet['median_paired_switching_minus_symmetric_ms'], 3, True)} ms (quartet)",
             ],
         ),
@@ -1070,49 +1093,49 @@ def design_flow():
         (
             1432, BERRY, "Preregistered replication",
             [
-                "Protocols and scoring rules committed before labels",
+                "Protocol and scoring rules committed before labels",
                 f"{pub_n} fresh labels per study",
                 "Mechanism / stress / restored (one factor)",
-                f"Primary stress gains: Study I {dec(pi[0], 4)} ms (SE {dec(pi[1], 4)}); Study II {dec(pii[0], 4)} (SE {dec(pii[1], 4)})",
+                f"Stress gains: Study I {dec(pi[0], 4)} ms (SE {dec(pi[1], 5)}); Study II {dec(pii[0], 4)} (SE {dec(pii[1], 6)})",
             ],
         ),
     ]
-    y0, y1 = 230, 660
+    y0, y1 = 236, 672
     width = 424
     for idx, (x, color, head, items) in enumerate(cols):
         _rounded(d, (x, y0, x + width, y1), 22, fill=PAPERWHITE, outline=color, width=5 if idx == 3 else 3)
         d.rounded_rectangle((x, y0, x + width, y0 + 58), radius=20, fill=color)
         d.rectangle((x, y0 + 38, x + width, y0 + 58), fill=color)
-        _text(d, (x + 20, y0 + 12), head, 23, PAPERWHITE, bold=True, width=width - 40)
-        cy = y0 + 78
+        _text(d, (x + 20, y0 + 12), head, 24, PAPERWHITE, bold=True, width=width - 40)
+        cy = y0 + 80
         for item in items:
-            cy = _paragraph(d, (x + 20, cy), item, 17, width - 40, color=INK, line_gap=1.27) + 8
+            cy = _paragraph(d, (x + 20, cy), item, 20, width - 40, color=INK, line_gap=1.28) + 10
         if cy > y1 - 8:
             raise ValueError(f"Design-flow column overflows: {head} ({cy} > {y1})")
         if idx < 3:
             _arrow(d, (x + width + 6, (y0 + y1) // 2), (x + width + 28, (y0 + y1) // 2), color, width=5)
-    by0, by1 = 712, 928
+    by0, by1 = 716, 966
     _rounded(d, (64, by0, 940, by1), 20, fill=PAPERWHITE, outline=SLATE, width=3)
-    _text(d, (88, by0 + 18), "Closed-loop generative validation", 24, SLATE, bold=True)
+    _text(d, (88, by0 + 18), "Closed-loop generative validation", 26, SLATE, bold=True)
     _paragraph(
         d,
-        (88, by0 + 58),
+        (88, by0 + 62),
         f"{gen_beats} beats; fixed playback versus receipt-dated and emission-dated control; {gen_dev} development and {gen_held} held-out worlds. "
         f"Held-out spread {dec(fixed_sp, 3)} (fixed) vs {dec(del_sp, 3)} / {dec(em_sp, 3)} ms (receipt / emission); "
         f"recovery latency {dec(del_rec, 2)} / {dec(em_rec, 2)} beats. Small spread change; no point-forecast or recovery gain.",
-        17,
+        20,
         820,
         color=INK,
         line_gap=1.30,
     )
     _rounded(d, (1000, by0, 1856, by1), 20, fill=PAPERWHITE, outline=ORANGE, width=3)
-    _text(d, (1024, by0 + 18), "Exploratory sensitivity (post hoc)", 24, ORANGE, bold=True)
+    _text(d, (1024, by0 + 18), "Exploratory sensitivity (post hoc)", 26, ORANGE, bold=True)
     _paragraph(
         d,
-        (1024, by0 + 58),
+        (1024, by0 + 62),
         f"Chosen after registered outcomes; reuses the {pub_n} public labels. Grids: cue loss × late delay, note error × retention; "
         "omission counts and recovery trade-off. Descriptive only; no independent replication and no multiplicity correction.",
-        17,
+        20,
         808,
         color=INK,
         line_gap=1.30,
@@ -1121,9 +1144,9 @@ def design_flow():
     _arrow(d, (1644, y1 + 6), (1644, by0 - 6), BERRY, width=4)
     _text(
         d,
-        (64, 974),
+        (64, 1018),
         "All simulations are synthetic; evidence files and generator commands are mapped in the Reproducibility chapter.",
-        17,
+        21,
         MUTED,
     )
     im.save(FIG / "design-flow.png")
@@ -1136,29 +1159,29 @@ def cover():
     im = Image.new("RGB", (W, H), PAPERWHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 46, 1856, 51), fill=BERRY)
-    _text(d, (64, 82), "GNN  /  " + SPEC["series"].upper(), 25, BERRY, mono=True)
-    _text(d, (1856, 82), "PAPER " + SPEC["id"] + "  ·  " + EDITION["version"], 25, INK, mono=True, anchor="ra")
-    _text(d, (64, 146), "Should a late cue be dated", 52, INK, bold=True)
-    _text(d, (64, 212), "at emission or at arrival?", 52, INK, bold=True)
+    _text(d, (64, 82), "GNN  /  " + SPEC["series"].upper(), 27, BERRY, mono=True)
+    _text(d, (1856, 82), "PAPER " + SPEC["id"] + "  ·  " + EDITION["version"], 27, INK, mono=True, anchor="ra")
+    _text(d, (64, 142), "Should a late cue be dated", 54, INK, bold=True)
+    _text(d, (64, 210), "at emission or at arrival?", 54, INK, bold=True)
     _text(
         d,
-        (64, 290),
+        (64, 292),
         "Two preregistered synthetic studies on timing and tonal inference in changing ensembles",
-        23,
+        25,
         MUTED,
     )
-    cx0, cy0, cx1, cy1 = 64, 350, 790, 1000
+    cx0, cy0, cx1, cy1 = 64, 350, 790, 1010
     _rounded(d, (cx0, cy0, cx1, cy1), 24, fill=PAPERWHITE, outline=BERRY, width=3)
-    _text(d, (cx0 + 28, cy0 + 22), "The mechanism", 26, BERRY, bold=True)
-    _text(d, (cx0 + 28, cy0 + 64), "Cue age: weight delivered reports by elapsed beats", 17, INK)
+    _text(d, (cx0 + 28, cy0 + 22), "The mechanism", 30, BERRY, bold=True)
+    _text(d, (cx0 + 28, cy0 + 68), "Cue age: weight delivered reports by elapsed beats", 21, INK)
     tick_xs = [cx0 + 150 + k * 90 for k in range(7)]
-    y_emit, y_deliv = cy0 + 152, cy0 + 244
-    _text(d, (cx0 + 28, y_emit), "emission", 13, MUTED, anchor="lm")
-    _text(d, (cx0 + 28, y_deliv), "delivery", 13, MUTED, anchor="lm")
+    y_emit, y_deliv = cy0 + 162, cy0 + 264
+    _text(d, (cx0 + 28, y_emit), "emission", 18, MUTED, anchor="lm")
+    _text(d, (cx0 + 28, y_deliv), "delivery", 18, MUTED, anchor="lm")
     for k, x in enumerate(tick_xs):
         d.line((x, y_emit - 14, x, y_emit + 14), fill=SLATE_LIGHT, width=2)
         d.line((x, y_deliv - 14, x, y_deliv + 14), fill=SLATE_LIGHT, width=2)
-        _text(d, (x, y_emit - 40), str(k + 1), 13, MUTED, mono=True, anchor="ma")
+        _text(d, (x, y_emit - 44), str(k + 1), 16, MUTED, mono=True, anchor="ma")
     ex = tick_xs[1]
     dx = tick_xs[4]
     mid_y = (y_emit + y_deliv) // 2
@@ -1167,16 +1190,16 @@ def cover():
     d.line((ex, y_emit + 13, ex, mid_y), fill=SLATE_LIGHT, width=2)
     d.line((ex, mid_y, dx, mid_y), fill=SLATE_LIGHT, width=2)
     d.line((dx, mid_y, dx, y_deliv - 13), fill=SLATE_LIGHT, width=2)
-    _text(d, ((ex + dx) // 2, mid_y - 25), "delay (beats)", 13, MUTED, anchor="ma")
-    _text(d, (cx0 + 28, cy0 + 300), "emission recency: λ^(t − s)", 17, BERRY, bold=True)
-    _text(d, (cx0 + 356, cy0 + 300), "delivery recency: λ^(t − d)", 17, SLATE, bold=True)
-    d.line((cx0 + 28, cy0 + 340, cx1 - 28, cy0 + 340), fill=RULE, width=2)
-    _text(d, (cx0 + 28, cy0 + 358), "Memory: discount older chord evidence", 17, INK)
-    _text(d, (cx0 + 28, cy0 + 390), "cumulative (λ = 1) keeps old-key mass", 14, MUTED)
-    _text(d, (cx0 + 28, cy0 + 416), "adaptive (λ < 1) lets the new key catch up", 14, MUTED)
-    ax0, ay0, aw, ah = cx0 + 28, cy0 + 474, 666, 140
-    _text(d, (ax0, ay0 - 24), "cumulative key score", 13, SLATE, bold=True)
-    _text(d, (ax0 + aw, ay0 - 24), "adaptive key score", 13, BERRY, bold=True, anchor="ra")
+    _text(d, ((ex + dx) // 2, mid_y - 28), "delay (beats)", 16, MUTED, anchor="ma")
+    _text(d, (cx0 + 28, cy0 + 318), "emission recency: λ^(t − s)", 20, BERRY, bold=True)
+    _text(d, (cx0 + 384, cy0 + 318), "delivery recency: λ^(t − d)", 20, SLATE, bold=True)
+    d.line((cx0 + 28, cy0 + 358, cx1 - 28, cy0 + 358), fill=RULE, width=2)
+    _text(d, (cx0 + 28, cy0 + 376), "Memory: discount older chord evidence", 21, INK)
+    _text(d, (cx0 + 28, cy0 + 412), "cumulative (λ = 1) keeps old-key mass", 19, MUTED)
+    _text(d, (cx0 + 28, cy0 + 442), "adaptive (λ < 1) lets the new key catch up", 19, MUTED)
+    ax0, ay0, aw, ah = cx0 + 28, cy0 + 500, 666, 132
+    _text(d, (ax0, ay0 - 28), "cumulative key score", 16, SLATE, bold=True)
+    _text(d, (ax0 + aw, ay0 - 28), "adaptive key score", 16, BERRY, bold=True, anchor="ra")
     d.rectangle((ax0, ay0, ax0 + aw, ay0 + ah), outline=RULE, width=2)
     d.line((ax0, ay0 + ah, ax0 + aw, ay0 + ah), fill=RULE, width=2)
     pts_old, pts_new = [], []
@@ -1189,54 +1212,54 @@ def cover():
         pts_new.append((x, ay0 + ah - 12 - new_e * (ah - 24)))
     xmod = ax0 + 12 + 0.5 * (aw - 24)
     d.line((xmod, ay0 + 8, xmod, ay0 + ah - 8), fill=SLATE_LIGHT, width=2)
-    _text(d, (xmod + 8, ay0 + 6), "modulation", 12, MUTED)
+    _text(d, (xmod + 8, ay0 + 6), "modulation", 15, MUTED)
     d.line(pts_old, fill=SLATE, width=4)
     d.line(pts_new, fill=BERRY, width=4)
 
     rx0, rx1 = 840, 1856
     stress_i = PUBLIC["studies"]["primary"]["phases"]["stress"]["gain"]
     stress_ii = PUBLIC["studies"]["second"]["phases"]["stress"]["gain"]
-    _text(d, (rx0, 352), "Primary stress gains", 29, INK, bold=True)
-    _text(d, (rx0, 392), f"{PUBLIC['studies']['primary']['phases']['stress']['n']} paired synthetic worlds per study · whiskers ±1.96 paired SE", 17, MUTED)
-    sy = 488
-    _text(d, (rx0, 440), "Study I · next-beat period error avoided (ms)", 20, BERRY, bold=True)
+    _text(d, (rx0, 350), "Primary stress gains", 32, INK, bold=True)
+    _text(d, (rx0, 396), f"{PUBLIC['studies']['primary']['phases']['stress']['n']} paired synthetic worlds per study · whiskers ±1.96 paired SE", 19, MUTED)
+    sy = 500
+    _text(d, (rx0, 448), "Study I · next-beat period error avoided (ms)", 22, BERRY, bold=True)
     rows = [
         ("Mechanism", PUBLIC["studies"]["primary"]["phases"]["mechanism"]["gain"], SLATE),
         ("Stress (primary)", stress_i, BERRY),
     ]
-    scale_x0, scale_x1 = rx0 + 180, rx1 - 250
+    scale_x0, scale_x1 = rx0 + 196, rx1 - 270
     max_i = 1.0
     for j, (label, gain, color) in enumerate(rows):
-        y = sy + j * 84
-        _text(d, (rx0, y - 14), label, 19, INK)
+        y = sy + j * 90
+        _text(d, (rx0, y - 14), label, 21, INK)
         xv = scale_x0 + (gain[0] / max_i) * (scale_x1 - scale_x0)
         d.line((scale_x0, y, scale_x1, y), fill=RULE, width=2)
         _errorbar(d, xv - 1.96 * gain[1] / max_i * (scale_x1 - scale_x0), xv + 1.96 * gain[1] / max_i * (scale_x1 - scale_x0), y, color, width=4, cap=8)
         d.ellipse((xv - 11, y - 11, xv + 11, y + 11), fill=color)
-        _text(d, (rx1, y - 15), f"{gain[0]:.4f} ms", 22, color, bold=True, anchor="ra")
-        _text(d, (rx1, y + 13), f"SE {gain[1]:.5g}", 15, MUTED, anchor="ra")
-    d.line((scale_x0, sy - 28, scale_x0, sy + 84 + 20), fill=INK, width=1)
-    _text(d, (scale_x0, sy + 84 + 28), "0", 14, MUTED, anchor="ma")
-    sy2 = 720
-    _text(d, (rx0, 660), "Study II · wrong-key chord fraction avoided", 20, BERRY, bold=True)
+        _text(d, (rx1, y - 18), f"{gain[0]:.4f} ms", 25, color, bold=True, anchor="ra")
+        _text(d, (rx1, y + 16), f"SE {gain[1]:.5f}", 18, MUTED, anchor="ra")
+    d.line((scale_x0, sy - 28, scale_x0, sy + 90 + 22), fill=INK, width=1)
+    _text(d, (scale_x0, sy + 90 + 30), "0", 16, MUTED, anchor="ma")
+    sy2 = 742
+    _text(d, (rx0, 684), "Study II · wrong-key chord fraction avoided", 22, BERRY, bold=True)
     rows2 = [
         ("Mechanism", PUBLIC["studies"]["second"]["phases"]["mechanism"]["gain"], SLATE),
         ("Stress (primary)", stress_ii, BERRY),
     ]
-    scale_x0b, scale_x1b = rx0 + 180, rx1 - 250
+    scale_x0b, scale_x1b = rx0 + 196, rx1 - 270
     max_ii = 0.30
     for j, (label, gain, color) in enumerate(rows2):
-        y = sy2 + j * 84
-        _text(d, (rx0, y - 14), label, 19, INK)
+        y = sy2 + j * 90
+        _text(d, (rx0, y - 14), label, 21, INK)
         xv = scale_x0b + (gain[0] / max_ii) * (scale_x1b - scale_x0b)
         d.line((scale_x0b, y, scale_x1b, y), fill=RULE, width=2)
         _errorbar(d, xv - 1.96 * gain[1] / max_ii * (scale_x1b - scale_x0b), xv + 1.96 * gain[1] / max_ii * (scale_x1b - scale_x0b), y, color, width=4, cap=8)
         d.ellipse((xv - 11, y - 11, xv + 11, y + 11), fill=color)
-        _text(d, (rx1, y - 15), f"{gain[0]:.4f}", 22, color, bold=True, anchor="ra")
-        _text(d, (rx1, y + 13), f"SE {gain[1]:.4g}", 15, MUTED, anchor="ra")
-    d.line((scale_x0b, sy2 - 28, scale_x0b, sy2 + 84 + 20), fill=INK, width=1)
-    _text(d, (scale_x0b, sy2 + 84 + 28), "0", 14, MUTED, anchor="ma")
-    cards_y0, cards_y1 = 1018, 1166
+        _text(d, (rx1, y - 18), f"{gain[0]:.4f}", 25, color, bold=True, anchor="ra")
+        _text(d, (rx1, y + 16), f"SE {gain[1]:.4g}", 18, MUTED, anchor="ra")
+    d.line((scale_x0b, sy2 - 28, scale_x0b, sy2 + 90 + 22), fill=INK, width=1)
+    _text(d, (scale_x0b, sy2 + 90 + 30), "0", 16, MUTED, anchor="ma")
+    cards_y0, cards_y1 = 1016, 1176
     pub_i = PUBLIC["studies"]["primary"]["phases"]["stress"]
     pub_ii = PUBLIC["studies"]["second"]["phases"]["stress"]
     val_i = VALID["primary"]["phases"]["stress"]["gain"]
@@ -1245,37 +1268,41 @@ def cover():
         (
             64, 596,
             f"{pub_i['gain'][0]:.4f} ms",
-            f"Period error avoided · stress · SE {pub_i['gain'][1]:.5g} · "
-            f"{pub_i['wins']} W / {pub_i['losses']} L / {pub_i['ties']} T",
-            f"Preregistered prospective replication · {pub_i['n']} paired worlds",
+            f"Period error avoided · stress · SE {pub_i['gain'][1]:.5g}",
+            f"{pub_i['wins']} wins · {pub_i['losses']} losses · {pub_i['ties']} ties",
+            f"Preregistered replication · {pub_i['n']} paired worlds",
         ),
         (
             646, 1178,
             f"{pub_ii['gain'][0]:.4f}",
-            f"Wrong-key fraction avoided · stress · SE {pub_ii['gain'][1]:.4g} · "
-            f"{pub_ii['wins']} W / {pub_ii['ties']} T / {pub_ii['losses']} L",
-            f"Preregistered prospective replication · {pub_ii['n']} paired worlds",
+            "Wrong-key fraction avoided · stress",
+            f"SE {pub_ii['gain'][1]:.4g} · {pub_ii['wins']} W / {pub_ii['ties']} T / {pub_ii['losses']} L",
+            f"Preregistered replication · {pub_ii['n']} paired worlds",
         ),
         (
             1228, 1856,
             f"{val_i[0]:.4f} ms / {val_ii[0]:.4g}",
-            f"Independent validation stress gains · SE {val_i[1]:.5g} / {val_ii[1]:.4g}",
-            f"Independent validation · {VALID['primary']['phases']['stress']['n']} fresh paired labels per study",
+            "Independent validation stress gains",
+            f"SE {val_i[1]:.5g} / {val_ii[1]:.4g}",
+            f"{VALID['primary']['phases']['stress']['n']} fresh paired labels per study",
         ),
     ]
-    for x0, x1, big, sub, sub2 in cards:
+    for x0, x1, big, sub, sub2, sub3 in cards:
         _rounded(d, (x0, cards_y0, x1, cards_y1), 18, fill=PAPERWHITE, outline=RULE, width=2)
-        _text(d, (x0 + 20, cards_y0 + 10), big, 38, BERRY, bold=True, width=x1 - x0 - 40)
-        _text(d, (x0 + 20, cards_y0 + 84), sub, 15, INK, width=x1 - x0 - 40)
-        _text(d, (x0 + 20, cards_y0 + 111), sub2, 14, MUTED, width=x1 - x0 - 40)
+        _text(d, (x0 + 20, cards_y0 + 10), big, 40, BERRY, bold=True, width=x1 - x0 - 40)
+        _text(d, (x0 + 20, cards_y0 + 66), sub, 19, INK, width=x1 - x0 - 40)
+        _text(d, (x0 + 20, cards_y0 + 94), sub2, 18, INK, width=x1 - x0 - 40)
+        _text(d, (x0 + 20, cards_y0 + 122), sub3, 17, MUTED, width=x1 - x0 - 40)
     _text(
         d,
-        (64, 1194),
+        (64, 1200),
         "Synthetic simulations only · no human performance data · source: evidence/public-summary.json, evidence/validation-summary.json",
-        14,
+        17,
         MUTED,
     )
     im.save(FIG / "cover.png")
+
+
 # ---------------------------------------------------------------------------
 # Registry, config and main
 # ---------------------------------------------------------------------------
