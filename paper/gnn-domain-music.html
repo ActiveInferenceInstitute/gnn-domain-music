@@ -187,6 +187,71 @@ ensembles</title>
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode, :not(pre) > code.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
     /* CSS for citations */
     div.csl-bib-body { }
     div.csl-entry {
@@ -974,6 +1039,86 @@ access</a></li>
 id="toc-authorship-and-ai-assistance"><span
 class="toc-section-number">10.9</span> Authorship and AI
 assistance</a></li>
+</ul></li>
+<li><a href="#disambiguating-tempo-entrances-that-share-a-score-phase"
+id="toc-disambiguating-tempo-entrances-that-share-a-score-phase"><span
+class="toc-section-number">11</span> Disambiguating tempo entrances that
+share a score phase</a>
+<ul>
+<li><a href="#cue-and-test" id="toc-cue-and-test"><span
+class="toc-section-number">11.1</span> Cue and test</a></li>
+<li><a href="#reproduction" id="toc-reproduction"><span
+class="toc-section-number">11.2</span> Reproduction</a></li>
+<li><a href="#references" id="toc-references"><span
+class="toc-section-number">11.3</span> References</a></li>
+</ul></li>
+<li><a href="#handoff-for-continuing-the-gnn-music-timing-studies"
+id="toc-handoff-for-continuing-the-gnn-music-timing-studies"><span
+class="toc-section-number">12</span> Handoff for continuing the GNN
+music timing studies</a>
+<ul>
+<li><a href="#working-context" id="toc-working-context"><span
+class="toc-section-number">12.1</span> Working context</a></li>
+<li><a href="#model-and-artifact-map"
+id="toc-model-and-artifact-map"><span
+class="toc-section-number">12.2</span> Model and artifact map</a></li>
+<li><a href="#from-score-to-matrix-to-midi"
+id="toc-from-score-to-matrix-to-midi"><span
+class="toc-section-number">12.3</span> From score to matrix to
+MIDI</a></li>
+<li><a href="#numerical-finding-and-protocol-amendment"
+id="toc-numerical-finding-and-protocol-amendment"><span
+class="toc-section-number">12.4</span> Numerical finding and protocol
+amendment</a></li>
+<li><a href="#reproduce" id="toc-reproduce"><span
+class="toc-section-number">12.5</span> Reproduce</a></li>
+<li><a href="#historical-comparisons-to-protect"
+id="toc-historical-comparisons-to-protect"><span
+class="toc-section-number">12.6</span> Historical comparisons to
+protect</a></li>
+<li><a href="#recommended-next-experiments"
+id="toc-recommended-next-experiments"><span
+class="toc-section-number">12.7</span> Recommended next
+experiments</a></li>
+</ul></li>
+<li><a href="#timing-aliases-two-bars-apart"
+id="toc-timing-aliases-two-bars-apart"><span
+class="toc-section-number">13</span> Timing aliases two bars apart</a>
+<ul>
+<li><a href="#evidence-and-inference"
+id="toc-evidence-and-inference"><span
+class="toc-section-number">13.1</span> Evidence and inference</a></li>
+<li><a href="#frozen-benchmark-and-native-audition"
+id="toc-frozen-benchmark-and-native-audition"><span
+class="toc-section-number">13.2</span> Frozen benchmark and native
+audition</a></li>
+</ul></li>
+<li><a href="#recovering-tempo-cuts-off-the-quarter-grid"
+id="toc-recovering-tempo-cuts-off-the-quarter-grid"><span
+class="toc-section-number">14</span> Recovering tempo cuts off the
+quarter grid</a>
+<ul>
+<li><a href="#experimental-design" id="toc-experimental-design"><span
+class="toc-section-number">14.1</span> Experimental design</a></li>
+<li><a href="#reproduction-1" id="toc-reproduction-1"><span
+class="toc-section-number">14.2</span> Reproduction</a></li>
+<li><a href="#references-1" id="toc-references-1"><span
+class="toc-section-number">14.3</span> References</a></li>
+</ul></li>
+<li><a href="#timing-aliases-one-full-bar-apart"
+id="toc-timing-aliases-one-full-bar-apart"><span
+class="toc-section-number">15</span> Timing aliases one full bar
+apart</a>
+<ul>
+<li><a href="#coordinate-and-native-comparison"
+id="toc-coordinate-and-native-comparison"><span
+class="toc-section-number">15.1</span> Coordinate and native
+comparison</a></li>
+<li><a href="#frozen-benchmark" id="toc-frozen-benchmark"><span
+class="toc-section-number">15.2</span> Frozen benchmark</a></li>
+<li><a href="#reproduce-and-audition"
+id="toc-reproduce-and-audition"><span
+class="toc-section-number">15.3</span> Reproduce and audition</a></li>
 </ul></li>
 </ul>
 </nav>
@@ -3718,6 +3863,742 @@ assistance</h2>
 code, numerical analysis, formalization, literature review, figures and
 writing. This is a preprint. The computational checks do not constitute
 independent peer review.</p>
+
+<hr />
+
+<h1 data-number="11"
+id="disambiguating-tempo-entrances-that-share-a-score-phase"><span
+class="header-section-number">11</span> Disambiguating tempo entrances
+that share a score phase</h1>
+<p>Quarter-note phase repeats. Two legal entrances can both start on the
+quarter grid even after the publisher’s tempo order and dwell lengths
+are given. This extension of the frozen off-quarter study compares a
+quarter-phase arm with a bar-cycle arm on fresh publisher MIDI.</p>
+<h2 data-number="11.1" id="cue-and-test"><span
+class="header-section-number">11.1</span> Cue and test</h2>
+<p>The <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/models/bar_phase.gnn.md">bar-phase
+GNN</a> keeps the ordered state space, deterministic dwell, MIDI mask,
+capped notes and meter and native transition. The bar arm additionally
+restricts first entry to a source-derived phase in the witnessed meter
+cycle.</p>
+<p>The source verifier sums the registered explicit playback spacers and
+preroll, checks the tempo directives and meter, and retains the
+remainder modulo the verified cycle. For a sequence split across named
+LilyPond voices, it checks the literal composition order before summing
+their prefixes. The excerpt offset places the absolute MIDI-clock
+residue on the local grid. Here bar phase refers to a recurring position
+in that clock. It does not require a printed or perceived downbeat.</p>
+<p>The fresh publisher editions are <a
+href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1584">Suleika
+I, D. 720</a> and <a
+href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1558">Der
+Musensohn, D. 764</a>. The two notated meters are 3/4 and 6/8. Each
+yields a three-quarter cycle. The six prospectively enrolled masks
+retain two or three quarter-legal entrances. Their fixed dwells are not
+randomized. See the <a
+href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/real_midi/bar_phase_challenge/README.md">corpus receipt</a>
+and <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/bar-phase-protocol.json">frozen
+inputs</a>.</p>
+<p>As in the earlier study, every selected mask leaves a single start
+after the longer constraint. Full-bar-separated aliases can still
+satisfy both phases. The non-native structural test retains two such
+aliases. Repeated masks of a fixed score passage do not create
+independent observations. See <a
+href="https://doi.org/10.1111/j.1467-9868.2007.00593.x">Field and
+Welsh</a> for the general clustering issue.</p>
+<h2 data-number="11.2" id="reproduction"><span
+class="header-section-number">11.2</span> Reproduction</h2>
+<p>Install the <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/playback/README.md">playable
+environment</a> and Mido. From the repository root, compile the
+registered constraints, run the native ablation and regenerate
+descriptive statistics.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.bar_phase_benchmark /tmp/music-bar-check <span class="at">--preflight</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.bar_phase_benchmark /tmp/music-bar-fresh</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.offquarter_statistics /tmp/music-bar-fresh/benchmark.json /tmp/music-bar-fresh</span></code></pre></div>
+<p>Open <code>listen.html</code> to compare <strong>Score-phase
+timing</strong> and <strong>Bar-phase timing</strong>. The manuscript
+release adds candidate and posterior plots, cut residuals, score-level
+denominators and a playable panel. Every take includes editable
+MIDI.</p>
+<h2 data-number="11.3" id="references"><span
+class="header-section-number">11.3</span> References</h2>
+<ul>
+<li><a
+href="https://lilypond.org/doc/v2.27/Documentation/notation/displaying-rhythms.html">LilyPond
+displays of rhythm, including pickup declarations</a>.</li>
+<li><a href="https://doi.org/10.1155/2023/6601690">RxInfer reactive
+message passing</a>.</li>
+<li><a href="https://doi.org/10.1109/18.910572">Factor graphs and the
+sum-product algorithm</a>.</li>
+<li><a
+href="https://archives.ismir.net/ismir2014/paper/000320.pdf">mir_eval
+and transparent MIR evaluation</a>.</li>
+</ul>
+
+<hr />
+
+<h1 data-number="12"
+id="handoff-for-continuing-the-gnn-music-timing-studies"><span
+class="header-section-number">12</span> Handoff for continuing the GNN
+music timing studies</h1>
+<p>Start with the eight-bar study receipt, the four-bar replay, and one
+playable trial. Reproduce the frozen comparison before choosing a new
+cue or opening a new held-out score. This handoff describes the
+contracts to preserve, the first verification steps, and experiments
+that can distinguish additional score information from better
+inference.</p>
+<h2 data-number="12.1" id="working-context"><span
+class="header-section-number">12.1</span> Working context</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Item</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maintained repository</td>
+<td><code>/Volumes/GitVault/Local/worktrees/ActiveInferenceInstitute-gnn-domain-music-playable-midi</code></td>
+</tr>
+<tr>
+<td>Work branch when the study began</td>
+<td><code>codex/playable-rxinfer-midi</code></td>
+</tr>
+<tr>
+<td>Four-bar baseline revision</td>
+<td><code>60d75d9</code></td>
+</tr>
+<tr>
+<td>Local study workspace</td>
+<td><code>/Users/4d/Documents/Codex/2026-12-19/rev</code></td>
+</tr>
+<tr>
+<td>Portable release</td>
+<td><code>outputs/gnn-domain-music-eight-bar-study.zip</code> in the
+study workspace</td>
+</tr>
+<tr>
+<td>Generated study</td>
+<td><code>outputs/eight-bar-study/</code> in the study workspace</td>
+</tr>
+<tr>
+<td>Working scripts and receipts</td>
+<td><code>work/</code> in the study workspace</td>
+</tr>
+</tbody>
+</table></div>
+<p>Record the exact eight-bar candidate revision from the delivered
+verification receipt. Keep candidate identity, frozen-input identity,
+and rendered artifact identity separate. A source commit can precede the
+printable PDF and archive, and an archive can contain an input-hash
+manifest alongside files generated afterward. Start with
+<code>git status --short --branch</code> and check the linked worktree
+before writing. Follow <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/AGENTS.md">repository
+instructions</a>, the <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/docs/HANDOFF.md">contribution guide</a>,
+and the <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/docs/manuscript/AGENTS.md">manuscript instructions</a>. For writes to
+GitVault use the repository lease and restrict staging to the study’s
+owned paths. Preserve the baseline revision and all public protocol
+receipts. Use the project’s reviewed workflow for future integration,
+deployment or worktree retirement.</p>
+<h2 data-number="12.2" id="model-and-artifact-map"><span
+class="header-section-number">12.2</span> Model and artifact map</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Path relative to the repository</th>
+<th>What to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>coupled_midi/models/eight_bar.gnn.md</code></td>
+<td>Graph, ordered tempo states, transition, source phase input, and
+first-entry emission constraint.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/eight_bar.py</code></td>
+<td>GNN contract checks, publisher coordinate reduction, local phase
+conversion, gate, native packet, and trace metadata. Inspect
+<code>eight_bar_source.py</code> for edition-specific source
+validation.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/eight_bar_benchmark.py</code></td>
+<td>Pair assembly, prospective geometry checks, frozen dependencies,
+native call, score extraction, MIDI export, and statistics.</td>
+</tr>
+<tr>
+<td><code>real_midi/eight_bar_challenge/</code></td>
+<td>Publisher provenance, MIDI and score-source bytes, excerpt clocks,
+proof lines, and mask enrollment.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/eight-bar-protocol.json</code></td>
+<td>Frozen inputs, parent protocol identity, selection criteria, and
+held-out seeds.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/eight_bar_infer.jl</code></td>
+<td>RxInfer rules for known matrix transitions and categorical products
+that preserve literal zeros. Both fresh arms use this worker.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/four_bar.py</code>,
+<code>four_bar_benchmark.py</code></td>
+<td>Immediate comparator and its historical study receipt. Keep its
+frozen source bytes intact.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/score_translation.py</code>,
+<code>score_matrix_view.py</code></td>
+<td>How score and observation metadata reach the matrix and notation
+views. The historical freeze pins
+<code>score_translation.py</code>.</td>
+</tr>
+<tr>
+<td><code>coupled_midi/matrix_dashboard.py</code>,
+<code>phase_evidence_dashboard.py</code></td>
+<td>Assembly of offline score, matrices, evidence view, synchronized
+players and downloads.</td>
+</tr>
+<tr>
+<td><code>real_midi/engine.py</code>,
+<code>vendor/gnn_research/validation_rx.py</code>,
+<code>vendor/gnn_research/rx/worker.jl</code></td>
+<td>Execution boundary for categorical chains and the independent
+numerical audit.</td>
+</tr>
+<tr>
+<td><code>real_midi/score.py</code>,
+<code>real_midi/audition.py</code></td>
+<td>Editable MIDI serialization and tempo-aware audio timeline.</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the release, open <code>dashboard.html</code> alongside its media
+and evidence. Read the study’s <code>benchmark.json</code>, ordered cut
+table, statistics and verification receipt together. The benchmark
+identifies the arm and source for each observation. The cut table
+preserves signed errors at every registered target, including tolerance
+misses. The verification receipt is the source for runtime, replay,
+browser checks and artifact digests. The editable manuscript and PDF
+summarize the same comparison. Use the archive manifest to identify
+exact file names and hashes.</p>
+<h2 data-number="12.3" id="from-score-to-matrix-to-midi"><span
+class="header-section-number">12.3</span> From score to matrix to
+MIDI</h2>
+<ol type="1">
+<li><strong>Verify the edition.</strong> Hash the publisher LilyPond
+file and the actual MIDI bytes. Follow the registered source proof to
+the tempo directives and audit the playback clock, including any skips,
+tuplets, initial partial bar, preroll or repeated material that is
+supported by that proof. Schumann Op. 25 No. 24 uses complete bar checks
+and a note/rest around the internal tempo directive. Schubert D. 328
+uses literal MIDI-layer spacers, a global rate, and checked tempo and
+instrument macros. The two proofs are edition-specific. Reject an
+ambiguous directive, an unsupported construct, a wrong checksum, or a
+mismatch between witnessed meter and source meter.</li>
+<li><strong>Derive a coordinate.</strong> In meter <code>n/d</code>, a
+bar is <code>4n/d</code> quarters. Retain the entry offset modulo eight
+such bars. Check that the eight-bar residue reduces to the registered
+four-bar residue. Subtract the excerpt origin in quarters and reduce
+modulo the same period before testing candidate pulse indices. Use exact
+rational arithmetic until presentation. Source score time, source MIDI
+ticks, local ticks and pulse indices are different coordinate
+systems.</li>
+<li><strong>Hold the comparison fixed.</strong> Both arms receive the
+same excerpt, hidden-window plan, visible evidence, tempo levels, dwell
+lengths, capped polyphonic notes, and meter-gate output. The four-bar
+arm supplies the common legal starts. The eight-bar arm zeros only the
+first-entry categorical emission at starts with an incompatible residue.
+The transition, state labels, pulse grid and initial distribution must
+agree. When the cue is inactive, the native packet and exports should
+reproduce the parent arm.</li>
+<li><strong>Run native inference.</strong> Both arms pass through
+RxInfer’s categorical chain. Compare marginals against the independent
+forward–backward oracle and verify support/posterior changes separately
+from changes in the chosen onset. Follow the first-crossing posterior,
+the decoded first onset and the dwell-prefix additions to each cut. The
+common dwell means the two ordered cuts in a window share one placement
+decision.</li>
+<li><strong>Trace into playback.</strong> Inspect the source line and
+score cursor, prior and retained candidate markers, entry likelihood,
+latent posterior and reconstructed tempo events at the selected pulse.
+Listen to the four-bar and eight-bar takes on the same score interval.
+Export either take as MIDI and check absolute tick notes, meter events,
+tempo changes and PPQ. A changed tempo changes the conversion to
+playback seconds even when the notes and score ticks are identical.</li>
+</ol>
+<p>The eight-bar cue adds the half-cycle that distinguishes two adjacent
+legal four-bar starts. The full absolute target onset is used to check
+registration and score the output. The native arm consumes the repeating
+residue through a support mask. The experiment evaluates reconstruction
+conditional on a known publisher edition, ordered rates, dwell and score
+coordinate. Inference of those cues from audio and perceptual eight-bar
+hypermeter are separate questions. For windows that retain several
+starts eight bars apart, the longer residue still leaves ambiguity.</p>
+<h2 data-number="12.4"
+id="numerical-finding-and-protocol-amendment"><span
+class="header-section-number">12.4</span> Numerical finding and protocol
+amendment</h2>
+<p>The first freeze used the inherited Julia worker on the fresh corpus.
+Both Python launchers stopped on Schubert at a maximum absolute
+deviation of <code>2.27e-5</code> against normalized forward–backward,
+above the existing <code>1e-6</code> audit threshold. Both the usual
+known <code>DiscreteTransition</code> update and generic categorical
+product floor structural zeros. A late onset requires a long survival
+path, and small invalid-path weights can become material after
+conditioning. Keep the initial freeze and this failed run in the
+evidence history.</p>
+<p>The amended study keeps every publisher MIDI, tempo mask, seed,
+prior, transition, dwell, likelihood and audit threshold. Both fresh
+tempo arms use the same alternative RxInfer message rules. For known
+matrix <code>A</code>, the forward and backward messages normalize
+<code>A m</code> and <code>Aᵀ m</code> respectively. Categorical
+products normalize elementwise products without assigning mass to zero
+entries. The Julia graph passes messages in RxInfer. Python’s
+independent recursion remains an audit, and the historic workers remain
+pinned to their original paths. A zero-mass or nonfinite message raises
+an error.</p>
+<p>Before extending to wider masks, audit both arms against the archived
+packets, reject impossible evidence explicitly, and measure the smallest
+legitimate path mass. The new worker implements known categorical
+matrices in this finite chain. A migration to learned transition
+matrices, approximate rules, or a new RxInfer release requires fresh
+rule and numerical tests.</p>
+<h2 data-number="12.5" id="reproduce"><span
+class="header-section-number">12.5</span> Reproduce</h2>
+<p>Run from the repository root and use an unused output directory for
+each run. The workstation below has existing environments. On another
+machine use a Python 3.14 and 3.15 virtual environment with the optional
+MIDI requirements, and instantiate the pinned Julia environment once
+before running offline. The existing four-bar evidence used Julia 1.13.4
+and RxInfer 6.2.0. Read the eight-bar receipt for the exact runtime that
+produced the delivered bytes.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="va">repo</span><span class="op">=</span>/Volumes/GitVault/Local/worktrees/ActiveInferenceInstitute-gnn-domain-music-playable-midi</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="va">workspace</span><span class="op">=</span>/Users/4d/Documents/Codex/2026-12-19/rev</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="va">p314</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$workspace</span><span class="st">/work/tempo-anchor-py314/bin/python&quot;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="va">p315</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$workspace</span><span class="st">/work/tempo-source-env/bin/python&quot;</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> <span class="st">&quot;</span><span class="va">$repo</span><span class="st">&quot;</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># For a new environment only, install into the selected virtualenv first.</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co"># python -m pip install -r playback/requirements-midi.txt</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co"># julia --startup-file=no --project=vendor/gnn_research/rx -e &#39;using Pkg; Pkg.instantiate()&#39;</span></span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PYTHONPATH</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$PWD</span><span class="st">/vendor:</span><span class="va">$PWD</span><span class="st">&quot;</span></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="bu">export</span> <span class="va">PYTHONDONTWRITEBYTECODE</span><span class="op">=</span>1</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> py <span class="kw">in</span> <span class="st">&quot;</span><span class="va">$p314</span><span class="st">&quot;</span> <span class="st">&quot;</span><span class="va">$p315</span><span class="st">&quot;</span><span class="kw">;</span> <span class="cf">do</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>  <span class="va">PYTHON</span><span class="op">=</span><span class="st">&quot;</span><span class="va">$py</span><span class="st">&quot;</span> <span class="fu">sh</span> run.sh check <span class="kw">||</span> <span class="bu">exit</span></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;</span><span class="va">$py</span><span class="st">&quot;</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> coupled_midi <span class="at">-p</span> <span class="st">&#39;test_*.py&#39;</span> <span class="kw">||</span> <span class="bu">exit</span></span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="cf">done</span></span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="va">scratch</span><span class="op">=</span><span class="va">$(</span><span class="fu">mktemp</span> <span class="at">-d</span> /Volumes/GitVault/Local/tmp/eight-bar-verify.XXXXXX<span class="va">)</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span><span class="va">$p315</span><span class="st">&quot;</span> <span class="at">-m</span> coupled_midi.eight_bar_benchmark <span class="st">&quot;</span><span class="va">$scratch</span><span class="st">/preflight&quot;</span> <span class="at">--preflight</span></span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span><span class="va">$p315</span><span class="st">&quot;</span> <span class="at">-m</span> coupled_midi.eight_bar_benchmark <span class="st">&quot;</span><span class="va">$scratch</span><span class="st">/eight315&quot;</span></span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span><span class="va">$p314</span><span class="st">&quot;</span> <span class="at">-m</span> coupled_midi.eight_bar_benchmark <span class="st">&quot;</span><span class="va">$scratch</span><span class="st">/eight314&quot;</span></span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="st">&quot;</span><span class="va">$p315</span><span class="st">&quot;</span> <span class="at">-m</span> coupled_midi.four_bar_benchmark <span class="st">&quot;</span><span class="va">$scratch</span><span class="st">/four315&quot;</span></span></code></pre></div>
+<p>Use <code>--midi-only</code> for a faster model check. Use the
+default audio run when comparing full output bytes and confirming the
+audible deliverable. Read benchmark <code>--help</code> before running a
+subset. A development run or <code>--only-work</code> smoke is useful
+for debugging and carries less evidence than a complete frozen run. If a
+historical freeze fails, identify the altered input with the recorded
+SHA-256. Recreate the exact historical candidate in a governed worktree
+or restore its approved bytes. A regenerated historical digest would
+defeat the replay.</p>
+<p>After the native runs, the portable
+<code>tools/audit-eight-bar.py</code> checks the final benchmark and
+representative A/B MIDI events. See the source variants,
+<code>native-audit.json</code>, <code>verification.json</code>, and the
+initial protocol in the release. Workstation browser QA uses
+<code>work/eight-bar-ui-qa/check.py</code> with Playwright and the
+installed Chrome. Select the rejected start and use <strong>Inspect
+eight-bar first-entry emission</strong> to show the conditioned
+observed-emission cell. The audio take remains independently
+selected.</p>
+<p>For a full audit:</p>
+<ul>
+<li>Verify every frozen input from its bytes. Confirm that each fresh
+edition has no source identity, MIDI digest or study work overlap with
+the prior corpora. Use the publisher’s actual edition license and
+provenance record. A public-domain composition can have a MIDI edition
+with different rights.</li>
+<li>Confirm all registered mask windows independently in source ticks.
+Check minimum visible left samples, right visibility, fixed pulse
+lattice, the source meter witness and each competing pair’s separation
+of exactly four bars. Report the candidate cardinality before and after
+the cue. Compare any same-phase one-start or multiple-eight-bar-start
+controls separately.</li>
+<li>Compare reports across runtimes using scientific fields such as
+per-mask trials, ordinal errors, metrics, active counts, model digest
+and input hashes. Check generated matrix and MIDI digests. Check actual
+relative file bytes from a representative take as well as its report
+fields. WAV bytes may depend on an audio renderer or runtime change, so
+use the recorded toolchain when claiming byte identity. A hash mismatch
+deserves an explanation with the extent of the difference.</li>
+<li>Replace unseen tempo and meter truth with missing values in a copy
+of the case. Identical native packets confirm the masking boundary for
+those fields. Independently confirm that the phase input path carries
+only a residue. A packet test alone cannot establish that if the excerpt
+registration leaks the answer.</li>
+<li>Reproduce the immediately preceding four-bar results in full against
+the retained <code>work/four-bar-fresh/</code> or
+<code>work/four-bar-replay/</code> reference. Check byte identity of
+benchmark, MIDI and matrices where the toolchain matches. Attribute
+earlier cases to their recorded receipts unless you actually run them
+again. A regression test is narrower than a full native replay.</li>
+<li>Open the final offline dashboard in Chromium and serve the release
+over a local HTTP server as a second check. Disable networking for the
+offline smoke if practical. Play the two fresh works and both inference
+arms. Seek from a rejected marker, switch the playing take without
+losing the score position, then select another matrix trace while the
+audio take stays independent. Verify keyboard operation, focus and
+readable headings at narrow widths. Inspect browser console errors and
+verify downloaded MIDI opens with the advertised note, tempo and meter
+events.</li>
+<li>Print the final HTML manuscript and inspect each PDF page at full
+size. Confirm every figure caption names its comparison, units, sample
+size and displayed window. Check figure labels, stable references, links
+and page breaks. Archive only after the final assets exist. Open the
+resulting ZIP, test every entry, and compare the packaged dashboard,
+PDF, receipts and frozen sources with their release digests.</li>
+</ul>
+<h2 data-number="12.6" id="historical-comparisons-to-protect"><span
+class="header-section-number">12.6</span> Historical comparisons to
+protect</h2>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Behavior</th>
+<th>Existing lineage to consult</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long-gap attack recovery and active-note recall</td>
+<td><code>benchmark</code>, <code>refined_benchmark</code>,
+<code>guarded_benchmark</code>, <code>capped_benchmark</code>. Track
+false attacks separately from recall.</td>
+</tr>
+<tr>
+<td>Schubert tempo failures and meter-sensitive gating</td>
+<td><code>tempo_gate_benchmark</code>,
+<code>tempo_recovery_benchmark</code>,
+<code>tempo_edge_challenge</code>, and
+<code>tempo_anchor_benchmark</code>. Retain meter-active and
+meter-inactive cases.</td>
+</tr>
+<tr>
+<td>D.935 No. 2 intermediate tempo</td>
+<td><code>tempo_plateau_benchmark</code> and
+<code>real_midi/plateau_challenge/</code>. Check both cut positions and
+intervening rate.</td>
+</tr>
+<tr>
+<td>D.259 return and early cuts</td>
+<td><code>tempo_return_benchmark</code>,
+<code>tempo_return_timing_benchmark</code>, and
+<code>tempo_return_phase_benchmark</code>. Check return-to-entry rate
+and the two separate cut positions.</td>
+</tr>
+<tr>
+<td>D.777 off-quarter entrances</td>
+<td><code>offquarter_benchmark</code>. Preserve the publisher’s
+fractional phase in the excerpt coordinate.</td>
+</tr>
+<tr>
+<td>Legal starts within and across bars</td>
+<td><code>bar_phase_benchmark</code>,
+<code>score_cycle_benchmark</code>, <code>four_bar_benchmark</code>,
+then the eight-bar study. Preserve each parent freeze and
+comparator.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read full reports for the denominator. Ordered exact-cut count and
+mean absolute error include every target. Event matching within one
+quarter is a separate outcome. Common-matched paired MAE is conditional
+on matching under both arms, and can exclude precisely the alias misses
+the experiment addresses. Give per-mask and per-work results and put
+work count beside trial count. Resampling individual cuts as independent
+observations would overstate precision. Document whichever trials have
+identical rendered tempo despite changed marginals, and any regression
+even if the pooled score improves.</p>
+<h2 data-number="12.7" id="recommended-next-experiments"><span
+class="header-section-number">12.7</span> Recommended next
+experiments</h2>
+<ol type="1">
+<li><strong>Prove what eight-bar phase leaves unresolved.</strong> Add
+or locate an independently defined case with legal starts eight bars
+apart, confirm they both survive, and expose both modes in the
+dashboard. Include a no-cue/mismatched-meter negative control and an
+active narrowing case with a fixed comparator. Record choice and
+abstention as separate results.</li>
+<li><strong>Compare contextual evidence with another phase bit.</strong>
+A sixteen-bar residue is an interpretable ordered control, but it
+supplies another coordinate bit from the publisher. A new inference
+question is whether score-aligned bass, harmonic arrivals, phrase
+repetition, or attack patterns distinguish remaining aliases without
+revealing the onset. Start with a small symbolic feature model and
+ablate one feature family at a time. Score-information and inference
+comparisons should have separate columns.</li>
+<li><strong>Evaluate uncertain alignment and meter.</strong> Add small
+controlled score-to-MIDI origin error, pickups, meter changes, and
+tempo-coordinate denominator changes. Prefer a learned or conservative
+soft emission with explicit fallback over silently adjusting an exact
+residue. Test whether genuine alternatives retain posterior mass when
+the source or meter witness is uncertain.</li>
+<li><strong>Hold out edition families and preserve failures.</strong>
+Build broader coverage with authors, meter types, tempo shapes and
+encoding idioms. Split by work and edition family before recording
+native outputs. Keep a registry of screening results, including pieces
+with no legal alias, sources with unsupported syntax, and enrolled
+windows that fail to improve. Report performance by distance and by
+work.</li>
+<li><strong>Stress duration assumptions.</strong> Compare the fixed
+dwell decoder with explicit uncertainty over intermediate dwell, where
+evidence supports it. Keep the GNN transition and all likelihoods
+declared, show the posterior over starts and cut durations, and check
+exported notes and meter independently. Include cases with a return to
+the original tempo and adjacent same-rate sections.</li>
+<li><strong>Document the inference boundary in the UI.</strong> Keep
+engraving, publisher source-clock proof, masked observation, native
+matrices and rendered MIDI linked at a common pulse. Explain zeros in
+entry-state support with the rule that produced them. Display
+uncertainty, exported tempo, and audibility on distinct scales. For
+every new study, test direct downloads and synchronized seeking after
+packaging.</li>
+</ol>
+<p>Send a continuation packet containing the exact revision and archive
+hashes, current report and source license links, the newest frozen
+protocol and previous replay receipt, the shape of remaining
+ambiguities, and any incomplete tests. Include the precise command that
+first failed if verification is blocked. Keep raw publisher evidence and
+official reports alongside the analyzed tables so the next agent can
+verify the result without recovering conversation history.</p>
+
+<hr />
+
+<h1 data-number="13" id="timing-aliases-two-bars-apart"><span
+class="header-section-number">13</span> Timing aliases two bars
+apart</h1>
+<p>A score coordinate modulo two bars admits starts that differ by two
+complete bars. This study holds the two-bar support fixed and tests
+whether an extra repeating score-clock cue resolves those placements in
+two new publisher editions.</p>
+<h2 data-number="13.1" id="evidence-and-inference"><span
+class="header-section-number">13.1</span> Evidence and inference</h2>
+<p>The <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/models/four_bar.gnn.md">four-bar
+GNN</a> uses the same capped notes, meter, rate order, dwell lengths,
+native transition and observed MIDI in both arms. The new arm also
+receives the publisher playback position modulo four bars. Its residue
+must agree with the preceding cue modulo two bars. The excerpt’s MIDI
+origin translates that coordinate to the inference grid. Only
+first-entry likelihood support changes.</p>
+<p>The proof is restricted to audited publisher syntax. Mozart K. 265
+Variation V uses consecutively numbered LilyPond bar checks between
+explicit tempo directives. Schubert D. 706 uses counted literal spacers,
+including explicit tuplet groups and the preroll. Rates and dwell
+durations are checked separately. Neither an absolute score entrance nor
+a bar index appears in the native packet.</p>
+<p>The two pieces use four-bar periods of eight and sixteen quarter
+notes. A verified four-bar position distinguishes candidates two bars
+apart. A structural unit test checks that starts four bars apart can
+still share both cues. The study treats the period as a coordinate in
+the publisher MIDI clock. Musical phrasing and perceptual hypermeter
+would require other evidence.</p>
+<h2 data-number="13.2" id="frozen-benchmark-and-native-audition"><span
+class="header-section-number">13.2</span> Frozen benchmark and native
+audition</h2>
+<p>The <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/real_midi/four_bar_challenge/README.md">fresh
+corpus</a> has six pre-registered masks, each with at least two valid
+two-bar starts separated by two bars. The <a
+href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/four-bar-protocol.json">freeze</a> pins both
+edition files, the proof, GNN and runner before scored inference. The
+comparison uses ordered cut errors for every reference event. It also
+reports the earlier match count under a one-quarter tolerance
+separately. This exposes aliases that fall outside that tolerance. Masks
+repeat fixed source passages.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.four_bar_benchmark /tmp/music-four-bar-check <span class="at">--preflight</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.four_bar_benchmark /tmp/music-four-bar-fresh</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.score_cycle_statistics /tmp/music-four-bar-fresh/benchmark.json /tmp/music-four-bar-fresh</span></code></pre></div>
+<p>Open <code>listen.html</code> and compare <strong>Two-bar
+timing</strong> and <strong>Four-bar timing</strong>. The full artifact
+bundle adds a clickable support view, ordinal errors, native posteriors
+and synchronized audio. Each take has editable MIDI.</p>
+<ul>
+<li><a
+href="https://lilypond.org/doc/v2.25/Documentation/notation/supported-notation-for-midi">LilyPond
+notational support for MIDI</a>.</li>
+<li><a
+href="https://lilypond.org/doc/v2.26/Documentation/learning/bar-checks">LilyPond
+bar checks</a>.</li>
+<li><a href="https://doi.org/10.1155/2023/6601690">RxInfer reactive
+message passing</a>.</li>
+<li><a href="https://doi.org/10.1109/18.910572">Factor graphs and
+sum-product</a>.</li>
+<li><a
+href="https://doi.org/10.1111/j.1467-9868.2007.00593.x">Dependence in
+repeated score-level measurements</a>.</li>
+</ul>
+
+<hr />
+
+<h1 data-number="14"
+id="recovering-tempo-cuts-off-the-quarter-grid"><span
+class="header-section-number">14</span> Recovering tempo cuts off the
+quarter grid</h1>
+<p>This companion study tests the publisher-phase constraint on two
+previously unused public-domain MIDI editions. It keeps the existing
+return, plateau, and meter graphs in place. The native ordered timing
+chain extends the score-conditioned dwell model to both a sequence that
+returns to its starting tempo and a sequence that ends at a different
+tempo.</p>
+<h2 data-number="14.1" id="experimental-design"><span
+class="header-section-number">14.1</span> Experimental design</h2>
+<ul>
+<li>BWV 582 supplies the 72 → 64 → 15 → 72 BPM sequence with two
+half-quarter dwells. D. 744 supplies the 27 → 7 → 30 BPM MIDI sequence
+with one half-quarter dwell. D. 744’s LilyPond directives use 27.5 and
+7.5 BPM, with integer tempo values in the corresponding publisher
+MIDI.</li>
+<li>Two stable visible tempo samples on the left and one visible sample
+on the right bracket the gap. The source parser checks ordered rates,
+exact relative dwells, and the fractional phase of the playback prefix.
+It supplies no absolute cut location.</li>
+<li>In both arms the native ordered chain has the same transition,
+dwell, attack evidence and visible bracket. The baseline uses soft
+integer-quarter onset preference. The phase arm restricts entry to the
+source remainder modulo a quarter, while keeping probability mass at
+compatible positions.</li>
+<li>Six prospective masks cover two works and five unique reference
+cuts. The analysis reports signed errors in quarter notes, matched and
+exact counts, matching denominators, temporal paired errors, work-level
+means, all-cuts-exact masks and onset-CDF scores. Masks are repeated
+measurements of the same passages.</li>
+</ul>
+<p>In this cohort the phase cue leaves one possible placement in every
+mask. The study measures phase ablation under that identifiable
+geometry. It does not test which of several same-phase placements can be
+inferred.</p>
+<h2 data-number="14.2" id="reproduction-1"><span
+class="header-section-number">14.2</span> Reproduction</h2>
+<p>Run the <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/offquarter-protocol.json">frozen
+score benchmark</a> from the repository root with Mido, Julia and
+RxInfer available.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.offquarter_benchmark /tmp/offquarter-fresh</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.offquarter_statistics <span class="dt">\</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  /tmp/offquarter-fresh/benchmark.json /tmp/offquarter-fresh</span></code></pre></div>
+<p>The playable dashboard exports timing and phase MIDI, exact native
+matrix traces, and synchronized A/B audio. The manuscript bundle
+includes figures derived directly from the benchmark, editable HTML
+source, and cut-level CSV.</p>
+<h2 data-number="14.3" id="references-1"><span
+class="header-section-number">14.3</span> References</h2>
+<ul>
+<li><a
+href="https://lilypond.org/doc/v2.24/Documentation/snippets/rhythms">LilyPond
+notation and MIDI tempo</a>.</li>
+<li><a
+href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741">BWV
+582, publisher metadata and engraving</a>.</li>
+<li><a
+href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1586">D.
+744, publisher metadata and engraving</a>.</li>
+<li><a href="https://doi.org/10.1155/2023/6601690">Bagaev and de Vries,
+Reactive Message Passing for Scalable Bayesian Inference</a>.</li>
+<li><a href="https://doi.org/10.1109/18.910572">Kschischang, Frey and
+Loeliger, Factor Graphs and the Sum-Product Algorithm</a>.</li>
+<li><a
+href="https://archives.ismir.net/ismir2014/paper/000320.pdf">Raffel et
+al., mir_eval</a>.</li>
+<li><a href="https://doi.org/10.1111/j.1467-9868.2007.00593.x">Field and
+Welsh, Bootstrapping Clustered Data</a>.</li>
+</ul>
+
+<hr />
+
+<h1 data-number="15" id="timing-aliases-one-full-bar-apart"><span
+class="header-section-number">15</span> Timing aliases one full bar
+apart</h1>
+<p>A one-bar score phase repeats at every bar. In the earlier bar-phase
+benchmark, the chosen masks ended before another start could have the
+same residue. This study deliberately retains starts a whole bar apart,
+then compares the preceding model with a two-bar cue.</p>
+<h2 data-number="15.1" id="coordinate-and-native-comparison"><span
+class="header-section-number">15.1</span> Coordinate and native
+comparison</h2>
+<p>A verified publisher playback prefix gives a time on the edition’s
+MIDI clock. The score adapter validates its literal tempo commands,
+spacer durations, composition order and preroll. It passes only the
+remainder modulo twice the witnessed bar length. The native graph uses
+the excerpt’s corresponding origin residue and retains entry states
+compatible with that repeating coordinate. Whole-bar alternatives can
+then differ even though their previous bar phase was identical.</p>
+<p>The <a
+href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/models/score_cycle.gnn.md">score-cycle GNN</a>
+preserves the one-bar-conditioned tempo sequence, transition, dwell and
+MIDI evidence. It adds an entry-likelihood factor only when there is a
+proper nonempty subset of the bar-phase starts. The RxInfer posterior
+establishes the timing output on the score pulse grid. Both native arms
+keep the same capped notes and meter. The period is declared as two bars
+in the experiment, and the cue is score-clock parity. Musical accent,
+phrasing and perceptual hypermeter would need different evidence.</p>
+<h2 data-number="15.2" id="frozen-benchmark"><span
+class="header-section-number">15.2</span> Frozen benchmark</h2>
+<p>The <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/real_midi/score_cycle_challenge/README.md">fresh
+public-domain corpus</a> contains Schubert D. 296 in 3/4 and D. 882 in
+4/4. Their two-bar cycle lengths are six and eight quarter notes. The
+six prospective masks retain two or three viable bar-phase starts. Each
+exposes a pair one entire bar apart, and the declared cycle leaves one
+compatible placement. The <a
+href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/coupled_midi/score-cycle-protocol.json">protocol</a> pins
+source bytes, model parameters, cohort and masks.</p>
+<p>Ordered-cut timing is evaluated by score-sequence index, so a cut
+shifted by a full bar remains in the error denominator. The earlier
+event metric, with a one-quarter-note matching tolerance, remains
+available separately. Masks within each work are repeated observations.
+Candidates two bars apart can still share the longer cue. A structural
+unit test exercises that remaining ambiguity.</p>
+<h2 data-number="15.3" id="reproduce-and-audition"><span
+class="header-section-number">15.3</span> Reproduce and audition</h2>
+<p>Use the <a href="https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/playback/README.md">playable environment</a>
+with Mido.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.score_cycle_benchmark /tmp/music-cycle-check <span class="at">--preflight</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.score_cycle_benchmark /tmp/music-cycle-fresh</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> coupled_midi.score_cycle_statistics /tmp/music-cycle-fresh/benchmark.json /tmp/music-cycle-fresh</span></code></pre></div>
+<p>Open <code>listen.html</code>. Select <strong>Bar-phase
+timing</strong> and <strong>Two-bar timing</strong> to compare the
+aligned audio. The score view displays the publisher cycle residue,
+exact matrix emissions and RxInfer posterior. Every take has editable
+MIDI.</p>
+<ul>
+<li><a
+href="https://lilypond.org/doc/v2.25/Documentation/notation/supported-notation-for-midi">LilyPond
+notation and publisher MIDI output</a>.</li>
+<li><a href="https://doi.org/10.1155/2023/6601690">RxInfer reactive
+message passing</a>.</li>
+<li><a href="https://doi.org/10.1109/18.910572">Factor graphs and
+sum-product</a>.</li>
+<li><a
+href="https://symposium.music.org/32/articles/patterning-beyond-hypermeter">Patterning
+beyond hypermeter</a>.</li>
+<li><a href="https://doi.org/10.1111/j.1467-9868.2007.00593.x">Repeated
+observations and clustered data</a>.</li>
+</ul>
 
 </div>
 <div id="refs" class="references csl-bib-body hanging-indent"

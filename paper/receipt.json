@@ -1,5 +1,5 @@
 {
-  "source_sha256": "1712f94fb166df99b6d42fbf9721c0083ae94662207e42d15c1d4b755b58d65c",
+  "source_sha256": "8931c0e778ec6e1383a48f5fe2248052dccb341ce8f3679e966dee7272727118",
   "formal_blocks": {
     "def:admissible-history": "Definition 1",
     "def:cue-effect": "Definition 2",
@@ -18,9 +18,9 @@
   "domain_proof_sha256": "8f921f0a687c2775613c93e0056bee5a315d857af68ef61d861b7b35090e88bf",
   "market_sha256": "052a98f6478c742abb37647ba12ff5632cd5a24a666a769bd9547c5c4f1aace4",
   "integration_sha256": "4b41d0ecdcf2607cf2fc5f47acf8d8c334be3424f0cf443111612eee8ecfb6b8",
-  "offline_sha256": "1a933169a8e5b59cc7cea7fb0a619de33d9a2247a00cfc5ffbdb321f87e8529e",
+  "offline_sha256": "d59667e25c5e18f873a5db3625c0e123afe1dad9efc2aa252b53acd748d0a878",
   "figures": 12,
-  "pages": 37,
+  "pages": 45,
   "unresolved_references": 0,
   "mathml": 168,
   "numbered_equations": {
@@ -45,9 +45,9 @@
   "manuscript_doi": "10.5281/zenodo.25247867",
   "model_study_sha256": "e48ec437fa833bc871edabee4842d93815adbb1abf2848541df906db994c7f28",
   "acquisition_sha256": "3537adda082bd14d30dd1daef18adff35869221fc65997676ea37fc648c92827",
-  "internal_links": 131,
-  "commit": "85be708e2fdb59bb2e5fdbeefbf85441e7d92a48",
-  "pdf_sha256": "82ce3d274ecb88ff8c0bd053ab29e4c99ae1ad22174f5cd3ed5ccd4f2affa6cd",
+  "internal_links": 188,
+  "commit": "7f275a65554ad4b547ae45560f26fb6f4caecaa1",
+  "pdf_sha256": "c522ff5d63a0044b25b7936d2493b874175b184b9c9166a7aa81d8bccf35d2f6",
   "pilot_sha256": "3a1ef19a9ee93398ea366c40973c65d7e783c35aabcf1cfdf5519ff6d9c4a358",
   "robustness_sha256": "c258a67592adcb3c14c935e4f33caf7d1780893fa25416b9aee4291e4c0bf2ab"
 }
