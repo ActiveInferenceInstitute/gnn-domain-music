@@ -1,4 +1,4 @@
-"""Source-bound numerical controls for one synthetic model, Python 3.12+."""
+"""Source-bound numerical controls for one synthetic model, Python 3.14+."""
 from hashlib import sha256
 import json
 import math

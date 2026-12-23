@@ -6,7 +6,7 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / "vendor"), str(ROOT / "packages"), str(ROOT)]
+sys.path[:0] = [str(ROOT / "vendor"), str(ROOT)]
 from gnn_research import illustrate as panels
 
 
