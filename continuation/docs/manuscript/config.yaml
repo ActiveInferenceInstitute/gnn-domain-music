@@ -1,6 +1,6 @@
 paper:
   title: "Hearable State-Space Music Inference in RxInfer.jl"
-  subtitle: "Exact GNN state-space inference, run-length dwell compression, nested symbolic calibration, and proof-bound MIDI clocks in a continuation program"
+  subtitle: "Exact GNN state-space inference, run-length dwell compression, feasibility-conditioned multi-cut paths, nested symbolic calibration, decision analysis, and proof-bound MIDI clocks in a continuation program"
   date: "2026-12-23"
   cover:
     image: docs/manuscript/figures/cover.png
@@ -20,7 +20,7 @@ publication:
   year: "2026"
   publisher: "Active Inference Institute"
   repository_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"
-  local_note: "Continuation manuscript revision; additive proof extensions I-III integrated; no new DOI assigned."
+  local_note: "Expanded formal, scholarly, and visual continuation manuscript revision; additive proof extensions I-III integrated; no new DOI assigned."
 metadata:
   language: "en"
   license: "Apache-2.0"

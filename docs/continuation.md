@@ -6,7 +6,7 @@ Daniel Ari Friedman · Active Inference Institute · [ORCID 0000-0001-6232-9096]
 
 [Read the continuation manuscript](../paper/continuation/continuation-manuscript.pdf) · [Offline HTML](../paper/continuation/continuation-manuscript.html) · [Manuscript source](../continuation/) · [Build receipt](../paper/continuation/receipt.json) · [Blocked-entry diagnostics](continuation-blockers.md)
 
-This continuation extends the published program with six fresh native RxInfer.jl studies (429 fresh native chains total) and a standalone template-rendered manuscript. The original continuation stack was integrated into public `main` through PR #5 (`10937cef6f373c706039249b14928bcca1634b88`) and the green PR #4 (`930ee7567be1aa5139d3fab3f191f08d0a327acb`), yielding main `930ee7567be1aa5139d3fab3f191f08d0a327acb` (tree `bcea8beb5b39709e7e5a60f5d04759d1a8880de7`). The revised manuscript keeps release status unreleased; no new DOI has been assigned, and the released preprint DOI [10.5281/zenodo.25247867](https://doi.org/10.5281/zenodo.25247867) remains tied to the original paper.
+This continuation extends the published program with six fresh native RxInfer.jl studies (429 fresh native chains total) and a standalone template-rendered manuscript. The continuation program and additive proof extensions I–III were integrated without force-push through PR #5 (`10937cef6f373c706039249b14928bcca1634b88`), PR #4 (`930ee7567be1aa5139d3fab3f191f08d0a327acb`), PR #6 (`463ad295d30098ea84552643f05b1bbfb015c67c`), PR #7 (`932898a5cb93d9552b23d69273b5e09ad167dde9`), PR #8 (`45e65f5dc70315471bf7eb28198bc2d6992ef146`) and PR #10 (`3a6a22d57408f1584784b86edf84d17b7e5a7770`, tree `6643ee962cda6532934b8a326a92dfb79a18e19f`). The expanded formal and visual manuscript edition keeps release status unreleased; no new DOI has been assigned, and the released preprint DOI [10.5281/zenodo.25247867](https://doi.org/10.5281/zenodo.25247867) remains tied to the original paper.
 
 ## Continuation studies
 
@@ -22,7 +22,7 @@ This continuation extends the published program with six fresh native RxInfer.jl
 
 The frozen study stack was qualified at `05909237a0dce3aba199961c0a29e9146a211803` (tree `751e62ad68547d2b1e3509e05a60484cb00b23e3`) before non-force integration; all continuation files are present on current `main`. Each study's frozen verification receipt remains in the workspace release packet (`outputs/`).
 
-## Proof extensions I and II (2026-12-23)
+## Proof extensions I–III (2026-12-23)
 
 Additive proof extension I promotes the separately tracked Schubert D. 828 (PID 1549) with an exact publisher MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters; 94 full 12/8 body bars and a 3-quarter silent pickup) while leaving the frozen parent registry and proof engine unchanged.
 
@@ -45,11 +45,11 @@ Combined result: **10/12 screening entries verified, 2/12 blocked** (Saint-Saën
 
 ## Manuscript and verification
 
-The manuscript source lives under [`continuation/`](../continuation/), with frozen study JSON evidence under `continuation/data/evidence/`, deterministic figure generation in `continuation/scripts/build_paper_figures_v2.py`, and an explicit numeric claim ledger at `continuation/data/claim_ledger.yaml`. It was rendered with the pinned docxology/template commit `0fe518f39b79bd35e257d4f6ff518053d563a88a` (tree `30248e8722ff73227b3c090829a57e913ef517f6`).
+The manuscript source lives under [`continuation/`](../continuation/), with frozen study JSON evidence under `continuation/data/evidence/`, deterministic figure generation in `continuation/scripts/build_paper_figures_v2.py`, and an explicit numeric claim ledger at `continuation/data/claim_ledger.yaml`. The expanded edition was rendered with the pinned docxology/template commit `0fe518f39b79bd35e257d4f6ff518053d563a88a` (tree `30248e8722ff73227b3c090829a57e913ef517f6`).
 
-- `paper/continuation/continuation-manuscript.pdf` — 24 pages: cover page with title, subtitle, complete author block, date and cover artwork; three frontmatter plates (graphical abstract, targeted negative fixes, long-dwell state compression); abstract; numbered related work; formal setting with 6 definitions, 6 propositions, 1 axiom, 1 remark and 8 numbered equations; methods; results with 5 tables and 6 body figures (including the proof-extension D. 828 verification); discussion; reproducibility and repository integration; 26 cited verified references.
+- `paper/continuation/continuation-manuscript.pdf` — 39 pages: cover page with title, subtitle, complete author block, date and cover artwork; three frontmatter plates (graphical abstract, targeted negative fixes, long-dwell state compression); abstract; numbered related work with a comparative positioning table; formal setting with 36 auto-numbered formal blocks across eight kinds (10 definitions, 12 propositions, 1 theorem, 2 lemmas, 3 corollaries, 1 axiom, 4 examples, 3 remarks), 17 numbered equations and a formal witness table and map; methods with a study-design matrix and a six-study audit map; results with 8 tables and 15 registered figures, including an eight-panel additive-layer proof atlas and decoder-divergence evidence; discussion with a four-threat validity analysis; reproducibility and repository integration; and 44 cited verified references.
 - `paper/continuation/continuation-manuscript.html` — self-contained offline edition derived from the template HTML with embedded images, full author block, and no scripts.
-- Validation: all 9 stage-04 checks PASS (PDF, transmission bookends, enabled outputs, Markdown, output structure, figure registry, evidence registry, project design overlays, artifact manifest). Evidence registry: 89,732 facts, zero unsupported manuscript tokens.
+- Validation: all 9 stage-04 checks PASS (PDF, transmission bookends, enabled outputs, Markdown, output structure, figure registry, evidence registry, project design overlays, artifact manifest). Evidence registry: 98,727 facts, zero unsupported manuscript tokens. The figure generator also synchronizes `figure_registry.json` from manuscript captions and alternative text.
 
 Reproduce the render from a clean committed revision with a pinned Template checkout as `TEMPLATE_ROOT`:
 
