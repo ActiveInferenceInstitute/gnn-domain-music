@@ -1,7 +1,7 @@
 [project]
 name = "gnn-domain-music"
 description = "Tempo, delayed cues and changing leadership in musical ensembles"
-version = "2026.12.16"
+version = "2026.12.23.1"
 requires-python = ">=3.14"
 dependencies = []
 license = "Apache-2.0"

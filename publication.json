@@ -8,13 +8,21 @@
     "scripts/offline.py": "b1de0fd298675882a5654595b8bb552d3a0b9146ba28851a611f2be172dc0915",
     "tests/test_publication.py": "b9c3b36b4cbdc4e73160b14e62970455c6c4db1b137e152d4d8b8fa2c12516d2"
   },
-  "doi": "10.5281/zenodo.25247867",
+  "concept_doi": "10.5281/zenodo.25247866",
+  "conceptrecid": "25247866",
+  "doi": "10.5281/zenodo.25580694",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23.1",
   "heading": "Memory for beats and tonal changes",
   "previous": "430ea8e2cfe0cd78047dea37b2a3c6d30312b943",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Period error avoided",
     "Tonal error avoided"
   ],
   "title": "Timing and tonal inference in changing musical ensembles",
-  "version": "2026.12.16"
+  "version": "2026.12.23.1",
+  "zenodo_record_id": "25580694",
+  "zenodo_record_url": "https://zenodo.org/records/25580694"
 }
