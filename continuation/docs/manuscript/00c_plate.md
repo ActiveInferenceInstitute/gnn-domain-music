@@ -1,0 +1,3 @@
+# Long-dwell state compression
+
+![Run-length segment states compress 164-quarter and 140-quarter dwells from 660 and 564 per-pulse states to five states while preserving exact onset posteriors.](figures/state-compression.png){#fig:compression width=100% fig-alt="Grieg Op. 65/6 has 164-quarter dwell, 328 pulses at two pulses per quarter, 660 expanded per-pulse states compressed to 5 run-length segment states, ratio 132.0 times; Naujalis Op. 7 has 140-quarter dwell, 280 pulses, 564 expanded states compressed to 5 states, ratio 112.8 times; onset posterior equivalence at most 1.67e-16 across seven prior works."}

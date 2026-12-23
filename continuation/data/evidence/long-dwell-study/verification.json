@@ -1,0 +1,49 @@
+{
+  "schema": "gnn-domain-music/long-dwell-verification-v1",
+  "branch": "codex/long-dwell-compression",
+  "parent_commit": "5fe8e809d9e459e2c032f3b7ec760fb16d7ff546",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "unit_tests": {
+    "coupled_midi_all_py315": "132/132 OK",
+    "coupled_midi_all_py314": "132/132 OK",
+    "long_dwell_py315": "5/5 OK",
+    "long_dwell_py314": "5/5 OK"
+  },
+  "cross_python_diff": "0 differences across all 32 generated files including rendered WAV and MIDI bytes",
+  "native_audit": {
+    "frozen_inputs_verified": 16,
+    "parent_frozen_inputs_verified": 18,
+    "meter_change_proofs_verified_total": 4,
+    "truth_poisoned_packets_reproduced": 12,
+    "compression": {
+      "grieg-op65-6": {
+        "dwell_pulses": 328,
+        "state_count": 5,
+        "expanded_state_count": 660,
+        "compression_ratio": 132.0
+      },
+      "naujalis-op7-popule": {
+        "dwell_pulses": 280,
+        "state_count": 5,
+        "expanded_state_count": 564,
+        "compression_ratio": 112.8
+      }
+    },
+    "max_inhomogeneous_fb_error_reported": 1.4432899320127035e-15,
+    "total_native_chains_reported": 12,
+    "demo_midis_nontempo_equal_to_original": 4
+  },
+  "artifacts": {
+    "long_dwell_protocol_sha256": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086",
+    "benchmark_json_sha256": "4feb5e00a5fcaee98c5ca15b220532e6bdbfc2fc24f8337cf90f816b7dc26110",
+    "statistics_json_sha256": "1fd16b3e4d1b44aff1b6540f986ff96e4e553fdec4d1de4d97aeda71f9426fd2",
+    "demos_json_sha256": "ab2ed2516c0b1096f005106906ecc599d7e1c9153cda525ba858bb4011f6158a",
+    "listen_html_sha256": "ce7566d20fe236ef8f4e2221ec3da86893c8b9472219616981a22263b0246603",
+    "enrollment_json_sha256": "5035211b1ba2a524e05ef650938a33f1dd2deff6e473486650ea3cd233cf94ff",
+    "native_audit_json_sha256": "9ab5f5bfd6614db27f20da11c29f8344ab83dab1b828760477353c48a8336953",
+    "results_md_sha256": "2418fc89f59c3970d013033ec07be527b4ecaa2b848d2e9be655bd547f85d16d"
+  }
+}

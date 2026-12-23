@@ -1,0 +1,33 @@
+{
+  "schema": "gnn-domain-music/multi-cut-verification-v1",
+  "branch": "codex/multi-cut-dwell",
+  "parent_commit": "b3c648c9e8e0ffd32b1351ff540d22b16e5483fd",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "unit_tests": {
+    "multi_cut_and_learned_py315": "10/10 OK",
+    "multi_cut_and_learned_py314": "10/10 OK"
+  },
+  "cross_python_diff": "0 differences across all 2 generated files (benchmark.json, statistics.json)",
+  "native_audit": {
+    "frozen_inputs_verified": 5,
+    "parent_protocols_verified": true,
+    "truth_poisoned_packets_reproduced": 24,
+    "state_counts": {
+      "chopin-op28-4": 40,
+      "schumann-op48-5": 52
+    },
+    "true_dwell_in_candidate_grid": true,
+    "max_inhomogeneous_fb_error_reported": 7.771561172376096e-16,
+    "total_native_chains_reported": 24
+  },
+  "artifacts": {
+    "multi_cut_protocol_sha256": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f",
+    "benchmark_json_sha256": "810d5848a7880bf0e9393c4fd00ac5eb051611834dda20e5c94706f4aeff5d92",
+    "statistics_json_sha256": "51bd9e22782c77a38e5495609791c11604abd5870a2f053e06537c3203851adb",
+    "native_audit_json_sha256": "ad27312b4fe5e0b1586af61cf42a824eabbb15cffac64dd4e9819a540c1de021",
+    "results_md_sha256": "f754038baec9157ec0d0378938f273a599375df0ddbd7821e8c523e34e7f26a9"
+  }
+}

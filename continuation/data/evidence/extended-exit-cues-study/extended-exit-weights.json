@@ -1,0 +1,326 @@
+{
+  "schema": "gnn-domain-music/extended-exit-weights-receipt-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "folds": {
+    "old4_nonneg_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.17174210189249103,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.5918121188621008,
+        "iterations": 19,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.16660125735343637,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.7007170648463745,
+        "iterations": 13,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.3968215418591416,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.4268521520022177,
+        "iterations": 16,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.33311155922624197,
+          "bass": 0.002003355369327344,
+          "harmonic": 0.00017533698338973735,
+          "phrase": 0.12720479529750484
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.2668691661922054,
+        "iterations": 44,
+        "converged": true
+      }
+    },
+    "extended10_nonneg_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.04293278862873021,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.10995440262243013,
+          "atk8": 0.21003535661126727,
+          "atk16": 0.14245832275466191,
+          "pc8": 0.134867284440378,
+          "pc16": 0.1447558998945326,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.3265483096676436,
+        "iterations": 60,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.0,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.04577509864045761,
+          "act4": 0.11581660203772182,
+          "atk8": 0.14506287230674011,
+          "atk16": 0.20072770789265887,
+          "pc8": 0.19321357026192695,
+          "pc16": 0.3338991672168045,
+          "rest4": 0.02858207764351852
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0920280076570417,
+        "iterations": 65,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.046250691466167115,
+          "bass": 0.020302894842584174,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 9.672939198599145e-09,
+          "atk8": 0.2648901157604597,
+          "atk16": 0.19667347958700507,
+          "pc8": 0.058885299347232946,
+          "pc16": 0.1996638293424025,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.9195149716457818,
+        "iterations": 54,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.13675925817868775,
+          "bass": 0.0035956562974518045,
+          "harmonic": 0.0,
+          "phrase": 0.05740299013231974,
+          "act4": 0.05739337656940128,
+          "atk8": 0.10552840722645518,
+          "atk16": 0.13511768735533564,
+          "pc8": 0.1581005920924583,
+          "pc16": 0.1676526289718554,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0206007652720488,
+        "iterations": 62,
+        "converged": true
+      }
+    },
+    "extended10_signed_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.06914777410485935,
+          "bass": -0.03954203267559096,
+          "harmonic": -0.13684407099122417,
+          "phrase": -0.04617155281870114,
+          "act4": 0.13242394551030426,
+          "atk8": 0.17459183022569116,
+          "atk16": 0.10817157111231145,
+          "pc8": 0.1493475887912027,
+          "pc16": 0.12256442547768422,
+          "rest4": -0.055367690763473705
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.2813801256187671,
+        "iterations": 256,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": -0.03433215662563798,
+          "bass": -0.09648936983220471,
+          "harmonic": -0.07825837010837378,
+          "phrase": 0.03967611837404206,
+          "act4": 0.08749742575404681,
+          "atk8": 0.12475529333921748,
+          "atk16": 0.17101947176377497,
+          "pc8": 0.1704755824706286,
+          "pc16": 0.2919249495124063,
+          "rest4": 0.004694765235142031
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.0704659470099718,
+        "iterations": 84,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.09120418420320298,
+          "bass": 0.025279147258586415,
+          "harmonic": -0.15104665729347333,
+          "phrase": -0.010754590926948292,
+          "act4": -0.0124072169150131,
+          "atk8": 0.23260091263749086,
+          "atk16": 0.18824950341966595,
+          "pc8": 0.07735878751124496,
+          "pc16": 0.17001325359069663,
+          "rest4": -0.08355545257978204
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 0.8640639068791212,
+        "iterations": 121,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.13451601423389728,
+          "bass": 0.0013219236982543318,
+          "harmonic": -0.017807714353665995,
+          "phrase": 0.06355360346236985,
+          "act4": 0.06402339112927619,
+          "atk8": 0.09929739024662534,
+          "atk16": 0.13073971895352984,
+          "pc8": 0.16297385544288956,
+          "pc16": 0.17311988529632136,
+          "rest4": -0.047474615905001856
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.0116664327567642,
+        "iterations": 102,
+        "converged": true
+      }
+    },
+    "extended10_nonneg_metric_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.04455481176925135,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.11300133983384399,
+          "atk8": 0.20549514358217946,
+          "atk16": 0.1412127925587154,
+          "pc8": 0.13619682143058887,
+          "pc16": 0.13827895124961795,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0527410074224075,
+        "iterations": 68,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.0,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.05318559038344877,
+          "act4": 0.10957186054788912,
+          "atk8": 0.14285657302673796,
+          "atk16": 0.2058478191885314,
+          "pc8": 0.19639801631394793,
+          "pc16": 0.33940092823575035,
+          "rest4": 0.032680988697453284
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.9193118126469173,
+        "iterations": 63,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.03517319492834403,
+          "bass": 0.03368391065383985,
+          "harmonic": 0.0,
+          "phrase": 0.004979493643954806,
+          "act4": 4.814650107303191e-11,
+          "atk8": 0.2646919788848298,
+          "atk16": 0.20483583644820516,
+          "pc8": 0.06960830772791211,
+          "pc16": 0.22971537361836086,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.7514854616226145,
+        "iterations": 52,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.1315509469457865,
+          "bass": 0.00523226925949666,
+          "harmonic": 0.0,
+          "phrase": 0.06144248220623926,
+          "act4": 0.055629754130497235,
+          "atk8": 0.10811751303919316,
+          "atk16": 0.1443934644635934,
+          "pc8": 0.1558045905970671,
+          "pc16": 0.17600190540239677,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.8875581452135631,
+        "iterations": 72,
+        "converged": true
+      }
+    }
+  },
+  "feature_names": [
+    "attack",
+    "bass",
+    "harmonic",
+    "phrase",
+    "act4",
+    "atk8",
+    "atk16",
+    "pc8",
+    "pc16",
+    "rest4"
+  ]
+}

@@ -8,6 +8,12 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
 
+## Continuation manuscript
+
+[Hearable State-Space Music Inference in RxInfer.jl](paper/continuation/continuation-manuscript.pdf) · [Offline HTML](paper/continuation/continuation-manuscript.html) · [Manuscript source](continuation/) · [Study summary, negatives and blockers](docs/continuation.md)
+
+Six continuation studies add learned symbolic onset/exit weights, multi-cut and onset-conditioned dwell graphs, meter-change-aware LilyPond proofs, long-dwell state compression, and extended multi-scale exit/onset context (429 fresh native RxInfer.jl chains; local-only, DOI pending).
+
 ## Listen to state-space inference
 
 [Run the playable models](playback/README.md) to infer chords, lead notes, and rhythmic pocket from cue sequences or score-aligned MIDI. Compare five playable takes in an offline listening page, export editable Standard MIDI, and reproduce the synthetic recovery study.
