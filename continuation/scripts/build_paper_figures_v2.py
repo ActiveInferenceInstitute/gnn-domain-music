@@ -113,7 +113,7 @@ def top_rule(ax, color=TEAL):
 # =============================================================================
 # COVER
 # =============================================================================
-def make_cover():
+def _legacy_make_cover():
     fig, ax = plate_canvas()
     ax.add_patch(Rectangle((0, 0), 1056, 560, color=BG, zorder=0))
     top_rule(ax)
@@ -200,7 +200,7 @@ def make_cover():
 # =============================================================================
 # GRAPHICAL ABSTRACT PLATE
 # =============================================================================
-def make_graphical_abstract():
+def _legacy_make_graphical_abstract():
     fig, ax = plate_canvas()
     ax.add_patch(Rectangle((0, 0), 1056, 560, color=BG, zorder=0))
     top_rule(ax)
@@ -1587,6 +1587,439 @@ def write_figure_registry():
     print("wrote", out.name, len(figures), "entries")
 
 
+DARK = "#0e252b"
+DARK2 = "#13343b"
+CREAM = "#f6efdf"
+GOLDB = "#d9aa57"
+PALE = "#a8cfc9"
+MINT = "#63b8ae"
+
+
+def _publication_doi():
+    cfg = ROOT / "docs" / "manuscript" / "config.yaml"
+    if not cfg.is_file():
+        return ""
+    m = re.search(r"10\.5281/zenodo\.\d+", cfg.read_text(encoding="utf-8"))
+    return m.group(0) if m else ""
+
+
+def _derived_stats():
+    return load("derived-statistics/derived-statistics.json")
+
+
+def make_cover():
+    """Editorial cover artwork: dark score-to-network-to-posterior illustration."""
+    fig = plt.figure(figsize=(10.56, 5.60))
+    fig.patch.set_facecolor(DARK)
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 1056)
+    ax.set_ylim(560, 0)
+    ax.axis("off")
+    ax.add_patch(Rectangle((0, 0), 1056, 560, color=DARK, lw=0))
+    ax.add_patch(Rectangle((0, 0), 1056, 7, color=GOLDB, lw=0))
+    ax.text(38, 34, "GNN-MIDI CONTINUATION PROGRAM  ·  ACTIVE INFERENCE INSTITUTE", fontsize=8.4, color=PALE, fontweight="bold", va="center")
+    ax.text(38, 78, "From visible cues to hearable timing", fontsize=25.5, color=CREAM, fontweight="bold", family=SERIF, va="center")
+    ax.text(38, 110, "Exact GNN state-space inference, formal guarantees, and proof-bound MIDI clocks", fontsize=8.8, color=PALE, va="center")
+
+    # Left: masked symbolic score
+    rbox(ax, 36, 146, 306, 250, fc=DARK2, ec="#2d565b", lw=1.0, radius=12)
+    ax.text(52, 168, "VISIBLE CUES + REGISTERED MASK", fontsize=6.7, color=MINT, fontweight="bold", va="center")
+    lanes = [198, 224, 250, 276, 302]
+    for y in lanes:
+        ax.plot([52, 326], [y, y], color="#244a50", lw=0.75)
+    blocks = [
+        (58, 198, 44, CREAM), (116, 198, 30, MINT), (226, 198, 50, GOLDB),
+        (66, 224, 46, MINT), (140, 224, 42, CREAM), (258, 224, 44, MINT),
+        (54, 250, 34, GOLDB), (108, 250, 54, CREAM), (232, 250, 48, MINT),
+        (62, 276, 44, MINT), (132, 276, 36, GOLDB), (248, 276, 52, CREAM),
+        (56, 302, 36, MINT), (118, 302, 42, MINT), (236, 302, 46, CREAM),
+    ]
+    for x, y, w, col in blocks:
+        ax.add_patch(FancyBboxPatch((x, y - 6), w, 12, boxstyle="round,pad=0,rounding_size=4", color=col, lw=0, alpha=0.95))
+    ax.add_patch(Rectangle((186, 180), 62, 136, facecolor=DARK, edgecolor=GOLDB, lw=1.1, ls=(0, (4, 3)), alpha=0.80))
+    ax.text(217, 326, "registered mask", fontsize=5.8, color=GOLDB, ha="center", va="center")
+    ax.text(52, 360, "visible notes only · hidden truth never read", fontsize=6.6, color=PALE, va="center")
+    ax.text(52, 378, "public-domain Mutopia excerpts · 3 seeds per work", fontsize=6.4, color=PALE, va="center")
+
+    # Center: exact chain
+    ax.text(368, 168, "EXACT CATEGORICAL CHAIN", fontsize=6.7, color=MINT, fontweight="bold", va="center")
+    xs = np.linspace(380, 686, 240)
+    ys = 252 + 18 * np.sin((xs - 380) / 52.0)
+    ax.plot(xs, ys, color="#2f6064", lw=2.0)
+    for i, x in enumerate([404, 454, 504, 554, 604, 654]):
+        y = 252 + 18 * np.sin((x - 380) / 52.0)
+        ax.add_patch(Circle((x, y), 8.5, facecolor=CREAM if i in (0, 5) else DARK2, edgecolor=MINT, lw=1.4, zorder=3))
+        ax.add_patch(Circle((x, y + 25), 3.0, facecolor=GOLDB, edgecolor="none", zorder=3))
+        ax.plot([x, x], [y + 8, y + 22], color="#4c7a7d", lw=0.6, ls=":")
+    ax.text(378, 314, "time-inhomogeneous A_t · emission rows ℓ_t", fontsize=6.4, color=PALE, va="center")
+    ax.text(378, 334, "Julia 1.13.4 · RxInfer 6.2.0", fontsize=7.2, color=CREAM, fontweight="bold", va="center")
+    ax.text(378, 354, "exact forward–backward audit · truth-poisoned packets", fontsize=6.2, color=PALE, va="center")
+    arrow(ax, 344, 270, 368, 270, color=GOLDB, lw=1.6, ms=9)
+    arrow(ax, 692, 270, 714, 270, color=GOLDB, lw=1.6, ms=9)
+
+    # Right: posterior tempo cuts + sound
+    rbox(ax, 716, 146, 304, 250, fc=DARK2, ec="#2d565b", lw=1.0, radius=12)
+    ax.text(732, 168, "EXACT POSTERIOR TEMPO CUTS", fontsize=6.7, color=MINT, fontweight="bold", va="center")
+    px = np.linspace(732, 1004, 240)
+    curve = 0.10 + 0.78 * np.exp(-0.5 * ((px - 818) / 22) ** 2) + 0.52 * np.exp(-0.5 * ((px - 930) / 28) ** 2) + 0.22 * np.exp(-0.5 * ((px - 878) / 16) ** 2)
+    ax.fill_between(px, 322, 322 - curve * 82, color="#1d5f61", alpha=0.55, zorder=1)
+    ax.plot(px, 322 - curve * 82, color=CREAM, lw=2.0, zorder=2)
+    ax.plot([732, 1004], [322, 322], color="#3a666a", lw=1.0)
+    for x, lab in [(818, "t₁"), (930, "t₂")]:
+        ax.plot([x, x], [212, 322], color=GOLDB, lw=0.9, ls=(0, (3, 3)))
+        ax.add_patch(Circle((x, 322 - curve[np.argmin(np.abs(px - x))] * 82), 3.3, facecolor=GOLDB, edgecolor=DARK, lw=0.6, zorder=4))
+        ax.text(x, 334, lab, fontsize=6.2, color=GOLDB, ha="center", va="center")
+    # audible waveform bars
+    rng = np.random.default_rng(11)
+    for k in range(24):
+        bx = 742 + k * 10.5
+        bh = 3 + 8 * abs(np.sin(k * 0.55)) * (0.5 + 0.5 * rng.random())
+        ax.plot([bx, bx], [378 - bh, 378 + bh], color=MINT if k % 2 == 0 else GOLDB, lw=2.0, solid_capstyle="round", alpha=0.9)
+    ax.text(732, 353, "posterior cuts → editable MIDI → synchronized WAV", fontsize=6.2, color=PALE, ha="left", va="center")
+
+    # Bottom evidence strip
+    rbox(ax, 36, 424, 984, 96, fc="#122f35", ec="#315c60", lw=1.0, radius=12)
+    metrics = [
+        (54, "429", "native RxInfer chains", CREAM),
+        (220, "36", "auto-numbered formal blocks", GOLDB),
+        (474, "19", "numbered equations", CREAM),
+        (674, "10/12", "screening proofs verified", MINT),
+        (874, "2", "blocked entries", ORANGE_L),
+    ]
+    for x, val, lab, col in metrics:
+        ax.text(x, 464, val, fontsize=17.0, color=col, fontweight="bold", family=SERIF, va="center")
+        ax.text(x, 489, lab, fontsize=6.2, color=PALE, va="center")
+    for x in [202, 456, 656, 856]:
+        ax.plot([x, x], [440, 504], color="#2b5257", lw=0.8)
+    ax.text(38, 544, "Daniel Ari Friedman · Active Inference Institute · 2026-12-23", fontsize=6.6, color=PALE, va="center")
+    doi = _publication_doi()
+    if doi:
+        ax.text(1018, 544, f"DOI {doi}", fontsize=7.2, color=GOLDB, ha="right", va="center", fontweight="bold")
+    else:
+        ax.text(1018, 544, "GNN-MIDI continuation · exact, auditable, hearable", fontsize=6.6, color=PALE, ha="right", va="center")
+    save(fig, "cover.png")
+
+
+def _ga_panel(ax, x, y, w, h, title, accent=TEAL):
+    rbox(ax, x, y, w, h, radius=10)
+    ax.add_patch(Rectangle((x, y), w, 5, color=accent, lw=0))
+    ax.text(x + 13, y + 20, title, fontsize=7.5, color=INK, fontweight="bold", va="center")
+
+
+def make_graphical_abstract():
+    """Comprehensive single-page visual abstract with seven distinct panels."""
+    ds = _derived_stats()
+    cp = ds["clopper_pearson_95"]
+    fig = plt.figure(figsize=(10.56, 7.60))
+    fig.patch.set_facecolor(BG)
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 1056)
+    ax.set_ylim(760, 0)
+    ax.axis("off")
+    ax.add_patch(Rectangle((0, 0), 1056, 760, color=BG, lw=0))
+    ax.add_patch(Rectangle((0, 0), 1056, 7, color=TEAL, lw=0))
+    ax.text(22, 24, "GRAPHICAL ABSTRACT", fontsize=8.2, color=TEAL, fontweight="bold", va="center")
+    ax.text(22, 55, "From masked visible cues to exact, auditable, hearable timing", fontsize=17.6, color=INK, fontweight="bold", family=SERIF, va="center")
+    ax.text(22, 80, "Six studies · 429 native RxInfer chains · 36 auto-numbered formal blocks · 19 equations · 10/12 screening proofs verified · 2 blocked · exact 3-seed statistics", fontsize=6.6, color=MUTED, va="center")
+
+    # Row 1 ---------------------------------------------------------------
+    # Panel A: visible cues -> exact posteriors
+    _ga_panel(ax, 22, 96, 320, 222, "1 · VISIBLE CUES → EXACT POSTERIORS")
+    for y in [134, 152, 170, 188]:
+        ax.plot([36, 198], [y, y], color="#d5e4df", lw=0.7)
+    for x, y, w, c in [(38, 134, 38, TEAL), (84, 134, 24, TEAL_L), (132, 134, 28, ORANGE), (40, 152, 28, TEAL_L), (76, 152, 44, TEAL), (142, 152, 22, ORANGE), (38, 170, 30, TEAL), (76, 170, 38, TEAL_L), (136, 170, 32, TEAL), (44, 188, 40, TEAL_L), (96, 188, 28, TEAL)]:
+        ax.add_patch(FancyBboxPatch((x, y - 4.3), w, 8.6, boxstyle="round,pad=0,rounding_size=3", color=c, lw=0))
+    ax.add_patch(Rectangle((114, 122), 40, 78, facecolor=BG, edgecolor=ORANGE, lw=0.8, ls=(0, (3, 2)), alpha=0.8))
+    ax.text(134, 162, "mask", fontsize=5.0, color=ORANGE, ha="center", va="center")
+    ax.text(36, 210, "masked symbolic lanes + score bracket", fontsize=5.7, color=MUTED, va="center")
+    # state chain mini
+    for i in range(7):
+        cx = 64 + i * 24
+        cy = 246 + (6 if i % 2 else -6)
+        ax.add_patch(Circle((cx, cy), 4.3, facecolor=TEAL if i in (0, 6) else TEAL_PALE, edgecolor=TEAL, lw=0.7, zorder=3))
+        if i < 6:
+            ax.plot([cx + 4, cx + 20], [cy, 246 + (6 if (i + 1) % 2 else -6)], color=TEAL_L, lw=0.8)
+    ax.text(36, 274, "exact categorical chain Aₜ, ℓₜ", fontsize=5.8, color=INK, va="center")
+    # posterior curve
+    px = np.linspace(202, 326, 100)
+    curve = 0.06 + 0.70 * np.exp(-0.5 * ((px - 238) / 12) ** 2) + 0.46 * np.exp(-0.5 * ((px - 294) / 15) ** 2)
+    ax.fill_between(px, 278, 278 - curve * 48, color=TEAL_PALE, zorder=1)
+    ax.plot(px, 278 - curve * 48, color=TEAL, lw=1.5, zorder=2)
+    ax.plot([202, 326], [278, 278], color=LINE, lw=0.7)
+    arrow(ax, 198, 248, 214, 248, color=TEAL, lw=1.1, ms=7)
+    ax.text(202, 298, "posterior cuts", fontsize=5.4, color=MUTED, ha="center", va="center")
+    ax.text(36, 304, "Julia 1.13.4 · RxInfer 6.2.0 · visible-cue sufficiency · 3 mask seeds", fontsize=5.4, color=TEAL_D, va="center")
+
+    # Panel B: formal guarantees
+    _ga_panel(ax, 354, 96, 332, 222, "2 · FORMAL GUARANTEES · 36 BLOCKS · 19 EQ.", accent="#3b7ea1")
+    formal_rows = [
+        ("Flat telescoping hazard", "h_t = 1/k(t)  →  uniform prior 1/|S|", 0),
+        ("Run-length compression", "N = 1+|S|(R−1)  →  660/564 to 5 states", 1),
+        ("Feasibility conditioning", "P(s,b) ∝ π(b)·1[feasible]/Z(s)  ·  KL = log(A/G)", 2),
+        ("Clipped logits & decoders", r"odds shift $\leq e^{\pm 2c}$  ·  Hamming risk $=\Sigma\min(p,1-p)$", 3),
+    ]
+    for title, statement, kind in formal_rows:
+        yy = 142 + kind * 42
+        # icon
+        if kind == 0:
+            for j in range(5):
+                ax.add_patch(Rectangle((365 + j * 7, 168 - 12), 5, 12, color=TEAL, lw=0))
+        elif kind == 1:
+            for j in range(5):
+                ax.add_patch(FancyBboxPatch((365 + j * 7, 196 - 9), 5, 9, boxstyle="round,pad=0,rounding_size=1.5", color=TEAL, lw=0))
+        elif kind == 2:
+            for j, val in enumerate([0.25, 0.50]):
+                ax.add_patch(Rectangle((365 + j * 16, 244 - val * 18), 11, val * 18, color=TEAL if j else ORANGE_L, lw=0))
+        else:
+            for j, (mx, col, mk) in enumerate([(0, ORANGE, "o"), (1, TEAL, "s"), (2, GOLD, "D")]):
+                ax.scatter([368 + mx * 9], [274], marker=mk, s=12, color=col, zorder=3)
+        ax.text(412, yy - 4, title, fontsize=6.8, color=INK, fontweight="bold", va="center")
+        ax.text(412, yy + 10, statement, fontsize=5.7, color=MUTED, va="center")
+        if kind < 3:
+            ax.plot([364, 676], [yy + 25, yy + 25], color=GRID, lw=0.6)
+
+    # Panel C: evidence scale & audit
+    _ga_panel(ax, 698, 96, 336, 222, "3 · EVIDENCE SCALE & AUDIT", accent=TEAL)
+    studies = [("Learned weights", 189, TEAL), ("Multi-cut dwell", 24, TEAL_L), ("Long-dwell", 12, TEAL_L), ("Conditioned dwell", 36, TEAL_L), ("Exit cues", 72, TEAL), ("Onset context", 96, TEAL)]
+    for i, (lab, val, col) in enumerate(studies):
+        yy = 131 + i * 18
+        ax.text(710, yy, lab, fontsize=5.5, color=INK, va="center")
+        ax.add_patch(FancyBboxPatch((790, yy - 4), 180 * val / 200.0, 8, boxstyle="round,pad=0,rounding_size=2", color=col, lw=0, alpha=0.9 if col == TEAL else 0.55))
+        ax.text(975, yy, str(val), fontsize=5.5, color=INK, fontweight="bold", va="center")
+    ax.text(710, 240, "429 native chains · max FB error 1.44e-15 (tolerance 1e-6)", fontsize=5.8, color=TEAL_D, fontweight="bold", va="center")
+    # audit badges
+    badges = [("167/167", "tests · 2 Pythons"), ("0", "cross-Python diffs"), ("9/9", "template checks")]
+    for i, (big, small) in enumerate(badges):
+        bx = 710 + i * 106
+        rbox(ax, bx, 254, 98, 48, fc="#f6fbf9", ec=GRID, lw=0.7, radius=6)
+        ax.text(bx + 49, 270, big, fontsize=11.5, color=TEAL_D, fontweight="bold", ha="center", va="center")
+        ax.text(bx + 49, 289, small, fontsize=5.4, color=MUTED, ha="center", va="center")
+
+    # Row 2 ---------------------------------------------------------------
+    # Panel D: repairs and preserved tradeoffs
+    _ga_panel(ax, 22, 330, 520, 238, "4 · REPAIRED NEGATIVES, PRESERVED TRADEOFFS")
+    repair_ids = ["d328_onset", "schumann_onset", "chopin_return", "grieg_long_dwell", "naujalis_long_dwell"]
+    comp = {c["id"]: c for c in ds["comparisons"]}
+    short = {"d328_onset": "D.328* onset", "schumann_onset": "Schumann 48/5 onset", "chopin_return": "Chopin 28/4 return", "grieg_long_dwell": "Grieg 65/6 dwell", "naujalis_long_dwell": "Naujalis 7 dwell"}
+    ax.text(36, 366, "mean p(true) · before", fontsize=5.4, color=ORANGE, va="center")
+    ax.text(132, 366, "after", fontsize=5.4, color=TEAL_D, va="center")
+    ax.text(292, 366, "exact cuts", fontsize=5.4, color=MUTED, va="center")
+    for i, cid in enumerate(repair_ids):
+        c = comp[cid]
+        yy = 391 + i * 34
+        ax.text(36, yy - 6, short[cid], fontsize=6.2, color=INK, fontweight="bold", va="center")
+        ax.text(36, yy + 7, f"p̂ {c['mean_p_before']:.3f} → {c['mean_p_after']:.3f} · Δ {c['mean_delta']:+.3f} · W/T/L {c['wins']}/{c['ties']}/{c['losses']}", fontsize=5.3, color=MUTED, va="center")
+        # mini shared p axis 0..0.8 mapped x 200..288
+        bx0, scale = 200, 110
+        xb = bx0 + c["mean_p_before"] * scale
+        xa = bx0 + c["mean_p_after"] * scale
+        ax.plot([bx0, bx0 + 0.8 * scale], [yy - 6, yy - 6], color=GRID, lw=0.7)
+        arrow(ax, xb, yy - 6, xa, yy - 6, color=TEAL, lw=1.2, ms=6)
+        ax.scatter([xb], [yy - 6], s=18, color=ORANGE, zorder=3, edgecolor="white", linewidth=0.4)
+        ax.scatter([xa], [yy - 6], s=22, color=TEAL, zorder=4, edgecolor="white", linewidth=0.4)
+        ax.text(300, yy - 6, f"{c['exact_before']}/3 → {c['exact_after']}/3", fontsize=6.5, color=TEAL_D, fontweight="bold", va="center")
+        if i < len(repair_ids) - 1:
+            ax.plot([36, 336], [yy + 17, yy + 17], color=GRID, lw=0.55)
+    # preserved box
+    rbox(ax, 348, 362, 180, 194, fc="#fbf8f4", ec="#ecd7c4", lw=0.8, radius=8)
+    ax.text(360, 378, "PRESERVED / BOUNDED", fontsize=6.3, color=ORANGE, fontweight="bold", va="center")
+    notes = [
+        "Joint 10-feature onset weights regress Chopin to 1/3 and Schumann to 2/3.",
+        "Uniform extended exits slip BWV 847 2/3→1/3; metric recovers it but loses one BWV 651 seed.",
+        "Chopin return: exact 0/3→3/3 yet mean p̂ Δ +0.001 and W/T/L 2/0/1 (sign-flip p = 1.0).",
+        "Conditioned seed 47 near-tie p = 0.480; geometric hazards collapse to 0.0001–0.008.",
+        "Three seeds repeat one score mask: counts describe mask sensitivity, not a music corpus.",
+    ]
+    ny = 394
+    for note in notes:
+        ax.text(359, ny, "•", fontsize=6.8, color=ORANGE, fontweight="bold", va="top")
+        words, line, lines = note.split(), "", []
+        for wd in words:
+            if len(line) + len(wd) + 1 > 34:
+                lines.append(line); line = wd
+            else:
+                line = (line + " " + wd).strip()
+        lines.append(line)
+        ax.text(368, ny, "\n".join(lines), fontsize=5.0, color=INK, va="top", linespacing=1.2)
+        ny += 8 + len(lines) * 7.6
+
+    # Panel E: proof boundary and decoders
+    _ga_panel(ax, 558, 330, 476, 238, "5 · PROOF BOUNDARY & DECODER DIVERGENCE", accent=ORANGE)
+    ax.text(572, 362, "10/12 screening verified · 1 tracked verified · 2 blocked · 11 total proofs", fontsize=6.3, color=INK, fontweight="bold", va="center")
+    # additive layer stacked horizontal bar
+    segs = [("Parent", 4, TEAL), ("Ext II", 4, "#3b7ea1"), ("Ext III", 2, ORANGE), ("Blocked", 2, RED)]
+    x0, total_w = 572, 448
+    xx = x0
+    for lab, val, col in segs:
+        wseg = total_w * val / 12.0
+        ax.add_patch(Rectangle((xx, 374), wseg - 1.2, 17, color=col, lw=0))
+        if wseg > 22:
+            ax.text(xx + wseg / 2, 382.5, f"{lab} {val}", fontsize=5.0, color="white", ha="center", va="center", fontweight="bold")
+        xx += wseg
+    ax.add_patch(Rectangle((572, 396), total_w * 1 / 13.0 - 1, 9, color=GOLD, lw=0))
+    ax.text(572 + total_w / 13 + 7, 400.5, "Ext I · tracked Schubert D. 828 (1) · PID 1549", fontsize=5.2, color=MUTED, va="center")
+    ax.text(1018, 400.5, "stop", fontsize=1, color=BG, ha="right", va="center")
+    # decoder mini dot plot
+    ax.text(572, 424, "Same posterior, different optimal rules (Prop. 7):", fontsize=5.8, color=INK, fontweight="bold", va="center")
+    dec_rows = [
+        ("Chopin cond. flat unif.", [1, 2, 3], ["o", "s", "D"], [ORANGE, TEAL, GOLD], "median / path-MAP / onset"),
+        ("Chopin cond. flat metric", [1, 0, 3], ["o", "s", "D"], [ORANGE, TEAL, GOLD], "median / path-MAP / onset"),
+        ("Chopin return ext-10", [3, 0], ["o", "s"], [ORANGE, TEAL], "exact / pair-MAP"),
+        ("Schumann ext-10", [0, 3], ["o", "s"], [ORANGE, TEAL], "exact / pair-MAP"),
+    ]
+    for i, (lab, vals, marks, cols, _) in enumerate(dec_rows):
+        yy = 446 + i * 24
+        ax.text(572, yy, lab, fontsize=5.5, color=INK, va="center")
+        bx0 = 724
+        ax.plot([bx0, bx0 + 3 * 74], [yy, yy], color=GRID, lw=0.7)
+        ax.plot([bx0 + min(vals) * 74, bx0 + max(vals) * 74], [yy, yy], color=LINE, lw=1.3)
+        for v, mk, col in zip(vals, marks, cols):
+            ax.scatter([bx0 + v * 74], [yy], marker=mk, s=22, color=col, zorder=4, edgecolor="white", linewidth=0.4)
+    for tk in range(4):
+        ax.text(724 + tk * 74, 542, str(tk), fontsize=5.0, color=MUTED, ha="center", va="center")
+    ax.text(724, 557, "exact counts (0–3 seeds) · ● median / exact · ■ path/pair-MAP · ◆ path-MAP onset", fontsize=4.8, color=MUTED, va="center")
+
+    # Row 3 ---------------------------------------------------------------
+    # Panel F: exact uncertainty
+    _ga_panel(ax, 22, 582, 470, 156, "6 · EXACT UNCERTAINTY AT THREE SEEDS", accent="#3b7ea1")
+    ax.text(36, 616, "Clopper–Pearson 95% intervals for k/3 recovery counts:", fontsize=5.8, color=MUTED, va="center")
+    bx0, bw = 118, 300
+    ax.plot([bx0, bx0 + bw], [706, 706], color=LINE, lw=0.7)
+    for tk in [0, 0.25, 0.5, 0.75, 1.0]:
+        ax.plot([bx0 + tk * bw, bx0 + tk * bw], [703, 709], color=LINE, lw=0.6)
+        ax.text(bx0 + tk * bw, 716, f"{tk:g}", fontsize=4.9, color=MUTED, ha="center", va="center")
+    for i in range(4):
+        key = f"{i}/3"
+        c = cp[key]
+        yy = 633 + i * 17
+        ax.text(72, yy, key, fontsize=5.8, color=INK, fontweight="bold", ha="right", va="center")
+        ax.plot([bx0 + c["lower"] * bw, bx0 + c["upper"] * bw], [yy, yy], color=TEAL, lw=2.0, alpha=0.6)
+        ax.scatter([bx0 + i / 3.0 * bw], [yy], color=ORANGE, s=18, zorder=4, edgecolor="white", linewidth=0.4)
+        ax.text(bx0 + bw + 10, yy, f"[{c['lower']:.3f}, {c['upper']:.3f}]", fontsize=5.1, color=MUTED, va="center")
+    ax.text(36, 730, "Paired sign-flip randomization over 3 seeds: minimum two-sided p = 0.25 (all deltas same sign).", fontsize=5.2, color=MUTED, va="center")
+
+    # Panel G: reproducible pipeline
+    _ga_panel(ax, 506, 582, 528, 156, "7 · REPRODUCIBLE, AUDITED, PUBLISHED", accent=GOLD)
+    chips = [
+        ("Frozen JSON", "63 evidence files\nprotocol SHA-256"),
+        ("Derived stats", "paired effects · exact CIs\nclaim ledger"),
+        ("Formal blocks", "36 auto-numbered\n19 equations"),
+        ("Template render", "9/9 stage-04 checks\n16 figures · 9 tables"),
+        ("Release", "GitHub + Zenodo\nDOI + archived bundle"),
+    ]
+    for i, (head, body) in enumerate(chips):
+        cx = 520 + i * 101
+        rbox(ax, cx, 616, 92, 52, fc="#f8fbfa", ec=GRID, lw=0.75, radius=6)
+        ax.text(cx + 46, 630, head, fontsize=5.7, color=TEAL_D, fontweight="bold", ha="center", va="center")
+        ax.text(cx + 46, 648, body, fontsize=4.8, color=MUTED, ha="center", va="center", linespacing=1.2)
+        if i < len(chips) - 1:
+            arrow(ax, cx + 93, 642, cx + 100, 642, lw=0.9, ms=5)
+    badge_txt = "429 native chains · 0 cross-Python diffs · max FB error ≤ 1.44e-15 · 167/167 tests (Py 3.14/3.15) · zero unsupported tokens"
+    ax.text(520, 685, badge_txt, fontsize=5.2, color=INK, va="center")
+    ax.text(520, 703, "Frozen protocols, registries & proof engines unchanged · every negative finding and blocked entry preserved", fontsize=5.4, color=MUTED, va="center")
+    doi = _publication_doi()
+    if doi:
+        ax.text(1016, 726, f"DOI {doi} · github.com/ActiveInferenceInstitute/gnn-domain-music", fontsize=5.8, color=GOLD, ha="right", va="center", fontweight="bold")
+    else:
+        ax.text(1016, 726, "github.com/ActiveInferenceInstitute/gnn-domain-music", fontsize=5.8, color=GOLD, ha="right", va="center", fontweight="bold")
+    save(fig, "graphical-abstract.png")
+
+
+def make_statistical_rigor():
+    ds = _derived_stats()
+    comps = ds["comparisons"]
+    cp = ds["clopper_pearson_95"]
+    fig = plt.figure(figsize=(9.7, 5.9))
+    gs = fig.add_gridspec(1, 3, left=0.185, right=0.985, top=0.775, bottom=0.20, width_ratios=[1.45, 1.05, 1.05], wspace=0.42)
+    ax1, ax2, ax3 = [fig.add_subplot(gs[0, i]) for i in range(3)]
+
+    labels = {
+        "d328_onset": "D.328* onset",
+        "schumann_onset": "Schumann 48/5 onset",
+        "chopin_return": "Chopin 28/4 return",
+        "grieg_long_dwell": "Grieg 65/6 dwell",
+        "naujalis_long_dwell": "Naujalis 7 dwell",
+        "chopin_conditioned_onset": "Chopin conditioned",
+        "schumann_conditioned_onset": "Schumann conditioned",
+    }
+    order = list(labels)
+    y = np.arange(len(order))
+    for yi, cid in enumerate(order):
+        c = next(x for x in comps if x["id"] == cid)
+        ps = c["per_seed"]
+        for row in ps:
+            ax1.plot([row["before"], row["after"]], [yi, yi], color=LINE, lw=1.0, zorder=1)
+            ax1.scatter([row["before"]], [yi], s=13, color=ORANGE, alpha=0.55, zorder=2, edgecolor="white", linewidth=0.3)
+            ax1.scatter([row["after"]], [yi], s=13, color=TEAL, alpha=0.55, zorder=2, edgecolor="white", linewidth=0.3)
+        ax1.plot([c["mean_p_before"], c["mean_p_after"]], [yi, yi], color=INK, lw=1.2, alpha=0.45, zorder=3)
+        ax1.scatter([c["mean_p_before"]], [yi], s=38, color=ORANGE, zorder=4, edgecolor="white", linewidth=0.5)
+        ax1.scatter([c["mean_p_after"]], [yi], s=42, color=TEAL, zorder=5, edgecolor="white", linewidth=0.5)
+        ax1.text(0.81, yi, f"Δ {c['mean_delta']:+.3f}", fontsize=5.3, color=MUTED, va="center")
+    ax1.set_yticks(y)
+    ax1.set_yticklabels([labels[c] for c in order], fontsize=6.0)
+    ax1.set_ylim(len(order) - 0.4, -0.7)
+    ax1.set_xlim(0.08, 0.97)
+    ax1.set_xlabel("mean p(true onset / pair)", fontsize=6.9)
+    ax1.set_title("A · Paired seed trajectories\nsmall lines = 3 seeds · large = mean", fontsize=8.2, color=INK, pad=8, linespacing=1.28)
+    ax1.grid(axis="x", color=GRID, lw=0.65)
+    ax1.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax1.spines[spine].set_visible(False)
+    from matplotlib.lines import Line2D
+    ax1.legend(handles=[Line2D([0], [0], marker="o", color="none", markerfacecolor=ORANGE, markersize=6, label="before"),
+                        Line2D([0], [0], marker="o", color="none", markerfacecolor=TEAL, markersize=6, label="after")],
+               fontsize=5.8, frameon=False, loc="upper left", bbox_to_anchor=(0.0, 0.99))
+
+    # Panel B: exact recovery with Clopper-Pearson intervals for the five direct repairs
+    direct = ["d328_onset", "schumann_onset", "chopin_return", "grieg_long_dwell", "naujalis_long_dwell"]
+    yb = np.arange(len(direct))
+    for yi, cid in enumerate(direct):
+        c = next(x for x in comps if x["id"] == cid)
+        kb, ka = c["exact_before"], c["exact_after"]
+        cb = cp[f"{kb}/3"]; ca = cp[f"{ka}/3"]
+        ax2.plot([cb["lower"], cb["upper"]], [yi - 0.13, yi - 0.13], color=ORANGE, lw=1.4, alpha=0.75)
+        ax2.scatter([kb / 3.0], [yi - 0.13], color=ORANGE, s=34, zorder=4, marker="o", edgecolor="white", linewidth=0.4)
+        ax2.plot([ca["lower"], ca["upper"]], [yi + 0.13, yi + 0.13], color=TEAL, lw=1.4, alpha=0.75)
+        ax2.scatter([ka / 3.0], [yi + 0.13], color=TEAL, s=38, zorder=4, marker="s", edgecolor="white", linewidth=0.4)
+        ax2.text(1.03, yi, f"{kb}/3→{ka}/3", fontsize=5.6, color=INK, va="center")
+    ax2.set_yticks(yb)
+    ax2.set_yticklabels([labels[c].replace(" Op.", "\nOp.") for c in direct], fontsize=5.6)
+    ax2.set_ylim(len(direct) - 0.4, -0.7)
+    ax2.set_xlim(-0.04, 1.22)
+    ax2.set_xticks([0, 0.25, 0.5, 0.75, 1.0])
+    ax2.set_xlabel("exact recovery proportion", fontsize=6.9)
+    ax2.set_title("B · Exact-cut recovery with 95% CIs\nbefore (○) vs after (□), 3 seeds", fontsize=8.2, color=INK, pad=8, linespacing=1.28)
+    ax2.grid(axis="x", color=GRID, lw=0.65)
+    ax2.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax2.spines[spine].set_visible(False)
+
+    # Panel C: resolution at n=3
+    ks = [0, 1, 2, 3]
+    yc = np.arange(4)
+    for yi, k in enumerate(ks):
+        c = cp[f"{k}/3"]
+        ax3.plot([c["lower"], c["upper"]], [yi, yi], color=TEAL, lw=2.0, alpha=0.65)
+        ax3.scatter([k / 3.0], [yi], color=ORANGE, s=28, zorder=4, edgecolor="white", linewidth=0.4)
+        ax3.text(1.03, yi, f"[{c['lower']:.3f}, {c['upper']:.3f}]", fontsize=5.2, color=MUTED, va="center")
+    ax3.set_yticks(yc)
+    ax3.set_yticklabels([f"{k}/3" for k in ks], fontsize=6.0)
+    ax3.set_ylim(3.45, -0.65)
+    ax3.set_xlim(-0.04, 1.52)
+    ax3.set_xticks([0, 0.5, 1.0])
+    ax3.set_xlabel("recovery probability (95% exact CI)", fontsize=6.6)
+    ax3.set_title("C · Resolution at three seeds\nCP 95% interval by count", fontsize=8.2, color=INK, pad=8, linespacing=1.28)
+    ax3.grid(axis="x", color=GRID, lw=0.65)
+    ax3.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax3.spines[spine].set_visible(False)
+    ax3.text(0.02, 0.03, "exact two-sided sign-flip p:\nmin 0.25 for 3/3 same-sign deltas", transform=ax3.transAxes, fontsize=5.4, color=MUTED, va="bottom")
+
+    fig.suptitle("Small-sample statistical discipline: paired seed effects and exact uncertainty at three seeds", x=0.055, y=0.968, ha="left", fontsize=11.4, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.055, 0.910, "All values are derived deterministically from frozen benchmark rows; intervals and sign-flip tests quantify mask-level sensitivity, not population uncertainty over musical works.", fontsize=6.5, color=MUTED)
+    save(fig, "statistical-rigor.png")
+
+
 if __name__ == "__main__":
     make_cover()
     make_graphical_abstract()
@@ -1604,5 +2037,6 @@ if __name__ == "__main__":
     make_decoder_divergence()
     make_study_audit_map()
     make_formal_witness_map()
+    make_statistical_rigor()
     write_figure_registry()
     print("done")

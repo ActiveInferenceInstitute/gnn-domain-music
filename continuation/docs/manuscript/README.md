@@ -15,7 +15,7 @@ The manuscript is composed of `00_abstract.md`, three frontmatter plates
 (`01_introduction.md` through `07_reproducibility.md`), and
 `99_references.md` with `references.bib`. It contains 36 auto-numbered formal
 blocks (10 Definitions, 12 Propositions, 1 Theorem, 2 Lemmas, 3 Corollaries,
-1 Axiom, 4 Examples, 3 Remarks), 17 numbered equations, 8 tables and 15
+1 Axiom, 4 Examples, 3 Remarks), 19 numbered equations, 9 tables and 16
 registered figures in addition to the cover artwork. All formal blocks are
 authored as labelled fenced Divs and referenced by label; never write a
 formal, equation, figure or table number by hand.
