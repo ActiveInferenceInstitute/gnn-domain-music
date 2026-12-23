@@ -1,0 +1,1027 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-ii-registry-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "verified_entry_count": 4,
+    "still_unsupported_entry_count": 8
+  },
+  "parent_extension_i_registry": {
+    "path": "real_midi/meter_change_proofs_extension/registry-extension.json",
+    "sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "verified_entry_count": 1,
+    "diagnostic_probe_count": 4
+  },
+  "extension_entries": [
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "a4-PS-chopin-25-02-i.ly",
+      "proof_status": "verified_meter_change_proof_extension_ii",
+      "proof_record": {
+        "work_id": "a4-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "source_sha256": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+        "publisher_midi_file": "chopin-op25-02-publisher.mid",
+        "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "global_span": [
+          128,
+          135
+        ],
+        "global_lines": {
+          "time_line": 130,
+          "partial_line": 131,
+          "pickup_line": 132,
+          "body_bars_line": 133
+        },
+        "macro_spans": {
+          "global": [
+            128,
+            135
+          ],
+          "rechts": [
+            409,
+            1961
+          ],
+          "keile": [
+            1970,
+            2150
+          ],
+          "pedal": [
+            2155,
+            2241
+          ],
+          "links": [
+            2243,
+            3170
+          ]
+        },
+        "absent_macros": [],
+        "times_event": {
+          "line": 440,
+          "ratio": [
+            2,
+            3
+          ]
+        },
+        "tempo_lines": [
+          [
+            1830,
+            110
+          ],
+          [
+            1836,
+            108
+          ],
+          [
+            1841,
+            105
+          ],
+          [
+            1843,
+            102
+          ],
+          [
+            1845,
+            98
+          ],
+          [
+            1847,
+            94
+          ],
+          [
+            1849,
+            90
+          ],
+          [
+            1852,
+            85
+          ],
+          [
+            1854,
+            80
+          ],
+          [
+            1856,
+            75
+          ],
+          [
+            1859,
+            70
+          ],
+          [
+            1862,
+            65
+          ],
+          [
+            1878,
+            35
+          ],
+          [
+            1881,
+            10
+          ],
+          [
+            1925,
+            50
+          ]
+        ],
+        "grace_tempo_event": {
+          "tempo_line": 1881,
+          "grace_line": 1914,
+          "grace_note_line": 1914,
+          "grace_end_line": 1915,
+          "grace_note": "es",
+          "grace_base_duration": "8",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12",
+          "grace_carried_duration": "8",
+          "grace_times_ratio": [
+            2,
+            3
+          ],
+          "grace_actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "grace_performed_offset_quarters": "1/12"
+        },
+        "midi_tempo_line": 3199,
+        "expected": {
+          "voice_quarters": {
+            "global": "277",
+            "rechts": "277",
+            "keile": "277",
+            "links": "277",
+            "pedal": "277"
+          },
+          "total_quarters": "277",
+          "pickup_quarters": "1",
+          "full_bars": 69,
+          "tempo_event_count": 16,
+          "tempo_events": [
+            {
+              "line": 3199,
+              "position_quarters": "0",
+              "quarter_bpm": 224,
+              "notated_bpm": 112
+            },
+            {
+              "line": 1830,
+              "position_quarters": "261",
+              "quarter_bpm": 220,
+              "notated_bpm": 110
+            },
+            {
+              "line": 1836,
+              "position_quarters": "784/3",
+              "quarter_bpm": 216,
+              "notated_bpm": 108
+            },
+            {
+              "line": 1841,
+              "position_quarters": "785/3",
+              "quarter_bpm": 210,
+              "notated_bpm": 105
+            },
+            {
+              "line": 1843,
+              "position_quarters": "262",
+              "quarter_bpm": 204,
+              "notated_bpm": 102
+            },
+            {
+              "line": 1845,
+              "position_quarters": "787/3",
+              "quarter_bpm": 196,
+              "notated_bpm": 98
+            },
+            {
+              "line": 1847,
+              "position_quarters": "788/3",
+              "quarter_bpm": 188,
+              "notated_bpm": 94
+            },
+            {
+              "line": 1849,
+              "position_quarters": "263",
+              "quarter_bpm": 180,
+              "notated_bpm": 90
+            },
+            {
+              "line": 1852,
+              "position_quarters": "790/3",
+              "quarter_bpm": 170,
+              "notated_bpm": 85
+            },
+            {
+              "line": 1854,
+              "position_quarters": "791/3",
+              "quarter_bpm": 160,
+              "notated_bpm": 80
+            },
+            {
+              "line": 1856,
+              "position_quarters": "264",
+              "quarter_bpm": 150,
+              "notated_bpm": 75
+            },
+            {
+              "line": 1859,
+              "position_quarters": "793/3",
+              "quarter_bpm": 140,
+              "notated_bpm": 70
+            },
+            {
+              "line": 1862,
+              "position_quarters": "794/3",
+              "quarter_bpm": 130,
+              "notated_bpm": 65
+            },
+            {
+              "line": 1878,
+              "position_quarters": "805/3",
+              "quarter_bpm": 70,
+              "notated_bpm": 35
+            },
+            {
+              "line": 1881,
+              "position_quarters": "3223/12",
+              "quarter_bpm": 20,
+              "notated_bpm": 10
+            },
+            {
+              "line": 1925,
+              "position_quarters": "269",
+              "quarter_bpm": 100,
+              "notated_bpm": 50
+            }
+          ]
+        },
+        "evidence_note": "Extends extension I parser probe: tempo 2=10 is attached to grace es in the single \\times 2/3 block; its performed position is main beat 806/3 minus grace notated eighth*2/3 = 1/12q (3223/12), within 0.06q of publisher MIDI 268.578125q (delta -0.005208q)."
+      }
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "a4-chopin-25-02-wfp.ly",
+      "proof_status": "verified_meter_change_proof_extension_ii",
+      "proof_record": {
+        "work_id": "a4-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "source_sha256": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+        "publisher_midi_file": "chopin-op25-02-publisher.mid",
+        "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "global_span": [
+          128,
+          135
+        ],
+        "global_lines": {
+          "time_line": 130,
+          "partial_line": 131,
+          "pickup_line": 132,
+          "body_bars_line": 133
+        },
+        "macro_spans": {
+          "global": [
+            128,
+            135
+          ],
+          "rechts": [
+            402,
+            725
+          ],
+          "keile": [
+            734,
+            915
+          ],
+          "pedal": [
+            920,
+            1006
+          ],
+          "links": [
+            1008,
+            1275
+          ]
+        },
+        "absent_macros": [],
+        "times_event": {
+          "line": 429,
+          "ratio": [
+            2,
+            3
+          ]
+        },
+        "tempo_lines": [
+          [
+            624,
+            110
+          ],
+          [
+            628,
+            108
+          ],
+          [
+            631,
+            105
+          ],
+          [
+            633,
+            102
+          ],
+          [
+            635,
+            98
+          ],
+          [
+            637,
+            94
+          ],
+          [
+            639,
+            90
+          ],
+          [
+            641,
+            85
+          ],
+          [
+            643,
+            80
+          ],
+          [
+            645,
+            75
+          ],
+          [
+            647,
+            70
+          ],
+          [
+            649,
+            65
+          ],
+          [
+            653,
+            35
+          ],
+          [
+            655,
+            10
+          ],
+          [
+            698,
+            50
+          ]
+        ],
+        "grace_tempo_event": {
+          "tempo_line": 655,
+          "grace_line": 688,
+          "grace_note_line": 689,
+          "grace_end_line": 689,
+          "grace_note": "es",
+          "grace_base_duration": "8",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12",
+          "grace_carried_duration": "8",
+          "grace_times_ratio": [
+            2,
+            3
+          ],
+          "grace_actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "grace_performed_offset_quarters": "1/12"
+        },
+        "midi_tempo_line": 1304,
+        "expected": {
+          "voice_quarters": {
+            "global": "277",
+            "rechts": "277",
+            "keile": "277",
+            "links": "277",
+            "pedal": "277"
+          },
+          "total_quarters": "277",
+          "pickup_quarters": "1",
+          "full_bars": 69,
+          "tempo_event_count": 16,
+          "tempo_events": [
+            {
+              "line": 1304,
+              "position_quarters": "0",
+              "quarter_bpm": 224,
+              "notated_bpm": 112
+            },
+            {
+              "line": 624,
+              "position_quarters": "261",
+              "quarter_bpm": 220,
+              "notated_bpm": 110
+            },
+            {
+              "line": 628,
+              "position_quarters": "784/3",
+              "quarter_bpm": 216,
+              "notated_bpm": 108
+            },
+            {
+              "line": 631,
+              "position_quarters": "785/3",
+              "quarter_bpm": 210,
+              "notated_bpm": 105
+            },
+            {
+              "line": 633,
+              "position_quarters": "262",
+              "quarter_bpm": 204,
+              "notated_bpm": 102
+            },
+            {
+              "line": 635,
+              "position_quarters": "787/3",
+              "quarter_bpm": 196,
+              "notated_bpm": 98
+            },
+            {
+              "line": 637,
+              "position_quarters": "788/3",
+              "quarter_bpm": 188,
+              "notated_bpm": 94
+            },
+            {
+              "line": 639,
+              "position_quarters": "263",
+              "quarter_bpm": 180,
+              "notated_bpm": 90
+            },
+            {
+              "line": 641,
+              "position_quarters": "790/3",
+              "quarter_bpm": 170,
+              "notated_bpm": 85
+            },
+            {
+              "line": 643,
+              "position_quarters": "791/3",
+              "quarter_bpm": 160,
+              "notated_bpm": 80
+            },
+            {
+              "line": 645,
+              "position_quarters": "264",
+              "quarter_bpm": 150,
+              "notated_bpm": 75
+            },
+            {
+              "line": 647,
+              "position_quarters": "793/3",
+              "quarter_bpm": 140,
+              "notated_bpm": 70
+            },
+            {
+              "line": 649,
+              "position_quarters": "794/3",
+              "quarter_bpm": 130,
+              "notated_bpm": 65
+            },
+            {
+              "line": 653,
+              "position_quarters": "805/3",
+              "quarter_bpm": 70,
+              "notated_bpm": 35
+            },
+            {
+              "line": 655,
+              "position_quarters": "3223/12",
+              "quarter_bpm": 20,
+              "notated_bpm": 10
+            },
+            {
+              "line": 698,
+              "position_quarters": "269",
+              "quarter_bpm": 100,
+              "notated_bpm": 50
+            }
+          ]
+        },
+        "evidence_note": "Extends extension I parser probe: tempo 2=10 is attached to grace es in the single \\times 2/3 block; its performed position is main beat 806/3 minus grace notated eighth*2/3 = 1/12q (3223/12), within 0.06q of publisher MIDI 268.578125q (delta -0.005208q)."
+      }
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "letter-PS-chopin-25-02-i.ly",
+      "proof_status": "verified_meter_change_proof_extension_ii",
+      "proof_record": {
+        "work_id": "letter-PS-chopin-25-02-i",
+        "mutopia_pid": "757",
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "source_sha256": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+        "publisher_midi_file": "chopin-op25-02-publisher.mid",
+        "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "global_span": [
+          129,
+          136
+        ],
+        "global_lines": {
+          "time_line": 131,
+          "partial_line": 132,
+          "pickup_line": 133,
+          "body_bars_line": 134
+        },
+        "macro_spans": {
+          "global": [
+            129,
+            136
+          ],
+          "rechts": [
+            405,
+            1957
+          ],
+          "keile": [
+            1966,
+            2145
+          ],
+          "pedal": [
+            2150,
+            2236
+          ],
+          "links": [
+            2238,
+            3165
+          ]
+        },
+        "absent_macros": [],
+        "times_event": {
+          "line": 436,
+          "ratio": [
+            2,
+            3
+          ]
+        },
+        "tempo_lines": [
+          [
+            1826,
+            110
+          ],
+          [
+            1832,
+            108
+          ],
+          [
+            1837,
+            105
+          ],
+          [
+            1839,
+            102
+          ],
+          [
+            1841,
+            98
+          ],
+          [
+            1843,
+            94
+          ],
+          [
+            1845,
+            90
+          ],
+          [
+            1848,
+            85
+          ],
+          [
+            1850,
+            80
+          ],
+          [
+            1852,
+            75
+          ],
+          [
+            1855,
+            70
+          ],
+          [
+            1858,
+            65
+          ],
+          [
+            1874,
+            35
+          ],
+          [
+            1877,
+            10
+          ],
+          [
+            1921,
+            50
+          ]
+        ],
+        "grace_tempo_event": {
+          "tempo_line": 1877,
+          "grace_line": 1910,
+          "grace_note_line": 1911,
+          "grace_end_line": 1911,
+          "grace_note": "es",
+          "grace_base_duration": "8",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12",
+          "grace_carried_duration": "8",
+          "grace_times_ratio": [
+            2,
+            3
+          ],
+          "grace_actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "grace_performed_offset_quarters": "1/12"
+        },
+        "midi_tempo_line": 3194,
+        "expected": {
+          "voice_quarters": {
+            "global": "277",
+            "rechts": "277",
+            "keile": "277",
+            "links": "277",
+            "pedal": "277"
+          },
+          "total_quarters": "277",
+          "pickup_quarters": "1",
+          "full_bars": 69,
+          "tempo_event_count": 16,
+          "tempo_events": [
+            {
+              "line": 3194,
+              "position_quarters": "0",
+              "quarter_bpm": 224,
+              "notated_bpm": 112
+            },
+            {
+              "line": 1826,
+              "position_quarters": "261",
+              "quarter_bpm": 220,
+              "notated_bpm": 110
+            },
+            {
+              "line": 1832,
+              "position_quarters": "784/3",
+              "quarter_bpm": 216,
+              "notated_bpm": 108
+            },
+            {
+              "line": 1837,
+              "position_quarters": "785/3",
+              "quarter_bpm": 210,
+              "notated_bpm": 105
+            },
+            {
+              "line": 1839,
+              "position_quarters": "262",
+              "quarter_bpm": 204,
+              "notated_bpm": 102
+            },
+            {
+              "line": 1841,
+              "position_quarters": "787/3",
+              "quarter_bpm": 196,
+              "notated_bpm": 98
+            },
+            {
+              "line": 1843,
+              "position_quarters": "788/3",
+              "quarter_bpm": 188,
+              "notated_bpm": 94
+            },
+            {
+              "line": 1845,
+              "position_quarters": "263",
+              "quarter_bpm": 180,
+              "notated_bpm": 90
+            },
+            {
+              "line": 1848,
+              "position_quarters": "790/3",
+              "quarter_bpm": 170,
+              "notated_bpm": 85
+            },
+            {
+              "line": 1850,
+              "position_quarters": "791/3",
+              "quarter_bpm": 160,
+              "notated_bpm": 80
+            },
+            {
+              "line": 1852,
+              "position_quarters": "264",
+              "quarter_bpm": 150,
+              "notated_bpm": 75
+            },
+            {
+              "line": 1855,
+              "position_quarters": "793/3",
+              "quarter_bpm": 140,
+              "notated_bpm": 70
+            },
+            {
+              "line": 1858,
+              "position_quarters": "794/3",
+              "quarter_bpm": 130,
+              "notated_bpm": 65
+            },
+            {
+              "line": 1874,
+              "position_quarters": "805/3",
+              "quarter_bpm": 70,
+              "notated_bpm": 35
+            },
+            {
+              "line": 1877,
+              "position_quarters": "3223/12",
+              "quarter_bpm": 20,
+              "notated_bpm": 10
+            },
+            {
+              "line": 1921,
+              "position_quarters": "269",
+              "quarter_bpm": 100,
+              "notated_bpm": 50
+            }
+          ]
+        },
+        "evidence_note": "Extends extension I parser probe: tempo 2=10 is attached to grace es in the single \\times 2/3 block; its performed position is main beat 806/3 minus grace notated eighth*2/3 = 1/12q (3223/12), within 0.06q of publisher MIDI 268.578125q (delta -0.005208q)."
+      }
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "letter-chopin-25-02-wfp.ly",
+      "proof_status": "verified_meter_change_proof_extension_ii",
+      "proof_record": {
+        "work_id": "letter-chopin-25-02-wfp",
+        "mutopia_pid": "757",
+        "proof_kind": "meter_constant_grace_attached_tempo_ramp",
+        "source_sha256": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+        "publisher_midi_file": "chopin-op25-02-publisher.mid",
+        "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "global_span": [
+          129,
+          136
+        ],
+        "global_lines": {
+          "time_line": 131,
+          "partial_line": 132,
+          "pickup_line": 133,
+          "body_bars_line": 134
+        },
+        "macro_spans": {
+          "global": [
+            129,
+            136
+          ],
+          "rechts": [
+            398,
+            679
+          ],
+          "keile": [
+            686,
+            876
+          ],
+          "pedal": null,
+          "links": [
+            878,
+            1142
+          ]
+        },
+        "absent_macros": [
+          "pedal"
+        ],
+        "times_event": {
+          "line": 426,
+          "ratio": [
+            2,
+            3
+          ]
+        },
+        "tempo_lines": [
+          [
+            582,
+            110
+          ],
+          [
+            586,
+            108
+          ],
+          [
+            589,
+            105
+          ],
+          [
+            591,
+            102
+          ],
+          [
+            593,
+            98
+          ],
+          [
+            595,
+            94
+          ],
+          [
+            597,
+            90
+          ],
+          [
+            599,
+            85
+          ],
+          [
+            601,
+            80
+          ],
+          [
+            603,
+            75
+          ],
+          [
+            605,
+            70
+          ],
+          [
+            607,
+            65
+          ],
+          [
+            611,
+            35
+          ],
+          [
+            613,
+            10
+          ],
+          [
+            654,
+            50
+          ]
+        ],
+        "grace_tempo_event": {
+          "tempo_line": 613,
+          "grace_line": 646,
+          "grace_note_line": 646,
+          "grace_end_line": 646,
+          "grace_note": "es",
+          "grace_base_duration": "8",
+          "times_ratio": [
+            2,
+            3
+          ],
+          "main_beat_quarters": "806/3",
+          "performed_position_quarters": "3223/12",
+          "grace_carried_duration": "8",
+          "grace_times_ratio": [
+            2,
+            3
+          ],
+          "grace_actual_quarters": "1/3",
+          "midi_grace_factor": "1/4",
+          "grace_performed_offset_quarters": "1/12"
+        },
+        "midi_tempo_line": 1170,
+        "expected": {
+          "voice_quarters": {
+            "global": "277",
+            "rechts": "277",
+            "keile": "277",
+            "links": "277"
+          },
+          "total_quarters": "277",
+          "pickup_quarters": "1",
+          "full_bars": 69,
+          "tempo_event_count": 16,
+          "tempo_events": [
+            {
+              "line": 1170,
+              "position_quarters": "0",
+              "quarter_bpm": 224,
+              "notated_bpm": 112
+            },
+            {
+              "line": 582,
+              "position_quarters": "261",
+              "quarter_bpm": 220,
+              "notated_bpm": 110
+            },
+            {
+              "line": 586,
+              "position_quarters": "784/3",
+              "quarter_bpm": 216,
+              "notated_bpm": 108
+            },
+            {
+              "line": 589,
+              "position_quarters": "785/3",
+              "quarter_bpm": 210,
+              "notated_bpm": 105
+            },
+            {
+              "line": 591,
+              "position_quarters": "262",
+              "quarter_bpm": 204,
+              "notated_bpm": 102
+            },
+            {
+              "line": 593,
+              "position_quarters": "787/3",
+              "quarter_bpm": 196,
+              "notated_bpm": 98
+            },
+            {
+              "line": 595,
+              "position_quarters": "788/3",
+              "quarter_bpm": 188,
+              "notated_bpm": 94
+            },
+            {
+              "line": 597,
+              "position_quarters": "263",
+              "quarter_bpm": 180,
+              "notated_bpm": 90
+            },
+            {
+              "line": 599,
+              "position_quarters": "790/3",
+              "quarter_bpm": 170,
+              "notated_bpm": 85
+            },
+            {
+              "line": 601,
+              "position_quarters": "791/3",
+              "quarter_bpm": 160,
+              "notated_bpm": 80
+            },
+            {
+              "line": 603,
+              "position_quarters": "264",
+              "quarter_bpm": 150,
+              "notated_bpm": 75
+            },
+            {
+              "line": 605,
+              "position_quarters": "793/3",
+              "quarter_bpm": 140,
+              "notated_bpm": 70
+            },
+            {
+              "line": 607,
+              "position_quarters": "794/3",
+              "quarter_bpm": 130,
+              "notated_bpm": 65
+            },
+            {
+              "line": 611,
+              "position_quarters": "805/3",
+              "quarter_bpm": 70,
+              "notated_bpm": 35
+            },
+            {
+              "line": 613,
+              "position_quarters": "3223/12",
+              "quarter_bpm": 20,
+              "notated_bpm": 10
+            },
+            {
+              "line": 654,
+              "position_quarters": "269",
+              "quarter_bpm": 100,
+              "notated_bpm": 50
+            }
+          ]
+        },
+        "evidence_note": "Extends extension I parser probe: tempo 2=10 is attached to grace es in the single \\times 2/3 block; its performed position is main beat 806/3 minus grace notated eighth*2/3 = 1/12q (3223/12), within 0.06q of publisher MIDI 268.578125q (delta -0.005208q)."
+      }
+    }
+  ],
+  "supersedes_diagnostic_probes": {
+    "extension_i_work_ids": [
+      "a4-PS-chopin-25-02-i",
+      "a4-chopin-25-02-wfp",
+      "letter-PS-chopin-25-02-i",
+      "letter-chopin-25-02-wfp"
+    ]
+  }
+}

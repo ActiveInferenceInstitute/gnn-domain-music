@@ -16,14 +16,17 @@ registry to validate numeric claims in `docs/manuscript/`.
 | `extended-onset-context-study/` | `outputs/extended-onset-context-study/*.json` |
 | `stack-qualification/` | `outputs/stack-qualification/*.json` |
 
-All 55 copied files matched the workspace originals by SHA-256 at copy time.
+All 59 copied files matched the workspace originals by SHA-256 at copy time.
 The two `meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.{json,md}` files retain
 the read-only diagnostic audit of the eight blocked screening entries plus
 tracked Schubert D. 828. The `meter-change-proof-extension/` directory adds
 the additive proof extension I receipts: tracked D. 828 is promoted with an
 exact publisher-MIDI clock match while the frozen parent registry and proof
-engine remain unchanged, and four Chopin Op. 25/2 parser probes remain blocked
-on a publisher-MIDI tempo-event mismatch.
+engine remain unchanged, and four Chopin Op. 25/2 parser probes were narrowed
+to a publisher-MIDI tempo-event mismatch. The `meter-change-proof-extension-ii/`
+directory adds extension II receipts promoting all four Chopin Op. 25/2
+editions via the grace-aware MIDI clock model while preserving parent and
+extension I registries/engines byte-identically.
 `data/claim_ledger.yaml` registers manuscript-facing numeric tokens that are
 string-encoded in those artifacts (Mutopia PIDs, work catalog numbers,
 LilyPond clock totals), interpreter versions, or derived totals; each entry

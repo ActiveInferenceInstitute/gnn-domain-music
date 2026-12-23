@@ -22,9 +22,13 @@ This continuation extends the published program with six fresh native RxInfer.jl
 
 The frozen study stack was qualified at `05909237a0dce3aba199961c0a29e9146a211803` (tree `751e62ad68547d2b1e3509e05a60484cb00b23e3`) before non-force integration; all continuation files are present on current `main`. Each study's frozen verification receipt remains in the workspace release packet (`outputs/`).
 
-## Proof extension I (2026-12-23)
+## Proof extensions I and II (2026-12-23)
 
-An additive proof-extension layer promotes the separately tracked Schubert D. 828 (PID 1549) with an exact publisher MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters; 94 full 12/8 body bars and a 3-quarter silent pickup) while leaving the frozen parent registry and proof engine unchanged. The parent screening result stays **4/12 verified, 8 blocked**; the four Chopin Op. 25/2 editions now parse to exact 277-quarter voice totals under the extended grammar but remain blocked because publisher MIDI places the `2=10` tempo event at 268.578125q versus the source-modeled 268.666667q (0.088542q > 0.06q tolerance). See `continuation/real_midi/meter_change_proofs_extension/`, `continuation/coupled_midi/meter_change_extension.py`, and the release-packet `meter-change-proof-extension/` receipts.
+Additive proof extension I promotes the separately tracked Schubert D. 828 (PID 1549) with an exact publisher MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters; 94 full 12/8 body bars and a 3-quarter silent pickup) while leaving the frozen parent registry and proof engine unchanged.
+
+Additive proof extension II promotes all four Chopin Op. 25/2 editions (PID 757): each is constant 2/2 with a 1-quarter pickup and 69 full bars (277 quarters total), all linear voices measure 277 quarters, and the grace-attached `2=10` tempo event is modeled by LilyPond's documented MIDI grace rule (grace MIDI length = 1/4 of actual duration; actual grace = 1/3q under 2/3 tuplet; MIDI length = 1/12q), giving performed position `806/3 - 1/12 = 3223/12q`, within 0.005208q of publisher MIDI 268.578125q. All 16 tempo events per edition match within tolerance.
+
+Combined result: **8/12 screening entries verified, 4/12 blocked** (Chopin Op. 10/5 ×2, Saint-Saëns Op. 94, Schubert D. 965), plus tracked Schubert D. 828 verified; **9 total verified proof entries**. Parent and extension I registries and engines remain byte-identical. See `continuation/real_midi/meter_change_proofs_extension_ii/`, `continuation/coupled_midi/meter_change_extension2.py`, and release-packet `meter-change-proof-extension-ii/` receipts.
 
 ## Preserved negatives and bounded claims
 
@@ -34,7 +38,7 @@ An additive proof-extension layer promotes the separately tracked Schubert D. 82
 - Conditioned multi-cut dwell still leaves Chopin seed 47 favoring the alias (`p=0.480`) under flat priors; metric prior over-smooths Chopin path-MAP to 0/3.
 - Geometric onset hazards remain biased; flat telescoping hazards are required.
 - Long-dwell base flat posterior near-tie is only resolved by externally trained `atk8` context; base flat remains a 0/3 negative.
-- Eight of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`); see [the diagnostic attempt report](continuation-blockers.md). Additive proof extension I promotes the separately tracked Schubert D. 828 with an exact publisher MIDI clock match; four Chopin Op. 25/2 parser probes now parse all voices to 277q but remain blocked on a MIDI tempo-event offset.
+- Four of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`): Chopin Op. 10/5 ×2, Saint-Saëns Op. 94 and Schubert D. 965; see [the diagnostic attempt report](continuation-blockers.md). Additive proof extension I verifies tracked Schubert D. 828 and extension II verifies all four Chopin Op. 25/2 editions via the grace-aware MIDI clock model, leaving parent and extension I registries and engines unchanged.
 - All evaluations use synthetic missingness on fixed public-domain excerpts with three seeds per work; seeds repeat a score and are not independent musical works. No recorded human performance data are used.
 
 ## Manuscript and verification

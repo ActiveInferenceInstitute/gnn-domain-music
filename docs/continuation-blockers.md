@@ -1,7 +1,7 @@
 # Blocked LilyPond entries — diagnostic attempt report
 
 - **Registry SHA-256:** `9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5`
-- **Frozen status:** 4/12 screening entries verified; 8 of 12 screening entries blocked. **Update (proof extension I, 2026-12-23):** the additional tracked entry Schubert D. 828 (PID 1549) is now verified with an exact publisher-MIDI clock match in the additive extension layer; the frozen parent registry and engine remain unchanged. The four Chopin Op. 25/2 entries now parse to exact 277q voice totals under the extended grammar but remain blocked on a publisher-MIDI `2=10` event offset of 0.088542q > 0.06q.
+- **Frozen status:** parent registry 4/12 screening entries verified; 8/12 blocked. **Extension I update (2026-12-23):** tracked Schubert D. 828 (PID 1549) verified with exact publisher-MIDI clock. **Extension II update (2026-12-23):** all four Chopin Op. 25/2 editions (PID 757) verified with a grace-aware MIDI clock model (all 16 tempo events match within tolerance). Combined: **8/12 screening entries verified, 4/12 blocked** (Chopin Op. 10/5 ×2, Saint-Saëns Op. 94, Schubert D. 965) plus tracked D. 828 verified. Parent and extension I registries/engines remain unchanged.
 - **Policy:** diagnostic prototype only; frozen registry, proof engine (`coupled_midi/meter_change_proofs.py`, `meter_change_source.py`) and source artifacts remain unchanged. No entry was promoted.
 - **Mutopia source archive SHA-256:** `d31e813d068e71adceb688a8ef12a2b3b19f99decab97c257f51bedbe62d3533`
 
@@ -89,3 +89,10 @@
 - **Additive layer:** `coupled_midi/meter_change_extension.py` + `coupled_midi/meter_change_source_ext.py`; registry `real_midi/meter_change_proofs_extension/registry-extension.json`; protocol `coupled_midi/meter-change-extension-protocol.json`. Parent registry/proof engine/source measurer remain unchanged.
 - **Promoted tracked entry:** `schubert-d828` (PID 1549) — verified `12/8`, 94 full body bars (564q) plus 3q `\partial 2.` silent pickup; four body voices each 564q; 165 `\repeat tremolo 6` blocks unfolded; `TEMPOBASE` at 3q=120 BPM and `TEMPOFIN` at 561q=90 BPM after default 60 BPM at 0q; total 567q. Publisher MIDI tempo changes `(0q,60.0)`, `(3q,120.0)`, `(561q,90.0001)` match with max quarter error 0.0 and max BPM error 0.0001.
 - **Remaining blocked screening entries:** 8/12 unchanged. Chopin Op. 25/2 (×4) narrowed: all voices exact 277q, but source-modeled `2=10` at `806/3` q versus MIDI `268.578125` q (delta `-0.088542q`, coincident with a MIDI note onset) exceeds the 0.06q tolerance. Chopin Op. 10/5 (×2), Saint-Saëns Op. 94 and Schubert D. 965 remain documented as before.
+
+## Proof extension II update (2026-12-23)
+
+- **Additive layer:** `coupled_midi/meter_change_extension2.py`, `meter_change_extension2_benchmark.py`, `test_meter_change_extension2.py`, protocol `meter-change-extension-ii-protocol.json`; registry `real_midi/meter_change_proofs_extension_ii/registry-extension-ii.json`. Parent registry, extension I registry and engines remain unchanged.
+- **Promoted screening entries:** all four Chopin Op. 25/2 editions (`a4-PS-chopin-25-02-i`, `a4-chopin-25-02-wfp`, `letter-PS-chopin-25-02-i`, `letter-chopin-25-02-wfp`) — each 277 quarters (1q pickup + 69 full 2/2 bars), all linear voices 277q, 16/16 publisher-MIDI tempo events matched, max quarter error 0.005208, max BPM error 0.0006.
+- **Grace-attached 2=10 event:** `tempo 2=10` immediately precedes `grace es` inside the single 2/3 tuplet block; LilyPond MIDI grace length = 1/4 of actual duration; actual grace = 1/3q; MIDI length = 1/12q; performed position `806/3 - 1/12 = 3223/12q = 268.583333q`, within 0.005208q of publisher MIDI `268.578125q`.
+- **Remaining blocked screening entries:** 4/12 — Chopin Op. 10/5 ×2 (PID 926), Saint-Saëns Op. 94 (PID 27), Schubert D. 965 (PID 1554). No other screening entry was promoted.
