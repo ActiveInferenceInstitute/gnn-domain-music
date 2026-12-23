@@ -1,0 +1,77 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-midi-cross-check-v1",
+  "work_id": "schubert-d828",
+  "mutopia_pid": "1549",
+  "midi_file": "SchubertF-D828_DieJungeNonne.mid",
+  "midi_sha256": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+  "ppq": 384,
+  "track_count": 4,
+  "track_ends_quarters": [
+    561.0,
+    561.0,
+    567.0,
+    567.0
+  ],
+  "midi_tempo_changes": [
+    {
+      "quarter": 0.0,
+      "bpm": 60.0
+    },
+    {
+      "quarter": 3.0,
+      "bpm": 120.0
+    },
+    {
+      "quarter": 561.0,
+      "bpm": 90.0001
+    }
+  ],
+  "proof_tempo_events": [
+    {
+      "quarter": 0.0,
+      "bpm": 60.0
+    },
+    {
+      "quarter": 3.0,
+      "bpm": 120.0
+    },
+    {
+      "quarter": 561.0,
+      "bpm": 90.0
+    }
+  ],
+  "comparison": [
+    {
+      "proof_quarter": 0.0,
+      "proof_bpm": 60.0,
+      "midi_quarter": 0.0,
+      "midi_bpm": 60.0,
+      "delta_quarters": 0.0,
+      "delta_bpm": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "proof_quarter": 3.0,
+      "proof_bpm": 120.0,
+      "midi_quarter": 3.0,
+      "midi_bpm": 120.0,
+      "delta_quarters": 0.0,
+      "delta_bpm": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "proof_quarter": 561.0,
+      "proof_bpm": 90.0,
+      "midi_quarter": 561.0,
+      "midi_bpm": 90.0001,
+      "delta_quarters": 0.0,
+      "delta_bpm": 0.0001,
+      "within_tolerance": true
+    }
+  ],
+  "max_abs_quarter_error": 0.0,
+  "max_abs_bpm_error": 0.0001,
+  "tolerance_quarters": 0.06,
+  "tolerance_bpm": 0.05,
+  "matched": true
+}

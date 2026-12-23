@@ -1,0 +1,1739 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-parser-diagnostics-v1",
+  "extension_registry_sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+  "parent_registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+  "probe_count": 4,
+  "summary": {
+    "screening_blocked_total": 4,
+    "probes_with_exact_voice_totals": 4,
+    "probes_with_midi_mismatch": 4,
+    "note": "All four Chopin Op. 25/2 editions parse to exact 277-quarter voice totals under the extended grammar; all four still fail exact publisher-MIDI clock cross-check at the 2=10 tempo event (see mismatches)."
+  },
+  "probes": [
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "a4-PS-chopin-25-02-i.ly",
+      "source_sha256": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "verified": false,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked.",
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "initial_midi_tempo_line": 3199,
+      "initial_quarter_bpm": 224,
+      "source_tempo_events": [
+        {
+          "line": 1830,
+          "half_bpm": 110,
+          "quarter_bpm": 220,
+          "position_quarters": "261"
+        },
+        {
+          "line": 1836,
+          "half_bpm": 108,
+          "quarter_bpm": 216,
+          "position_quarters": "784/3"
+        },
+        {
+          "line": 1841,
+          "half_bpm": 105,
+          "quarter_bpm": 210,
+          "position_quarters": "785/3"
+        },
+        {
+          "line": 1843,
+          "half_bpm": 102,
+          "quarter_bpm": 204,
+          "position_quarters": "262"
+        },
+        {
+          "line": 1845,
+          "half_bpm": 98,
+          "quarter_bpm": 196,
+          "position_quarters": "787/3"
+        },
+        {
+          "line": 1847,
+          "half_bpm": 94,
+          "quarter_bpm": 188,
+          "position_quarters": "788/3"
+        },
+        {
+          "line": 1849,
+          "half_bpm": 90,
+          "quarter_bpm": 180,
+          "position_quarters": "263"
+        },
+        {
+          "line": 1852,
+          "half_bpm": 85,
+          "quarter_bpm": 170,
+          "position_quarters": "790/3"
+        },
+        {
+          "line": 1854,
+          "half_bpm": 80,
+          "quarter_bpm": 160,
+          "position_quarters": "791/3"
+        },
+        {
+          "line": 1856,
+          "half_bpm": 75,
+          "quarter_bpm": 150,
+          "position_quarters": "264"
+        },
+        {
+          "line": 1859,
+          "half_bpm": 70,
+          "quarter_bpm": 140,
+          "position_quarters": "793/3"
+        },
+        {
+          "line": 1862,
+          "half_bpm": 65,
+          "quarter_bpm": 130,
+          "position_quarters": "794/3"
+        },
+        {
+          "line": 1878,
+          "half_bpm": 35,
+          "quarter_bpm": 70,
+          "position_quarters": "805/3"
+        },
+        {
+          "line": 1881,
+          "half_bpm": 10,
+          "quarter_bpm": 20,
+          "position_quarters": "806/3"
+        },
+        {
+          "line": 1925,
+          "half_bpm": 50,
+          "quarter_bpm": 100,
+          "position_quarters": "269"
+        }
+      ],
+      "publisher_midi_cross_check": {
+        "matched": false,
+        "tolerance_quarters": 0.06,
+        "tolerance_bpm": 0.05,
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "midi_tempo_changes": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ],
+        "source_tempo_events_with_initial": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0,
+            "line": 3199
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0,
+            "line": 1830
+          },
+          {
+            "quarter": 261.3333333333333,
+            "bpm": 216.0,
+            "line": 1836
+          },
+          {
+            "quarter": 261.6666666666667,
+            "bpm": 210.0,
+            "line": 1841
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0,
+            "line": 1843
+          },
+          {
+            "quarter": 262.3333333333333,
+            "bpm": 196.0,
+            "line": 1845
+          },
+          {
+            "quarter": 262.6666666666667,
+            "bpm": 188.0,
+            "line": 1847
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0,
+            "line": 1849
+          },
+          {
+            "quarter": 263.3333333333333,
+            "bpm": 170.0,
+            "line": 1852
+          },
+          {
+            "quarter": 263.6666666666667,
+            "bpm": 160.0,
+            "line": 1854
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0,
+            "line": 1856
+          },
+          {
+            "quarter": 264.3333333333333,
+            "bpm": 140.0,
+            "line": 1859
+          },
+          {
+            "quarter": 264.6666666666667,
+            "bpm": 130.0,
+            "line": 1862
+          },
+          {
+            "quarter": 268.3333333333333,
+            "bpm": 70.0,
+            "line": 1878
+          },
+          {
+            "quarter": 268.6666666666667,
+            "bpm": 20.0,
+            "line": 1881
+          },
+          {
+            "quarter": 269.0,
+            "bpm": 100.0,
+            "line": 1925
+          }
+        ],
+        "comparison": [
+          {
+            "proof_quarter": 0.0,
+            "proof_bpm": 224.0,
+            "midi_quarter": 0.0,
+            "midi_bpm": 224.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.0,
+            "proof_bpm": 220.0,
+            "midi_quarter": 261.0,
+            "midi_bpm": 220.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.3333333333333,
+            "proof_bpm": 216.0,
+            "midi_quarter": 261.333333,
+            "midi_bpm": 216.0006,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.6666666666667,
+            "proof_bpm": 210.0,
+            "midi_quarter": 261.666667,
+            "midi_bpm": 210.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.0,
+            "proof_bpm": 204.0,
+            "midi_quarter": 262.0,
+            "midi_bpm": 204.0004,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0004,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.3333333333333,
+            "proof_bpm": 196.0,
+            "midi_quarter": 262.333333,
+            "midi_bpm": 196.0003,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0003,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.6666666666667,
+            "proof_bpm": 188.0,
+            "midi_quarter": 262.666667,
+            "midi_bpm": 188.0006,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.0,
+            "proof_bpm": 180.0,
+            "midi_quarter": 263.0,
+            "midi_bpm": 180.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.3333333333333,
+            "proof_bpm": 170.0,
+            "midi_quarter": 263.333333,
+            "midi_bpm": 170.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.6666666666667,
+            "proof_bpm": 160.0,
+            "midi_quarter": 263.666667,
+            "midi_bpm": 160.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.0,
+            "proof_bpm": 150.0,
+            "midi_quarter": 264.0,
+            "midi_bpm": 150.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.3333333333333,
+            "proof_bpm": 140.0,
+            "midi_quarter": 264.333333,
+            "midi_bpm": 140.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.6666666666667,
+            "proof_bpm": 130.0,
+            "midi_quarter": 264.666667,
+            "midi_bpm": 130.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.3333333333333,
+            "proof_bpm": 70.0,
+            "midi_quarter": 268.333333,
+            "midi_bpm": 70.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false
+          },
+          {
+            "proof_quarter": 269.0,
+            "proof_bpm": 100.0,
+            "midi_quarter": 268.994792,
+            "midi_bpm": 100.0,
+            "delta_quarters": -0.005208,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          }
+        ],
+        "mismatches": [
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false,
+            "source_line": 1881
+          }
+        ],
+        "max_abs_quarter_error": 0.088542,
+        "coincident_midi_notes_at_2_10_event_tick": [
+          75
+        ],
+        "event_tick_for_2_10": 103134
+      }
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "a4-chopin-25-02-wfp.ly",
+      "source_sha256": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "verified": false,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked.",
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "initial_midi_tempo_line": 1304,
+      "initial_quarter_bpm": 224,
+      "source_tempo_events": [
+        {
+          "line": 624,
+          "half_bpm": 110,
+          "quarter_bpm": 220,
+          "position_quarters": "261"
+        },
+        {
+          "line": 628,
+          "half_bpm": 108,
+          "quarter_bpm": 216,
+          "position_quarters": "784/3"
+        },
+        {
+          "line": 631,
+          "half_bpm": 105,
+          "quarter_bpm": 210,
+          "position_quarters": "785/3"
+        },
+        {
+          "line": 633,
+          "half_bpm": 102,
+          "quarter_bpm": 204,
+          "position_quarters": "262"
+        },
+        {
+          "line": 635,
+          "half_bpm": 98,
+          "quarter_bpm": 196,
+          "position_quarters": "787/3"
+        },
+        {
+          "line": 637,
+          "half_bpm": 94,
+          "quarter_bpm": 188,
+          "position_quarters": "788/3"
+        },
+        {
+          "line": 639,
+          "half_bpm": 90,
+          "quarter_bpm": 180,
+          "position_quarters": "263"
+        },
+        {
+          "line": 641,
+          "half_bpm": 85,
+          "quarter_bpm": 170,
+          "position_quarters": "790/3"
+        },
+        {
+          "line": 643,
+          "half_bpm": 80,
+          "quarter_bpm": 160,
+          "position_quarters": "791/3"
+        },
+        {
+          "line": 645,
+          "half_bpm": 75,
+          "quarter_bpm": 150,
+          "position_quarters": "264"
+        },
+        {
+          "line": 647,
+          "half_bpm": 70,
+          "quarter_bpm": 140,
+          "position_quarters": "793/3"
+        },
+        {
+          "line": 649,
+          "half_bpm": 65,
+          "quarter_bpm": 130,
+          "position_quarters": "794/3"
+        },
+        {
+          "line": 653,
+          "half_bpm": 35,
+          "quarter_bpm": 70,
+          "position_quarters": "805/3"
+        },
+        {
+          "line": 655,
+          "half_bpm": 10,
+          "quarter_bpm": 20,
+          "position_quarters": "806/3"
+        },
+        {
+          "line": 698,
+          "half_bpm": 50,
+          "quarter_bpm": 100,
+          "position_quarters": "269"
+        }
+      ],
+      "publisher_midi_cross_check": {
+        "matched": false,
+        "tolerance_quarters": 0.06,
+        "tolerance_bpm": 0.05,
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "midi_tempo_changes": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ],
+        "source_tempo_events_with_initial": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0,
+            "line": 1304
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0,
+            "line": 624
+          },
+          {
+            "quarter": 261.3333333333333,
+            "bpm": 216.0,
+            "line": 628
+          },
+          {
+            "quarter": 261.6666666666667,
+            "bpm": 210.0,
+            "line": 631
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0,
+            "line": 633
+          },
+          {
+            "quarter": 262.3333333333333,
+            "bpm": 196.0,
+            "line": 635
+          },
+          {
+            "quarter": 262.6666666666667,
+            "bpm": 188.0,
+            "line": 637
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0,
+            "line": 639
+          },
+          {
+            "quarter": 263.3333333333333,
+            "bpm": 170.0,
+            "line": 641
+          },
+          {
+            "quarter": 263.6666666666667,
+            "bpm": 160.0,
+            "line": 643
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0,
+            "line": 645
+          },
+          {
+            "quarter": 264.3333333333333,
+            "bpm": 140.0,
+            "line": 647
+          },
+          {
+            "quarter": 264.6666666666667,
+            "bpm": 130.0,
+            "line": 649
+          },
+          {
+            "quarter": 268.3333333333333,
+            "bpm": 70.0,
+            "line": 653
+          },
+          {
+            "quarter": 268.6666666666667,
+            "bpm": 20.0,
+            "line": 655
+          },
+          {
+            "quarter": 269.0,
+            "bpm": 100.0,
+            "line": 698
+          }
+        ],
+        "comparison": [
+          {
+            "proof_quarter": 0.0,
+            "proof_bpm": 224.0,
+            "midi_quarter": 0.0,
+            "midi_bpm": 224.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.0,
+            "proof_bpm": 220.0,
+            "midi_quarter": 261.0,
+            "midi_bpm": 220.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.3333333333333,
+            "proof_bpm": 216.0,
+            "midi_quarter": 261.333333,
+            "midi_bpm": 216.0006,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.6666666666667,
+            "proof_bpm": 210.0,
+            "midi_quarter": 261.666667,
+            "midi_bpm": 210.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.0,
+            "proof_bpm": 204.0,
+            "midi_quarter": 262.0,
+            "midi_bpm": 204.0004,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0004,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.3333333333333,
+            "proof_bpm": 196.0,
+            "midi_quarter": 262.333333,
+            "midi_bpm": 196.0003,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0003,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.6666666666667,
+            "proof_bpm": 188.0,
+            "midi_quarter": 262.666667,
+            "midi_bpm": 188.0006,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.0,
+            "proof_bpm": 180.0,
+            "midi_quarter": 263.0,
+            "midi_bpm": 180.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.3333333333333,
+            "proof_bpm": 170.0,
+            "midi_quarter": 263.333333,
+            "midi_bpm": 170.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.6666666666667,
+            "proof_bpm": 160.0,
+            "midi_quarter": 263.666667,
+            "midi_bpm": 160.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.0,
+            "proof_bpm": 150.0,
+            "midi_quarter": 264.0,
+            "midi_bpm": 150.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.3333333333333,
+            "proof_bpm": 140.0,
+            "midi_quarter": 264.333333,
+            "midi_bpm": 140.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.6666666666667,
+            "proof_bpm": 130.0,
+            "midi_quarter": 264.666667,
+            "midi_bpm": 130.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.3333333333333,
+            "proof_bpm": 70.0,
+            "midi_quarter": 268.333333,
+            "midi_bpm": 70.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false
+          },
+          {
+            "proof_quarter": 269.0,
+            "proof_bpm": 100.0,
+            "midi_quarter": 268.994792,
+            "midi_bpm": 100.0,
+            "delta_quarters": -0.005208,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          }
+        ],
+        "mismatches": [
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false,
+            "source_line": 655
+          }
+        ],
+        "max_abs_quarter_error": 0.088542,
+        "coincident_midi_notes_at_2_10_event_tick": [
+          75
+        ],
+        "event_tick_for_2_10": 103134
+      }
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "letter-PS-chopin-25-02-i.ly",
+      "source_sha256": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "verified": false,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked.",
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "pedal": "277",
+        "links": "277"
+      },
+      "absent_macros": [],
+      "initial_midi_tempo_line": 3194,
+      "initial_quarter_bpm": 224,
+      "source_tempo_events": [
+        {
+          "line": 1826,
+          "half_bpm": 110,
+          "quarter_bpm": 220,
+          "position_quarters": "261"
+        },
+        {
+          "line": 1832,
+          "half_bpm": 108,
+          "quarter_bpm": 216,
+          "position_quarters": "784/3"
+        },
+        {
+          "line": 1837,
+          "half_bpm": 105,
+          "quarter_bpm": 210,
+          "position_quarters": "785/3"
+        },
+        {
+          "line": 1839,
+          "half_bpm": 102,
+          "quarter_bpm": 204,
+          "position_quarters": "262"
+        },
+        {
+          "line": 1841,
+          "half_bpm": 98,
+          "quarter_bpm": 196,
+          "position_quarters": "787/3"
+        },
+        {
+          "line": 1843,
+          "half_bpm": 94,
+          "quarter_bpm": 188,
+          "position_quarters": "788/3"
+        },
+        {
+          "line": 1845,
+          "half_bpm": 90,
+          "quarter_bpm": 180,
+          "position_quarters": "263"
+        },
+        {
+          "line": 1848,
+          "half_bpm": 85,
+          "quarter_bpm": 170,
+          "position_quarters": "790/3"
+        },
+        {
+          "line": 1850,
+          "half_bpm": 80,
+          "quarter_bpm": 160,
+          "position_quarters": "791/3"
+        },
+        {
+          "line": 1852,
+          "half_bpm": 75,
+          "quarter_bpm": 150,
+          "position_quarters": "264"
+        },
+        {
+          "line": 1855,
+          "half_bpm": 70,
+          "quarter_bpm": 140,
+          "position_quarters": "793/3"
+        },
+        {
+          "line": 1858,
+          "half_bpm": 65,
+          "quarter_bpm": 130,
+          "position_quarters": "794/3"
+        },
+        {
+          "line": 1874,
+          "half_bpm": 35,
+          "quarter_bpm": 70,
+          "position_quarters": "805/3"
+        },
+        {
+          "line": 1877,
+          "half_bpm": 10,
+          "quarter_bpm": 20,
+          "position_quarters": "806/3"
+        },
+        {
+          "line": 1921,
+          "half_bpm": 50,
+          "quarter_bpm": 100,
+          "position_quarters": "269"
+        }
+      ],
+      "publisher_midi_cross_check": {
+        "matched": false,
+        "tolerance_quarters": 0.06,
+        "tolerance_bpm": 0.05,
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "midi_tempo_changes": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ],
+        "source_tempo_events_with_initial": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0,
+            "line": 3194
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0,
+            "line": 1826
+          },
+          {
+            "quarter": 261.3333333333333,
+            "bpm": 216.0,
+            "line": 1832
+          },
+          {
+            "quarter": 261.6666666666667,
+            "bpm": 210.0,
+            "line": 1837
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0,
+            "line": 1839
+          },
+          {
+            "quarter": 262.3333333333333,
+            "bpm": 196.0,
+            "line": 1841
+          },
+          {
+            "quarter": 262.6666666666667,
+            "bpm": 188.0,
+            "line": 1843
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0,
+            "line": 1845
+          },
+          {
+            "quarter": 263.3333333333333,
+            "bpm": 170.0,
+            "line": 1848
+          },
+          {
+            "quarter": 263.6666666666667,
+            "bpm": 160.0,
+            "line": 1850
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0,
+            "line": 1852
+          },
+          {
+            "quarter": 264.3333333333333,
+            "bpm": 140.0,
+            "line": 1855
+          },
+          {
+            "quarter": 264.6666666666667,
+            "bpm": 130.0,
+            "line": 1858
+          },
+          {
+            "quarter": 268.3333333333333,
+            "bpm": 70.0,
+            "line": 1874
+          },
+          {
+            "quarter": 268.6666666666667,
+            "bpm": 20.0,
+            "line": 1877
+          },
+          {
+            "quarter": 269.0,
+            "bpm": 100.0,
+            "line": 1921
+          }
+        ],
+        "comparison": [
+          {
+            "proof_quarter": 0.0,
+            "proof_bpm": 224.0,
+            "midi_quarter": 0.0,
+            "midi_bpm": 224.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.0,
+            "proof_bpm": 220.0,
+            "midi_quarter": 261.0,
+            "midi_bpm": 220.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.3333333333333,
+            "proof_bpm": 216.0,
+            "midi_quarter": 261.333333,
+            "midi_bpm": 216.0006,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.6666666666667,
+            "proof_bpm": 210.0,
+            "midi_quarter": 261.666667,
+            "midi_bpm": 210.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.0,
+            "proof_bpm": 204.0,
+            "midi_quarter": 262.0,
+            "midi_bpm": 204.0004,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0004,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.3333333333333,
+            "proof_bpm": 196.0,
+            "midi_quarter": 262.333333,
+            "midi_bpm": 196.0003,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0003,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.6666666666667,
+            "proof_bpm": 188.0,
+            "midi_quarter": 262.666667,
+            "midi_bpm": 188.0006,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.0,
+            "proof_bpm": 180.0,
+            "midi_quarter": 263.0,
+            "midi_bpm": 180.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.3333333333333,
+            "proof_bpm": 170.0,
+            "midi_quarter": 263.333333,
+            "midi_bpm": 170.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.6666666666667,
+            "proof_bpm": 160.0,
+            "midi_quarter": 263.666667,
+            "midi_bpm": 160.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.0,
+            "proof_bpm": 150.0,
+            "midi_quarter": 264.0,
+            "midi_bpm": 150.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.3333333333333,
+            "proof_bpm": 140.0,
+            "midi_quarter": 264.333333,
+            "midi_bpm": 140.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.6666666666667,
+            "proof_bpm": 130.0,
+            "midi_quarter": 264.666667,
+            "midi_bpm": 130.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.3333333333333,
+            "proof_bpm": 70.0,
+            "midi_quarter": 268.333333,
+            "midi_bpm": 70.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false
+          },
+          {
+            "proof_quarter": 269.0,
+            "proof_bpm": 100.0,
+            "midi_quarter": 268.994792,
+            "midi_bpm": 100.0,
+            "delta_quarters": -0.005208,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          }
+        ],
+        "mismatches": [
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false,
+            "source_line": 1877
+          }
+        ],
+        "max_abs_quarter_error": 0.088542,
+        "coincident_midi_notes_at_2_10_event_tick": [
+          75
+        ],
+        "event_tick_for_2_10": 103134
+      }
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "letter-chopin-25-02-wfp.ly",
+      "source_sha256": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "verified": false,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked.",
+      "voice_quarters": {
+        "global": "277",
+        "rechts": "277",
+        "keile": "277",
+        "links": "277"
+      },
+      "absent_macros": [
+        "pedal"
+      ],
+      "initial_midi_tempo_line": 1170,
+      "initial_quarter_bpm": 224,
+      "source_tempo_events": [
+        {
+          "line": 582,
+          "half_bpm": 110,
+          "quarter_bpm": 220,
+          "position_quarters": "261"
+        },
+        {
+          "line": 586,
+          "half_bpm": 108,
+          "quarter_bpm": 216,
+          "position_quarters": "784/3"
+        },
+        {
+          "line": 589,
+          "half_bpm": 105,
+          "quarter_bpm": 210,
+          "position_quarters": "785/3"
+        },
+        {
+          "line": 591,
+          "half_bpm": 102,
+          "quarter_bpm": 204,
+          "position_quarters": "262"
+        },
+        {
+          "line": 593,
+          "half_bpm": 98,
+          "quarter_bpm": 196,
+          "position_quarters": "787/3"
+        },
+        {
+          "line": 595,
+          "half_bpm": 94,
+          "quarter_bpm": 188,
+          "position_quarters": "788/3"
+        },
+        {
+          "line": 597,
+          "half_bpm": 90,
+          "quarter_bpm": 180,
+          "position_quarters": "263"
+        },
+        {
+          "line": 599,
+          "half_bpm": 85,
+          "quarter_bpm": 170,
+          "position_quarters": "790/3"
+        },
+        {
+          "line": 601,
+          "half_bpm": 80,
+          "quarter_bpm": 160,
+          "position_quarters": "791/3"
+        },
+        {
+          "line": 603,
+          "half_bpm": 75,
+          "quarter_bpm": 150,
+          "position_quarters": "264"
+        },
+        {
+          "line": 605,
+          "half_bpm": 70,
+          "quarter_bpm": 140,
+          "position_quarters": "793/3"
+        },
+        {
+          "line": 607,
+          "half_bpm": 65,
+          "quarter_bpm": 130,
+          "position_quarters": "794/3"
+        },
+        {
+          "line": 611,
+          "half_bpm": 35,
+          "quarter_bpm": 70,
+          "position_quarters": "805/3"
+        },
+        {
+          "line": 613,
+          "half_bpm": 10,
+          "quarter_bpm": 20,
+          "position_quarters": "806/3"
+        },
+        {
+          "line": 654,
+          "half_bpm": 50,
+          "quarter_bpm": 100,
+          "position_quarters": "269"
+        }
+      ],
+      "publisher_midi_cross_check": {
+        "matched": false,
+        "tolerance_quarters": 0.06,
+        "tolerance_bpm": 0.05,
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "midi_tempo_changes": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ],
+        "source_tempo_events_with_initial": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0,
+            "line": 1170
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0,
+            "line": 582
+          },
+          {
+            "quarter": 261.3333333333333,
+            "bpm": 216.0,
+            "line": 586
+          },
+          {
+            "quarter": 261.6666666666667,
+            "bpm": 210.0,
+            "line": 589
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0,
+            "line": 591
+          },
+          {
+            "quarter": 262.3333333333333,
+            "bpm": 196.0,
+            "line": 593
+          },
+          {
+            "quarter": 262.6666666666667,
+            "bpm": 188.0,
+            "line": 595
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0,
+            "line": 597
+          },
+          {
+            "quarter": 263.3333333333333,
+            "bpm": 170.0,
+            "line": 599
+          },
+          {
+            "quarter": 263.6666666666667,
+            "bpm": 160.0,
+            "line": 601
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0,
+            "line": 603
+          },
+          {
+            "quarter": 264.3333333333333,
+            "bpm": 140.0,
+            "line": 605
+          },
+          {
+            "quarter": 264.6666666666667,
+            "bpm": 130.0,
+            "line": 607
+          },
+          {
+            "quarter": 268.3333333333333,
+            "bpm": 70.0,
+            "line": 611
+          },
+          {
+            "quarter": 268.6666666666667,
+            "bpm": 20.0,
+            "line": 613
+          },
+          {
+            "quarter": 269.0,
+            "bpm": 100.0,
+            "line": 654
+          }
+        ],
+        "comparison": [
+          {
+            "proof_quarter": 0.0,
+            "proof_bpm": 224.0,
+            "midi_quarter": 0.0,
+            "midi_bpm": 224.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.0,
+            "proof_bpm": 220.0,
+            "midi_quarter": 261.0,
+            "midi_bpm": 220.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.3333333333333,
+            "proof_bpm": 216.0,
+            "midi_quarter": 261.333333,
+            "midi_bpm": 216.0006,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 261.6666666666667,
+            "proof_bpm": 210.0,
+            "midi_quarter": 261.666667,
+            "midi_bpm": 210.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.0,
+            "proof_bpm": 204.0,
+            "midi_quarter": 262.0,
+            "midi_bpm": 204.0004,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0004,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.3333333333333,
+            "proof_bpm": 196.0,
+            "midi_quarter": 262.333333,
+            "midi_bpm": 196.0003,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0003,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 262.6666666666667,
+            "proof_bpm": 188.0,
+            "midi_quarter": 262.666667,
+            "midi_bpm": 188.0006,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0006,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.0,
+            "proof_bpm": 180.0,
+            "midi_quarter": 263.0,
+            "midi_bpm": 180.0002,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0002,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.3333333333333,
+            "proof_bpm": 170.0,
+            "midi_quarter": 263.333333,
+            "midi_bpm": 170.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 263.6666666666667,
+            "proof_bpm": 160.0,
+            "midi_quarter": 263.666667,
+            "midi_bpm": 160.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.0,
+            "proof_bpm": 150.0,
+            "midi_quarter": 264.0,
+            "midi_bpm": 150.0,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.3333333333333,
+            "proof_bpm": 140.0,
+            "midi_quarter": 264.333333,
+            "midi_bpm": 140.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 264.6666666666667,
+            "proof_bpm": 130.0,
+            "midi_quarter": 264.666667,
+            "midi_bpm": 130.0001,
+            "delta_quarters": 0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.3333333333333,
+            "proof_bpm": 70.0,
+            "midi_quarter": 268.333333,
+            "midi_bpm": 70.0001,
+            "delta_quarters": -0.0,
+            "delta_bpm": 0.0001,
+            "within_tolerance": true
+          },
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false
+          },
+          {
+            "proof_quarter": 269.0,
+            "proof_bpm": 100.0,
+            "midi_quarter": 268.994792,
+            "midi_bpm": 100.0,
+            "delta_quarters": -0.005208,
+            "delta_bpm": 0.0,
+            "within_tolerance": true
+          }
+        ],
+        "mismatches": [
+          {
+            "proof_quarter": 268.6666666666667,
+            "proof_bpm": 20.0,
+            "midi_quarter": 268.578125,
+            "midi_bpm": 20.0,
+            "delta_quarters": -0.088542,
+            "delta_bpm": 0.0,
+            "within_tolerance": false,
+            "source_line": 613
+          }
+        ],
+        "max_abs_quarter_error": 0.088542,
+        "coincident_midi_notes_at_2_10_event_tick": [
+          75
+        ],
+        "event_tick_for_2_10": 103134
+      }
+    }
+  ]
+}

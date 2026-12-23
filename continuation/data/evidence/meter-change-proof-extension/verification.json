@@ -1,0 +1,155 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-verification-v1",
+  "branch": "research/2026-12-23-meter-proof-extension",
+  "parent_commit": "463ad295d30098ea84552643f05b1bbfb015c67c",
+  "parent_tree": "49b27a3edfdf573f17841a701e608db24187c3eb",
+  "protocol_sha256": "95c55c400f90724657cb6383a59af5ee9c8b24911abd4e5fcbec2a9d73576f23",
+  "parent_registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+  "parent_verified_screening_entry_count": 4,
+  "parent_still_unsupported_screening_entry_count": 8,
+  "extension_entries_total": 1,
+  "extension_verified_entry_count": 1,
+  "additional_tracked_verified_entry_count": 1,
+  "additional_tracked_blocked_entry_count": 0,
+  "total_verified_entry_count": 5,
+  "promoted_work": {
+    "work_id": "schubert-d828",
+    "mutopia_pid": "1549",
+    "proof_status": "verified_meter_change_proof_extension",
+    "elapsed_quarters": "3",
+    "dwell_quarters": [
+      "558"
+    ],
+    "rates_bpm": [
+      60.0,
+      120.0,
+      90.0
+    ],
+    "cut_quarters": [
+      "3",
+      "561"
+    ],
+    "total_quarters": "567",
+    "body_quarters": "564",
+    "body_bars": 94,
+    "cut_body_bars": 93,
+    "repeat_tremolo_blocks": 165,
+    "voice_quarters": {
+      "chant": "564",
+      "pianoHaut": "564",
+      "pianoBas": "564",
+      "dynMidiPiano": "564",
+      "SILENCE": "3"
+    }
+  },
+  "d828_publisher_midi_cross_check": {
+    "matched": true,
+    "midi_sha256": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+    "midi_tempo_changes": [
+      {
+        "quarter": 0.0,
+        "bpm": 60.0
+      },
+      {
+        "quarter": 3.0,
+        "bpm": 120.0
+      },
+      {
+        "quarter": 561.0,
+        "bpm": 90.0001
+      }
+    ],
+    "proof_tempo_events": [
+      {
+        "quarter": 0.0,
+        "bpm": 60.0
+      },
+      {
+        "quarter": 3.0,
+        "bpm": 120.0
+      },
+      {
+        "quarter": 561.0,
+        "bpm": 90.0
+      }
+    ],
+    "max_abs_quarter_error": 0.0,
+    "max_abs_bpm_error": 0.0001,
+    "tolerance_quarters": 0.06,
+    "tolerance_bpm": 0.05
+  },
+  "chopin_op25_2_diagnostic": {
+    "probes": 4,
+    "summary": {
+      "screening_blocked_total": 4,
+      "probes_with_exact_voice_totals": 4,
+      "probes_with_midi_mismatch": 4,
+      "note": "All four Chopin Op. 25/2 editions parse to exact 277-quarter voice totals under the extended grammar; all four still fail exact publisher-MIDI clock cross-check at the 2=10 tempo event (see mismatches)."
+    },
+    "mismatches": [
+      {
+        "work_id": "a4-PS-chopin-25-02-i",
+        "source_line": 1881,
+        "source_quarter": 268.6666666666667,
+        "midi_quarter": 268.578125,
+        "delta_quarters": -0.088542,
+        "coincident_midi_notes": [
+          75
+        ]
+      },
+      {
+        "work_id": "a4-chopin-25-02-wfp",
+        "source_line": 655,
+        "source_quarter": 268.6666666666667,
+        "midi_quarter": 268.578125,
+        "delta_quarters": -0.088542,
+        "coincident_midi_notes": [
+          75
+        ]
+      },
+      {
+        "work_id": "letter-PS-chopin-25-02-i",
+        "source_line": 1877,
+        "source_quarter": 268.6666666666667,
+        "midi_quarter": 268.578125,
+        "delta_quarters": -0.088542,
+        "coincident_midi_notes": [
+          75
+        ]
+      },
+      {
+        "work_id": "letter-chopin-25-02-wfp",
+        "source_line": 613,
+        "source_quarter": 268.6666666666667,
+        "midi_quarter": 268.578125,
+        "delta_quarters": -0.088542,
+        "coincident_midi_notes": [
+          75
+        ]
+      }
+    ]
+  },
+  "unit_tests": {
+    "coupled_midi_all_py315": "158/158 OK",
+    "coupled_midi_all_py314": "158/158 OK",
+    "meter_change_extension_py315": "8/8 OK",
+    "meter_change_extension_py314": "8/8 OK",
+    "meter_change_proofs_parent_py315": "8/8 OK",
+    "meter_change_proofs_parent_py314": "8/8 OK"
+  },
+  "preflight": {
+    "parent_verified": 4,
+    "extension_verified": 1,
+    "total_verified": 5,
+    "chopin_probes": 4
+  },
+  "artifacts": {
+    "proof_verification_sha256": "1db785a9e17d20eeedccae49742e8bf6190b02aadb82ae05ea93d967676c5e18",
+    "midi_cross_check_sha256": "06c65c2ed95207bf0f839aad6fcfbfb0b8fe0583f2d40b27dc5613dfb1b64553",
+    "parser_diagnostics_sha256": "a457b71f90dca914a96bc47c58944d0d2f7944d78bdc66fd1bb6a4404f76edd6",
+    "protocol_sha256": "95c55c400f90724657cb6383a59af5ee9c8b24911abd4e5fcbec2a9d73576f23",
+    "preflight_sha256": "4228effe93fb739550c3f731b31f2f04dd7b866e7790a07445480f437731a955",
+    "results_md_sha256": "0d94f566fd2a078c6199b2d0d4b139542655d72dc95b990afcc000f709081f55",
+    "registry_extension_sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7"
+  }
+}

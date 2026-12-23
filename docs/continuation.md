@@ -22,6 +22,10 @@ This continuation extends the published program with six fresh native RxInfer.jl
 
 The frozen study stack was qualified at `05909237a0dce3aba199961c0a29e9146a211803` (tree `751e62ad68547d2b1e3509e05a60484cb00b23e3`) before non-force integration; all continuation files are present on current `main`. Each study's frozen verification receipt remains in the workspace release packet (`outputs/`).
 
+## Proof extension I (2026-12-23)
+
+An additive proof-extension layer promotes the separately tracked Schubert D. 828 (PID 1549) with an exact publisher MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters; 94 full 12/8 body bars and a 3-quarter silent pickup) while leaving the frozen parent registry and proof engine unchanged. The parent screening result stays **4/12 verified, 8 blocked**; the four Chopin Op. 25/2 editions now parse to exact 277-quarter voice totals under the extended grammar but remain blocked because publisher MIDI places the `2=10` tempo event at 268.578125q versus the source-modeled 268.666667q (0.088542q > 0.06q tolerance). See `continuation/real_midi/meter_change_proofs_extension/`, `continuation/coupled_midi/meter_change_extension.py`, and the release-packet `meter-change-proof-extension/` receipts.
+
 ## Preserved negatives and bounded claims
 
 - Joint ten-feature onset weights regress `chopin-op28-4` to 1/3 and `schumann-op48-5` to 2/3; sparse training-only nested selection is the win.
@@ -30,14 +34,14 @@ The frozen study stack was qualified at `05909237a0dce3aba199961c0a29e9146a21180
 - Conditioned multi-cut dwell still leaves Chopin seed 47 favoring the alias (`p=0.480`) under flat priors; metric prior over-smooths Chopin path-MAP to 0/3.
 - Geometric onset hazards remain biased; flat telescoping hazards are required.
 - Long-dwell base flat posterior near-tie is only resolved by externally trained `atk8` context; base flat remains a 0/3 negative.
-- Eight of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`); see [the diagnostic attempt report](continuation-blockers.md). Schubert D. 828 is tracked separately as a 12/8 tremolo blocker.
+- Eight of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`); see [the diagnostic attempt report](continuation-blockers.md). Additive proof extension I promotes the separately tracked Schubert D. 828 with an exact publisher MIDI clock match; four Chopin Op. 25/2 parser probes now parse all voices to 277q but remain blocked on a MIDI tempo-event offset.
 - All evaluations use synthetic missingness on fixed public-domain excerpts with three seeds per work; seeds repeat a score and are not independent musical works. No recorded human performance data are used.
 
 ## Manuscript and verification
 
 The manuscript source lives under [`continuation/`](../continuation/), with frozen study JSON evidence under `continuation/data/evidence/`, deterministic figure generation in `continuation/scripts/build_paper_figures_v2.py`, and an explicit numeric claim ledger at `continuation/data/claim_ledger.yaml`. It was rendered with the pinned docxology/template commit `0fe518f39b79bd35e257d4f6ff518053d563a88a` (tree `30248e8722ff73227b3c090829a57e913ef517f6`).
 
-- `paper/continuation/continuation-manuscript.pdf` — 24 pages: cover page with title, subtitle, complete author block, date and cover artwork; three frontmatter plates (graphical abstract, targeted negative fixes, long-dwell state compression); abstract; numbered related work; formal setting with 6 definitions, 6 propositions, 1 axiom, 1 remark and 8 numbered equations; methods; results with 5 tables and 6 body figures; discussion; reproducibility and repository integration; 26 cited verified references.
+- `paper/continuation/continuation-manuscript.pdf` — 24 pages: cover page with title, subtitle, complete author block, date and cover artwork; three frontmatter plates (graphical abstract, targeted negative fixes, long-dwell state compression); abstract; numbered related work; formal setting with 6 definitions, 6 propositions, 1 axiom, 1 remark and 8 numbered equations; methods; results with 5 tables and 6 body figures (including the proof-extension D. 828 verification); discussion; reproducibility and repository integration; 26 cited verified references.
 - `paper/continuation/continuation-manuscript.html` — self-contained offline edition derived from the template HTML with embedded images, full author block, and no scripts.
 - Validation: all 9 stage-04 checks PASS (PDF, transmission bookends, enabled outputs, Markdown, output structure, figure registry, evidence registry, project design overlays, artifact manifest). Evidence registry: 89,732 facts, zero unsupported manuscript tokens.
 

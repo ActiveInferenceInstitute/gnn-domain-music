@@ -13,19 +13,19 @@
   "template_tree": "30248e8722ff73227b3c090829a57e913ef517f6",
   "project_name_used_in_render": "gnn-domain-music-continuation",
   "source_dir": "continuation/",
-  "rendered_from_commit": "11203d9e8d6ba08d93a9fc101d0b38a2ae6d521e",
-  "source_file_count": 82,
-  "source_manifest_sha256": "f142cead6ee8c64642f90d34ca6e04b6dd51dcad3ef03b8549d0348aea858c7e",
+  "rendered_from_commit": "a6c60a0aa0721af6e8d15270287d604b61dd943d",
+  "source_file_count": 87,
+  "source_manifest_sha256": "281e9679ae4035995e56657cc2250030f4c633124854740063c2c73afc23cb57",
   "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all tracked continuation/ files",
-  "source_date_epoch": 1797997605,
+  "source_date_epoch": 1798001166,
   "pdf": "continuation-manuscript.pdf",
-  "pdf_sha256": "6b8b407d14fbfc6b5098aa33439962e92b653ddc5e5640cf1ec5e7272ffbf32b",
-  "pdf_bytes": 2154610,
+  "pdf_sha256": "6907a8b8b0ef67112abe860ff626b94a2f843cf63ed71303603573a883a6cda2",
+  "pdf_bytes": 2159121,
   "pdf_pages": 24,
   "html": "continuation-manuscript.html",
   "html_kind": "self-contained offline edition derived from Template HTML (images inlined, scripts removed, full author block inserted)",
-  "html_sha256": "91b88bd8dbea9eac44874b58f2a7b94032ce56e40bd15f34ee5b077b825b8bb2",
-  "html_bytes": 2671209,
+  "html_sha256": "122d7bb68aa29a4c8b8826090d2a28e8508d5eeadc309f213940b02eb5f9e1a8",
+  "html_bytes": 2676248,
   "validation": {
     "all_passed": true,
     "passed": 9,
@@ -41,8 +41,8 @@
       "Project design overlays": true,
       "Transmission bookends": true
     },
-    "timestamp": "2026-12-23T03:46:45Z",
-    "evidence_registry_fact_count": 89732
+    "timestamp": "2026-12-23T04:46:06Z",
+    "evidence_registry_fact_count": 93487
   },
   "cover": {
     "page": 1,
@@ -66,6 +66,14 @@
     "axioms": 1,
     "remarks": 1,
     "equations": 8
+  },
+  "proof_extension": {
+    "extension": "meter-change-proof-extension-I",
+    "promoted_work": "schubert-d828",
+    "parent_screening_verified": 4,
+    "parent_screening_blocked": 8,
+    "additional_tracked_verified": 1,
+    "total_verified_proofs": 5
   },
   "publication": {
     "release_status": "unreleased",
