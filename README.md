@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25247867](https://doi.org/10.5281/zenodo.25247867) · [Source release v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/v2026.12.16) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-domain-music.html)
+**Preprint** · [DOI 10.5281/zenodo.25580694](https://doi.org/10.5281/zenodo.25580694) · [Concept DOI 10.5281/zenodo.25247866](https://doi.org/10.5281/zenodo.25247866) · [Source release v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-music/tree/v2026.12.23.1) · [Zenodo record 25580694](https://zenodo.org/records/25580694) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-domain-music.html)
 
 For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
 
