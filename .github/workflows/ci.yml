@@ -12,10 +12,13 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# The committed evidence reproduces byte-for-byte on macOS arm64; the Linux
+# runner recomputes it with last-digit differences, so the job runs where the
+# recorded bytes were produced. See the pull request for the finding.
 jobs:
   reference:
     name: reference (offline replay)
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     timeout-minutes: 15
     strategy:
       fail-fast: false
