@@ -1,28 +1,31 @@
 {
   "schema": "gnn-domain-music/continuation-paper-receipt-v1",
   "title": "Hearable State-Space Music Inference in RxInfer.jl",
-  "subtitle": "GNN-MIDI continuation program: targeted negative fixes, sparse dwell compression, meter-aware proofs, and local-only qualification",
+  "subtitle": "Exact GNN state-space inference, run-length dwell compression, nested symbolic calibration, and proof-bound MIDI clocks in a continuation program",
   "author": "Daniel Ari Friedman",
   "affiliation": "Active Inference Institute",
   "email": "daniel@activeinference.institute",
   "orcid": "0000-0001-6232-9096",
-  "date": "2026-12-22",
-  "doi_status": "unreleased_local_only_no_doi_assigned",
+  "date": "2026-12-23",
+  "doi_status": "unreleased_no_new_doi_assigned",
+  "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
   "template_commit": "0fe518f39b79bd35e257d4f6ff518053d563a88a",
   "template_tree": "30248e8722ff73227b3c090829a57e913ef517f6",
-  "project_name_used_in_render": "continuation-paper",
+  "project_name_used_in_render": "gnn-domain-music-continuation",
   "source_dir": "continuation/",
-  "source_file_count": 71,
-  "source_manifest_sha256": "ac2ce82bc4cbcab8a3f8bcf527e867eb35444449ebf9615626b1c1e5850695c1",
-  "source_date_epoch": 1797984888,
+  "rendered_from_commit": "11203d9e8d6ba08d93a9fc101d0b38a2ae6d521e",
+  "source_file_count": 82,
+  "source_manifest_sha256": "f142cead6ee8c64642f90d34ca6e04b6dd51dcad3ef03b8549d0348aea858c7e",
+  "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all tracked continuation/ files",
+  "source_date_epoch": 1797997605,
   "pdf": "continuation-manuscript.pdf",
-  "pdf_sha256": "fadaa97d027bb8e94db11800b18f8591571bdc04c617810e6fa75e0b9f5014bd",
-  "pdf_bytes": 1820446,
-  "pdf_pages": 11,
+  "pdf_sha256": "6b8b407d14fbfc6b5098aa33439962e92b653ddc5e5640cf1ec5e7272ffbf32b",
+  "pdf_bytes": 2154610,
+  "pdf_pages": 24,
   "html": "continuation-manuscript.html",
   "html_kind": "self-contained offline edition derived from Template HTML (images inlined, scripts removed, full author block inserted)",
-  "html_sha256": "8631c8eb6e4a8f5beb818c8e53fb6df771bc45309bd84e288d314ce72b480887",
-  "html_bytes": 2404740,
+  "html_sha256": "91b88bd8dbea9eac44874b58f2a7b94032ce56e40bd15f34ee5b077b825b8bb2",
+  "html_bytes": 2671209,
   "validation": {
     "all_passed": true,
     "passed": 9,
@@ -38,8 +41,8 @@
       "Project design overlays": true,
       "Transmission bookends": true
     },
-    "timestamp": "2026-12-23T00:11:37Z",
-    "evidence_registry_fact_count": 86529
+    "timestamp": "2026-12-23T03:46:45Z",
+    "evidence_registry_fact_count": 89732
   },
   "cover": {
     "page": 1,
@@ -49,13 +52,25 @@
       "Active Inference Institute",
       "daniel@activeinference.institute",
       "ORCID: 0000-0001-6232-9096",
-      "2026-12-22"
+      "2026-12-23"
     ],
     "cover_art": "docs/manuscript/figures/cover.png",
     "frontmatter_plates": 3,
-    "tables": 3,
-    "figures": 4
+    "tables": 5,
+    "figures": 9,
+    "references": 26
   },
-  "local_only": true,
-  "remote_pushed": false
+  "formalism_counts": {
+    "definitions": 6,
+    "propositions": 6,
+    "axioms": 1,
+    "remarks": 1,
+    "equations": 8
+  },
+  "publication": {
+    "release_status": "unreleased",
+    "doi_assigned": false,
+    "existing_release_tag": "v2026.12.16",
+    "github_release_created": false
+  }
 }

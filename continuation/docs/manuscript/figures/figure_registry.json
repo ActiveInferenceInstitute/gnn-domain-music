@@ -3,30 +3,84 @@
   "figures": [
     {
       "filename": "graphical-abstract.png",
-      "caption": "Visible note cues flow through four GNN state-space model families into exact native RxInfer.jl posterior cuts and editable MIDI and synchronized WAV outputs.",
+      "caption": "Visible musical cues and registered synthetic masks pass through four GNN state-space model families into exact native RxInfer.jl categorical chains, yielding posterior onset and cut estimates, editable Standard MIDI, synchronized WAV audio, and frozen audit receipts.",
       "label": "fig:graphicalabstract",
       "metadata": {
-        "alt_text": "Graphical abstract: visible masked note lanes and publisher score cues enter GNN models including flat telescoping hazards, run-length sparse dwell compression, onset-conditioned multi-cut graphs, and multi-scale symbolic context; native RxInfer.jl posteriors produce editable MIDI, synchronized WAV, dashboard traces, and audit receipts; metrics show 8 layers, 0 cross-Python differences, and 150/150 tests."
+        "alt_text": "Four-column graphical overview. Visible masked note lanes and publisher score cues enter GNN state-space models: flat telescoping hazard, run-length sparse dwell, onset-conditioned multi-cut, and nested sparse multi-scale context. Native RxInfer.jl categorical chains output onset and cut posteriors, MIDI, WAV, dashboards, and receipts; summary metrics are 8 layers, 0 cross-Python differences, 150/150 tests, and forward\u2013backward error at most 1.44e-15. Bottom panel summarizes three repaired negatives, preserved tradeoffs, and 8/12 blocked LilyPond entries."
       },
-      "generated_by": "work/readiness-tools/build_template_figures.py"
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
     },
     {
       "filename": "negative-fixes.png",
-      "caption": "Grouped bars compare exact cut recovery on three seeds before and after targeted fixes; orange bars show prior failures and teal bars show fixed renewed accuracy while preserved negatives are listed at right.",
+      "caption": "Six preserved negative findings repaired on three seeds per work: orange bars show prior exact-recovery counts and teal bars show fixed counts; the right panel lists negatives that remain unresolved.",
       "label": "fig:negativefixes",
       "metadata": {
-        "alt_text": "Schumann Op. 48/5 onset old four-family weights 1/3 to nested sparse atk8 3/3; Chopin Op. 28/4 return exit old four-family 0/3 to extended exit10 3/3; Grieg Op. 65/6 long-dwell flat base 0/3 to external atk8 context 3/3; Naujalis Op. 7 long-dwell flat base 0/3 to external atk8 context 3/3; Chopin Op. 28/4 four-cut onset old path prior 0/3 to conditioned sparse 3/3."
+        "alt_text": "Horizontal grouped bar chart of exact recovery out of three seeds per work. Prior-to-fixed pairs: Schubert D.328 onset 0/3 to 3/3; Schumann Op. 48/5 onset 1/3 to 3/3; Chopin Op. 28/4 return 0/3 to 3/3; Grieg Op. 65/6 long dwell 0/3 to 3/3; Naujalis Op. 7 long dwell 0/3 to 3/3; Chopin Op. 28/4 four-cut 0/3 to 3/3. Right panel lists joint ten-feature regression, uniform extended exit cue regression, signed ablation, seed-47 alias 0.480, flat-base long-dwell 0/3, and geometric hazard bias."
       },
-      "generated_by": "work/readiness-tools/build_template_figures.py"
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
     },
     {
       "filename": "state-compression.png",
-      "caption": "Run-length segment states compress 164-quarter and 140-quarter dwells from 660 and 564 per-pulse states to five states while preserving exact onset posteriors.",
+      "caption": "Run-length segment states compress 660 and 564 per-pulse states to five states for Grieg Op. 65/6 and Naujalis Op. 7, while external attack-context features shift the true-onset posterior from approximately 0.498 to 0.737 and change exact cut recovery from 0/3 to 3/3.",
       "label": "fig:compression",
       "metadata": {
-        "alt_text": "Grieg Op. 65/6 has 164-quarter dwell, 328 pulses at two pulses per quarter, 660 expanded per-pulse states compressed to 5 run-length segment states, ratio 132.0 times; Naujalis Op. 7 has 140-quarter dwell, 280 pulses, 564 expanded states compressed to 5 states, ratio 112.8 times; onset posterior equivalence at most 1.67e-16 across seven prior works."
+        "alt_text": "Two work cards for Grieg Op. 65/6 (164-quarter dwell, 328 pulses, 660 expanded states) and Naujalis Op. 7 (140-quarter dwell, 280 pulses, 564 expanded states). Each card shows expanded per-pulse blocks versus five run-length segment states (compression ratios 132.0 and 112.8), and paired horizontal probability bars comparing flat-base posterior 0.498 with external atk8 context 0.737 around a 0.5 tie reference. Bottom strip reports maximum posterior difference 1.67e-16 across seven prior works and geometric hazard range 0.0001 to 0.008."
       },
-      "generated_by": "work/readiness-tools/build_template_figures.py"
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "inference-architecture.png",
+      "caption": "From GNN specification to exact posterior inference and audited evidence. **A:** A categorical chain with time-inhomogeneous transitions and likelihood rows is solved by exact forward\u2013backward message passing, with native RxInfer output checked against an independent Python recursion. **B:** State-graph geometry choices: flat telescoping hazard on admissible support; run-length compression replacing per-pulse dwell states; onset-conditioned paths normalized per feasible onset. **C:** Five audit layers applied across the six studies: frozen protocol digests, truth poisoning, independent forward\u2013backward checks, cross-Python byte identity, and external comparator isolation. Counts and bounds are from frozen study receipts; schematics are conceptual.",
+      "label": "fig:architecture",
+      "metadata": {
+        "alt_text": "Three-panel methods diagram. Panel A shows a categorical chain s0 through s6 with time-inhomogeneous transitions A_t and likelihood markers, forward and backward messages, posterior formula, and audit threshold. Panel B compares flat telescoping hazard over five support points, run-length compression of 660/564 per-pulse states to five states, and onset-conditioned branch paths. Panel C lists frozen protocol SHA-256 checks, truth poisoning, independent Python audit, cross-Python checks, and held-out external comparators, with a summary strip of 429 native chains, 8 layers, and 150/150 tests."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "posterior-conditioning.png",
+      "caption": "Conditioning the dwell-path prior restores balanced onset marginals. **Left:** Chopin Op. 28/4 (4-cut) mean true-onset posterior across arms; bars are three-seed means and dots are individual seeds (3 seeds per arm). **Middle:** Schumann Op. 48/5 (3-cut) under the same arms. **Right:** Chopin seed 47 posterior mass on the alias (tick 768) and true onset (tick 13056) for the three conditioned arms; dotted line marks 0.5. Old path priors dilute late onsets, while the seed-47 near-tie remains below 0.5.",
+      "label": "fig:posteriorconditioning",
+      "metadata": {
+        "alt_text": "Three-panel statistical chart. Left and middle panels show bar means and individual seed points of true-onset posterior for Chopin Op. 28/4 and Schumann Op. 48/5 across six arms: old path uniform 0.253 and 0.499; old path metric 0.251 and 0.502; conditioned flat uniform 0.492 and 0.508; conditioned flat metric 0.492 and 0.509; conditioned geometric 0.455 and 0.471; fixed publisher 0.494 and 0.511. Right panel horizontal paired bars for Chopin seed 47 show alias versus true posterior: flat uniform 0.520 versus 0.480, flat metric 0.520 versus 0.480, geometric 0.557 versus 0.443."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "feature-selection.png",
+      "caption": "Multi-scale visible features: nested selection beats joint fitting on seven works. **Left:** mean true-onset posterior across arms for five fresh works and two held-out external comparators (shaded region and asterisks); orange is old four-family LOO, grey dashed is joint ten-feature LOO, and teal is nested sparse `atk8`. **Right:** inner leave-one-work-out exact count (of nine masks) and mean true-onset probability for the six prospective features; `atk8` reaches 9/9 and is selected, with fold weights 0.520, 0.516, 0.524 and external all-fresh weight 0.5199.",
+      "label": "fig:featureselection",
+      "metadata": {
+        "alt_text": "Two-panel chart. Left line plot across Bach BWV 651, Bach BWV 847, Chopin Op. 28/4, Chopin return, Schumann Op. 48/5, held-out Schubert D.328 and Schumann Op. 25/24: old four-family LOO, joint 10-feature LOO, and nested sparse atk8. Nested sparse reaches at least 0.73 on every work and 1.0 on single-candidate works; joint 10 regresses Chopin to 0.482 and Schumann to 0.517. Right bar chart of inner exact counts: act4 6/9, atk8 9/9, atk16 6/9, pc8 7/9, pc16 6/9, rest4 7/9."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "exit-cue-tradeoffs.png",
+      "caption": "Extended multi-scale exit cues: gains and tradeoffs across four calibrated works. **Left:** exact-cut recovery (out of three seeds). **Middle:** pair-MAP exact recovery (out of three seeds). **Right:** mean true-pair posterior probability. Rows are arms (`flat_attack`, `old4_nonneg_loo`, `extended10_nonneg_loo`, `extended10_signed_loo`, `extended10_nonneg_metric_loo`); columns are `bach-bwv651`, `bach-bwv847`, `chopin-op28-4-return`, and `schumann-op48-5`. Cells display three-seed counts or means; no single arm dominates every cell.",
+      "label": "fig:exitcues",
+      "metadata": {
+        "alt_text": "Three heatmaps arranged side by side for five exit arms and four works. Exact-cut recovery matrix: flat attack 0/3, 0/3, 3/3, 0/3; old 4-family 0/3, 2/3, 0/3, 0/3; ext 10 nonnegative 3/3, 1/3, 3/3, 0/3; ext 10 signed 3/3, 0/3, 3/3, 0/3; ext 10 metric 2/3, 3/3, 3/3, 0/3. Pair-MAP matrix and mean true-pair probability matrix show the corresponding tradeoffs, including BWV 651 gain to 0.607 and Schumann pair-MAP recovery to 3/3."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "long-dwell-context.png",
+      "caption": "Long-dwell alias resolution on five-state compressed graphs. **Left:** per-seed true-onset posterior for flat base versus external `atk8` context for Grieg Op. 65/6 and Naujalis Op. 7 (three seeds each; dashed line marks the 0.5 decision boundary); means 0.498 rise to 0.737. **Right:** log-scale state counts comparing expanded per-pulse graphs (660 and 564 states) with run-length compressed graphs (5 states), with compression ratios 132.0 and 112.8 times.",
+      "label": "fig:longdwellcontext",
+      "metadata": {
+        "alt_text": "Two-panel figure. Left panel shows per-seed true-onset posterior dots for Grieg Op. 65/6 and Naujalis Op. 7: flat base dots cluster near 0.498 below the 0.5 dashed line (exact 0/3), while external atk8 context dots cluster near 0.737 above the line (exact 3/3). Right panel log-scale bars show expanded state counts 660 and 564 versus run-length state count 5 for each work, annotated with compression 132.0x and 112.8x."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "meter-proof-timelines.png",
+      "caption": "Verified meter-change-aware LilyPond clock proofs. Step plots show tempo rates (BPM) against score position in quarters for the four verified entries; orange markers indicate source tempo events whose positions and rates match the publisher MIDI `set_tempo` clock. The Carcassi panel condenses sixteen tempo events to nine distinct tempo changes over 636 quarters. The bottom boundary note lists the eight remaining blocked entries plus tracked Schubert D. 828.",
+      "label": "fig:meterproofs",
+      "metadata": {
+        "alt_text": "Four-panel step plot of verified tempo clocks. Grieg Op. 65/6, PID 781: 120 BPM until quarter 224, 90 BPM until quarter 388, then 120 BPM; meters 4/4 to 2/4 to 4/4. Naujalis Op. 7, PID 970: 70 BPM until quarter 152, 100 BPM until quarter 292, then 70 BPM, total 336 quarters. Schubert D. 210, PID 1579: 60 BPM for two quarters lead-in, 30 BPM until quarter 42, then 15 BPM, total 44 quarters. Carcassi Method Preludes, PID 2209: step plot of tempo changes over 636 quarters with peaks at 120 BPM. Bottom text states four of twelve verified, eight blocked, plus tracked Schubert D. 828."
+      },
+      "generated_by": "work/readiness-tools/build_paper_figures_v2.py"
     }
   ]
 }

@@ -1,10 +1,10 @@
 paper:
   title: "Hearable State-Space Music Inference in RxInfer.jl"
-  subtitle: "GNN-MIDI continuation program: targeted negative fixes, sparse dwell compression, meter-aware proofs, and local-only qualification"
-  date: "2026-12-22"
+  subtitle: "Exact GNN state-space inference, run-length dwell compression, nested symbolic calibration, and proof-bound MIDI clocks in a continuation program"
+  date: "2026-12-23"
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: "Graphical abstract: visible note cues pass through four GNN state-space model families into exact native RxInfer.jl posterior cuts and editable MIDI and synchronized WAV outputs, with metrics 150/150 tests, 8 stacked layers, 0 cross-Python differences, and 4/12 remaining LilyPond proofs verified."
+    alt: "Graphical overview: visible musical cues and registered masks pass through four GNN state-space models into exact native RxInfer.jl categorical chains, producing posterior onset and cut estimates, editable MIDI and synchronized audio, with frozen protocol and audit receipts."
   frontmatter:
     - 00a_plate.md
     - 00b_plate.md
@@ -20,7 +20,7 @@ publication:
   year: "2026"
   publisher: "Active Inference Institute"
   repository_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"
-  local_note: "Local-only continuation revision; not pushed to origin."
+  local_note: "Continuation manuscript revision; repository integration completed via PR #5 and PR #4 (main 930ee75); no new DOI assigned."
 metadata:
   language: "en"
   license: "Apache-2.0"
@@ -32,12 +32,14 @@ keywords:
   - MIDI
   - semi-Markov models
   - Bayesian inference
+  - beat tracking
+  - tempo inference
   - reproducible research
 manuscript_dir: "docs/manuscript"
 rendering:
   section_breaks: false
   include_date: true
-  figure_height_fraction: 0.46
+  figure_height_fraction: 0.48
   front_matter_figure_height_fraction: 0.58
   cover_height_fraction: 0.52
 render:
