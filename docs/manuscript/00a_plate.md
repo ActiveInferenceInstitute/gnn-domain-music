@@ -1,3 +1,3 @@
 # Duet next-onset error
 
-![The bars show the median of the ten duet performance medians for each filter.](figures/panel-1.png){#fig:panel1 width=100% fig-alt="ms. Fixed 4.4658, Symmetric 3.9692, Switching 3.7775."}
+![Duet next-onset error in milliseconds for the fixed, symmetric and switching filters. Bars mark the median of 10 paired duet performance medians, dots show the individual performance medians, and direct labels give the group medians; the switching-minus-symmetric paired median is −0.364 ms (seed range −1.126 to +0.430 ms) over 62 directed forecasts per performance.](figures/panel-1.png){#fig:panel1 width=100% fig-alt="Horizontal bar chart of duet median absolute next-onset error in milliseconds: Fixed 4.466, Symmetric 3.969, Switching 3.778, with 10 individual performance medians overlaid; switching minus symmetric paired median is −0.364 ms (seed range −1.126 to +0.430 ms) across 62 directed forecasts per performance."}
