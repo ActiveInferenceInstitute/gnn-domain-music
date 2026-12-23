@@ -1,0 +1,413 @@
+{
+  "schema": "gnn-domain-music/derived-statistics-v1",
+  "generated_by": "scripts/build_derived_statistics.py",
+  "source_files": {
+    "learned-weights-study/benchmark.json": "24f90f1d6e3a623e6e5bc93b4e9aa040a338ff042778bd53c3febc0808421070",
+    "extended-onset-context-study/benchmark.json": "fa4cf6ec82c4e045e74d9cf3dbc4fd60a40c3ec740a81f9feb4f3c6551b342f9",
+    "extended-exit-cues-study/benchmark.json": "c922bab436c5beea5146dd1be90f6b91838b60e65b2abf1a256d4a2fc43f9dbc",
+    "conditioned-dwell-study/benchmark.json": "419f13c8fd548fc5e5be98487ec81e55c31b7c284c9c0a9dce7937588fb517a7"
+  },
+  "method": "Exact two-sided 95% Clopper-Pearson binomial intervals for k/3 counts; paired seed-level differences after minus before; exact two-sided sign-flip randomization p-value over all 2^3 sign assignments of the three paired deltas.",
+  "confidence_level": 0.95,
+  "n_seeds": 3,
+  "min_two_sided_sign_flip_p": 0.25,
+  "clopper_pearson_95": {
+    "0/3": {
+      "count": 0,
+      "n": 3,
+      "lower": 0.0,
+      "upper": 0.7075982261787135
+    },
+    "1/3": {
+      "count": 1,
+      "n": 3,
+      "lower": 0.008403758659612636,
+      "upper": 0.9057006759497539
+    },
+    "2/3": {
+      "count": 2,
+      "n": 3,
+      "lower": 0.09429932405024608,
+      "upper": 0.9915962413403874
+    },
+    "3/3": {
+      "count": 3,
+      "n": 3,
+      "lower": 0.2924017738212866,
+      "upper": 1.0
+    }
+  },
+  "comparisons": [
+    {
+      "id": "d328_onset",
+      "label": "Schubert D.328* onset",
+      "work": "schubert-d328",
+      "metric": "mean true-onset posterior",
+      "before_arm": "hand_full",
+      "after_arm": "learned_nonneg_loo",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 3,
+      "mean_p_before": 0.45527767953867415,
+      "mean_p_after": 0.642971209111214,
+      "mean_delta": 0.18769352957253982,
+      "min_delta": 0.18705097759347677,
+      "max_delta": 0.18801480556207156,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "sign_flip_p": 0.25,
+      "cp95_after_lower": 0.2924017738212866,
+      "cp95_after_upper": 1.0,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.45111990396862983,
+          "after": 0.6391347095307014,
+          "delta": 0.18801480556207156,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.45111990396863005,
+          "after": 0.6391347095307014,
+          "delta": 0.18801480556207134,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 47,
+          "before": 0.46359323067876257,
+          "after": 0.6506442082722393,
+          "delta": 0.18705097759347677,
+          "before_exact": false,
+          "after_exact": true
+        }
+      ]
+    },
+    {
+      "id": "schumann_onset",
+      "label": "Schumann Op. 48/5 onset",
+      "work": "schumann-op48-5",
+      "metric": "mean true-onset posterior",
+      "before_arm": "old4_nonneg_loo",
+      "after_arm": "nested_sparse_single_loo",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 1,
+      "exact_after": 3,
+      "mean_p_before": 0.32178574971162655,
+      "mean_p_after": 0.7483610925396635,
+      "mean_delta": 0.426575342828037,
+      "min_delta": 0.15058262751593876,
+      "max_delta": 0.5656465637343773,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "sign_flip_p": 0.25,
+      "cp95_after_lower": 0.2924017738212866,
+      "cp95_after_upper": 1.0,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.5992178829262925,
+          "after": 0.7498005104422313,
+          "delta": 0.15058262751593876,
+          "before_exact": true,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.18717843412294227,
+          "after": 0.7528249978573195,
+          "delta": 0.5656465637343773,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 47,
+          "before": 0.1789609320856449,
+          "after": 0.7424577693194399,
+          "delta": 0.563496837233795,
+          "before_exact": false,
+          "after_exact": true
+        }
+      ]
+    },
+    {
+      "id": "chopin_return",
+      "label": "Chopin Op. 28/4 return",
+      "work": "chopin-op28-4-return",
+      "metric": "mean true-pair posterior",
+      "before_arm": "old4_nonneg_loo",
+      "after_arm": "extended10_nonneg_loo",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 3,
+      "mean_p_before": 0.1754741462128789,
+      "mean_p_after": 0.17640871330613161,
+      "mean_delta": 0.0009345670932527084,
+      "min_delta": -0.03962839930528436,
+      "max_delta": 0.021986319041653324,
+      "wins": 2,
+      "ties": 0,
+      "losses": 1,
+      "sign_flip_p": 1.0,
+      "cp95_after_lower": 0.2924017738212866,
+      "cp95_after_upper": 1.0,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.2059040901153373,
+          "after": 0.22789040915699063,
+          "delta": 0.021986319041653324,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.1930683387264995,
+          "after": 0.15343993942121514,
+          "delta": -0.03962839930528436,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 47,
+          "before": 0.12745000979679988,
+          "after": 0.14789579134018904,
+          "delta": 0.020445781543389163,
+          "before_exact": false,
+          "after_exact": true
+        }
+      ]
+    },
+    {
+      "id": "grieg_long_dwell",
+      "label": "Grieg Op. 65/6 long dwell",
+      "work": "grieg-op65-6",
+      "metric": "mean true-onset posterior",
+      "before_arm": "flat_base",
+      "after_arm": "context_nested_sparse_external",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 3,
+      "mean_p_before": 0.4982880420827682,
+      "mean_p_after": 0.7374760901868999,
+      "mean_delta": 0.23918804810413163,
+      "min_delta": 0.23905533809241847,
+      "max_delta": 0.23945346812755813,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "sign_flip_p": 0.25,
+      "cp95_after_lower": 0.2924017738212866,
+      "cp95_after_upper": 1.0,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.49887751337979797,
+          "after": 0.7379328514722164,
+          "delta": 0.23905533809241847,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.4971090994887087,
+          "after": 0.7365625676162668,
+          "delta": 0.23945346812755813,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 47,
+          "before": 0.49887751337979797,
+          "after": 0.7379328514722164,
+          "delta": 0.23905533809241847,
+          "before_exact": false,
+          "after_exact": true
+        }
+      ]
+    },
+    {
+      "id": "naujalis_long_dwell",
+      "label": "Naujalis Op. 7 long dwell",
+      "work": "naujalis-op7-popule",
+      "metric": "mean true-onset posterior",
+      "before_arm": "flat_base",
+      "after_arm": "context_nested_sparse_external",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 3,
+      "mean_p_before": 0.4977082013239607,
+      "mean_p_after": 0.7370261243708954,
+      "mean_delta": 0.23931792304693472,
+      "min_delta": 0.23894175625591269,
+      "max_delta": 0.2396298562900867,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "sign_flip_p": 0.25,
+      "cp95_after_lower": 0.2924017738212866,
+      "cp95_after_upper": 1.0,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.4963189487369999,
+          "after": 0.7359488050270866,
+          "delta": 0.2396298562900867,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.49937828309519366,
+          "after": 0.7383200393511063,
+          "delta": 0.23894175625591269,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 47,
+          "before": 0.4974273721396887,
+          "after": 0.7368095287344935,
+          "delta": 0.23938215659480477,
+          "before_exact": false,
+          "after_exact": true
+        }
+      ]
+    },
+    {
+      "id": "chopin_conditioned_onset",
+      "label": "Chopin Op. 28/4 conditioned onset",
+      "work": "chopin-op28-4",
+      "metric": "mean true-onset posterior",
+      "before_arm": "old_path_prior_uniform",
+      "after_arm": "conditioned_flat_uniform",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 1,
+      "mean_p_before": 0.2530725769848763,
+      "mean_p_after": 0.4921698816929197,
+      "mean_delta": 0.2390973047080434,
+      "min_delta": 0.11244304788239756,
+      "max_delta": 0.3794923042770083,
+      "wins": 3,
+      "ties": 0,
+      "losses": 0,
+      "sign_flip_p": 0.25,
+      "cp95_after_lower": 0.008403758659612636,
+      "cp95_after_upper": 0.9057006759497539,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.13630331322744682,
+          "after": 0.5157956175044551,
+          "delta": 0.3794923042770083,
+          "before_exact": false,
+          "after_exact": true
+        },
+        {
+          "seed": 29,
+          "before": 0.2552027176812794,
+          "after": 0.48055927964600387,
+          "delta": 0.22535656196472448,
+          "before_exact": false,
+          "after_exact": false
+        },
+        {
+          "seed": 47,
+          "before": 0.3677117000459026,
+          "after": 0.48015474792830015,
+          "delta": 0.11244304788239756,
+          "before_exact": false,
+          "after_exact": false
+        }
+      ]
+    },
+    {
+      "id": "schumann_conditioned_onset",
+      "label": "Schumann Op. 48/5 conditioned onset",
+      "work": "schumann-op48-5",
+      "metric": "mean true-onset posterior",
+      "before_arm": "old_path_prior_uniform",
+      "after_arm": "conditioned_flat_uniform",
+      "seeds": [
+        11,
+        29,
+        47
+      ],
+      "n_seeds": 3,
+      "exact_before": 0,
+      "exact_after": 0,
+      "mean_p_before": 0.49854008939873157,
+      "mean_p_after": 0.508352157304353,
+      "mean_delta": 0.009812067905621447,
+      "min_delta": -1.1102230246251565e-16,
+      "max_delta": 0.02943620371686445,
+      "wins": 1,
+      "ties": 2,
+      "losses": 0,
+      "sign_flip_p": 1.0,
+      "cp95_after_lower": 0.0,
+      "cp95_after_upper": 0.7075982261787135,
+      "per_seed": [
+        {
+          "seed": 11,
+          "before": 0.4823001320593498,
+          "after": 0.5117363357762142,
+          "delta": 0.02943620371686445,
+          "before_exact": false,
+          "after_exact": false
+        },
+        {
+          "seed": 29,
+          "before": 0.5106401922592477,
+          "after": 0.5106401922592477,
+          "delta": 0.0,
+          "before_exact": false,
+          "after_exact": false
+        },
+        {
+          "seed": 47,
+          "before": 0.5026799438775972,
+          "after": 0.5026799438775971,
+          "delta": -1.1102230246251565e-16,
+          "before_exact": false,
+          "after_exact": false
+        }
+      ]
+    }
+  ]
+}

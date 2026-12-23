@@ -3,10 +3,10 @@
   "figures": [
     {
       "filename": "graphical-abstract.png",
-      "caption": "Visible musical cues and registered synthetic masks pass through four GNN state-space model families into exact native RxInfer.jl categorical chains, yielding posterior onset and cut estimates, editable Standard MIDI, synchronized WAV audio, and frozen audit receipts.",
+      "caption": "Seven-panel graphical abstract of the GNN-MIDI continuation: masked visible cues become exact categorical posteriors; formal guarantees cover flat hazards, run-length compression, feasibility conditioning and clipped decoders; six studies execute 429 native RxInfer chains with 167/167 tests on two Pythons; five repaired negatives are balanced against preserved tradeoffs and exact three-seed uncertainty; additive proof layers verify 10/12 screening entries plus one tracked work while two remain blocked; and the evidence chain runs from frozen JSON to template-rendered PDF/HTML and release artifacts.",
       "label": "fig:graphicalabstract",
       "metadata": {
-        "alt_text": "Four-column graphical overview. Visible masked note lanes and publisher score cues enter GNN state-space models: flat telescoping hazard, run-length sparse dwell, onset-conditioned multi-cut, and nested sparse multi-scale context. Native RxInfer.jl categorical chains output onset and cut posteriors, MIDI, WAV, dashboards, and receipts; summary metrics are 8 layers, 0 cross-Python differences, 167/167 tests, and forward–backward error at most 1.44e-15. Bottom panel summarizes three repaired negatives, preserved tradeoffs, and 2/12 blocked LilyPond screening entries (10/12 verified)."
+        "alt_text": "Comprehensive seven-panel graphical abstract. Panel 1 shows masked note lanes feeding an exact categorical chain and posterior cut curve. Panel 2 lists four formal guarantees with 36 auto-numbered blocks and 19 equations: flat hazard uniform prior, run-length compression from 660/564 to 5 states, feasibility conditioning with KL identity log(A/G), and clipped logits with Hamming-risk decoding. Panel 3 shows native chains by study summing to 429, maximum forward-backward error 1.44e-15 versus tolerance 1e-6, 167/167 tests on two Pythons, 0 cross-Python differences, and 9/9 template checks. Panel 4 shows five repaired negatives with mean probabilities and exact counts from 0/3 or 1/3 to 3/3, beside preserved tradeoffs including joint ten-feature regressions, BWV 847 slippage, the Chopin return probability shift +0.001 with mixed paired wins, conditioned seed 47 near-tie p = 0.480, and geometric collapse 0.0001 to 0.008. Panel 5 shows additive proof layers with 10/12 screening entries verified, 1 tracked verified, 2 blocked and 11 total proofs, plus decoder divergence examples. Panel 6 gives exact Clopper-Pearson intervals for 0/3, 1/3, 2/3 and 3/3 recovery with 3/3 interval 0.292 to 1.000 and minimum two-sided sign-flip p = 0.25. Panel 7 shows the reproducible chain from frozen JSON to derived statistics, formal blocks, template render and release."
       },
       "generated_by": "scripts/build_paper_figures_v2.py"
     },
@@ -133,6 +133,15 @@
       "label": "fig:decoders",
       "metadata": {
         "alt_text": "Three-panel dot chart. Panel A shows decoder counts for conditioned flat uniform, conditioned flat metric and conditioned geometric arms on Chopin Op. 28/4 and Schumann Op. 48/5: marginal-median, path-MAP exact, and path-MAP onset counts connected by horizontal lines over the zero-to-three count axis. Panels B and C show exact and pair-MAP counts for extended exit arms under nonnegative and metric leave-one-work-out weights across Bach BWV 651, Bach BWV 847, Chopin return and Schumann Op. 48/5, highlighting cases where the two decoders disagree."
+      },
+      "generated_by": "scripts/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "statistical-rigor.png",
+      "caption": "Small-sample statistical discipline at three seeds. **A:** paired seed trajectories from before to after for five direct repairs and two conditioning comparisons; thin lines are individual mask seeds and large markers are three-seed means. **B:** exact-cut recovery before and after for the five direct repairs with exact 95% Clopper–Pearson intervals; the after intervals show that 3/3 corresponds to a lower bound of 0.292 at three seeds. **C:** Clopper–Pearson 95% intervals for counts 0/3 through 3/3, with exact intervals printed at right; the smallest attainable two-sided sign-flip p-value is 0.25.",
+      "label": "fig:statistical",
+      "metadata": {
+        "alt_text": "Three-panel statistical figure. Panel A shows paired seed trajectories of mean true-onset or true-pair posterior for Schubert D.328 onset (0.455 to 0.643, delta +0.188), Schumann Op. 48/5 onset (0.322 to 0.748, delta +0.427), Chopin Op. 28/4 return (0.175 to 0.176, delta +0.001), Grieg Op. 65/6 dwell (0.498 to 0.737, delta +0.239), Naujalis Op. 7 dwell (0.498 to 0.737, delta +0.239), Chopin conditioned onset (0.253 to 0.492, delta +0.239), and Schumann conditioned onset (0.499 to 0.508, delta +0.010), with thin lines for three mask seeds and large markers for means. Panel B shows exact-cut recovery before and after with Clopper-Pearson 95% intervals: 0/3 to 3/3 for D.328, Chopin return, Grieg and Naujalis, and 1/3 to 3/3 for Schumann. Panel C shows Clopper-Pearson 95% intervals for 0/3 [0.000, 0.708], 1/3 [0.008, 0.906], 2/3 [0.094, 0.992] and 3/3 [0.292, 1.000], noting minimum two-sided sign-flip p = 0.25 for three same-sign deltas."
       },
       "generated_by": "scripts/build_paper_figures_v2.py"
     }

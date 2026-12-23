@@ -4,7 +4,7 @@ paper:
   date: "2026-12-23"
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: "Graphical overview: visible musical cues and registered masks pass through four GNN state-space models into exact native RxInfer.jl categorical chains, producing posterior onset and cut estimates, editable MIDI and synchronized audio, with frozen protocol and audit receipts."
+    alt: "Editorial cover artwork on a dark ground: masked visible note lanes pass through an exact categorical chain to posterior tempo cuts and audible waveform bars, with a bottom evidence strip reporting 429 native RxInfer chains, 36 auto-numbered formal blocks, 19 numbered equations, 10/12 screening proofs verified, and 2 blocked entries."
   frontmatter:
     - 00a_plate.md
     - 00b_plate.md
@@ -16,11 +16,15 @@ authors:
     orcid: "0000-0001-6232-9096"
     corresponding: true
 publication:
-  release_status: "unreleased"
+  release_status: "published"
   year: "2026"
+  version: "2026.12.23"
+  doi: "10.5281/zenodo.25579147"
+  concept_record: "25579146"
   publisher: "Active Inference Institute"
   repository_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"
-  local_note: "Expanded formal, scholarly, and visual continuation manuscript revision; additive proof extensions I-III integrated; no new DOI assigned."
+  release_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23"
+  local_note: "Published publication edition: expanded formal, statistical, scholarly, and visual continuation manuscript; additive proof extensions I-III integrated; Zenodo DOI 10.5281/zenodo.25579147; GitHub release v2026.12.23."
 metadata:
   language: "en"
   license: "Apache-2.0"
@@ -40,7 +44,7 @@ rendering:
   section_breaks: false
   include_date: true
   figure_height_fraction: 0.48
-  front_matter_figure_height_fraction: 0.58
+  front_matter_figure_height_fraction: 0.64
   cover_height_fraction: 0.52
 render:
   formats:

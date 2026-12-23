@@ -6,12 +6,12 @@ commit `0fe518f39b79bd35e257d4f6ff518053d563a88a`, tree
 `30248e8722ff73227b3c090829a57e913ef517f6`.
 
 This expanded continuation edition adds a complete auto-numbered formal
-architecture (36 formal blocks across eight kinds and 17 numbered equations),
+architecture (36 formal blocks across eight kinds and 19 numbered equations),
 a comparative related-work synthesis, a threats-to-validity analysis, decoder
 analysis with an empirical divergence figure, a hazard/dilution geometry
 figure, a cross-study audit map, a comprehensive additive-layer proof atlas,
 and a deterministic figure-registry synchronizer. Every negative finding and
-blocked LilyPond entry is preserved. No new DOI or GitHub release was created.
+blocked LilyPond entry is preserved. Published with Zenodo DOI `10.5281/zenodo.25579147` and GitHub release `v2026.12.23`.
 
 ## Manuscript source
 
@@ -26,7 +26,7 @@ blocked LilyPond entry is preserved. No new DOI or GitHub release was created.
   Methods; Results; Discussion; Reproducibility and repository integration).
 - `docs/manuscript/99_references.md`, `references.bib` — 44 cited verified
   references drawn from 45 BibTeX entries (one legacy entry is uncited).
-- `docs/manuscript/figures/` — fifteen deterministic registered PNG artworks
+- `docs/manuscript/figures/` — sixteen deterministic registered PNG artworks
   (three frontmatter plates, two formal-section figures, two methods figures,
   and eight results figures) plus `cover.png` and `figure_registry.json`,
   which is synchronized from manuscript caption and alternative-text
@@ -34,6 +34,9 @@ blocked LilyPond entry is preserved. No new DOI or GitHub release was created.
 - `scripts/build_paper_figures_v2.py` — deterministic matplotlib generator
   reading frozen JSON evidence and manuscript source; it writes every figure
   and `figure_registry.json`.
+- `scripts/build_derived_statistics.py` — deterministic standard-library
+  derivation of exact Clopper–Pearson intervals, paired seed differences and
+  sign-flip randomization p-values into `data/evidence/derived-statistics/`.
 - `data/evidence/` — byte-identical frozen JSON artifacts from the eight
   continuation study output directories, including blocked-entry diagnostics
   and additive meter-change proof extension I/II/III receipts
@@ -44,8 +47,8 @@ blocked LilyPond entry is preserved. No new DOI or GitHub release was created.
   clock quantities.
 
 The manuscript contains 10 Definitions, 12 Propositions, 1 Theorem,
-2 Lemmas, 3 Corollaries, 1 Axiom, 4 Examples, 3 Remarks, 17 numbered
-equations, 8 tables and 15 registered figures (plus the cover).
+2 Lemmas, 3 Corollaries, 1 Axiom, 4 Examples, 3 Remarks, 19 numbered
+equations, 9 tables and 16 registered figures (plus the cover).
 
 ## Render and validate
 
@@ -93,5 +96,6 @@ The wrapper registers this directory as Template project
 `continuation/output/` (ignored by Git), and runs both stage 03 render and
 stage 04 validation.
 
-Tag `v2026.12.16` and the original paper DOI remain unchanged; no DOI or
-release was assigned to this continuation.
+This continuation edition is published on Zenodo with DOI
+`10.5281/zenodo.25579147` and on GitHub as release `v2026.12.23`. Existing
+tag `v2026.12.16` and the original paper DOI remain unchanged.

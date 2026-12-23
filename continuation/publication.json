@@ -1,0 +1,18 @@
+{
+  "title": "Hearable State-Space Music Inference in RxInfer.jl",
+  "subtitle": "Exact GNN state-space inference, run-length dwell compression, feasibility-conditioned multi-cut paths, nested symbolic calibration, decision analysis, and proof-bound MIDI clocks in a continuation program",
+  "author": "Daniel Ari Friedman",
+  "affiliation": "Active Inference Institute",
+  "orcid": "0000-0001-6232-9096",
+  "version": "2026.12.23",
+  "date": "2026-12-23",
+  "doi": "10.5281/zenodo.25579147",
+  "doi_url": "https://doi.org/10.5281/zenodo.25579147",
+  "concept_record": "25579146",
+  "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-music",
+  "release_url": "https://github.com/ActiveInferenceInstitute/gnn-domain-music/releases/tag/v2026.12.23",
+  "license": "Apache-2.0",
+  "release_status": "published",
+  "original_paper_doi": "10.5281/zenodo.25247867",
+  "original_release_tag": "v2026.12.16"
+}
