@@ -5,7 +5,7 @@
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
     "scripts/illustrate.py": "83a5764117d7c88347694f4801a8aff895ce13b0a68c89d69a1591e5078cfb1a",
-    "scripts/offline.py": "21f33cd1e144a142db672936ca158087042cc381427b12aba0eaaf5f4a34feff",
+    "scripts/offline.py": "baeec71a9053e1bc711e38498a9060bda14f8159dc30924f49caf006cd86b7f9",
     "tests/test_publication.py": "b9c3b36b4cbdc4e73160b14e62970455c6c4db1b137e152d4d8b8fa2c12516d2"
   },
   "doi": "10.5281/zenodo.25247867",
