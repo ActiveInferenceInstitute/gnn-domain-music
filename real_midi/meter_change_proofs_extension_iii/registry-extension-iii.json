@@ -1,0 +1,663 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-iii-registry-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "verified_entry_count": 4,
+    "still_unsupported_entry_count": 8
+  },
+  "parent_extension_i_registry": {
+    "path": "real_midi/meter_change_proofs_extension/registry-extension.json",
+    "sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "verified_entry_count": 1
+  },
+  "parent_extension_ii_registry": {
+    "path": "real_midi/meter_change_proofs_extension_ii/registry-extension-ii.json",
+    "sha256": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20",
+    "verified_entry_count": 4
+  },
+  "extension_entries": [
+    {
+      "work_id": "chp-10-05-a4",
+      "mutopia_pid": "926",
+      "source_file": "chp-10-05-a4.ly",
+      "proof_status": "verified_meter_change_proof_extension_iii",
+      "proof_record": {
+        "work_id": "chp-10-05-a4",
+        "mutopia_pid": "926",
+        "proof_kind": "meter_constant_split_voice_tempo_control",
+        "source_sha256": "854bd327c53fce5c3561db04f8abb6183fc79e3b5c226dda2bd58d83c24a816b",
+        "publisher_midi_file": "chopin-op10-05-publisher.mid",
+        "publisher_midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+        "global_span": [
+          101,
+          101
+        ],
+        "time_line": 101,
+        "partial_directives_expected": 0,
+        "macro_spans": {
+          "rechtsHAUPT": [
+            387,
+            3124
+          ],
+          "linksHAUPT": [
+            3128,
+            3412
+          ],
+          "rechtsSCHLUSS": [
+            3414,
+            3428
+          ],
+          "linksSCHLUSS": [
+            3430,
+            3441
+          ],
+          "MIDIrechtsSCHLUSS": [
+            3443,
+            3456
+          ],
+          "MIDIlinksSCHLUSS": [
+            3458,
+            3468
+          ],
+          "MIDIdynamik": [
+            3726,
+            3840
+          ]
+        },
+        "expected": {
+          "meter": [
+            2,
+            4
+          ],
+          "full_bars": 85,
+          "total_quarters": "170",
+          "voice_quarters": {
+            "global": "170",
+            "rechtsHAUPT": "166",
+            "linksHAUPT": "166",
+            "rechtsSCHLUSS": "4",
+            "linksSCHLUSS": "4",
+            "MIDIrechtsSCHLUSS": "4",
+            "MIDIlinksSCHLUSS": "4",
+            "MIDIdynamik": "2631/16"
+          },
+          "combined_midi_right_quarters": "170",
+          "combined_midi_left_quarters": "170",
+          "control_voice_total_quarters": "2631/16",
+          "tempo_event_count": 41,
+          "tempo_events": [
+            {
+              "line": 4009,
+              "position_quarters": "0",
+              "bpm": 116,
+              "exceptional": false
+            },
+            {
+              "line": 3738,
+              "position_quarters": "14",
+              "bpm": 115,
+              "exceptional": false
+            },
+            {
+              "line": 3739,
+              "position_quarters": "225/16",
+              "bpm": 114,
+              "exceptional": false
+            },
+            {
+              "line": 3740,
+              "position_quarters": "113/8",
+              "bpm": 113,
+              "exceptional": false
+            },
+            {
+              "line": 3741,
+              "position_quarters": "227/16",
+              "bpm": 111,
+              "exceptional": false
+            },
+            {
+              "line": 3742,
+              "position_quarters": "57/4",
+              "bpm": 109,
+              "exceptional": false
+            },
+            {
+              "line": 3743,
+              "position_quarters": "229/16",
+              "bpm": 107,
+              "exceptional": false
+            },
+            {
+              "line": 3744,
+              "position_quarters": "115/8",
+              "bpm": 104,
+              "exceptional": false
+            },
+            {
+              "line": 3745,
+              "position_quarters": "231/16",
+              "bpm": 101,
+              "exceptional": false
+            },
+            {
+              "line": 3746,
+              "position_quarters": "29/2",
+              "bpm": 98,
+              "exceptional": false
+            },
+            {
+              "line": 3747,
+              "position_quarters": "233/16",
+              "bpm": 96,
+              "exceptional": false
+            },
+            {
+              "line": 3748,
+              "position_quarters": "117/8",
+              "bpm": 94,
+              "exceptional": false
+            },
+            {
+              "line": 3749,
+              "position_quarters": "235/16",
+              "bpm": 92,
+              "exceptional": false
+            },
+            {
+              "line": 3750,
+              "position_quarters": "59/4",
+              "bpm": 91,
+              "exceptional": false
+            },
+            {
+              "line": 3751,
+              "position_quarters": "237/16",
+              "bpm": 90,
+              "exceptional": false
+            },
+            {
+              "line": 3752,
+              "position_quarters": "119/8",
+              "bpm": 89,
+              "exceptional": false
+            },
+            {
+              "line": 3753,
+              "position_quarters": "239/16",
+              "bpm": 88,
+              "exceptional": false
+            },
+            {
+              "line": 3754,
+              "position_quarters": "15",
+              "bpm": 87,
+              "exceptional": false
+            },
+            {
+              "line": 3755,
+              "position_quarters": "241/16",
+              "bpm": 86,
+              "exceptional": false
+            },
+            {
+              "line": 3756,
+              "position_quarters": "121/8",
+              "bpm": 85,
+              "exceptional": false
+            },
+            {
+              "line": 3757,
+              "position_quarters": "243/16",
+              "bpm": 84,
+              "exceptional": false
+            },
+            {
+              "line": 3760,
+              "position_quarters": "16",
+              "bpm": 116,
+              "exceptional": false
+            },
+            {
+              "line": 3810,
+              "position_quarters": "126",
+              "bpm": 115,
+              "exceptional": false
+            },
+            {
+              "line": 3811,
+              "position_quarters": "1009/8",
+              "bpm": 113,
+              "exceptional": false
+            },
+            {
+              "line": 3812,
+              "position_quarters": "505/4",
+              "bpm": 110,
+              "exceptional": false
+            },
+            {
+              "line": 3813,
+              "position_quarters": "1011/8",
+              "bpm": 106,
+              "exceptional": false
+            },
+            {
+              "line": 3814,
+              "position_quarters": "253/2",
+              "bpm": 101,
+              "exceptional": false
+            },
+            {
+              "line": 3815,
+              "position_quarters": "1013/8",
+              "bpm": 96,
+              "exceptional": false
+            },
+            {
+              "line": 3816,
+              "position_quarters": "507/4",
+              "bpm": 92,
+              "exceptional": false
+            },
+            {
+              "line": 3817,
+              "position_quarters": "1015/8",
+              "bpm": 89,
+              "exceptional": false
+            },
+            {
+              "line": 3818,
+              "position_quarters": "127",
+              "bpm": 87,
+              "exceptional": false
+            },
+            {
+              "line": 3819,
+              "position_quarters": "1017/8",
+              "bpm": 85,
+              "exceptional": false
+            },
+            {
+              "line": 3820,
+              "position_quarters": "509/4",
+              "bpm": 84,
+              "exceptional": false
+            },
+            {
+              "line": 3821,
+              "position_quarters": "1019/8",
+              "bpm": 83,
+              "exceptional": false
+            },
+            {
+              "line": 3823,
+              "position_quarters": "128",
+              "bpm": 40,
+              "exceptional": false
+            },
+            {
+              "line": 3823,
+              "position_quarters": "2053/16",
+              "bpm": 80,
+              "exceptional": false
+            },
+            {
+              "line": 3824,
+              "position_quarters": "2079/16",
+              "bpm": 60,
+              "exceptional": false
+            },
+            {
+              "line": 3825,
+              "position_quarters": "2107/16",
+              "bpm": 90,
+              "exceptional": false
+            },
+            {
+              "line": 3825,
+              "position_quarters": "2119/16",
+              "bpm": 100,
+              "exceptional": false
+            },
+            {
+              "line": 3826,
+              "position_quarters": "2127/16",
+              "bpm": 109,
+              "exceptional": false
+            },
+            {
+              "line": 3826,
+              "position_quarters": "2129/16",
+              "bpm": 116,
+              "exceptional": false
+            }
+          ]
+        },
+        "note": "MIDIdynamik is a tempo-directive witness control voice (40 tempo directives, final directive at 133.0625q; constant 116 BPM after). Meter/bar checks use global and combined note voices (each 170q = 85 full 2/4 bars); the control voice total is 2631/16q and is not asserted bar-aligned."
+      }
+    },
+    {
+      "work_id": "chp-10-05-let",
+      "mutopia_pid": "926",
+      "source_file": "chp-10-05-let.ly",
+      "proof_status": "verified_meter_change_proof_extension_iii",
+      "proof_record": {
+        "work_id": "chp-10-05-let",
+        "mutopia_pid": "926",
+        "proof_kind": "meter_constant_split_voice_tempo_control",
+        "source_sha256": "7327005ee90677d09ca5efffa4f2c7c8c1b87aa47afa90cff24fb1a9d9e2997a",
+        "publisher_midi_file": "chopin-op10-05-publisher.mid",
+        "publisher_midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+        "global_span": [
+          101,
+          101
+        ],
+        "time_line": 101,
+        "partial_directives_expected": 0,
+        "macro_spans": {
+          "rechtsHAUPT": [
+            387,
+            3124
+          ],
+          "linksHAUPT": [
+            3128,
+            3412
+          ],
+          "rechtsSCHLUSS": [
+            3414,
+            3428
+          ],
+          "linksSCHLUSS": [
+            3430,
+            3441
+          ],
+          "MIDIrechtsSCHLUSS": [
+            3443,
+            3456
+          ],
+          "MIDIlinksSCHLUSS": [
+            3458,
+            3468
+          ],
+          "MIDIdynamik": [
+            3726,
+            3840
+          ]
+        },
+        "expected": {
+          "meter": [
+            2,
+            4
+          ],
+          "full_bars": 85,
+          "total_quarters": "170",
+          "voice_quarters": {
+            "global": "170",
+            "rechtsHAUPT": "166",
+            "linksHAUPT": "166",
+            "rechtsSCHLUSS": "4",
+            "linksSCHLUSS": "4",
+            "MIDIrechtsSCHLUSS": "4",
+            "MIDIlinksSCHLUSS": "4",
+            "MIDIdynamik": "2631/16"
+          },
+          "combined_midi_right_quarters": "170",
+          "combined_midi_left_quarters": "170",
+          "control_voice_total_quarters": "2631/16",
+          "tempo_event_count": 41,
+          "tempo_events": [
+            {
+              "line": 4009,
+              "position_quarters": "0",
+              "bpm": 116,
+              "exceptional": false
+            },
+            {
+              "line": 3738,
+              "position_quarters": "14",
+              "bpm": 115,
+              "exceptional": false
+            },
+            {
+              "line": 3739,
+              "position_quarters": "225/16",
+              "bpm": 114,
+              "exceptional": false
+            },
+            {
+              "line": 3740,
+              "position_quarters": "113/8",
+              "bpm": 113,
+              "exceptional": false
+            },
+            {
+              "line": 3741,
+              "position_quarters": "227/16",
+              "bpm": 111,
+              "exceptional": false
+            },
+            {
+              "line": 3742,
+              "position_quarters": "57/4",
+              "bpm": 109,
+              "exceptional": false
+            },
+            {
+              "line": 3743,
+              "position_quarters": "229/16",
+              "bpm": 107,
+              "exceptional": false
+            },
+            {
+              "line": 3744,
+              "position_quarters": "115/8",
+              "bpm": 104,
+              "exceptional": false
+            },
+            {
+              "line": 3745,
+              "position_quarters": "231/16",
+              "bpm": 101,
+              "exceptional": false
+            },
+            {
+              "line": 3746,
+              "position_quarters": "29/2",
+              "bpm": 98,
+              "exceptional": false
+            },
+            {
+              "line": 3747,
+              "position_quarters": "233/16",
+              "bpm": 96,
+              "exceptional": false
+            },
+            {
+              "line": 3748,
+              "position_quarters": "117/8",
+              "bpm": 94,
+              "exceptional": false
+            },
+            {
+              "line": 3749,
+              "position_quarters": "235/16",
+              "bpm": 92,
+              "exceptional": false
+            },
+            {
+              "line": 3750,
+              "position_quarters": "59/4",
+              "bpm": 91,
+              "exceptional": false
+            },
+            {
+              "line": 3751,
+              "position_quarters": "237/16",
+              "bpm": 90,
+              "exceptional": false
+            },
+            {
+              "line": 3752,
+              "position_quarters": "119/8",
+              "bpm": 89,
+              "exceptional": false
+            },
+            {
+              "line": 3753,
+              "position_quarters": "239/16",
+              "bpm": 88,
+              "exceptional": false
+            },
+            {
+              "line": 3754,
+              "position_quarters": "15",
+              "bpm": 87,
+              "exceptional": false
+            },
+            {
+              "line": 3755,
+              "position_quarters": "241/16",
+              "bpm": 86,
+              "exceptional": false
+            },
+            {
+              "line": 3756,
+              "position_quarters": "121/8",
+              "bpm": 85,
+              "exceptional": false
+            },
+            {
+              "line": 3757,
+              "position_quarters": "243/16",
+              "bpm": 84,
+              "exceptional": false
+            },
+            {
+              "line": 3760,
+              "position_quarters": "16",
+              "bpm": 116,
+              "exceptional": false
+            },
+            {
+              "line": 3810,
+              "position_quarters": "126",
+              "bpm": 115,
+              "exceptional": false
+            },
+            {
+              "line": 3811,
+              "position_quarters": "1009/8",
+              "bpm": 113,
+              "exceptional": false
+            },
+            {
+              "line": 3812,
+              "position_quarters": "505/4",
+              "bpm": 110,
+              "exceptional": false
+            },
+            {
+              "line": 3813,
+              "position_quarters": "1011/8",
+              "bpm": 106,
+              "exceptional": false
+            },
+            {
+              "line": 3814,
+              "position_quarters": "253/2",
+              "bpm": 101,
+              "exceptional": false
+            },
+            {
+              "line": 3815,
+              "position_quarters": "1013/8",
+              "bpm": 96,
+              "exceptional": false
+            },
+            {
+              "line": 3816,
+              "position_quarters": "507/4",
+              "bpm": 92,
+              "exceptional": false
+            },
+            {
+              "line": 3817,
+              "position_quarters": "1015/8",
+              "bpm": 89,
+              "exceptional": false
+            },
+            {
+              "line": 3818,
+              "position_quarters": "127",
+              "bpm": 87,
+              "exceptional": false
+            },
+            {
+              "line": 3819,
+              "position_quarters": "1017/8",
+              "bpm": 85,
+              "exceptional": false
+            },
+            {
+              "line": 3820,
+              "position_quarters": "509/4",
+              "bpm": 84,
+              "exceptional": false
+            },
+            {
+              "line": 3821,
+              "position_quarters": "1019/8",
+              "bpm": 83,
+              "exceptional": false
+            },
+            {
+              "line": 3823,
+              "position_quarters": "128",
+              "bpm": 40,
+              "exceptional": false
+            },
+            {
+              "line": 3823,
+              "position_quarters": "2053/16",
+              "bpm": 80,
+              "exceptional": false
+            },
+            {
+              "line": 3824,
+              "position_quarters": "2079/16",
+              "bpm": 60,
+              "exceptional": false
+            },
+            {
+              "line": 3825,
+              "position_quarters": "2107/16",
+              "bpm": 90,
+              "exceptional": false
+            },
+            {
+              "line": 3825,
+              "position_quarters": "2119/16",
+              "bpm": 100,
+              "exceptional": false
+            },
+            {
+              "line": 3826,
+              "position_quarters": "2127/16",
+              "bpm": 109,
+              "exceptional": false
+            },
+            {
+              "line": 3826,
+              "position_quarters": "2129/16",
+              "bpm": 116,
+              "exceptional": false
+            }
+          ]
+        },
+        "note": "MIDIdynamik is a tempo-directive witness control voice (40 tempo directives, final directive at 133.0625q; constant 116 BPM after). Meter/bar checks use global and combined note voices (each 170q = 85 full 2/4 bars); the control voice total is 2631/16q and is not asserted bar-aligned."
+      }
+    }
+  ]
+}

@@ -13,19 +13,19 @@
   "template_tree": "30248e8722ff73227b3c090829a57e913ef517f6",
   "project_name_used_in_render": "gnn-domain-music-continuation",
   "source_dir": "continuation/",
-  "rendered_from_commit": "9447ae9ec7904b0f55ef44d7413650b3de649b1a",
-  "source_file_count": 91,
-  "source_manifest_sha256": "b96caab8b711f70b53e448c8062958addbfa793806e43641d38c04c1a70686fe",
+  "rendered_from_commit": "4d5ad5a7c103e62960b530cfe66f438e6dd70faf",
+  "source_file_count": 97,
+  "source_manifest_sha256": "d32b1ee019d5806548b4b3db59a1619d86f5896e2d00d03c97e58c283e05c79f",
   "source_manifest_method": "sha256 of sorted \"<sha256>  <path-relative-to-continuation>\" lines for all tracked continuation/ files",
-  "source_date_epoch": 1798044092,
+  "source_date_epoch": 1798049759,
   "pdf": "continuation-manuscript.pdf",
-  "pdf_sha256": "34557f0ed38e7249abaaf622800951d91214733b4ace43e6f58a2b0a5ae21d28",
-  "pdf_bytes": 2158996,
-  "pdf_pages": 24,
+  "pdf_sha256": "93b33363faa31664c61e2e510ecbaf9d6b750ffb5083ccf6c1483d07c28d1b3f",
+  "pdf_bytes": 2446623,
+  "pdf_pages": 27,
   "html": "continuation-manuscript.html",
   "html_kind": "self-contained offline edition derived from Template HTML (images inlined, scripts removed, full author block inserted)",
-  "html_sha256": "49d54747fc3607478b01bd1b4aa53fa0295c1d4d20c7cc9863d118843d83b753",
-  "html_bytes": 2677393,
+  "html_sha256": "4e16c4e936f2a7d42a183b450ec802aac9263ce212d7c83d4b79524f416d5ac8",
+  "html_bytes": 3050673,
   "validation": {
     "all_passed": true,
     "passed": 9,
@@ -41,8 +41,8 @@
       "Project design overlays": true,
       "Transmission bookends": true
     },
-    "timestamp": "2026-12-23T16:41:32Z",
-    "evidence_registry_fact_count": 95986
+    "timestamp": "2026-12-23T18:15:59Z",
+    "evidence_registry_fact_count": 98671
   },
   "cover": {
     "page": 1,
@@ -57,20 +57,19 @@
     "cover_art": "docs/manuscript/figures/cover.png",
     "frontmatter_plates": 3,
     "tables": 5,
-    "figures": 9,
-    "references": 26
+    "figures": 11,
+    "references": 32
   },
   "formalism_counts": {
-    "definitions": 6,
-    "propositions": 6,
+    "definitions": 8,
+    "propositions": 9,
     "axioms": 1,
     "remarks": 1,
-    "equations": 8
+    "equations": 9
   },
   "proof_extensions": {
     "extension_i": {
-      "promoted_work": "schubert-d828",
-      "parent_registry_unchanged": true
+      "promoted_work": "schubert-d828"
     },
     "extension_ii": {
       "promoted_works": [
@@ -78,14 +77,19 @@
         "a4-chopin-25-02-wfp",
         "letter-PS-chopin-25-02-i",
         "letter-chopin-25-02-wfp"
-      ],
-      "parent_and_extension_i_registries_unchanged": true
+      ]
+    },
+    "extension_iii": {
+      "promoted_works": [
+        "chp-10-05-a4",
+        "chp-10-05-let"
+      ]
     },
     "combined": {
-      "screening_verified": 8,
-      "screening_blocked": 4,
+      "screening_verified": 10,
+      "screening_blocked": 2,
       "additional_tracked_verified": 1,
-      "total_verified_proofs": 9
+      "total_verified_proofs": 11
     }
   },
   "publication": {

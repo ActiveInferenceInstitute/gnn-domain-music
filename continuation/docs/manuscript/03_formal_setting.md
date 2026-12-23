@@ -117,6 +117,36 @@ If a clock-proof certificate passes its source SHA-256 and literal-line checks, 
 
 **Proof sketch.** The SHA-256 check binds the parsed text to the registered edition; literal line checks ensure the documented tokens are present at the recorded locations. Rational duration summation computes score positions independently of playback speed, and meter bar checks verify that the linear voice is consistent with the declared meter segments. Tempo events read from the verified score span are then compared tuple-by-tuple with the publisher MIDI tempo events; equality at every change establishes clock agreement on the registered span, and any failed precondition invalidates the certificate. $\square$
 
+::: {.definition #def:grace-certificate title="Grace-aware clock certificate"}
+A grace-aware clock certificate extends [@def:meter-proof] by recording when an active tempo directive immediately precedes a grace note with no intervening note event. Let $p_{\mathrm{main}}$ be the notated main-beat position in quarters, let $g$ be the grace note's actual notated duration under the enclosing tuplet scaling, and let $\lambda$ be LilyPond's MIDI grace-length factor. The certificate records $p_{\mathrm{grace}}$, $g$, $\lambda$, the source lines proving adjacency, and the publisher MIDI event matched at $p_{\mathrm{grace}}$; all other tempo events use direct notated positions.
+:::
+
+::: {.proposition #prop:grace-offset title="Performed position of a grace-attached tempo event"}
+Under [@def:grace-certificate] and LilyPond's documented MIDI grace rule $\lambda=1/4$, the performed tempo position is
+$$
+p_{\mathrm{grace}}=p_{\mathrm{main}}-\lambda g,
+$$ {#eq:grace-offset}
+with $g=1/3$ quarter for a carried eighth note under a 2/3 tuplet, so $p_{\mathrm{grace}}=806/3-1/12=3223/12$ quarters for the Chopin Op. 25/2 event. A certificate is compatible with the publisher clock when the event position and rate lie within the declared cross-check tolerance.
+:::
+
+**Proof sketch.** LilyPond grace notes occupy no logical score time but are rendered in MIDI with length $\lambda$ times their notated duration. Because the tempo directive precedes the grace note with no intervening note, its performed onset is shifted earlier by exactly $\lambda g$ from the following main beat; substituting the registered rational durations gives the claimed position and reduces agreement to the existing tolerance check. $\square$
+
+::: {.definition #def:extension-layer title="Additive proof-extension layer"}
+An additive proof-extension layer $L_k$ is a hash-pinned registry and verifier that leaves every prior registry and proof engine byte-identical, partitions new entries by explicit proof status, and records which prior diagnostic probes (if any) are superseded. The combined verified set is the union of parent and layer-verified entries; diagnostic probes are never counted as proofs unless re-registered as verified entries in a later layer.
+:::
+
+::: {.proposition #prop:split-witness title="Split-witness soundness for constant-meter clocks"}
+Suppose a certificate supplies (i) score/bar witness voices that validate the declared constant meter over whole bars, and (ii) a tempo-control witness voice whose parsed directive positions, together with any declared initial tempo, match the publisher MIDI tempo sequence at every change within tolerance. Then the source-bound clock is certified on the declared score span even when the tempo-control witness is not itself bar-aligned, provided the witness is explicitly labelled as a control voice and its events lie within the score span.
+:::
+
+**Proof sketch.** The score/bar witnesses establish the meter timeline and total score span independently of the control voice. The control witness is used only to locate tempo directives; exact cross-checking against the publisher MIDI sequence establishes clock agreement at every change on that span, and any missing or out-of-span event invalidates the certificate. $\square$
+
+::: {.proposition #prop:extension-union title="Monotonic count accounting across additive layers"}
+If layers $L_1,\ldots,L_m$ each preserve their parent registry hashes and report disjoint verified work identifiers, then screening verification counts add by layer, blocked counts are the screening total minus verified screening entries, and no prior verified entry can be lost by adding a layer.
+:::
+
+**Proof.** Each layer verifies its parent hash and evaluates its own entries against locked sources; by disjointness the verified identifier sets are pairwise disjoint, so cardinalities add. A previously verified entry belongs to the parent set and remains verified because the parent registry is immutable, and blocked count is the complement in the fixed screening roster. $\square$
+
 ::: {.remark #rem:scope title="Scope of formal versus computational claims"}
 The numbered propositions state structural properties of the implemented transition geometries or deterministic reductions. Numerical bounds such as the compression difference 1.67e-16 and native audit maximum 1.44e-15 are empirical floating-point results attached to frozen receipts, not universal guarantees for arbitrary precision or other implementations.
 :::
