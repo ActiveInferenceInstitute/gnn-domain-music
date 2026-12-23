@@ -3,73 +3,100 @@
   "figures": [
     {
       "filename": "panel-1.png",
-      "caption": "The bars show the median of the ten duet performance medians for each filter.",
+      "caption": "Duet next-onset error in milliseconds for the fixed, symmetric and switching filters. Bars mark the median of 10 paired duet performance medians, dots show the individual performance medians, and direct labels give the group medians; the switching-minus-symmetric paired median is −0.364 ms (seed range −1.126 to +0.430 ms) over 62 directed forecasts per performance.",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "ms. Fixed 4.4658, Symmetric 3.9692, Switching 3.7775."
+        "alt_text": "Horizontal bar chart of duet median absolute next-onset error in milliseconds: Fixed 4.466, Symmetric 3.969, Switching 3.778, with 10 individual performance medians overlaid; switching minus symmetric paired median is −0.364 ms (seed range −1.126 to +0.430 ms) across 62 directed forecasts per performance."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-2.png",
-      "caption": "The bars show the median of the ten quartet performance medians for each filter.",
+      "caption": "Quartet next-onset error in milliseconds for the fixed, symmetric and switching filters. Bars mark the median of 10 paired quartet performance medians, dots show the individual performance medians, and direct labels give the group medians; the switching-minus-symmetric paired median is +0.088 ms (seed range −0.357 to +0.711 ms) over 372 directed forecasts per performance.",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "ms. Fixed 4.0398, Symmetric 3.3272, Switching 3.4415."
+        "alt_text": "Horizontal bar chart of quartet median absolute next-onset error in milliseconds: Fixed 4.040, Symmetric 3.327, Switching 3.442, with 10 individual performance medians overlaid; switching minus symmetric paired median is +0.088 ms (seed range −0.357 to +0.711 ms) across 372 directed forecasts per performance."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-3.png",
-      "caption": "The switching filter assigns the simulated leader more probability when cue symbols are visible.",
+      "caption": "Mean probability assigned to the simulated leader by the switching filter with cues visible or masked, across 10 paired duet and 10 paired quartet performances. Lines join each performance's matched conditions and large markers show group means. Cue visibility increased the assigned probability in 10 of 10 duet and 10 of 10 quartet performances.",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "probability. Duet cues 0.77244, Duet masked 0.53598, Quartet cues 0.70152, Quartet masked 0.36359."
+        "alt_text": "Paired slope plot of mean probability assigned to the simulated leader with cues visible versus masked. Duet means are 0.536 masked and 0.772 visible; quartet means are 0.364 masked and 0.702 visible; 10 individual paired duet and 10 quartet performance points are shown; role probability increased in 10 of 10 duet and 10 of 10 quartet performances."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-4.png",
-      "caption": "The mean paired increase in quartet spread peaks at the injected onset and then decays.",
+      "caption": "Mean paired increase in quartet within-beat spread in milliseconds at beats 11 to 17 after an impulse at beat 12. Bold line and markers show the mean across 10 paired quartet performances, thin lines show individual paired performances, and whiskers show ±1 standard error; recovery uses 3 consecutive beats at or below 20 ms and had median latency 4 beats (range 3 to 5).",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "ms. Beat 11 0, Beat 12 58.462, Beat 13 37.74, Beat 14 23.727, Beat 15 14.923, Beat 16 8.3347, Beat 17 2.0922."
+        "alt_text": "Line chart of quartet spread increase in milliseconds from beat 11 to beat 17: mean values Beat 11 0.0, Beat 12 58.5, Beat 13 37.7, Beat 14 23.7, Beat 15 14.9, Beat 16 8.3, Beat 17 2.1, with 10 individual paired performance trajectories and ±1 standard error whiskers."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-5.png",
-      "caption": "Masking cues improved the quartet's median paired timing contrast with the symmetric filter.",
+      "caption": "Median paired switching-minus-symmetric onset error in milliseconds across 10 matched duet and 10 matched quartet performances, with cues visible or masked. Negative values favor switching. Thin lines join each performance's matched conditions and large markers show the medians; cue visibility lowered timing error in 7 of 10 duets and 1 of 10 quartets while raising true-leader probability in 10 of 10 at both sizes.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "Error vs symmetric (ms). Duet visible −0.364, Duet masked −0.047, Quartet visible 0.088, Quartet masked −0.156."
+        "alt_text": "Paired line and median plot of switching-minus-symmetric onset error in milliseconds for duets and quartets with cues visible versus masked. Duet medians are -0.047 ms masked and -0.364 ms visible; quartet medians are -0.156 ms masked and +0.088 ms visible; 7 of 10 duets and 1 of 10 quartets improved with cues."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-6.png",
-      "caption": "Visible minus masked cue error. Labels show the phase target of the generated leader relative to followers. Positive values indicate higher error with cues.",
+      "caption": "Visible-minus-masked mean absolute onset error in milliseconds for quartets at leader phase targets of -6, 0 and +6 ms. Points are mean paired differences over 32 synthetic quartet performances per phase and whiskers show 95% paired bootstrap intervals; positive values indicate higher error with cues. Role loss improved in 32 of 32 performances at every phase, whereas timing improved in 21, 11 and 0 of 32 performances respectively.",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "mean difference in absolute error (ms). -6 ms −0.077558, +0 ms 0.089679, +6 ms 1.0148."
+        "alt_text": "Horizontal interval plot of mean visible-minus-masked absolute onset error in milliseconds for quartets at leader phase targets -6, 0 and +6 ms. Values are -0.078 ms with 95% interval -0.125 to -0.031, +0.090 ms with interval +0.026 to +0.151, and +1.015 ms with interval +0.909 to +1.119; positive means higher error with cues."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-7.png",
-      "caption": "Mean milliseconds of mean within-beat spread across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "caption": "Held-out comparison across 128 matched synthetic worlds (lossy quartet): (A) mean within-beat spread in milliseconds and (B) mean recovery latency in beats for fixed playback, receipt-dated delivery control and emission-dated control. Bars show ±1.96 standard errors; the paired emission-minus-delivery contrast in spread is −0.01579 ms (paired SE 0.01222; 65 favorable, 49 adverse, 14 ties). Lower values are preferred.",
       "label": "fig:panel7",
       "metadata": {
-        "alt_text": "milliseconds of mean within-beat spread. delivery control 9.5127, emission control 9.4969, fixed playback 12.771."
+        "alt_text": "Two-panel held-out comparison over 128 matched worlds. Panel A shows mean within-beat spread of 12.771 ms for fixed playback, 9.513 ms for receipt-dated delivery control and 9.497 ms for emission-dated control, with paired emission-minus-delivery difference -0.01579 ms (SE 0.01222; 65 favorable, 49 adverse, 14 ties). Panel B shows mean recovery latency of 7.625, 4.297 and 4.594 beats for the same arms."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "paired.png",
-      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "caption": "Paired gains for Study I (next-beat period error avoided, milliseconds; top) and Study II (wrong-key chord fraction avoided; bottom). Squares mark the initial paired studies (128 worlds per setting) and circles the independent validation (512 fresh labels per setting); whiskers extend 1.96 paired standard errors either side of each mean. Positive values favor the proposed rule. Mechanism and stress reuse the same labels within each sample, so rows are paired rather than independent.",
       "label": "fig:paired",
       "metadata": {
-        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+        "alt_text": "Two-panel forest plot of paired gains with 1.96 paired standard errors for Study I period error avoided in milliseconds and Study II wrong-key chord fraction avoided, comparing initial 128-world and 512-label independent validation estimates under mechanism and stress settings. Positive values favor emission recency and adaptive key."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "design-flow.png",
+      "caption": "Design and evidence flow across the original control, the two linked studies, independent validation, prospective replication, and exploratory analyses. Boxes show each layer's question, unit, sample size and role in the argument; arrows trace which evidence informs confirmatory, secondary, and post hoc claims.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Flow diagram linking the original synthetic control, initial paired studies, independent validation, preregistered prospective replication, and exploratory sensitivity grids. The control compares fixed, symmetric and switching filters in 20 matched performances; Study I compares delivery and emission recency for period error in milliseconds and Study II compares cumulative and adaptive key scores for wrong-key fraction; validation and prospective replication use 512 fresh labels per study; exploratory grids reuse the 512 prospective labels."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Exploratory two-factor sensitivity grids reusing the 512 public labels. (A) Tempo-forecasting gain in milliseconds of next-beat period error across cue loss at late delay 7 and 2 beats; (B) harmonic-inference gain as wrong-key chord fraction avoided across note error at retention 0.76 and 0.93. Points show paired cell gains and whiskers one paired standard error; lines join evaluated settings only as a visual guide, not an interpolation law. Positive values favor the proposed policy.",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Two-panel line and error-bar grid of exploratory paired gains on 512 shared public labels. Left: Study I period error avoided rises from 0.7376 to 0.7867 ms as cue loss falls at late delay 7 versus a nearly flat 0.1138 to 0.1139 ms at delay 2, with interaction -0.048975 ms. Right: Study II wrong-key fraction avoided rises from 0.10026 to 0.1932 at retention 0.76 and from 0.12619 to 0.16428 at retention 0.93, with interaction -0.05485."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "replication.png",
+      "caption": "Prospective replication summary for Study I (tempo forecasting, top) and Study II (harmonic inference, bottom) on 512 paired labels per setting. Points show paired gains under mechanism, stress and restored settings with 1.96 paired standard errors; direct labels give gains, win-tie-loss counts and the posterior predictive stress win probability. Positive gains favor the proposed policy in each study's units.",
+      "label": "fig:replication",
+      "metadata": {
+        "alt_text": "Two-panel forest plot of preregistered prospective replication gains on 512 paired labels per setting. Study I period error avoided is 0.3104 ms under mechanism, 0.7376 ms under stress and 0.7867 ms restored; Study II wrong-key fraction avoided is 0.2394, 0.1003 and 0.1932; whiskers show 1.96 paired standard errors and text gives wins, ties and losses."
       },
       "generated_by": "scripts/illustrate.py"
     }
