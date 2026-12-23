@@ -196,7 +196,7 @@ def create() -> None:
             return match.group(0)
         return f"href={quote}{repo_blob}{relative}{quote}"
 
-    body = re.sub(r"href=([\"'])(.*?)\\1", _portable_href, body)
+    body = re.sub(r"href=([\"'])(.*?)\1", _portable_href, body)
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
