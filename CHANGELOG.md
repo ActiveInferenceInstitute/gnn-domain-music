@@ -1,6 +1,10 @@
+# 2026.12.23 · Continuation manuscript revision (unreleased)
+
+Revises the continuation manuscript through the pinned docxology/template pipeline into a 24-page paper with numbered related work and formal setting (6 definitions, 6 propositions, 1 axiom, 1 remark, 8 numbered equations), 26 cited verified references, 5 tables, 9 registered figures and deterministic matplotlib figure generation from frozen evidence. Preserves all negative findings, 8 blocked LilyPond entries plus tracked D. 828, and the unchanged `v2026.12.16` tag and original DOI. No new DOI or GitHub release was created.
+
 # 2026.12.22 · Continuation program (unreleased)
 
-Adds six continuation studies on local `main`: cross-validated learned onset and exit weights, multi-cut and onset-conditioned uncertain-dwell graphs, meter-change-aware LilyPond proofs (4/12 remaining entries verified, 8 blocked), long-dwell sparse-hazard compression, and extended multi-scale exit/onset context. The continuation manuscript (`paper/continuation/continuation-manuscript.pdf` and self-contained HTML) is rendered through the pinned docxology/template tree with a template-rendered cover page, complete author block, three graphical/frontmatter plates, three tables, references, an evidence registry with zero unsupported tokens, and 9/9 passing validation checks. All 429 fresh native RxInfer chains and preserved negative findings remain bounded by their frozen receipts. No new DOI has been assigned and nothing is pushed to the remote.
+Adds six continuation studies on the continuation stack: cross-validated learned onset and exit weights, multi-cut and onset-conditioned uncertain-dwell graphs, meter-change-aware LilyPond proofs (4/12 remaining entries verified, 8 blocked), long-dwell sparse-hazard compression, and extended multi-scale exit/onset context. The continuation manuscript (`paper/continuation/continuation-manuscript.pdf` and self-contained HTML) is rendered through the pinned docxology/template tree with a template-rendered cover page, complete author block, three graphical/frontmatter plates, three tables, references, an evidence registry with zero unsupported tokens, and 9/9 passing validation checks. All 429 fresh native RxInfer chains and preserved negative findings remain bounded by their frozen receipts. No new DOI has been assigned.
 
 # 2026.12.16 · Public preprint
 

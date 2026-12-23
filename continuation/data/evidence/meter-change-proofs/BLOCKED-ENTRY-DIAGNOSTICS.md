@@ -1,0 +1,85 @@
+# Blocked LilyPond entries — diagnostic attempt report
+
+- **Registry SHA-256:** `9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5`
+- **Frozen status:** 4/12 verified; 8 of 12 entries blocked; 1 additional tracked entry blocked.
+- **Policy:** diagnostic prototype only; frozen registry, proof engine (`coupled_midi/meter_change_proofs.py`, `meter_change_source.py`) and source artifacts remain unchanged. No entry was promoted.
+- **Mutopia source archive SHA-256:** `d31e813d068e71adceb688a8ef12a2b3b19f99decab97c257f51bedbe62d3533`
+
+## SchubertF-D965-DerHirtAufDemFelsen (PID 1554)
+
+- Source: `ftp/SchubertF/D965/SchubertF-D965-DerHirtAufDemFelsen/SchubertF-D965-DerHirtAufDemFelsen-lys/SchubertF-D965-DerHirtAufDemFelsen.ly` (371 lines, 14109 bytes, sha256 `698a115461fa3752…`)
+- Registered blocker: Multi-section Schubert D. 965 with nine tempo macros and 3/4->2/1->2/4 meter changes across a dense song voice; macro-invocation timeline not yet registered.
+- Publisher MIDI: 5 tracks, 14 merged tempo events; track ends (q): [922.375, 923.25, 903.25, 923.25, 923.25]
+- Active `\tempo` directives in source: 9
+
+**Finding:** Source is a six-file bundle (main + 5 included staff files; 3729 total lines) using Italian note names, 5 Scheme music-functions in the main file, and tempo macro calls in the clarinet staff only (13 calls at registered lines). The publisher MIDI control track records 14 tempo events (default 60 BPM at 0 plus 13 macro-driven changes) and meter changes 3/4 -> 2/1 at ~654.25q -> 2/4 at ~662.25q. The current generic tokenizer does not resolve include files, Italian note names, custom music-functions, or cross-staff meter segments, so no registered proof exists.
+
+## morceau-de-concert (PID 27)
+
+- Source: `ftp/Saint-SaensC/O94/morceau-de-concert/morceau-de-concert.ly` (318 lines, 8068 bytes, sha256 `e3585003b05cffb6…`)
+- Registered blocker: Concatenated \themeAndVarations/\adagio/\finale multi-voice score with section ordering differing from definition order and nested simultaneous voices; section-level proof not yet registered.
+- Publisher MIDI: 10 tracks, 5 merged tempo events; track ends (q): [0.0, 0.0, 486.0, 509.0, 526.0, 600.0]
+- Active `\tempo` directives in source: 3
+
+**Finding:** The score orders themeAndVarations -> adagio -> finale while definitions are adagio -> themeAndVarations -> finale; finale fails at '\repeat unfold 2 \relative c { ... }' because the generic repeat expander expects an immediate brace. The publisher MIDI has 10 tracks with default 60 BPM set_tempo events duplicated across tracks 1-8; track 9 sets 100 BPM and 60 BPM at tick 0 (60 wins), repeats 60 BPM at tick 156666 (407.984375q), and 140 BPM at tick 230394 (599.984375q), while time_signature events occur at 407.984375q (4/4) and 535.984375q (2/2). This MIDI tempo map does not encode the source's marked 100 -> 60 -> 140 timeline at every change, so an exact source/publisher-MIDI clock cross-check cannot be registered for this edition.
+
+## a4-PS-chopin-25-02-i (PID 757)
+
+- Source: `ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-PS-chopin-25-02-i.ly` (3206 lines, 71539 bytes, sha256 `daa37c3fd676ff62…`)
+- Registered blocker: 16 mid-piece tempo marks in Chopin Op. 25/2 editions with \partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered.
+- Publisher MIDI: 3 tracks, 16 merged tempo events; track ends (q): [0.0, 276.994792, 277.0]
+- Active `\tempo` directives in source: 16
+
+**Finding:** Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required.
+
+## a4-chopin-25-02-wfp (PID 757)
+
+- Source: `ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-chopin-25-02-wfp.ly` (1311 lines, 57600 bytes, sha256 `106f971674a40ad9…`)
+- Registered blocker: 16 mid-piece tempo marks in Chopin Op. 25/2 editions with \partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered.
+- Publisher MIDI: 3 tracks, 16 merged tempo events; track ends (q): [0.0, 276.994792, 277.0]
+- Active `\tempo` directives in source: 16
+
+**Finding:** Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required.
+
+## letter-PS-chopin-25-02-i (PID 757)
+
+- Source: `ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-PS-chopin-25-02-i.ly` (3201 lines, 71384 bytes, sha256 `fd56bb4710e6c8dc…`)
+- Registered blocker: 16 mid-piece tempo marks in Chopin Op. 25/2 editions with \partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered.
+- Publisher MIDI: 3 tracks, 16 merged tempo events; track ends (q): [0.0, 276.994792, 277.0]
+- Active `\tempo` directives in source: 16
+
+**Finding:** Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required.
+
+## letter-chopin-25-02-wfp (PID 757)
+
+- Source: `ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-chopin-25-02-wfp.ly` (1177 lines, 52247 bytes, sha256 `33ac64aa410870bb…`)
+- Registered blocker: 16 mid-piece tempo marks in Chopin Op. 25/2 editions with \partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered.
+- Publisher MIDI: 3 tracks, 16 merged tempo events; track ends (q): [0.0, 276.994792, 277.0]
+- Active `\tempo` directives in source: 16
+
+**Finding:** Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required.
+
+## chp-10-05-a4 (PID 926)
+
+- Source: `ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-a4.ly` (4011 lines, 98734 bytes, sha256 `854bd327c53fce5c…`)
+- Registered blocker: 40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source with edition macros; no linear single-voice proof registered yet.
+- Publisher MIDI: 3 tracks, 41 merged tempo events; track ends (q): [133.0625, 170.0, 170.0]
+- Active `\tempo` directives in source: 40
+
+**Finding:** All 40 non-initial publisher MIDI tempo events (115 down to 84 BPM in two ramps plus 40/80/60/90/100/109/116 BPM around bars 64-66) match the isolated MIDIdynamik spacer clock positions and rates exactly; initial 116 BPM comes from the MIDI block tempoWholesPerMinute = 116 4. However the isolated dynamics voice sums to 2631/16 quarter notes versus 170 quarters declared by global s2*85 (85 bars of 2/4), the note-voice definitions measure 167.5 and 176 quarters while the combined MIDI voices are one-line macro references, and the source uses German note names (deutsch.ly), custom Scheme dynamics, and layout macros. A complete bar-checked linear note-voice clock proof is therefore still not registered; the existing blocker is narrowed to full-voice clock reconciliation.
+
+## chp-10-05-let (PID 926)
+
+- Source: `ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-let.ly` (4011 lines, 98865 bytes, sha256 `7327005ee90677d0…`)
+- Registered blocker: 40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source (letter edition); no linear single-voice proof registered yet.
+- Publisher MIDI: 3 tracks, 41 merged tempo events; track ends (q): [133.0625, 170.0, 170.0]
+- Active `\tempo` directives in source: 40
+
+**Finding:** All 40 non-initial publisher MIDI tempo events (115 down to 84 BPM in two ramps plus 40/80/60/90/100/109/116 BPM around bars 64-66) match the isolated MIDIdynamik spacer clock positions and rates exactly; initial 116 BPM comes from the MIDI block tempoWholesPerMinute = 116 4. However the isolated dynamics voice sums to 2631/16 quarter notes versus 170 quarters declared by global s2*85 (85 bars of 2/4), the note-voice definitions measure 167.5 and 176 quarters while the combined MIDI voices are one-line macro references, and the source uses German note names (deutsch.ly), custom Scheme dynamics, and layout macros. A complete bar-checked linear note-voice clock proof is therefore still not registered; the existing blocker is narrowed to full-voice clock reconciliation.
+
+## Additional tracked: schubert-d828 (PID 1549)
+
+- Source: `ftp/SchubertF/D828/SchubertF-D828_DieJungeNonne/SchubertF-D828_DieJungeNonne.ly` (885 lines, sha256 `ca507bc64f9dae8a…`)
+- Registered blocker: 12/8 with 110+ \repeat tremolo blocks, partial 2. pickup, macro tempo definitions and 558-quarter middle dwell; tremolo unfolding proof not registered.
+- **Finding:** Single 885-line file uses Italian note names, 12/8 meter, 165 literal \repeat tremolo blocks (not unfolded by the current tokenizer), two tempo macros (TEMPOBASE 4=120 line 76, TEMPOFIN 4=90 line 77; calls at 695 and 780), and a \partial 2. silence pickup in SILENCE (line 865). Voice measurements disagree (chant 425.5q, pianoHaut 112q, pianoBas 515q, dynMidiPiano 564q), so no proof is promoted; the existing blocker stands with the tremolo count corrected to 165.
+
