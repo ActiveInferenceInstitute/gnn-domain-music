@@ -8,6 +8,10 @@ license: Apache-2.0
 version: 2026.12.23.1
 abstract: An ensemble cue has both an emission time and an arrival time. We tested which time should guide a next-beat forecast, then studied how long earlier pitch evidence should influence inference after a change of key. In a preregistered replication, each synthetic study used 512 fresh paired worlds. Under stress, using the age of the delivered cue reduced period error by 0.7376 milliseconds (paired standard error 0.02539). Discounting older pitch evidence reduced the fraction of incorrect tonal assignments by 0.1003 (0.008685). Recovering dropped cues changed the timing advantage only slightly. Cleaner pitch evidence nearly doubled the tonal advantage. A test with recorded performances would need to separate sensitivity to message age from following a particular player, and rapid detection of a new key from spurious switches.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-music
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.timing-tonal-inference-musical-ensembles
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 preferred-citation:
   type: unpublished

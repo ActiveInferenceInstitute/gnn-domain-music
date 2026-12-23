@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.timing-tonal-inference-musical-ensembles",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.timing-tonal-inference-musical-ensembles"
+  },
   "alt": "Graphical abstract with a schematic of emission versus delivery cue timing and leaky tonal memory beside a forest plot and three evidence cards. Under stress, emission-dated weighting avoided 0.7376 ms of next-beat period error (SE 0.02539; 512 paired worlds; 470 wins, 42 losses, 0 ties) and adaptive key inference avoided 0.1003 wrong-key chord fraction (SE 0.008685; 351 wins, 19 ties, 142 losses); independent validation stress gains were 0.6524 ms (SE 0.023636) and 0.09489 (SE 0.009469); synthetic simulations only.",
   "category": "Musical coordination",
   "components": {
