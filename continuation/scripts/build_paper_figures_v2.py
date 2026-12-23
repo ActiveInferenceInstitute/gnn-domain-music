@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import os
+import re
+from fractions import Fraction
 from pathlib import Path
 
 import matplotlib
@@ -180,7 +182,7 @@ def make_cover():
     ax.text(798, 242, "synchronized WAV", fontsize=8.0, color=INK, fontweight="bold", va="center")
     ax.text(798, 264, "matrix dashboards", fontsize=8.0, color=INK, fontweight="bold", va="center")
     ax.text(798, 286, "frozen protocols + audits", fontsize=8.0, color=INK, fontweight="bold", va="center")
-    ax.text(798, 324, "150/150 tests", fontsize=12.5, color=TEAL, fontweight="bold", va="center")
+    ax.text(798, 324, "167/167 tests", fontsize=12.5, color=TEAL, fontweight="bold", va="center")
     ax.text(798, 346, "8 stacked layers", fontsize=7.8, color=INK, va="center")
     ax.text(798, 364, "0 cross-Python diffs", fontsize=7.8, color=INK, va="center")
     ax.text(798, 382, "10/12 verified · 2 blocked", fontsize=7.3, color=ORANGE, va="center")
@@ -258,7 +260,7 @@ def make_graphical_abstract():
         ax.text(808, 160 + i * 22, label, fontsize=8.0, color=INK, va="center")
     ax.text(808, 276, "8 layers", fontsize=13.5, color=TEAL, fontweight="bold", va="center")
     ax.text(808, 300, "0 cross-Python diffs", fontsize=8.2, color=INK, va="center")
-    ax.text(808, 322, "150/150 tests", fontsize=8.2, color=INK, va="center")
+    ax.text(808, 322, "167/167 tests", fontsize=8.2, color=INK, va="center")
     ax.text(808, 344, "max FB error ≤ 1.44e-15", fontsize=7.6, color=TEAL_D, fontweight="bold", va="center")
 
     for x1, x2 in ((256, 276), (520, 540), (772, 792)):
@@ -271,7 +273,7 @@ def make_graphical_abstract():
         "Flat telescoping hazards remove exponential survival bias; run-length states compress 660/564 per-pulse states to 5 (132× / 112.8×) with exact onset posteriors.",
         "Nested training-only selection discovers atk8: Schumann Op. 48/5 rises 1/3 → 3/3; external context lifts long-dwell Grieg and Naujalis alias ties 0/3 → 3/3 (p ≈ 0.498 → 0.737).",
         "Extended multi-scale exit cues restore Chopin Op. 28/4 return 0/3 → 3/3; onset-conditioned paths restore path-MAP onset 0/3 → 3/3 on Chopin and Schumann.",
-        "Negative boundary retained: joint ten-feature weights regress Chopin 1/3 and Schumann 2/3; uniform extended exit cues slip BWV 847 to 1/3; 8/12 proofs remain blocked.",
+        "Negative boundary retained: joint ten-feature weights regress Chopin 1/3 and Schumann 2/3; uniform extended exit cues slip BWV 847 to 1/3; 2/12 proofs remain blocked (10/12 verified).",
     ]
     for i, text in enumerate(bullets):
         y = 434 + i * 22
@@ -297,7 +299,7 @@ def make_negative_fixes():
         ("Chopin Op. 28/4 return", "old four-family exit 0/3", 0, "extended exit10 3/3", 3),
         ("Grieg Op. 65/6 long dwell", "flat base 0/3", 0, "external atk8 3/3", 3),
         ("Naujalis Op. 7 long dwell", "flat base 0/3", 0, "external atk8 3/3", 3),
-        ("Chopin Op. 28/4 4-cut", "old path prior 0/3", 0, "conditioned sparse 3/3", 3),
+        ("Chopin Op. 28/4 4-cut path-MAP onset", "old path prior 0/3", 0, "conditioned sparse 3/3", 3),
     ]
     x0 = 398
     scale = 120 / 3.0
@@ -328,12 +330,13 @@ def make_negative_fixes():
         "Conditioned dwell seed 47:\nalias p = 0.480 < 0.5",
         "Long-dwell flat base:\n0/3 before external context",
         "Geometric hazards:\nleft-edge survival bias",
+        "Decoders disagree:\npath-MAP vs marginal-median",
     ]
-    yy = 190
+    yy = 188
     for text in negs:
         ax.text(826, yy, "•", fontsize=10, color=ORANGE, fontweight="bold", va="top")
-        ax.text(838, yy, text, fontsize=7.3, color=INK, va="top", linespacing=1.25)
-        yy += 42
+        ax.text(838, yy, text, fontsize=7.0, color=INK, va="top", linespacing=1.22)
+        yy += 36
 
     rbox(ax, 34, 510, 984, 32, fc="#eef7f4", ec="#c6ded7", radius=8)
     ax.text(48, 526, "Six repaired cases, 3 seeds per work; preserved negatives and blocked entries remain part of the frozen evidence record.", fontsize=7.8, color=INK, va="center")
@@ -501,7 +504,7 @@ def make_architecture():
         ax.text(x + 9, 519, body, fontsize=5.7, color=MUTED, va="top", linespacing=1.1)
 
     rbox(ax, 26, 560, 848, 42, radius=10, fc="#eef7f4", ec="#c6ded7")
-    ax.text(42, 574, "Six follow-up studies · 429 fresh native RxInfer chains · 8 stacked layers · 150/150 coupled_midi tests", fontsize=7.9, color=TEAL_D, fontweight="bold", va="center")
+    ax.text(42, 574, "Six follow-up studies · 429 fresh native RxInfer chains · 8 stacked layers · 167/167 coupled_midi tests", fontsize=7.9, color=TEAL_D, fontweight="bold", va="center")
     ax.text(42, 590, "Every claim traces to a frozen protocol, a native chain audit, and a documented negative or blocked boundary.", fontsize=6.7, color=INK, va="center")
     save(fig, "inference-architecture.png")
 
@@ -675,6 +678,8 @@ def make_exit_tradeoffs():
         ax.set_xticklabels(work_labels, fontsize=6.3)
         ax.set_yticks(np.arange(len(arms)))
         ax.set_yticklabels(arm_labels if ax is gs_axes[0] else [], fontsize=6.4)
+        if ax is not gs_axes[0]:
+            ax.yaxis.set_visible(False)
         ax.set_title(title, fontsize=8.5, color=INK, pad=8)
         for spine in ax.spines.values():
             spine.set_visible(False)
@@ -768,7 +773,7 @@ def make_long_dwell_context():
 # =============================================================================
 # BODY FIGURE: METER PROOF TIMELINES
 # =============================================================================
-def make_meter_timelines():
+def _old_make_meter_timelines():
     pf = load("meter-change-proofs/proof-verification.json")
     receipts = {r["work_id"]: r for r in pf["receipts"]}
     fig = plt.figure(figsize=(9.0, 6.1))
@@ -911,8 +916,8 @@ def make_grace_clock():
 
 def make_proof_boundary():
     pf = load("meter-change-proof-extension-iii/proof-verification.json")
-    fig = plt.figure(figsize=(9.0, 5.7))
-    ax = fig.add_axes([0.04, 0.32, 0.92, 0.52])
+    fig = plt.figure(figsize=(9.0, 5.3))
+    ax = fig.add_axes([0.04, 0.285, 0.92, 0.59])
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 100)
     ax.axis("off")
@@ -958,7 +963,7 @@ def make_proof_boundary():
         ax.text(x + 2.0, y + 20.5, names[wid], fontsize=5.9, color=INK, fontweight="bold", va="center")
         ax.text(x + 2.0, y + 14.0, f"PID {pid}", fontsize=5.6, color=MUTED, va="center")
         ax.text(x + 2.0, y + 7.5, layer if layer != "blocked" else "blocked", fontsize=5.6, color=color, va="center", fontweight="bold")
-    axb = fig.add_axes([0.08, 0.12, 0.84, 0.14])
+    axb = fig.add_axes([0.08, 0.105, 0.84, 0.135])
     layers = ["parent", "ext I", "ext II", "ext III"]
     counts = [4, 1, 4, 2]
     colors_b = [TEAL, GOLD, "#3b7ea1", ORANGE]
@@ -976,6 +981,610 @@ def make_proof_boundary():
     fig.suptitle("Proof-extension boundary: 10/12 screening entries verified, 2 blocked, 11 total proofs", x=0.04, y=0.965, ha="left", fontsize=11.6, color=INK, fontweight="bold", family=SERIF)
     fig.text(0.04, 0.905, "Coloured cards show the first layer certifying each entry; parent and extension registries/engines remain byte-identical across additive layers.", fontsize=6.8, color=MUTED)
     save(fig, "proof-boundary.png")
+# Additional deterministic figures: study audit map and formal witness map
+
+def _old_make_study_audit_map():
+    studies = [
+        ("learned-weights-study", "Learned weights"),
+        ("multi-cut-dwell-study", "Multi-cut dwell"),
+        ("long-dwell-study", "Long-dwell compression"),
+        ("conditioned-dwell-study", "Onset-conditioned dwell"),
+        ("extended-exit-cues-study", "Extended exit cues"),
+        ("extended-onset-context-study", "Extended onset context"),
+    ]
+    chains, errors, labels = [], [], []
+    for directory, label in studies:
+        v = load(directory + "/verification.json")
+        na = v["native_audit"]
+        labels.append(label)
+        chains.append(int(na["total_native_chains_reported"]))
+        errors.append(float(na["max_inhomogeneous_fb_error_reported"]))
+    fig = plt.figure(figsize=(9.0, 5.3))
+    gs = fig.add_gridspec(1, 2, left=0.12, right=0.98, top=0.79, bottom=0.18, width_ratios=[1.0, 1.2], wspace=0.42)
+    ax = fig.add_subplot(gs[0, 0])
+    y = np.arange(len(labels))
+    colors = [TEAL if c >= 72 else TEAL_PALE for c in chains]
+    ax.barh(y, chains, color=colors, edgecolor=[TEAL_D if c >= 72 else TEAL_L for c in chains], height=0.62)
+    for i, c in enumerate(chains):
+        ax.text(c + 3, i, str(c), va="center", fontsize=6.8, color=INK, fontweight="bold")
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels, fontsize=6.8)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 230)
+    ax.set_xlabel("native RxInfer chains", fontsize=7.1)
+    ax.set_title("Fresh native chains by study (total 429)", fontsize=8.5, color=INK, pad=10)
+    ax.grid(axis="x", color=GRID, lw=0.7)
+    ax.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+    ax2 = fig.add_subplot(gs[0, 1])
+    ax2.axvline(1e-6, color=RED, lw=1.0, ls="--")
+    ax2.text(1e-6 * 1.08, 5.38, "audit tolerance 1e-6", fontsize=6.2, color=RED, va="top")
+    ax2.scatter(errors, y, s=52, color=ORANGE, zorder=3, edgecolor="white", linewidth=0.5)
+    for i, e in enumerate(errors):
+        ax2.text(e * 0.72, i + 0.13, f"{e:.2e}", fontsize=6.1, color=MUTED, ha="right", va="top")
+    ax2.set_xscale("log")
+    ax2.set_xlim(4e-17, 8e-6)
+    ax2.set_yticks(y)
+    ax2.set_yticklabels([])
+    ax2.invert_yaxis()
+    ax2.set_xlabel("max forward-backward error (quarters, log scale)", fontsize=7.1)
+    ax2.set_title("Native audit errors below tolerance", fontsize=8.5, color=INK, pad=10)
+    ax2.grid(axis="x", which="both", color=GRID, lw=0.6)
+    ax2.set_axisbelow(True)
+    for spine in ("top", "right", "left"):
+        ax2.spines[spine].set_visible(False)
+    fig.suptitle("Six-study evidence map: 429 fresh chains, exact audits, zero cross-Python differences", x=0.06, y=0.968, ha="left", fontsize=11.8, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.06, 0.902, "Counts and error bounds are read from frozen study verification receipts; all six studies reproduce byte-identically on Python 3.14 and 3.15.", fontsize=7.0, color=MUTED)
+    save(fig, "study-audit-map.png")
+
+
+def _old_make_formal_witness_map():
+    fig = plt.figure(figsize=(9.0, 4.7))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 900)
+    ax.set_ylim(470, 0)
+    ax.axis("off")
+    ax.add_patch(Rectangle((0, 0), 900, 470, color=BG, lw=0))
+    ax.add_patch(Rectangle((0, 0), 900, 18, color=TEAL, lw=0))
+    ax.text(34, 52, "Formal architecture of the continuation manuscript", fontsize=15.2, color=INK, fontweight="bold", family=SERIF, va="center")
+    ax.text(34, 80, "Auto-numbered definitions, propositions, theorem, lemma, corollary, examples and equations linked to executable witnesses", fontsize=7.7, color=MUTED, va="center")
+    cards = [
+        (30, "Axiom & state-space cores", "Visible-cue sufficiency", "9 Definitions  ·  9 Propositions", "1 Theorem  ·  1 Lemma  ·  1 Corollary"),
+        (238, "Evidence & proof extensions", "Grace-aware and split-witness clocks", "1 Axiom  ·  1 Remark", "2 Examples  ·  11 numbered equations"),
+        (446, "Empirical & manuscript witnesses", "6 Tables  ·  13 registered figures", "35 cited references", "registry-backed numeric claims"),
+        (654, "Audit & release boundary", "9/9 stage-04 checks", "167 coupled_midi tests × 2 Pythons", "10/12 screening proofs · 2 blocked"),
+    ]
+    for x, title, line1, line2, line3 in cards:
+        rbox(ax, x, 112, 182, 210, radius=10)
+        ax.add_patch(Rectangle((x, 112), 182, 7, color=TEAL, lw=0))
+        ax.text(x + 14, 148, title, fontsize=9.0, color=TEAL_D, fontweight="bold", va="center")
+        ax.text(x + 14, 182, line1, fontsize=7.0, color=INK, va="center")
+        ax.text(x + 14, 208, line2, fontsize=7.0, color=INK, va="center")
+        ax.text(x + 14, 234, line3, fontsize=7.0, color=MUTED, va="center")
+    for x1 in (212, 420, 628):
+        arrow(ax, x1, 216, x1 + 22, 216, lw=1.8, ms=9)
+    rbox(ax, 30, 348, 840, 80, radius=10, fc="#eef7f4", ec="#c6ded7")
+    ax.text(48, 374, "TRACEABILITY CHAIN", fontsize=8.3, color=TEAL, fontweight="bold", va="center")
+    ax.text(48, 400, "Frozen JSON evidence  →  claim ledger & evidence registry  →  auto-numbered formal blocks  →  pinned-template PDF/HTML  →  validation and release receipts", fontsize=7.6, color=INK, va="center")
+    ax.text(858, 448, "Daniel Ari Friedman · Active Inference Institute", fontsize=6.8, color=MUTED, ha="right", va="center")
+    save(fig, "formal-witness-map.png")
+
+
+def _q(value):
+    return float(Fraction(str(value)))
+
+
+def _step_from_events(ax, events, xmax, color=TEAL, ms=16, annotate=False):
+    events = sorted(events, key=lambda x: x[0])
+    pos = [p for p, _ in events]
+    bpm = [b for _, b in events]
+    xs = pos + [max(xmax, pos[-1])]
+    ys = bpm + [bpm[-1]]
+    ax.step(xs, ys, where="post", color=color, lw=1.9, zorder=2)
+    ax.scatter(pos, bpm, s=ms, color=ORANGE, edgecolor="white", linewidth=0.45, zorder=3)
+    if annotate:
+        for i, (p, b) in enumerate(events):
+            dy = 5.5 if i == 0 or b <= max(bpm) else -7.0
+            ha = "left"
+            ax.text(p + xmax * 0.012, b + dy, f"{b:g}", fontsize=5.5, color=TEAL_D if i == 0 else ORANGE,
+                    fontweight="bold", ha=ha, va="center")
+    return pos, bpm
+
+
+def make_meter_timelines():
+    mc = load("meter-change-proofs/midi-cross-check.json")["midi_cross_check"]
+    pf_parent = {r["work_id"]: r for r in load("meter-change-proofs/proof-verification.json")["receipts"]}
+    r1 = load("meter-change-proof-extension/proof-verification.json")["extension"]["receipts"][0]
+    mc1 = load("meter-change-proof-extension/midi-cross-check.json")
+    r2 = load("meter-change-proof-extension-ii/proof-verification.json")["extension_ii"]["receipts"][0]
+    mc2 = load("meter-change-proof-extension-ii/midi-cross-check.json")
+    r3 = load("meter-change-proof-extension-iii/proof-verification.json")["extension_iii"]["receipts"][0]
+    mc3 = load("meter-change-proof-extension-iii/midi-cross-check.json")
+
+    parent_info = [
+        ("grieg-op65-6", "Grieg Op. 65/6 · PID 781", 420.0,
+         "4/4 → 2/4 → 4/4 · 224 → 388 q\nDwell 164 q", True),
+        ("naujalis-op7-popule", "Naujalis Op. 7 · PID 970", 336.0,
+         "Meters at 0, 78, 87, 95, 104 q\n152 → 292 q · total 336 q", True),
+        ("schubert-d210", "Schubert D. 210 · PID 1579", 44.0,
+         "Constant 2/4 · silent lead-in 2 q\n2 → 42 q · dwell 40 q", True),
+        ("carcassi-method-preludes", "Carcassi Preludes · PID 2209", 636.0,
+         "16 preludes · 16 tempo events\n9 distinct changes · 636 q", False),
+    ]
+    fig = plt.figure(figsize=(9.4, 7.3))
+    gs = fig.add_gridspec(2, 4, left=0.065, right=0.985, top=0.775, bottom=0.145, hspace=0.72, wspace=0.40)
+    for idx, (wid, title, xmax, info, annotate) in enumerate(parent_info):
+        ax = fig.add_subplot(gs[0, idx])
+        events = [(float(p), float(b)) for p, b in mc[wid]["proof_events_quarters_bpm"]]
+        pos, bpm = _step_from_events(ax, events, xmax, ms=17, annotate=annotate)
+        ax.set_xlim(0, xmax)
+        ax.set_ylim(min(bpm) - 12, max(bpm) + 20)
+        ax.set_title(f"{title}\n{info}", fontsize=7.0, color=INK, pad=6, linespacing=1.3)
+        ax.set_ylabel("BPM", fontsize=6.6)
+        ax.set_xlabel("quarters", fontsize=6.6)
+        ax.tick_params(labelsize=5.9)
+        ax.grid(color=GRID, lw=0.65)
+        ax.set_axisbelow(True)
+        for spine in ("top", "right"):
+            ax.spines[spine].set_visible(False)
+
+    # Extension I: tracked Schubert D. 828
+    ax = fig.add_subplot(gs[1, 0])
+    events = [(float(e["quarter"]), float(e["bpm"])) for e in mc1["proof_tempo_events"]]
+    pos, bpm = _step_from_events(ax, events, 567.0, ms=17, annotate=True)
+    ax.set_xlim(0, 580)
+    ax.set_ylim(min(bpm) - 12, max(bpm) + 20)
+    ax.set_title("Extension I · Schubert D. 828\nPID 1549 · 3 → 561 q (total 567 q)\n3 events · 60/120/90 BPM", fontsize=7.0, color=INK, pad=6, linespacing=1.3)
+    ax.set_ylabel("BPM", fontsize=6.6)
+    ax.set_xlabel("quarters", fontsize=6.6)
+    ax.tick_params(labelsize=5.9)
+    ax.grid(color=GRID, lw=0.65)
+    ax.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+    # Extension II: Chopin Op. 25/2 (representative edition; all four share the same clock)
+    ax = fig.add_subplot(gs[1, 1])
+    events = [(_q(e["position_quarters"]), float(e["quarter_bpm"])) for e in r2["tempo_events"]]
+    pos, bpm = _step_from_events(ax, events, 277.0, ms=7, annotate=False)
+    ax.set_xlim(0, 288)
+    ax.set_ylim(min(bpm) - 18, max(bpm) + 28)
+    ax.set_title("Extension II · Chopin Op. 25/2\nPID 757 · 4 editions · 16 events\n277 q · max Δq 0.005208", fontsize=7.0, color=INK, pad=6, linespacing=1.3)
+    ax.set_ylabel("BPM", fontsize=6.6)
+    ax.set_xlabel("quarters", fontsize=6.6)
+    ax.tick_params(labelsize=5.9)
+    ax.grid(color=GRID, lw=0.65)
+    ax.set_axisbelow(True)
+    ax.text(0.04, 0.07, "grace-aware event\n3223/12 q", transform=ax.transAxes, ha="left", va="bottom", fontsize=5.5, color=TEAL_D)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+    # Extension III: Chopin Op. 10/5 (representative edition; both share the same clock)
+    ax = fig.add_subplot(gs[1, 2])
+    events = [(_q(e["position_quarters"]), float(e["bpm"])) for e in r3["tempo_events"]]
+    pos, bpm = _step_from_events(ax, events, 170.0, ms=5, annotate=False)
+    ax.set_xlim(0, 176)
+    ax.set_ylim(min(bpm) - 14, max(bpm) + 22)
+    ax.set_title("Extension III · Chopin Op. 10/5\nPID 926 · 2 editions · 41 events\n170 q · max Δq 0.0", fontsize=7.0, color=INK, pad=6, linespacing=1.3)
+    ax.set_ylabel("BPM", fontsize=6.6)
+    ax.set_xlabel("quarters", fontsize=6.6)
+    ax.tick_params(labelsize=5.9)
+    ax.grid(color=GRID, lw=0.65)
+    ax.set_axisbelow(True)
+    ax.text(0.04, 0.07, "split tempo witness\n40 directives + 116 BPM", transform=ax.transAxes, ha="left", va="bottom", fontsize=5.5, color=TEAL_D)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+    # Summary panel
+    ax = fig.add_subplot(gs[1, 3])
+    cats = ["Parent", "Ext I\n(tracked)", "Ext II", "Ext III", "Blocked"]
+    vals = [4, 1, 4, 2, 2]
+    colors = [TEAL, GOLD, "#3b7ea1", ORANGE, RED]
+    y = np.arange(len(cats))[::-1]
+    ax.barh(y, vals, color=colors, height=0.62, edgecolor="white")
+    for yy, v in zip(y, vals):
+        ax.text(v + 0.12, yy, str(v), va="center", fontsize=6.6, color=INK, fontweight="bold")
+    ax.set_yticks(y)
+    ax.set_yticklabels(cats, fontsize=5.9)
+    ax.set_xlim(0, 5.3)
+    ax.set_xlabel("entries", fontsize=6.6)
+    ax.set_title("Proof boundary by layer\n10/12 screening verified\n1 tracked · 2 blocked", fontsize=7.0, color=INK, pad=6, linespacing=1.3)
+    ax.tick_params(axis="x", labelsize=5.9)
+    ax.grid(axis="x", color=GRID, lw=0.65)
+    ax.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+    fig.suptitle("Meter-change-aware LilyPond proofs match publisher MIDI clocks across additive layers", x=0.055, y=0.968, ha="left", fontsize=11.4, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.055, 0.928, "Step plots show verified tempo rates against score position in quarters; orange dots mark source tempo events matched to the publisher MIDI set_tempo clock.", fontsize=6.5, color=MUTED)
+    fig.text(0.055, 0.022, "Frozen boundary: parent registry 4 verified / 8 blocked; extension I promoted tracked D. 828; extension II promoted 4 Chopin Op. 25/2 editions;\nextension III promoted 2 Chopin Op. 10/5 editions; Saint-Saëns Op. 94 and Schubert D. 965 remain blocked.", fontsize=6.2, color=MUTED, va="bottom", linespacing=1.35)
+    save(fig, "meter-proof-timelines.png")
+
+
+def make_hazard_dilution():
+    ld = load("long-dwell-study/statistics.json")["summary"]
+    cd = load("conditioned-dwell-study/statistics.json")["summary"]
+    fig = plt.figure(figsize=(9.4, 5.9))
+    gs = fig.add_gridspec(1, 3, left=0.065, right=0.985, top=0.78, bottom=0.20, width_ratios=[1.0, 1.0, 1.28], wspace=0.34)
+    ax1 = fig.add_subplot(gs[0, 0])
+    ax2 = fig.add_subplot(gs[0, 1])
+    ax3 = fig.add_subplot(gs[0, 2])
+
+    # Panel A: schematic hazard entry mass on six support points
+    K = 6
+    x = np.arange(1, K + 1)
+    flat = np.full(K, 1.0 / K)
+    g = 0.14
+    geom = (1 - g) ** (x - 1) * g
+    ax1.bar(x - 0.19, flat, width=0.36, color=TEAL, edgecolor=TEAL_D, linewidth=0.7, label="flat $h_t=1/k(t)$")
+    ax1.bar(x + 0.19, geom, width=0.36, color=ORANGE, edgecolor="#9f5f37", linewidth=0.7, label="geometric hazard")
+    ax1.set_xticks(x)
+    ax1.set_xticklabels([f"$s_{i}$" for i in x], fontsize=6.8)
+    ax1.set_ylim(0, 0.225)
+    ax1.set_ylabel("entry probability mass", fontsize=7.1)
+    ax1.set_title("A · Hazard geometry on support $S$\nflat hazard is uniform; geometric decays", fontsize=8.3, color=INK, pad=8, linespacing=1.3)
+    ax1.legend(fontsize=5.8, frameon=False, loc="upper right")
+    ax1.text(0.04, 0.93, "$P(T=s_i)=1/|S|=1/6$", transform=ax1.transAxes, fontsize=6.5, color=TEAL_D, va="top", fontweight="bold")
+    ax1.grid(axis="y", color=GRID, lw=0.65)
+    ax1.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax1.spines[spine].set_visible(False)
+
+    # Panel B: long-dwell geometric collapse (actual frozen values)
+    works = [("grieg-op65-6", "Grieg\nOp. 65/6"), ("naujalis-op7-popule", "Naujalis\nOp. 7")]
+    xw = np.arange(2)
+    flat_vals = [ld["flat_compressed"][w]["mean_prob_true_onset"] for w, _ in works]
+    geom_vals = [ld["geom_compressed"][w]["mean_prob_true_onset"] for w, _ in works]
+    ax2.bar(xw - 0.18, flat_vals, width=0.34, color=TEAL, edgecolor=TEAL_D, lw=0.7, label="flat compressed")
+    ax2.bar(xw + 0.18, geom_vals, width=0.34, color=ORANGE, edgecolor="#9f5f37", lw=0.7, label="geometric compressed")
+    ax2.set_yscale("log")
+    ax2.set_ylim(1e-5, 2.2)
+    for i in range(2):
+        ax2.text(i - 0.18, flat_vals[i] * 1.35, f"{flat_vals[i]:.3f}", ha="center", fontsize=6.3, color=TEAL_D, fontweight="bold")
+        ax2.text(i + 0.18, geom_vals[i] * 1.55, f"{geom_vals[i]:.4f}", ha="center", fontsize=6.3, color=ORANGE, fontweight="bold")
+    ax2.set_xticks(xw)
+    ax2.set_xticklabels([lab for _, lab in works], fontsize=6.8)
+    ax2.set_ylabel("mean p(true onset), log scale", fontsize=7.1)
+    ax2.set_title("B · Geometric collapse on long-dwell works\ntrue-onset posterior, 3 seeds", fontsize=8.3, color=INK, pad=8, linespacing=1.3)
+    ax2.legend(fontsize=5.8, frameon=False, loc="upper right")
+    ax2.grid(axis="y", which="both", color=GRID, lw=0.6)
+    ax2.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax2.spines[spine].set_visible(False)
+
+    # Panel C: before/after conditioning (actual frozen values)
+    works_c = [("chopin-op28-4", "Chopin Op. 28/4"), ("schumann-op48-5", "Schumann Op. 48/5")]
+    arms_c = [
+        ("old_path_prior_uniform", "old path unif.", "#e3b08c", ORANGE),
+        ("old_path_prior_metric", "old path metr.", "#f0d3bd", "#b56a3c"),
+        ("conditioned_flat_uniform", "cond. flat unif.", "#6ab3aa", TEAL_D),
+        ("conditioned_flat_metric", "cond. flat metr.", "#a7d5ce", TEAL_D),
+    ]
+    xc = np.arange(2)
+    width = 0.19
+    for ai, (arm, lab, col, ecol) in enumerate(arms_c):
+        offs = (ai - 1.5) * width
+        onsets = [cd[arm][w]["mean_prob_true_onset"] for w, _ in works_c]
+        cuts = [cd[arm][w]["mean_mean_prob_on_true_cuts"] for w, _ in works_c]
+        ax3.bar(xc + offs, onsets, width=width * 0.92, color=col, edgecolor=ecol, linewidth=0.7, label=lab)
+        ax3.scatter(xc + offs, cuts, marker="D", s=17, facecolor="white", edgecolor=INK, linewidth=0.7, zorder=4)
+        for xi, val in zip(xc + offs, onsets):
+            ax3.text(xi, val + 0.015, f"{val:.3f}", ha="center", fontsize=5.1, color=INK, rotation=90, va="bottom")
+    ax3.axhline(0.5, color=RED, lw=0.8, ls="--", zorder=0)
+    ax3.set_xticks(xc)
+    ax3.set_xticklabels([lab for _, lab in works_c], fontsize=6.8)
+    ax3.set_ylim(0, 0.70)
+    ax3.set_yticks([0, 0.2, 0.4, 0.6])
+    ax3.set_ylabel("probability mass (3-seed mean)", fontsize=7.1)
+    ax3.set_title("C · Feasibility conditioning\nbars: p(true onset) · diamonds: p(true cuts)", fontsize=8.3, color=INK, pad=8, linespacing=1.3)
+    ax3.legend(fontsize=5.3, frameon=False, loc="upper left", ncol=2, columnspacing=0.8, handlelength=1.1)
+    ax3.grid(axis="y", color=GRID, lw=0.65)
+    ax3.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax3.spines[spine].set_visible(False)
+
+    fig.suptitle("Hazard geometry, geometric collapse, and feasibility-conditioned dilution", x=0.06, y=0.968, ha="left", fontsize=11.8, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.06, 0.912, "Panel A is a schematic hazard comparison on six support points; Panels B and C show frozen three-seed study means.", fontsize=6.9, color=MUTED)
+    save(fig, "hazard-dilution-geometry.png")
+
+
+def make_decoder_divergence():
+    cd = load("conditioned-dwell-study/statistics.json")["summary"]
+    ee = load("extended-exit-cues-study/statistics.json")["summary"]
+    fig = plt.figure(figsize=(9.4, 5.7))
+    gs = fig.add_gridspec(1, 3, left=0.125, right=0.985, top=0.77, bottom=0.21, width_ratios=[1.05, 1.0, 1.0], wspace=0.46)
+    ax1 = fig.add_subplot(gs[0, 0])
+    ax2 = fig.add_subplot(gs[0, 1])
+    ax3 = fig.add_subplot(gs[0, 2])
+
+    # Panel A: conditioned dwell (3 decoders)
+    arms_a = [("conditioned_flat_uniform", "flat unif."), ("conditioned_flat_metric", "flat metr."), ("conditioned_geom_uniform", "geom unif.")]
+    works_a = [("chopin-op28-4", "Chopin"), ("schumann-op48-5", "Schumann")]
+    rows_a = []
+    for wid, wlab in works_a:
+        for arm, alab in arms_a:
+            rows_a.append((f"{wlab} · {alab}", arm, wid))
+    y = np.arange(len(rows_a))
+    for yi, (lab, arm, wid) in enumerate(rows_a):
+        vals = [
+            cd[arm][wid]["median_exact"],
+            cd[arm][wid]["path_map_exact"],
+            cd[arm][wid]["path_map_onset_exact"],
+        ]
+        ax1.plot([min(vals), max(vals)], [yi, yi], color=LINE, lw=1.4, zorder=1)
+    for key, marker, color, label, dy in [
+        ("median_exact", "o", ORANGE, "marginal-median exact", -0.13),
+        ("path_map_exact", "s", TEAL, "path-MAP exact", 0.0),
+        ("path_map_onset_exact", "D", GOLD, "path-MAP onset", 0.13),
+    ]:
+        xs = [cd[arm][wid][key] for _, arm, wid in rows_a]
+        ax1.scatter(xs, y + dy, s=37, marker=marker, color=color, edgecolor="white", linewidth=0.5, zorder=3, label=label)
+        for xi, yy in zip(xs, y + dy):
+            ax1.text(xi, yy - 0.17, str(xi), ha="center", va="bottom", fontsize=5.2, color=MUTED)
+    ax1.set_yticks(y)
+    ax1.set_yticklabels([r[0] for r in rows_a], fontsize=6.2)
+    ax1.set_ylim(len(rows_a) - 0.45, -0.65)
+    ax1.set_xlim(-0.3, 3.5)
+    ax1.set_xticks([0, 1, 2, 3])
+    ax1.set_xlabel("exact recovery (of 3 seeds)", fontsize=6.9)
+    ax1.set_title("A · Conditioned dwell\nmarginal-median vs path-MAP", fontsize=8.4, color=INK, pad=8, linespacing=1.28)
+    ax1.grid(axis="x", color=GRID, lw=0.65)
+    ax1.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax1.spines[spine].set_visible(False)
+    ax1.legend(fontsize=5.5, frameon=False, loc="upper center", bbox_to_anchor=(0.48, -0.135), ncol=3, handlelength=0.8, columnspacing=0.7)
+
+    # Panels B and C: extended exit cues (exact vs pair-MAP)
+    works_b = [("bach-bwv651", "Bach\nBWV 651"), ("bach-bwv847", "Bach\nBWV 847"), ("chopin-op28-4-return", "Chopin\nreturn"), ("schumann-op48-5", "Schumann\nOp. 48/5")]
+    for ax, arm, title in [
+        (ax2, "extended10_nonneg_loo", "B · Extended exit cues\nnonnegative LOO"),
+        (ax3, "extended10_nonneg_metric_loo", "C · Extended exit cues\nmetric LOO"),
+    ]:
+        y = np.arange(len(works_b))
+        for yi, (wid, _) in enumerate(works_b):
+            v1 = ee[arm][wid]["exact"]
+            v2 = ee[arm][wid]["pair_map_exact"]
+            ax.plot([min(v1, v2), max(v1, v2)], [yi, yi], color=LINE, lw=1.5, zorder=1)
+        for key, marker, color, label, dy in [
+            ("exact", "o", ORANGE, "exact-cut recovery", -0.11),
+            ("pair_map_exact", "s", TEAL, "pair-MAP exact", 0.11),
+        ]:
+            xs = [ee[arm][wid][key] for wid, _ in works_b]
+            ax.scatter(xs, y + dy, s=40, marker=marker, color=color, edgecolor="white", linewidth=0.5, zorder=3, label=label)
+            for xi, yy in zip(xs, y + dy):
+                ax.text(xi, yy - 0.17, str(xi), ha="center", va="bottom", fontsize=5.3, color=MUTED)
+        ax.set_yticks(y)
+        ax.set_yticklabels([lab for _, lab in works_b], fontsize=6.2)
+        ax.set_ylim(len(works_b) - 0.45, -0.65)
+        ax.set_xlim(-0.3, 3.5)
+        ax.set_xticks([0, 1, 2, 3])
+        ax.set_xlabel("exact recovery (of 3 seeds)", fontsize=6.9)
+        ax.set_title(title, fontsize=8.4, color=INK, pad=8, linespacing=1.28)
+        ax.grid(axis="x", color=GRID, lw=0.65)
+        ax.set_axisbelow(True)
+        for spine in ("top", "right"):
+            ax.spines[spine].set_visible(False)
+        ax.legend(fontsize=5.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.135), ncol=2, handlelength=0.8, columnspacing=0.8)
+
+    fig.suptitle("Decoder divergence: path-MAP and marginal-median rules disagree on specific works", x=0.055, y=0.968, ha="left", fontsize=11.5, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.055, 0.908, "Markers show three-seed recovery counts joined for the same arm and work; horizontal separation means the two decision rules choose different cuts from the same posterior.", fontsize=6.7, color=MUTED)
+    save(fig, "decoder-divergence.png")
+
+
+def make_study_audit_map():
+    studies = [
+        ("learned-weights-study", "Learned weights"),
+        ("multi-cut-dwell-study", "Multi-cut dwell"),
+        ("long-dwell-study", "Long-dwell compression"),
+        ("conditioned-dwell-study", "Onset-conditioned dwell"),
+        ("extended-exit-cues-study", "Extended exit cues"),
+        ("extended-onset-context-study", "Extended onset context"),
+    ]
+    chains, errors, labels = [], [], []
+    for directory, label in studies:
+        v = load(directory + "/verification.json")
+        na = v["native_audit"]
+        labels.append(label)
+        chains.append(int(na["total_native_chains_reported"]))
+        errors.append(float(na["max_inhomogeneous_fb_error_reported"]))
+    total = sum(chains)
+    fig = plt.figure(figsize=(9.2, 5.4))
+    gs = fig.add_gridspec(1, 2, left=0.205, right=0.975, top=0.765, bottom=0.185, width_ratios=[1.05, 1.22], wspace=0.18)
+    ax = fig.add_subplot(gs[0, 0])
+    y = np.arange(len(labels))
+    colors = [TEAL if c >= 72 else TEAL_PALE for c in chains]
+    ax.barh(y, chains, color=colors, edgecolor=[TEAL_D if c >= 72 else TEAL_L for c in chains], height=0.62)
+    for i, c in enumerate(chains):
+        ax.text(c + 3.5, i, str(c), va="center", fontsize=6.9, color=INK, fontweight="bold")
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels, fontsize=6.7)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 232)
+    ax.set_xlabel("native RxInfer chains", fontsize=7.0)
+    ax.set_title(f"Fresh native chains by study (total {total})", fontsize=8.4, color=INK, pad=10)
+    ax.grid(axis="x", color=GRID, lw=0.7)
+    ax.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+    ax2 = fig.add_subplot(gs[0, 1])
+    ax2.axvline(1e-6, color=RED, lw=1.0, ls="--")
+    ax2.text(1e-6 * 0.80, -0.62, "audit tolerance 1e-6", fontsize=6.2, color=RED, ha="right", va="top")
+    ax2.scatter(errors, y, s=48, color=ORANGE, zorder=3, edgecolor="white", linewidth=0.5)
+    for i, e in enumerate(errors):
+        ax2.text(e * 1.42, i, f"{e:.2e}", fontsize=5.9, color=MUTED, ha="left", va="center")
+    ax2.set_xscale("log")
+    ax2.set_xlim(2e-16, 4e-5)
+    ax2.set_ylim(5.7, -0.9)
+    ax2.set_yticks(y)
+    ax2.set_yticklabels([])
+    ax2.tick_params(axis="y", left=False)
+    ax2.set_xlabel("max forward-backward error (log scale)", fontsize=7.0)
+    ax2.set_title("Native audit errors versus tolerance", fontsize=8.4, color=INK, pad=10)
+    ax2.grid(axis="x", which="both", color=GRID, lw=0.6)
+    ax2.set_axisbelow(True)
+    for spine in ("top", "right", "left"):
+        ax2.spines[spine].set_visible(False)
+
+    fig.suptitle(f"Six-study evidence map: {total} fresh chains, exact audits, zero cross-Python differences", x=0.055, y=0.965, ha="left", fontsize=11.6, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.055, 0.902, "Counts and error bounds are read from frozen study verification receipts; all six studies reproduce byte-identically on Python 3.14 and 3.15 with truth-poisoned packet checks.", fontsize=6.7, color=MUTED)
+    fig.text(0.055, 0.045, "Audit bound chain: protocol SHA-256 freezes → truth-poisoned packet bit-identity → independent Python forward–backward oracle (tolerance 1e-6) → cross-Python byte identity.", fontsize=6.3, color=MUTED)
+    save(fig, "study-audit-map.png")
+
+
+def _manuscript_formal_inventory():
+    mdir = ROOT / "docs/manuscript"
+    kind_re = re.compile(r"^::: \{\.([a-zA-Z]+)\s+#([A-Za-z0-9_:-]+)(?:\s+title=\"([^\"]*)\")?\}", re.M)
+    records = []
+    for path in sorted(mdir.glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        for m in kind_re.finditer(text):
+            records.append((m.group(1), m.group(2), m.group(3) or "", path.name))
+    counts = {}
+    labels = {}
+    for kind, label, title, _ in records:
+        counts[kind] = counts.get(kind, 0) + 1
+        labels[label] = (kind, counts[kind], title)
+    return records, counts, labels
+
+
+def _fmt_label_set(labels, cluster, kinds=None):
+    """Format (kind, number) items for a cluster compactly as 'Kind n, m; ...'."""
+    by_kind = {}
+    for label in cluster:
+        if label not in labels:
+            continue
+        kind, num, _ = labels[label]
+        if kinds is not None and kind not in kinds:
+            continue
+        by_kind.setdefault(kind, []).append(num)
+    title = {"axiom": "Axiom", "definition": "Def", "lemma": "Lem", "proposition": "Prop", "corollary": "Cor", "theorem": "Thm", "example": "Ex", "remark": "Rem"}
+    order = ["axiom", "definition", "lemma", "proposition", "corollary", "theorem", "example", "remark"]
+    parts = []
+    for kind in order:
+        nums = sorted(by_kind.get(kind, []))
+        if not nums:
+            continue
+        # compress consecutive runs
+        runs = []
+        start = prev = nums[0]
+        for n in nums[1:]:
+            if n == prev + 1:
+                prev = n
+            else:
+                runs.append((start, prev))
+                start = prev = n
+        runs.append((start, prev))
+        txt = ",".join(f"{a}–{b}" if b > a + 1 else (f"{a},{b}" if b == a + 1 else f"{a}") for a, b in runs)
+        parts.append(f"{title[kind]} {txt}")
+    return " · ".join(parts)
+
+
+def make_formal_witness_map():
+    records, counts, labels = _manuscript_formal_inventory()
+    mdir = ROOT / "docs/manuscript"
+    all_text = "\n".join(p.read_text(encoding="utf-8") for p in sorted(mdir.glob("*.md")))
+    bib_text = (mdir / "references.bib").read_text(encoding="utf-8")
+    bib_keys = set(re.findall(r"@[A-Za-z]+\{\s*([^,\s]+)\s*,", bib_text))
+    cite_keys = set(re.findall(r"(?<![A-Za-z0-9_])@([A-Za-z][A-Za-z0-9_]+)", all_text))
+    n_refs = len(cite_keys & bib_keys)
+    n_eq = len(re.findall(r"\{#eq:", all_text))
+    n_tbl = len(re.findall(r"\{#tbl:", all_text))
+    n_fig = len(re.findall(r"\{#fig:", all_text))
+    n_formal = sum(counts.values())
+
+    clusters = [
+        ("1 · Hazard and compression core",
+         ["ax:visible-cues", "def:telescoping", "lem:telescoping", "prop:uniform", "def:run-length", "prop:state-count", "cor:compression-regime", "prop:compression-equivalence"],
+         "Telescoping hazards give uniform support priors; run-length segments compress without changing posteriors.",
+         "Witness · flat-prior tests, 660/564 → 5 state audit, cross-Python receipts"),
+        ("2 · Dilution, calibration, and decisions",
+         ["def:conditioned-prior", "lem:feasibility-monotone", "prop:path-dilution", "cor:dilution-kl", "ex:dilution-mini", "rem:conditioning-scope", "def:conditional-logit", "prop:zero-nesting", "prop:odds-cap", "def:decoders", "prop:hamming-optimal", "ex:decoder-gap"],
+         "Feasibility normalization removes path-count dilution; clipped calibration bounds odds; decoders optimize different losses.",
+         "Witness · multi-cut and conditioned studies, exit/onset ablations, decoder divergence chart"),
+        ("3 · Proof certificates and additive layers",
+         ["def:meter-proof", "prop:proof-soundness", "def:grace-certificate", "prop:grace-offset", "ex:grace-op25", "def:extension-layer", "prop:split-witness", "ex:split-op10", "prop:extension-union", "thm:layered-soundness", "cor:grace-tolerance"],
+         "Source-bound clock certificates compose across grace-aware and split-witness layers with monotonic accounting.",
+         "Witness · proof registries, MIDI cross-checks, extension I–III preflights"),
+        ("4 · Audit invariance and traceable evidence",
+         ["def:frozen-receipt", "prop:truth-poisoning", "rem:poisoning-scope", "def:evidence-registry", "rem:scope"],
+         "Truth-poisoned packets certify visibility at the packet boundary; the evidence registry binds every numeric token.",
+         "Witness · 429 native chains, zero unsupported tokens, 9/9 stage-04 checks"),
+    ]
+
+    fig = plt.figure(figsize=(9.4, 5.9))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, 940)
+    ax.set_ylim(590, 0)
+    ax.axis("off")
+    ax.add_patch(Rectangle((0, 0), 940, 590, color=BG, lw=0))
+    ax.add_patch(Rectangle((0, 0), 940, 16, color=TEAL, lw=0))
+    ax.text(30, 46, "Formal architecture and witness map of the continuation manuscript", fontsize=14.5, color=INK, fontweight="bold", family=SERIF, va="center")
+    ax.text(30, 72, f"Auto-numbered formal blocks ({n_formal} blocks across 8 kinds) linked to frozen computational and empirical witnesses", fontsize=7.2, color=MUTED, va="center")
+
+    positions = [(28, 94, 428, 178), (484, 94, 428, 178), (28, 286, 428, 178), (484, 286, 428, 178)]
+    accents = [TEAL, "#3b7ea1", ORANGE, GOLD]
+    for (x, y, w, h), (title, cluster, statement, witness), acc in zip(positions, clusters, accents):
+        rbox(ax, x, y, w, h, radius=10)
+        ax.add_patch(Rectangle((x, y), w, 6, color=acc, lw=0))
+        ax.text(x + 15, y + 25, title, fontsize=8.7, color=INK, fontweight="bold", va="center")
+        counts_txt = _fmt_label_set(labels, cluster)
+        ax.text(x + 15, y + 51, counts_txt, fontsize=6.6, color=acc, fontweight="bold", va="center")
+        # wrap statement into two lines by width (approx chars)
+        words = statement.split()
+        lines, cur = [], ""
+        for word in words:
+            if len(cur) + len(word) + 1 > 64:
+                lines.append(cur)
+                cur = word
+            else:
+                cur = (cur + " " + word).strip()
+        if cur:
+            lines.append(cur)
+        for li, line in enumerate(lines[:2]):
+            ax.text(x + 15, y + 80 + li * 18, line, fontsize=6.9, color=INK, va="center")
+        ax.plot([x + 15, x + w - 15], [y + 132, y + 132], color=GRID, lw=0.8)
+        ax.text(x + 15, y + 151, witness, fontsize=6.2, color=MUTED, va="center")
+
+    # connector arrows between cards (logical flow)
+    for (x1, y1, x2, y2) in [(458, 183, 482, 183), (700, 274, 700, 284), (484, 374, 458, 374), (270, 274, 270, 284)]:
+        arrow(ax, x1, y1, x2, y2, lw=1.5, ms=8)
+
+    # traceability strip
+    rbox(ax, 28, 486, 884, 76, radius=10, fc="#eef7f4", ec="#c6ded7")
+    ax.text(44, 508, "TRACEABILITY CHAIN", fontsize=7.8, color=TEAL, fontweight="bold", va="center")
+    ax.text(44, 532, f"{n_eq} auto-numbered equations · {n_tbl} tables · {n_fig} registered figures · {n_refs} cited references · {n_formal} formal blocks (Def {counts.get('definition', 0)} · Prop {counts.get('proposition', 0)} · Thm {counts.get('theorem', 0)} · Lem {counts.get('lemma', 0)} · Cor {counts.get('corollary', 0)} · Ax {counts.get('axiom', 0)} · Ex {counts.get('example', 0)} · Rem {counts.get('remark', 0)})", fontsize=6.9, color=INK, va="center")
+    ax.text(44, 552, "Frozen JSON evidence  →  claim ledger & evidence registry  →  auto-numbered formal blocks  →  pinned-template PDF/HTML  →  validation and release receipts", fontsize=6.6, color=MUTED, va="center")
+    save(fig, "formal-witness-map.png")
+
+
+def write_figure_registry():
+    """Synchronize figure_registry.json from manuscript image declarations."""
+    mdir = ROOT / "docs/manuscript"
+    figures = []
+    line_re = re.compile(r"^!\[(?P<caption>.*?)\]\(figures/(?P<filename>[^)]+\.png)\)\{(?P<attrs>[^}]*)\}\s*$")
+    for path in sorted(mdir.glob("*.md")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            m = line_re.match(line.strip())
+            if not m:
+                continue
+            attrs = m.group("attrs")
+            label_m = re.search(r"#(fig:[A-Za-z0-9_:-]+)", attrs)
+            alt_m = re.search(r'fig-alt="([^"]*)"', attrs)
+            if not label_m:
+                continue
+            figures.append({
+                "filename": m.group("filename"),
+                "caption": m.group("caption"),
+                "label": label_m.group(1),
+                "metadata": {"alt_text": alt_m.group(1) if alt_m else ""},
+                "generated_by": "scripts/build_paper_figures_v2.py",
+            })
+    payload = {"schema_version": "template-infrastructure-figure-registry-v1", "figures": figures}
+    out = FIG / "figure_registry.json"
+    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("wrote", out.name, len(figures), "entries")
 
 
 if __name__ == "__main__":
@@ -991,4 +1600,9 @@ if __name__ == "__main__":
     make_meter_timelines()
     make_grace_clock()
     make_proof_boundary()
+    make_hazard_dilution()
+    make_decoder_divergence()
+    make_study_audit_map()
+    make_formal_witness_map()
+    write_figure_registry()
     print("done")
