@@ -1,0 +1,37 @@
+{
+  "schema": "gnn-domain-music/learned-weights-verification-v1",
+  "branch": "codex/cv-symbolic-weights",
+  "parent_commit": "ca78412644699a53afefc10cb2e9c6b252d8b915",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "unit_tests": {
+    "learned_weights_and_flat_prior_py315": "10/10 OK",
+    "learned_weights_and_flat_prior_py314": "10/10 OK"
+  },
+  "cross_python_diff": "0 differences across all 3 generated files (benchmark.json, statistics.json, learned-weights.json)",
+  "native_audit": {
+    "frozen_inputs_verified": 5,
+    "parent_frozen_inputs_verified": 18,
+    "truth_poisoned_samples_reproduced": 33,
+    "folds_refit_verified": 18,
+    "max_refit_weight_delta": 0.0,
+    "total_native_chains_reported": 189,
+    "native_chain_counts": {
+      "onset": 105,
+      "exit": 84
+    },
+    "max_inhomogeneous_fb_error_reported": 7.771561172376096e-16,
+    "max_conditional_logit_vs_native_error_reported": 3.3306690738754696e-16,
+    "historical_fresh_separation": true
+  },
+  "artifacts": {
+    "learned_weights_protocol_sha256": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+    "benchmark_json_sha256": "24f90f1d6e3a623e6e5bc93b4e9aa040a338ff042778bd53c3febc0808421070",
+    "statistics_json_sha256": "0a886d9ff916b8699867676cfb580195a11c6f0373b53a39cef92a9eb02a176f",
+    "learned_weights_json_sha256": "c22ec8cdd7552a67d827329eb71810e479675921577b2bf0a3035597d553265a",
+    "native_audit_json_sha256": "6ee8be63a9d709e77051997dc712544c758ea5bb96236c2f0bff8276b28eae72",
+    "results_md_sha256": "60ac4fb9d9118e36bd2628366efca8789bd23f464311e685e7795fb2759ac01b"
+  }
+}

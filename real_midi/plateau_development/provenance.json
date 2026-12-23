@@ -1,0 +1,40 @@
+{
+  "schema": "tempo-plateau-development-v1",
+  "works": [
+    {
+      "id": "schubert-d935-2",
+      "file": "schubert-d935-2.mid",
+      "title": "Impromptu in A-flat major, D. 935 No. 2",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & H\u00e4rtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2007/12/29-1195",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1195",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.mid",
+      "sha256": "e4d05090dcc84046317f175fc75c85c59f3327f1966e163b0750dfa766fd49e9",
+      "ppq": 384,
+      "bytes": 27618,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.ly",
+      "excerpt": [
+        269568,
+        274752
+      ],
+      "change_ticks": {
+        "tempo": [
+          273792,
+          274176
+        ],
+        "meter": []
+      },
+      "score_source_file": "schubert-d935-2.ly",
+      "score_source_sha256": "86b072c8dba8a0141d3c6404bd2367e4500d56e7c19e6ab9c33e5a5364c13601",
+      "mask_change_ticks": {
+        "tempo": [
+          274176
+        ],
+        "meter": []
+      }
+    }
+  ]
+}

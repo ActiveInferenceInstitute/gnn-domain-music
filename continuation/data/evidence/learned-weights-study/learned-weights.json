@@ -1,0 +1,344 @@
+{
+  "schema": "gnn-domain-music/learned-weights-receipt-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "folds": {
+    "onset_fresh_informative_works": [
+      "bach-bwv651",
+      "chopin-op28-4",
+      "schumann-op48-5"
+    ],
+    "exit_fresh_works": [
+      "bach-bwv651",
+      "bach-bwv847",
+      "chopin-op28-4-return",
+      "schumann-op48-5"
+    ],
+    "onset": {
+      "nonneg": {
+        "bach-bwv651": {
+          "weights": {
+            "attack": 0.1717486202050972,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.6599926465257798,
+          "iterations": 19,
+          "converged": true
+        },
+        "chopin-op28-4": {
+          "weights": {
+            "attack": 0.16808411704910656,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.6535624858684312,
+          "iterations": 14,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "weights": {
+            "attack": 0.47171104271063047,
+            "bass": 0.19807453890316476,
+            "harmonic": 0.09757993586508064,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.406793385629501,
+          "iterations": 262,
+          "converged": true
+        },
+        "__all_fresh__": {
+          "weights": {
+            "attack": 0.2838786799072501,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 0.61081737784722,
+          "iterations": 14,
+          "converged": true
+        }
+      },
+      "signed": {
+        "bach-bwv651": {
+          "weights": {
+            "attack": 0.21534062293935138,
+            "bass": -0.0771129176885579,
+            "harmonic": 0.028538364009429,
+            "phrase": -0.18276419938654484
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.6168605955604132,
+          "iterations": 356,
+          "converged": true
+        },
+        "chopin-op28-4": {
+          "weights": {
+            "attack": 0.20808261059188743,
+            "bass": -0.14288569762110123,
+            "harmonic": -0.2874704929159791,
+            "phrase": -0.2872978748729175
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.44606794169341235,
+          "iterations": 180,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "weights": {
+            "attack": 0.47140181519992275,
+            "bass": 0.19892525141021833,
+            "harmonic": 0.09697900135451541,
+            "phrase": -0.013090849148682358
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 6,
+          "objective": 0.4066475725517403,
+          "iterations": 326,
+          "converged": true
+        },
+        "__all_fresh__": {
+          "weights": {
+            "attack": 0.3142937966210453,
+            "bass": -0.014323003934754554,
+            "harmonic": -0.0740359132090067,
+            "phrase": -0.1758514175256514
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 0.5711770620772341,
+          "iterations": 35,
+          "converged": true
+        }
+      }
+    },
+    "exit": {
+      "nonneg": {
+        "bach-bwv651": {
+          "weights": {
+            "attack": 0.17174210187324926,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.5918121188621008,
+          "iterations": 19,
+          "converged": true
+        },
+        "bach-bwv847": {
+          "weights": {
+            "attack": 0.16660125733961803,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.7007170648463745,
+          "iterations": 13,
+          "converged": true
+        },
+        "chopin-op28-4-return": {
+          "weights": {
+            "attack": 0.3968215418981068,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.4268521520022175,
+          "iterations": 16,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "weights": {
+            "attack": 0.33311155929896363,
+            "bass": 0.002003355462397888,
+            "harmonic": 0.00017533697684020213,
+            "phrase": 0.12720479525318595
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.2668691662156863,
+          "iterations": 44,
+          "converged": true
+        },
+        "__all_fresh__": {
+          "weights": {
+            "attack": 0.3271130013564326,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0
+          },
+          "l2": 1.0,
+          "nonnegative": true,
+          "max_log_odds": 1.5,
+          "training_masks": 12,
+          "objective": 1.5147927526760512,
+          "iterations": 19,
+          "converged": true
+        }
+      },
+      "signed": {
+        "bach-bwv651": {
+          "weights": {
+            "attack": 0.17464043244394206,
+            "bass": -0.08449278629004664,
+            "harmonic": -0.25974203392122197,
+            "phrase": -0.10239027893555483
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.494316869990968,
+          "iterations": 150,
+          "converged": true
+        },
+        "bach-bwv847": {
+          "weights": {
+            "attack": 0.17303907662456683,
+            "bass": -0.2988736664556838,
+            "harmonic": -0.19408893803460583,
+            "phrase": 0.012746263068073624
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.6003182345532387,
+          "iterations": 29,
+          "converged": true
+        },
+        "chopin-op28-4-return": {
+          "weights": {
+            "attack": 0.4077971945894345,
+            "bass": 0.0024074567851808787,
+            "harmonic": -0.3816420400764765,
+            "phrase": -0.06100608370233534
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.289898777585159,
+          "iterations": 172,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "weights": {
+            "attack": 0.3334461884604214,
+            "bass": -0.0021620689607748,
+            "harmonic": -0.011196413712827695,
+            "phrase": 0.13094941596373774
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 9,
+          "objective": 1.266299933645304,
+          "iterations": 45,
+          "converged": true
+        },
+        "__all_fresh__": {
+          "weights": {
+            "attack": 0.32333101822964827,
+            "bass": -0.0922068900506006,
+            "harmonic": -0.22791266922112904,
+            "phrase": -0.011682148550196367
+          },
+          "l2": 1.0,
+          "nonnegative": false,
+          "max_log_odds": 1.5,
+          "training_masks": 12,
+          "objective": 1.4596206870438546,
+          "iterations": 17,
+          "converged": true
+        }
+      }
+    }
+  },
+  "models": {
+    "flat_onset": {
+      "sha256": "eb6a97db4e9e4c7638c35fc7ebd20724b6d69c820ce96673d6ff43b44f92286b",
+      "weights": {
+        "attack": 0.35,
+        "bass": 0.35,
+        "harmonic": 0.45,
+        "phrase": 0.35
+      }
+    },
+    "calibrated_dwell": {
+      "sha256": "b34ba1f0562f66dcc734edcf694814ed28ff91399efdc8051f62acd1996d65fd",
+      "exit_weights": {
+        "attack": 0.35,
+        "bass": 0.35,
+        "harmonic": 0.45,
+        "phrase": 0.35
+      }
+    },
+    "learned_onset": {
+      "l2_penalty": 1.0,
+      "nonnegative": true,
+      "max_log_odds": 1.5,
+      "window_pulses": 4,
+      "entry_state_index": 3,
+      "calibration_folds": "leave_one_work_out",
+      "sha256": "3fd4a8d16ffb524c3e2f23b62d5e5396659260de371025e693f64f19a5a00d9d"
+    },
+    "learned_exit": {
+      "attack_gain": 0.18,
+      "bar_multiple_bonus": 2.0,
+      "half_bar_bonus": 1.5,
+      "quarter_bonus": 1.2,
+      "l2_penalty": 1.0,
+      "nonnegative": true,
+      "max_log_odds": 1.5,
+      "window_pulses": 4,
+      "calibration_folds": "leave_one_work_out",
+      "sha256": "404a206565644dbc25d0eaee129956003e70316ded4bcd1aec9df4e9ff12d354"
+    }
+  }
+}

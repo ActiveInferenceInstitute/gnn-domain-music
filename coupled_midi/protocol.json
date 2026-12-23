@@ -1,0 +1,17 @@
+{
+  "schema": "gnn-domain-music/heldout-freeze-v1",
+  "baseline": "456b91195d31ec897d4fdd4a36e68c0b8a22f8af",
+  "development": "Original public corpus only, seed 11, asymmetric long-gap protocol",
+  "heldout_seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/benchmark.py": "c975ca453ab904df76e59626e0c8fca830f497a389916fb72630b90dfcd645a1",
+    "coupled_midi/model.py": "801e1a2115ece79fbeb6ff45dbdb08fafc78c370584929dffaa294c6c72ed919",
+    "coupled_midi/models/attack.gnn.md": "2dc9e5bd5baf900efb1f7e42bc5ac34c7836ad34d0cd3b1b4d5c8816127a8778",
+    "coupled_midi/models/tempo_boundary.gnn.md": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4",
+    "real_midi/heldout/provenance.json": "52f871cf6258dc65a901220d6df5b108ba6445a10e5337338b59974a342ed913"
+  }
+}

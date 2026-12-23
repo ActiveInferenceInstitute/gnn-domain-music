@@ -1,0 +1,3 @@
+# Graphical abstract
+
+![Visible note cues flow through four GNN state-space model families into exact native RxInfer.jl posterior cuts and editable MIDI and synchronized WAV outputs.](figures/graphical-abstract.png){#fig:graphicalabstract width=100% fig-alt="Graphical abstract: visible masked note lanes and publisher score cues enter GNN models including flat telescoping hazards, run-length sparse dwell compression, onset-conditioned multi-cut graphs, and multi-scale symbolic context; native RxInfer.jl posteriors produce editable MIDI, synchronized WAV, dashboard traces, and audit receipts; metrics show 8 layers, 0 cross-Python differences, and 150/150 tests."}

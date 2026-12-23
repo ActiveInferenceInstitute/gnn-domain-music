@@ -1,0 +1,107 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "beethoven-111",
+      "title": "Piano Sonata No. 32 in C minor, Op. 111, I",
+      "file": "beethoven-111.mid",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf & Hartel, 1862–1865",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2007/08/11-1022",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1022",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O111/lvb_sonate_111_1/lvb_sonate_111_1.mid",
+      "sha256": "f3fad393cbb0ff5221abf2634fdc0f8e97c2bcdb3bd33713ee8556779ca55a17",
+      "ppq": 384,
+      "bytes": 47339,
+      "excerpt": [
+        20736,
+        33024
+      ],
+      "change_ticks": {
+        "tempo": [
+          25104
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-d899-2",
+      "title": "Impromptu in E-flat major, D. 899 No. 2",
+      "file": "schubert-d899-2.mid",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2008/09/28-1551",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1551",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-2-Impromptu/SchubertF-D899-2-Impromptu.mid",
+      "sha256": "8e0723800e1cf9e787d496ca5540cac088895dd63566db44f0cad4de2861b786",
+      "ppq": 384,
+      "bytes": 34109,
+      "excerpt": [
+        185856,
+        198144
+      ],
+      "change_ticks": {
+        "tempo": [
+          190464,
+          192768
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "grieg-mountain",
+      "title": "In the Hall of the Mountain King, Op. 46 No. 4",
+      "file": "grieg-mountain.mid",
+      "composer": "Edvard Grieg",
+      "edition": "The University Society, 1918",
+      "typesetter": "Coyau",
+      "mutopia_id": "Mutopia-2013/12/07-1888",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888",
+      "midi_url": "https://www.mutopiaproject.org/ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.mid",
+      "sha256": "0c256a809b5af1faef81b6aad6106088a71d76b12435d5f0775d4ceee60c917e",
+      "ppq": 384,
+      "bytes": 15156,
+      "excerpt": [
+        70656,
+        82944
+      ],
+      "change_ticks": {
+        "tempo": [
+          75264
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "symphony-7-1",
+      "title": "Symphony No. 7 in A major, Op. 92, I",
+      "file": "symphony-7-1.mid",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf and Hartel, 1862–1865",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2006/12/21-891",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=891",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O92/Symphony7_1/Symphony7_1.mid",
+      "sha256": "59a53b8393227ce1f6dc601f3d4c19cdf95a7bcd318ec110ab9943ce7c9f624c",
+      "ppq": 384,
+      "bytes": 206206,
+      "excerpt": [
+        90624,
+        102912
+      ],
+      "change_ticks": {
+        "tempo": [
+          95232
+        ],
+        "meter": [
+          95232
+        ]
+      }
+    }
+  ]
+}

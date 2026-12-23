@@ -1,0 +1,49 @@
+paper:
+  title: "Hearable State-Space Music Inference in RxInfer.jl"
+  subtitle: "GNN-MIDI continuation program: targeted negative fixes, sparse dwell compression, meter-aware proofs, and local-only qualification"
+  date: "2026-12-22"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract: visible note cues pass through four GNN state-space model families into exact native RxInfer.jl posterior cuts and editable MIDI and synchronized WAV outputs, with metrics 150/150 tests, 8 stacked layers, 0 cross-Python differences, and 4/12 remaining LilyPond proofs verified."
+  frontmatter:
+    - 00a_plate.md
+    - 00b_plate.md
+    - 00c_plate.md
+authors:
+  - name: "Daniel Ari Friedman"
+    affiliation: "Active Inference Institute"
+    email: "daniel@activeinference.institute"
+    orcid: "0000-0001-6232-9096"
+    corresponding: true
+publication:
+  release_status: "unreleased"
+  year: "2026"
+  publisher: "Active Inference Institute"
+  repository_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"
+  local_note: "Local-only continuation revision; not pushed to origin."
+metadata:
+  language: "en"
+  license: "Apache-2.0"
+keywords:
+  - active inference
+  - generalized notation notation
+  - RxInfer.jl
+  - symbolic music
+  - MIDI
+  - semi-Markov models
+  - Bayesian inference
+  - reproducible research
+manuscript_dir: "docs/manuscript"
+rendering:
+  section_breaks: false
+  include_date: true
+  figure_height_fraction: 0.46
+  front_matter_figure_height_fraction: 0.58
+  cover_height_fraction: 0.52
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

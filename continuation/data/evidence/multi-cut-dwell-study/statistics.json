@@ -1,0 +1,170 @@
+{
+  "total_native_chains": 24,
+  "max_inhomogeneous_fb_error": 7.771561172376096e-16,
+  "summary": {
+    "flat_fixed_publisher": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "exact": 1,
+        "mean_abs_cut_error_quarters": [
+          21.333333333333332,
+          21.333333333333332,
+          21.333333333333332,
+          21.333333333333332
+        ],
+        "mean_prob_on_true_cuts": 0.493712047006476,
+        "mean_stage_dwell_entropies_bits": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_stage_map_dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 3,
+        "mean_abs_cut_error_quarters": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_prob_on_true_cuts": 0.5106390838823625,
+        "mean_stage_dwell_entropies_bits": [
+          0.0,
+          0.0
+        ],
+        "mean_stage_map_dwell_quarters": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "flat_uniform_uncertain": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          32.0,
+          31.166666666666668,
+          30.666666666666668,
+          30.166666666666668
+        ],
+        "mean_prob_on_true_cuts": 0.12302929624565896,
+        "mean_stage_dwell_entropies_bits": [
+          1.5710552165108966,
+          1.5708969280744276,
+          1.5708119427409895
+        ],
+        "mean_stage_map_dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          5.333333333333333,
+          5.5,
+          5.666666666666667
+        ],
+        "mean_prob_on_true_cuts": 0.2819232578756101,
+        "mean_stage_dwell_entropies_bits": [
+          1.5832521731741582,
+          1.5831818799693724
+        ],
+        "mean_stage_map_dwell_quarters": [
+          1.0,
+          0.8333333333333334
+        ]
+      }
+    },
+    "flat_metric_uncertain": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          32.0,
+          31.333333333333332,
+          30.833333333333332,
+          30.166666666666668
+        ],
+        "mean_prob_on_true_cuts": 0.11739552142980236,
+        "mean_stage_dwell_entropies_bits": [
+          1.5671365171158338,
+          1.5670413606292424,
+          1.566893367802632
+        ],
+        "mean_stage_map_dwell_quarters": [
+          0.6666666666666666,
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          5.333333333333333,
+          5.5,
+          5.666666666666667
+        ],
+        "mean_prob_on_true_cuts": 0.3011519845067401,
+        "mean_stage_dwell_entropies_bits": [
+          1.55144415754498,
+          1.5516347579050482
+        ],
+        "mean_stage_map_dwell_quarters": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "geom_uniform_uncertain": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          32.0,
+          31.5,
+          31.0,
+          30.5
+        ],
+        "mean_prob_on_true_cuts": 1.1076094850360024e-05,
+        "mean_stage_dwell_entropies_bits": [
+          1.5849624088042888,
+          1.5849624088214913,
+          1.5849620969434355
+        ],
+        "mean_stage_map_dwell_quarters": [
+          1.5,
+          1.5,
+          0.8333333333333334
+        ]
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "mean_abs_cut_error_quarters": [
+          16.0,
+          16.0,
+          16.0
+        ],
+        "mean_prob_on_true_cuts": 3.614473922784968e-05,
+        "mean_stage_dwell_entropies_bits": [
+          1.584961281080481,
+          1.5849621932568065
+        ],
+        "mean_stage_map_dwell_quarters": [
+          0.5,
+          1.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "After the Downbeat",
+  "harmony": ["Cmaj7", "Am7", null, "G7", null, "Am7", "Fmaj7", "G7", "Cmaj7", "Am7", null, null, "Cmaj7", "Am7", "Fmaj7", "G7"],
+  "groove": ["straight", "straight", "straight", null, "swing", "swing", null, "swing", "swing", null, "swing", "laid-back", "laid-back", "laid-back", null, "straight"],
+  "melody": ["E4", "G4", "A4", "B4", "C5", null, "A4", "D5", null, "A4", "C5", "D5", "G4", "E4", null, "G4"]
+}
