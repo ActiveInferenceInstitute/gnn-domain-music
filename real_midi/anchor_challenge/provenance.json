@@ -1,0 +1,86 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "schubert-d935-2",
+      "file": "schubert-d935-2.mid",
+      "title": "Impromptu in A-flat major, D. 935 No. 2",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2007/12/29-1195",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1195",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.mid",
+      "sha256": "e4d05090dcc84046317f175fc75c85c59f3327f1966e163b0750dfa766fd49e9",
+      "ppq": 384,
+      "bytes": 27618,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.ly",
+      "excerpt": [
+        269568,
+        274752
+      ],
+      "change_ticks": {
+        "tempo": [
+          274176
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-suleika-2",
+      "file": "schubert-suleika-2.mid",
+      "title": "Suleika II, D. 717",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1884–1897",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2008/10/30-1583",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1583",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D717/SchubertF-D717-Suleika-2/SchubertF-D717-Suleika-2.mid",
+      "sha256": "45d75c61d70f4216794e489907764e4ea7f39f14de349323ea0c4a7c52be0fa5",
+      "ppq": 384,
+      "bytes": 36129,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D717/SchubertF-D717-Suleika-2/SchubertF-D717-Suleika-2-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D717/SchubertF-D717-Suleika-2/SchubertF-D717-Suleika-2.ly",
+      "excerpt": [
+        159744,
+        165504
+      ],
+      "change_ticks": {
+        "tempo": [
+          164640
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-quartettsatz",
+      "file": "schubert-quartettsatz.mid",
+      "title": "Quartettsatz in C minor, D. 703",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1894",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2007/12/29-1196",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1196",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D703/SchubertF-D703-Quartettsatz/SchubertF-D703-Quartettsatz.mid",
+      "sha256": "bae1860b67d7ae2d0c4820a9c2f8bf7a9ad73ede7b8e4891518902343c00ebd7",
+      "ppq": 384,
+      "bytes": 79989,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D703/SchubertF-D703-Quartettsatz/SchubertF-D703-Quartettsatz-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D703/SchubertF-D703-Quartettsatz/SchubertF-D703-Quartettsatz.ly",
+      "excerpt": [
+        519936,
+        524544
+      ],
+      "change_ticks": {
+        "tempo": [
+          524160
+        ],
+        "meter": []
+      }
+    }
+  ]
+}

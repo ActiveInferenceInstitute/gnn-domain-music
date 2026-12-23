@@ -1,0 +1,179 @@
+{
+  "schema": "gnn-domain-music/single-anchor-activation-v1",
+  "corpus_sha256": "f9df14612db80bb04ccd7908829e172c6baf577d1edd64cd9327f90590453875",
+  "gnn_sha256": {
+    "tempo_boundary": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "profile": "asymmetric-change-gap-v1",
+  "minimum_log_span": 0.24,
+  "eligible_runs": 3,
+  "cases": [
+    {
+      "work": "schubert-d935-2",
+      "seed": 11,
+      "runs": [
+        {
+          "gap_ticks": [
+            273984,
+            274752
+          ],
+          "pulses_after_gap": 0,
+          "eligible": false,
+          "status": "no right tempo cue"
+        }
+      ]
+    },
+    {
+      "work": "schubert-d935-2",
+      "seed": 29,
+      "runs": [
+        {
+          "gap_ticks": [
+            273984,
+            274752
+          ],
+          "pulses_after_gap": 0,
+          "eligible": false,
+          "status": "no right tempo cue"
+        }
+      ]
+    },
+    {
+      "work": "schubert-d935-2",
+      "seed": 47,
+      "runs": [
+        {
+          "gap_ticks": [
+            273792,
+            274560
+          ],
+          "pulses_after_gap": 1,
+          "eligible": true,
+          "tempo_anchors_us_per_quarter": [
+            750000,
+            750000,
+            1500000
+          ],
+          "status": "eligible",
+          "meter": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-suleika-2",
+      "seed": 11,
+      "runs": [
+        {
+          "gap_ticks": [
+            164352,
+            165312
+          ],
+          "pulses_after_gap": 1,
+          "eligible": true,
+          "tempo_anchors_us_per_quarter": [
+            631578,
+            631578,
+            2000000
+          ],
+          "status": "eligible",
+          "meter": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-suleika-2",
+      "seed": 29,
+      "runs": [
+        {
+          "gap_ticks": [
+            164544,
+            165312
+          ],
+          "pulses_after_gap": 1,
+          "eligible": true,
+          "tempo_anchors_us_per_quarter": [
+            631578,
+            631578,
+            2000000
+          ],
+          "status": "eligible",
+          "meter": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-suleika-2",
+      "seed": 47,
+      "runs": [
+        {
+          "gap_ticks": [
+            164160,
+            165120
+          ],
+          "pulses_after_gap": 2,
+          "eligible": false,
+          "status": "gap does not end at last pulse"
+        }
+      ]
+    },
+    {
+      "work": "schubert-quartettsatz",
+      "seed": 11,
+      "runs": [
+        {
+          "gap_ticks": [
+            523968,
+            524544
+          ],
+          "pulses_after_gap": 0,
+          "eligible": false,
+          "status": "no right tempo cue"
+        }
+      ]
+    },
+    {
+      "work": "schubert-quartettsatz",
+      "seed": 29,
+      "runs": [
+        {
+          "gap_ticks": [
+            523968,
+            524544
+          ],
+          "pulses_after_gap": 0,
+          "eligible": false,
+          "status": "no right tempo cue"
+        }
+      ]
+    },
+    {
+      "work": "schubert-quartettsatz",
+      "seed": 47,
+      "runs": [
+        {
+          "gap_ticks": [
+            523776,
+            524544
+          ],
+          "pulses_after_gap": 0,
+          "eligible": false,
+          "status": "no right tempo cue"
+        }
+      ]
+    }
+  ]
+}

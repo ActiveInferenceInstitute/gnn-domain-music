@@ -1,0 +1,3 @@
+# Targeted negative fixes
+
+![Grouped bars compare exact cut recovery on three seeds before and after targeted fixes; orange bars show prior failures and teal bars show fixed renewed accuracy while preserved negatives are listed at right.](figures/negative-fixes.png){#fig:negativefixes width=100% fig-alt="Schumann Op. 48/5 onset old four-family weights 1/3 to nested sparse atk8 3/3; Chopin Op. 28/4 return exit old four-family 0/3 to extended exit10 3/3; Grieg Op. 65/6 long-dwell flat base 0/3 to external atk8 context 3/3; Naujalis Op. 7 long-dwell flat base 0/3 to external atk8 context 3/3; Chopin Op. 28/4 four-cut onset old path prior 0/3 to conditioned sparse 3/3."}

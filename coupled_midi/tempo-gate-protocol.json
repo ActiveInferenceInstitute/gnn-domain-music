@@ -1,0 +1,46 @@
+{
+  "schema": "gnn-domain-music/tempo-gate-freeze-v1",
+  "heldout_seeds": [
+    11,
+    29,
+    47
+  ],
+  "comparators": [
+    "318e889557381476774c692f67863cd497c564fa",
+    "capped-audit-frozen-source"
+  ],
+  "selection": "D.935/4 and D.899/4 are development regressions. Same-meter re-entry and different-meter conflicts motivated the gate. Newly registered tempo_holdout score targets were selected before model outputs.",
+  "sha256": {
+    "coupled_midi/benchmark.py": "c975ca453ab904df76e59626e0c8fca830f497a389916fb72630b90dfcd645a1",
+    "coupled_midi/capped.py": "0065b1581c9c69f29d06b324b14be4c88ffb184513262ce8760d75ee40d52ab9",
+    "coupled_midi/capped_benchmark.py": "691a9c1c9b7b1f00feb3ed1e2f1a6a3905fb68cdd316642f6fc916a7381cc924",
+    "coupled_midi/guarded.py": "a1532ca9c550d5ff972aee603d65dac0a631fb1a64ab4f8096d2ce3626f211cb",
+    "coupled_midi/model.py": "801e1a2115ece79fbeb6ff45dbdb08fafc78c370584929dffaa294c6c72ed919",
+    "coupled_midi/models/attack.gnn.md": "2dc9e5bd5baf900efb1f7e42bc5ac34c7836ad34d0cd3b1b4d5c8816127a8778",
+    "coupled_midi/models/capped_attack.gnn.md": "3b1396d489a12b388c9d9a47b19d2ca84b900690f1b439c4723479173dc33b20",
+    "coupled_midi/models/guarded_attack.gnn.md": "5f0e0f9c66cee9ae88c474c6dcd1a50eb3e0a3d26d35ae3e649ad4ad62f75872",
+    "coupled_midi/models/refined_attack.gnn.md": "5cd93f848b7b19fbf0e25e2fce1494dbe91d30a825e244921e382a0acffffe5e",
+    "coupled_midi/models/refined_tempo.gnn.md": "78778cc5b275e0ad4c6505bc038d8c4187a541469486dbd9143a5ebc28712698",
+    "coupled_midi/models/tempo_boundary.gnn.md": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4",
+    "coupled_midi/models/tempo_gate.gnn.md": "50f629eff69d33b949f9ed08868fee446a75d7d530300a7a1691d7503f63ccf6",
+    "coupled_midi/refined.py": "52c050b8aa2dedb31b157e363fbd4ae284ac999bf468c791edddd2162a40799f",
+    "coupled_midi/refined_benchmark.py": "573b119980884e7dca96d3df29a1fff3ec70cf4879f524525556d43d75321320",
+    "coupled_midi/refined_tempo.py": "85f3f49e9be21d59bc3d30c2ea48f62df8b8a7c2edecccd79cdf66397a13bfde",
+    "coupled_midi/tempo_gate.py": "b8422a3eb4debb77946942b9882a79f44f36829343e29ae995ef641942649274",
+    "coupled_midi/tempo_gate_benchmark.py": "5587fe9e0cbcdb59d384d17eab24bd12acbb3683915a15a67547d170fbeff850",
+    "playback/infer.jl": "c520cbe0c06a8481d98974540c96abf0de52ea6311e11e3e2778e1b50f12ee2e",
+    "playback/run.py": "31af8016889529c8e5072f27118e97e904e48793a9a78a155b234697b79988a5",
+    "real_midi/audition.py": "f14611c2a3030297ab9da8c82bc50e323273f489726f38130178a533d0c25429",
+    "real_midi/engine.py": "857f797fca3865532ddf878d46bd63cecc5b4ca35dea6ba50600a83aabd2eb1d",
+    "real_midi/models/meter.gnn.md": "26041fcfd7c754d1ff3a743670ee43b5fd57b8acfddb47bfb72a91036ef271f9",
+    "real_midi/models/polyphony.gnn.md": "9fac62906ac4bf72dfb30a4de85b9208548d792684635ebb36976722463405c0",
+    "real_midi/models/tempo.gnn.md": "0eaadef12b40993abebc622a6984b9f9e2c30ab22d5ff9d50c64a58e202788c8",
+    "real_midi/score.py": "5f4a04aa602b77e108274e6dc044039a1890fe745e28cb08baeaec6721c68482",
+    "real_midi/study.py": "018f782051371a0e139029a73df1a29097445877e4dda167ffea542326029f3d",
+    "real_midi/tempo_holdout/chopin-66.mid": "b29f6add7473b6e931c2e66349e860bf0e884cf68e19e90420a4870aae689f96",
+    "real_midi/tempo_holdout/kreutzer-1.mid": "a94c4cfc07a3885101feccdf154b27a4b683689d4cb3aeb8fb77b6690946554c",
+    "real_midi/tempo_holdout/provenance.json": "d866360035c6e7b8d427b12d90e68d66b809c4a3531fd78a7b8f575b06ca233e",
+    "real_midi/tempo_holdout/schubert-d935-3.mid": "112b07b84dcf1396e2f9cc50e03b6371dff68e76aa22da235e8875f6ce1ad3a4",
+    "real_midi/tempo_holdout/tempest-1.mid": "9b307607864c5b8d43f053b000721b4e57a047a045d9f149c70d3c2eab382f16"
+  }
+}

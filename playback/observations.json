@@ -1,0 +1,5 @@
+{
+  "name": "Sixteen bars with missing and conflicting cues",
+  "harmony": ["Cmaj7", "Am7", null, "G7", "Am7", null, "Fmaj7", "G7", "Cmaj7", "Am7", "Fmaj7", null, "Cmaj7", null, "Cmaj7", "G7"],
+  "groove": ["straight", "straight", null, "straight", "swing", "swing", null, "swing", "straight", "swing", "swing", null, "laid-back", "laid-back", null, "laid-back"]
+}

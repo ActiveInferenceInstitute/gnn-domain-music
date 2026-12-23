@@ -1,0 +1,640 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-registry-v1",
+  "source_pool": "mutopia-broad (74 indexed entries)",
+  "screening_sha256": "9ed0791bf67d988cbae3df74e06e4be6981f021069a7e4c8c24ead469e852132",
+  "target_entry_count": 12,
+  "verified_entry_count": 4,
+  "still_unsupported_entry_count": 8,
+  "entries": [
+    {
+      "work_id": "SchubertF-D965-DerHirtAufDemFelsen",
+      "mutopia_pid": "1554",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D965/SchubertF-D965-DerHirtAufDemFelsen/SchubertF-D965-DerHirtAufDemFelsen-lys/SchubertF-D965-DerHirtAufDemFelsen.ly",
+      "midi_sha256": "da22e1e5c1a06eb08e57d253efda62224247c36946f0a9d23ee1309003eeed02",
+      "screening_disposition": "excluded_unsupported_syntax_and_meter_change",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "Multi-section Schubert D. 965 with nine tempo macros and 3/4->2/1->2/4 meter changes across a dense song voice; macro-invocation timeline not yet registered."
+    },
+    {
+      "work_id": "schubert-d210",
+      "mutopia_pid": "1579",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D210/SchubertF-D210-DieLiebe/SchubertF-D210-DieLiebe.ly",
+      "midi_sha256": "80f41159cd8bfcdca6f0fd879a15107f5ac162f71ac284d1512521d9024351e0",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": "SchubertF-D210-DieLiebe.ly",
+      "proof_status": "verified_meter_change_proof",
+      "proof_record": {
+        "file": "SchubertF-D210-DieLiebe.ly",
+        "proof_kind": "meter_constant_macro_silence",
+        "source_sha256": "209e9fa37ca546476fb08290e5a7389e2f2e41c588709b69e9c901643133038f",
+        "tempo_macro_lines": [
+          82,
+          83
+        ],
+        "time_line": 86,
+        "tempo_call_lines": [
+          491,
+          509
+        ],
+        "silence_line": 592,
+        "midi_use_line": 596,
+        "midi_block_line": 601,
+        "voice_span": [
+          490,
+          510
+        ],
+        "prefix_span": [
+          491,
+          508
+        ],
+        "expected": {
+          "elapsed_quarters": "2",
+          "dwell_quarters": [
+            "40"
+          ],
+          "rates_bpm": [
+            60,
+            30,
+            15
+          ]
+        },
+        "work_id": "schubert-d210"
+      }
+    },
+    {
+      "work_id": "carcassi-method-preludes",
+      "mutopia_pid": "2209",
+      "composer": "CarcassiM",
+      "rel": "ftp/CarcassiM/O59/CarcassiMethodPreludes/CarcassiMethodPreludes.ly",
+      "midi_sha256": "41789be0611721ae7314fff80e100cab5a42e1ef029025709b148b2e37961056",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": "CarcassiMethodPreludes.ly",
+      "proof_status": "verified_meter_change_proof",
+      "proof_record": {
+        "work_id": "carcassi-method-preludes",
+        "proof_kind": "meter_change_macro_concat_16_preludes",
+        "source_sha256": "fa985f19eb7374dc06e210cf106a4dd51f615a66e28f7e6bafe308e9e8dad0c3",
+        "file": "CarcassiMethodPreludes.ly",
+        "preludes": [
+          {
+            "name": "One",
+            "upper_span": [
+              160,
+              171
+            ],
+            "lower_span": [
+              172,
+              183
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "32"
+          },
+          {
+            "name": "Two",
+            "upper_span": [
+              192,
+              203
+            ],
+            "lower_span": [
+              204,
+              216
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "32"
+          },
+          {
+            "name": "Three",
+            "upper_span": [
+              225,
+              235
+            ],
+            "lower_span": [
+              236,
+              246
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "28"
+          },
+          {
+            "name": "Four",
+            "upper_span": [
+              255,
+              268
+            ],
+            "lower_span": [
+              269,
+              281
+            ],
+            "meter": [
+              6,
+              8
+            ],
+            "duration_quarters": "24"
+          },
+          {
+            "name": "Five",
+            "upper_span": [
+              291,
+              302
+            ],
+            "lower_span": [
+              303,
+              314
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "32"
+          },
+          {
+            "name": "Six",
+            "upper_span": [
+              324,
+              344
+            ],
+            "lower_span": [
+              345,
+              365
+            ],
+            "meter": [
+              3,
+              4
+            ],
+            "duration_quarters": "48"
+          },
+          {
+            "name": "Seven",
+            "upper_span": [
+              375,
+              386
+            ],
+            "lower_span": [
+              387,
+              400
+            ],
+            "meter": [
+              6,
+              8
+            ],
+            "duration_quarters": "24"
+          },
+          {
+            "name": "Eight",
+            "upper_span": [
+              410,
+              424
+            ],
+            "lower_span": [
+              425,
+              441
+            ],
+            "meter": [
+              3,
+              4
+            ],
+            "duration_quarters": "33"
+          },
+          {
+            "name": "Nine",
+            "upper_span": [
+              451,
+              462
+            ],
+            "lower_span": [
+              463,
+              475
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "32"
+          },
+          {
+            "name": "Ten",
+            "upper_span": [
+              485,
+              498
+            ],
+            "lower_span": [
+              499,
+              513
+            ],
+            "meter": [
+              12,
+              8
+            ],
+            "duration_quarters": "60"
+          },
+          {
+            "name": "Eleven",
+            "upper_span": [
+              523,
+              534
+            ],
+            "lower_span": [
+              535,
+              547
+            ],
+            "meter": [
+              6,
+              8
+            ],
+            "duration_quarters": "24"
+          },
+          {
+            "name": "Twelve",
+            "upper_span": [
+              557,
+              572
+            ],
+            "lower_span": [
+              573,
+              589
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "48"
+          },
+          {
+            "name": "Thirteen",
+            "upper_span": [
+              599,
+              610
+            ],
+            "lower_span": [
+              611,
+              623
+            ],
+            "meter": [
+              12,
+              8
+            ],
+            "duration_quarters": "48"
+          },
+          {
+            "name": "Fourteen",
+            "upper_span": [
+              633,
+              644
+            ],
+            "lower_span": [
+              645,
+              657
+            ],
+            "meter": [
+              12,
+              8
+            ],
+            "duration_quarters": "48"
+          },
+          {
+            "name": "Fifteen",
+            "upper_span": [
+              667,
+              678
+            ],
+            "lower_span": [
+              679,
+              691
+            ],
+            "meter": [
+              4,
+              4
+            ],
+            "duration_quarters": "32"
+          },
+          {
+            "name": "Sixteen",
+            "upper_span": [
+              701,
+              714
+            ],
+            "lower_span": [
+              715,
+              730
+            ],
+            "meter": [
+              3,
+              4
+            ],
+            "duration_quarters": "30"
+          }
+        ],
+        "music_block_span": [
+          837,
+          886
+        ],
+        "expected_tempo_events": [
+          {
+            "line": 839,
+            "position_quarters": "0",
+            "bpm": 90
+          },
+          {
+            "line": 842,
+            "position_quarters": "36",
+            "bpm": 60
+          },
+          {
+            "line": 845,
+            "position_quarters": "72",
+            "bpm": 60
+          },
+          {
+            "line": 848,
+            "position_quarters": "104",
+            "bpm": 60
+          },
+          {
+            "line": 851,
+            "position_quarters": "131",
+            "bpm": 60
+          },
+          {
+            "line": 854,
+            "position_quarters": "167",
+            "bpm": 72
+          },
+          {
+            "line": 857,
+            "position_quarters": "218",
+            "bpm": 60
+          },
+          {
+            "line": 860,
+            "position_quarters": "245",
+            "bpm": 60
+          },
+          {
+            "line": 863,
+            "position_quarters": "281",
+            "bpm": 60
+          },
+          {
+            "line": 866,
+            "position_quarters": "317",
+            "bpm": 120
+          },
+          {
+            "line": 869,
+            "position_quarters": "383",
+            "bpm": 60
+          },
+          {
+            "line": 872,
+            "position_quarters": "410",
+            "bpm": 60
+          },
+          {
+            "line": 875,
+            "position_quarters": "462",
+            "bpm": 120
+          },
+          {
+            "line": 878,
+            "position_quarters": "516",
+            "bpm": 90
+          },
+          {
+            "line": 881,
+            "position_quarters": "570",
+            "bpm": 60
+          },
+          {
+            "line": 884,
+            "position_quarters": "606",
+            "bpm": 60
+          }
+        ],
+        "expected_total_quarters": "636"
+      }
+    },
+    {
+      "work_id": "morceau-de-concert",
+      "mutopia_pid": "27",
+      "composer": "Saint-SaensC",
+      "rel": "ftp/Saint-SaensC/O94/morceau-de-concert/morceau-de-concert.ly",
+      "midi_sha256": "ea1cd9360c61e7169f2dae0d5059d395dbd87bea7317cf4eed84ea303650731b",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "Concatenated \\themeAndVarations/\\adagio/\\finale multi-voice score with section ordering differing from definition order and nested simultaneous voices; section-level proof not yet registered."
+    },
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-PS-chopin-25-02-i.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered."
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-chopin-25-02-wfp.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered."
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-PS-chopin-25-02-i.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered."
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-chopin-25-02-wfp.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered."
+    },
+    {
+      "work_id": "grieg-op65-6",
+      "mutopia_pid": "781",
+      "composer": "GriegE",
+      "rel": "ftp/GriegE/O65/troldhaugen/troldhaugen.ly",
+      "midi_sha256": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+      "screening_disposition": "excluded_long_dwell_and_meter_change",
+      "source_file": "troldhaugen.ly",
+      "proof_status": "verified_meter_change_proof",
+      "proof_record": {
+        "file": "troldhaugen.ly",
+        "proof_kind": "meter_change_linear_repeat_unfold",
+        "source_sha256": "48f9c58dbca9c43903dfbb0da7cf743d603d5373f21fb8e43d4b9982642cf5b3",
+        "upper_voice_line": 254,
+        "upperrepeated_decl_line": 30,
+        "upperrepeated_call_line": 262,
+        "time_4_4_line": 257,
+        "time_change_line": 265,
+        "first_cut_tempo_line": 267,
+        "return_time_line": 356,
+        "return_tempo_line": 365,
+        "midi_block_line": 962,
+        "midi_tempo_line": 963,
+        "pre_rest1_line": 260,
+        "pre_rest2_line": 264,
+        "upperrepeated_span": [
+          30,
+          251
+        ],
+        "dwell_span": [
+          268,
+          364
+        ],
+        "expected": {
+          "elapsed_quarters": "224",
+          "dwell_quarters": [
+            "164"
+          ],
+          "rates_bpm": [
+            120,
+            90,
+            120
+          ]
+        },
+        "work_id": "grieg-op65-6"
+      }
+    },
+    {
+      "work_id": "chp-10-05-a4",
+      "mutopia_pid": "926",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-a4.ly",
+      "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source with edition macros; no linear single-voice proof registered yet."
+    },
+    {
+      "work_id": "chp-10-05-let",
+      "mutopia_pid": "926",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-let.ly",
+      "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+      "screening_disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "source_file": null,
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source (letter edition); no linear single-voice proof registered yet."
+    },
+    {
+      "work_id": "naujalis-op7-popule",
+      "mutopia_pid": "970",
+      "composer": "NaujalisJ",
+      "rel": "ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.ly",
+      "midi_sha256": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd",
+      "screening_disposition": "excluded_long_dwell_and_meter_change",
+      "source_file": "naujalis-popule-meus.ly",
+      "proof_status": "verified_meter_change_proof",
+      "proof_record": {
+        "file": "naujalis-popule-meus.ly",
+        "proof_kind": "meter_change_partial_make_moment",
+        "source_sha256": "69e00422ef903cb3c2b1bbb114141b32ab55c2a05626d718068696d275f50848",
+        "global_line": 53,
+        "voice_span": [
+          58,
+          94
+        ],
+        "tempo_lines": [
+          60,
+          76,
+          90
+        ],
+        "meter_line": 71,
+        "second_meter_line": 73,
+        "expected": {
+          "elapsed_quarters": "152",
+          "dwell_quarters": [
+            "140"
+          ],
+          "rates_bpm": [
+            70,
+            100,
+            70
+          ],
+          "total_quarters": "336",
+          "meter_timeline": [
+            [
+              "0",
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              "78",
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              "87",
+              [
+                4,
+                4
+              ]
+            ],
+            [
+              "95",
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              "104",
+              [
+                4,
+                4
+              ]
+            ]
+          ]
+        },
+        "work_id": "naujalis-op7-popule"
+      }
+    }
+  ],
+  "additional_tracked": [
+    {
+      "mutopia_pid": "1549",
+      "work_id": "schubert-d828",
+      "rel": "ftp/SchubertF/D828/SchubertF-D828_DieJungeNonne/SchubertF-D828_DieJungeNonne.ly",
+      "screening_disposition": "excluded_long_dwell_and_macro_syntax",
+      "proof_status": "still_unsupported_no_registered_proof",
+      "blocker": "12/8 with 110+ \\repeat tremolo blocks, partial 2. pickup, macro tempo definitions and 558-quarter middle dwell; tremolo unfolding proof not registered."
+    }
+  ]
+}

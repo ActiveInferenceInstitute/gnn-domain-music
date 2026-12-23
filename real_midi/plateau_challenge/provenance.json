@@ -1,0 +1,184 @@
+{
+  "schema": "gnn-domain-music/tempo-plateau-corpus-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d531",
+      "file": "schubert-d531.mid",
+      "title": "Der Tod und das Mädchen, D. 531",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1544",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1544",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D531/SchubertF-D531_DerTodUndDasMaedchen/SchubertF-D531_DerTodUndDasMaedchen.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "eae5c704d15e62baac4c184280c62fff43b57ad2ed4bdcede346fc36656146d9",
+      "bytes": 6120,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D531/SchubertF-D531_DerTodUndDasMaedchen/SchubertF-D531_DerTodUndDasMaedchen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D531/SchubertF-D531_DerTodUndDasMaedchen/SchubertF-D531_DerTodUndDasMaedchen.ly",
+      "score_source_file": "schubert-d531.ly",
+      "score_source_sha256": "e2eed5369291d3e3b052ae7768eadd6d2b6c7b5f35c83c7ae47972e9a4d9ed25",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_voice": "dynMidiPiano",
+      "score_source_directives": [
+        "TEMPOB",
+        "TEMPOC",
+        "TEMPOE"
+      ],
+      "excerpt": [
+        61440,
+        66048
+      ],
+      "change_ticks": {
+        "tempo": [
+          64512,
+          65280
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            64512,
+            65472
+          ]
+        ],
+        "29": [
+          [
+            64320,
+            65472
+          ]
+        ],
+        "47": [
+          [
+            64512,
+            65664
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d983a",
+      "file": "schubert-d983a.mid",
+      "title": "Liebe, D. 983A",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1559",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1559",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983A_Liebe/SchubertF-D983A_Liebe.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "a36bc7bac25323a6f2e5f3bef446169053adb296b86e359e42f7e3e118827cad",
+      "bytes": 3585,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983A_Liebe/SchubertF-D983A_Liebe-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983A_Liebe/SchubertF-D983A_Liebe.ly",
+      "score_source_file": "schubert-d983a.ly",
+      "score_source_sha256": "90d8325c6261799d259d797335e0b69a730c48e9865b00f2122ad6c58d6a64cc",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_voice": "dynMidiTenoreI",
+      "score_source_directives": [
+        "TEMPOFINA",
+        "TEMPOFINB",
+        "TEMPOFINC"
+      ],
+      "excerpt": [
+        19392,
+        24000
+      ],
+      "change_ticks": {
+        "tempo": [
+          23424,
+          23616
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            23424,
+            23808
+          ]
+        ],
+        "29": [
+          [
+            23424,
+            23808
+          ]
+        ],
+        "47": [
+          [
+            23424,
+            23808
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d259",
+      "file": "schubert-d259.mid",
+      "title": "An den Mond, D. 259",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1580",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1580",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "bf347550fa7e0b866d668b10a8cac949acd98c60192800592a744137499df591",
+      "bytes": 6191,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.ly",
+      "score_source_file": "schubert-d259.ly",
+      "score_source_sha256": "570905fd56e46d904bc4cce832d2de89b0678555a36387a6839e021c09b6d541",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_voice": "dynMidiPiano",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFIN",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        28032,
+        32640
+      ],
+      "change_ticks": {
+        "tempo": [
+          30720,
+          31104
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            30720,
+            31296
+          ]
+        ],
+        "29": [
+          [
+            30528,
+            31296
+          ]
+        ],
+        "47": [
+          [
+            30720,
+            31488
+          ]
+        ]
+      }
+    }
+  ]
+}

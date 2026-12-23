@@ -8,6 +8,56 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
 
+## Continuation manuscript
+
+[Hearable State-Space Music Inference in RxInfer.jl](paper/continuation/continuation-manuscript.pdf) · [Offline HTML](paper/continuation/continuation-manuscript.html) · [Manuscript source](continuation/) · [Study summary, negatives and blockers](docs/continuation.md)
+
+Six continuation studies add learned symbolic onset/exit weights, multi-cut and onset-conditioned dwell graphs, meter-change-aware LilyPond proofs, long-dwell state compression, and extended multi-scale exit/onset context (429 fresh native RxInfer.jl chains; local-only, DOI pending).
+
+## Listen to state-space inference
+
+[Run the playable models](playback/README.md) to infer chords, lead notes, and rhythmic pocket from cue sequences or score-aligned MIDI. Compare five playable takes in an offline listening page, export editable Standard MIDI, and reproduce the synthetic recovery study.
+
+## Recover public-domain polyphonic MIDI
+
+[Run the public-score example](real_midi/README.md) to infer missing polyphonic notes, tempo, and meter on publisher-supplied Mutopia MIDI. Compare the source, degraded input, and recovered performance and export editable MIDI.
+
+## Compare coupled recovery on held-out scores
+
+[Run the coupled benchmark](coupled_midi/README.md) to measure missing note attacks and tempo changes against the published public-MIDI baseline on four different works. Listen to four matched takes per excerpt and download their editable MIDI files.
+
+## Refine note duration and tempo re-entry
+
+[Run the fresh held-out comparison](coupled_midi/REFINED.md) to benchmark duration-aware note decisions and witnessed-rest tempo cues against both published models.
+
+## Listen to tempo inference and inspect the matrices
+
+[Run the meter-gated comparison](coupled_midi/TEMPO_GATE.md) for synchronized MIDI-derived audio, editable exports, and a time-varying RxInfer matrix dashboard.
+
+## Recover tempo at the edge of a missing interval
+
+[Run the gate-activation challenge](coupled_midi/TEMPO_RECOVERY.md) to compare native tempo inference and audible MIDI recovery on fresh, prospectively selected public-domain scores.
+
+[Inspect single-anchor tempo recovery](coupled_midi/TEMPO_ANCHOR.md) to trace an engraved score through MIDI note cells and the pulse-specific GNN and RxInfer matrices.
+
+[Recover an intermediate tempo plateau](coupled_midi/TEMPO_PLATEAU.md) with ordered publisher playback cues and RxInfer change-time estimates.
+
+[Recover a temporary tempo change and return](coupled_midi/TEMPO_RETURN.md) from an unplaced publisher tempo sequence and matched MIDI evidence.
+
+[Place a tempo excursion using its score duration](coupled_midi/TEMPO_RETURN_TIMING.md) and compare synchronized MIDI takes with the native timing matrices.
+
+[Recover off-quarter tempo changes](coupled_midi/TEMPO_RETURN_PHASE.md) from verified score phase and show the exact native A/B matrices.
+
+[Evaluate off-quarter phase on fresh scores](docs/manuscript/offquarter_supplement.md) with an ordered native dwell model and an illustrated evidence companion.
+
+[Disambiguate starts that share quarter phase](docs/manuscript/bar_phase_supplement.md) with a verified longer score cycle and native matrix A/B.
+
+[Resolve tempo starts a whole bar apart](docs/manuscript/score_cycle_supplement.md) with a verified two-bar score coordinate and playable native A/B.
+
+[Resolve tempo starts two bars apart](docs/manuscript/four_bar_supplement.md) with a verified longer score-clock residue and native A/B.
+
+[Resolve tempo starts four bars apart](docs/manuscript/eight_bar_handoff.md) with an eight-bar score cue, zero-preserving RxInfer message passing and an offline score-to-matrix A/B.
+
 ## Tempo forecasting under delayed and missing cues
 
 Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?

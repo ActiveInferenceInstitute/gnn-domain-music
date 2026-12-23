@@ -1,0 +1,205 @@
+{
+  "total_native_chains": 36,
+  "max_inhomogeneous_fb_error": 8.326672684688674e-16,
+  "max_path_posterior_vs_native_onset_error": 3.3306690738754696e-16,
+  "summary": {
+    "conditioned_flat_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 20.416666666666668,
+        "mean_prob_true_onset": 0.4921698816929197,
+        "mean_mean_prob_on_true_cuts": 0.2556141361713937,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 2,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.06890058616788404,
+        "mean_prob_true_onset_path": 0.49216988169291975,
+        "mean_path_true_cuts": 0.2556141361713938
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_prob_true_onset": 0.508352157304353,
+        "mean_mean_prob_on_true_cuts": 0.2876501475933684,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 1,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.059703843670142226,
+        "mean_prob_true_onset_path": 0.508352157304353,
+        "mean_path_true_cuts": 0.28765014759336843
+      }
+    },
+    "conditioned_flat_metric": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 20.416666666666668,
+        "mean_prob_true_onset": 0.49221109374128214,
+        "mean_mean_prob_on_true_cuts": 0.24743201254793237,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 0,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.0780541447289976,
+        "mean_prob_true_onset_path": 0.4922110937412823,
+        "mean_path_true_cuts": 0.24743201254793243
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_prob_true_onset": 0.5086574382405541,
+        "mean_mean_prob_on_true_cuts": 0.3055163288575851,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 3,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.09680758892858057,
+        "mean_prob_true_onset_path": 0.5086574382405541,
+        "mean_path_true_cuts": 0.3055163288575851
+      }
+    },
+    "conditioned_geom_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 30.625,
+        "mean_prob_true_onset": 0.4546307064679734,
+        "mean_mean_prob_on_true_cuts": 0.23620806713020934,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 2,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.06373969121305974,
+        "mean_prob_true_onset_path": 0.45463070646797354,
+        "mean_path_true_cuts": 0.23620806713020942
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 15.5,
+        "mean_prob_true_onset": 0.470683331549086,
+        "mean_mean_prob_on_true_cuts": 0.2663376653037797,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 0,
+        "path_map_onset_exact": 1,
+        "mean_path_map_probability": 0.05940714809635011,
+        "mean_prob_true_onset_path": 0.47068333154908615,
+        "mean_path_true_cuts": 0.2663376653037798
+      }
+    },
+    "old_path_prior_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 31.0,
+        "mean_prob_true_onset": 0.2530725769848763,
+        "mean_mean_prob_on_true_cuts": 0.12302929624565896,
+        "state_count": [
+          40,
+          40,
+          40
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 5.5,
+        "mean_prob_true_onset": 0.49854008939873157,
+        "mean_mean_prob_on_true_cuts": 0.2819232578756101,
+        "state_count": [
+          52,
+          52,
+          52
+        ],
+        "n_pulses": 96
+      }
+    },
+    "old_path_prior_metric": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 31.083333333333332,
+        "mean_prob_true_onset": 0.2507182542212882,
+        "mean_mean_prob_on_true_cuts": 0.11739552142980236,
+        "state_count": [
+          40,
+          40,
+          40
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 5.5,
+        "mean_prob_true_onset": 0.501562077121834,
+        "mean_mean_prob_on_true_cuts": 0.3011519845067401,
+        "state_count": [
+          52,
+          52,
+          52
+        ],
+        "n_pulses": 96
+      }
+    },
+    "flat_fixed_publisher": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 21.333333333333332,
+        "mean_prob_true_onset": 0.49371204700647603,
+        "mean_mean_prob_on_true_cuts": 0.493712047006476,
+        "state_count": [
+          10,
+          10,
+          10
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 3,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_prob_true_onset": 0.5106390838823625,
+        "mean_mean_prob_on_true_cuts": 0.5106390838823625,
+        "state_count": [
+          20,
+          20,
+          20
+        ],
+        "n_pulses": 96
+      }
+    }
+  }
+}

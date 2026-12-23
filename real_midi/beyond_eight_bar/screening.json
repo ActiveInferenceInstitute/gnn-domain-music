@@ -1,0 +1,609 @@
+{
+  "schema": "gnn-domain-music/screening-registry-v1",
+  "source_pool": "mutopia-broad (74 indexed entries)",
+  "total_screened": 74,
+  "disposition_counts": {
+    "excluded_no_legal_alias": 15,
+    "excluded_prior_corpus": 39,
+    "enrolled_8bar_alias": 1,
+    "enrolled_active_narrowing": 1,
+    "excluded_unsupported_syntax_or_missing_ly": 14,
+    "enrolled_8bar_alias_and_return_dwell_stress": 2,
+    "excluded_license_non_pd": 1,
+    "excluded_duplicate_edition": 1
+  },
+  "entries": [
+    {
+      "mutopia_pid": "1361",
+      "composer": "AlyabyevA",
+      "rel": "ftp/AlyabyevA/alyabyev-cherubic/alyabyev-cherubic.ly",
+      "midi_sha256": "24c6c4c8deaf179571186cc71cf15186ef097174f6fcb769644d3f30701afc07",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 2 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1730",
+      "composer": "Anonymous",
+      "rel": "ftp/Anonymous/division-violin-two-27/division-violin-two-27.ly",
+      "midi_sha256": "000a8e3b934c5df618c2da830340e93889704326c3cb3b1f5b2f91b13f7526c4",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "741",
+      "composer": "BachJS",
+      "rel": "ftp/BachJS/BWV582/bwv582/bwv582.ly",
+      "midi_sha256": "9d3b3eb437248199223de863b6290ace699abb4974236b76c1bf22f5c8a8085b",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "633",
+      "composer": "BachJS",
+      "rel": "ftp/BachJS/BWV651/bwv651/bwv651.ly",
+      "midi_sha256": "d76783b538813e76860ae9d076d47ba3804eefff4e112bad53b840876fc9cddd",
+      "disposition": "enrolled_8bar_alias",
+      "reason": "Verified CC0-1.0 / Public Domain LilyPond proof and MIDI alignment."
+    },
+    {
+      "mutopia_pid": "550",
+      "composer": "BachJS",
+      "rel": "ftp/BachJS/BWV847/bwv847a/bwv847a.ly",
+      "midi_sha256": "9e29d5b640d875bcfa93824cc963a4d9419ce2139cfd4e786148d45127e602d8",
+      "disposition": "enrolled_active_narrowing",
+      "reason": "Verified CC0-1.0 / Public Domain LilyPond proof and MIDI alignment."
+    },
+    {
+      "mutopia_pid": "545",
+      "composer": "BachJS",
+      "rel": "ftp/BachJS/BWV855/bwv855a/bwv855a.ly",
+      "midi_sha256": "f8c5b689e57bc4a93fa0ee66c4d152335d4218eb3529dad2c63c0581864d963e",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 2 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1814",
+      "composer": "BachJS",
+      "rel": "ftp/BachJS/BWV910/bwv910/bwv910.ly",
+      "midi_sha256": "f4177a7869d4de25e7c0cd0bc4df97f421757f9a464105c8c51179ab57d71966",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "813",
+      "composer": "BanksJK",
+      "rel": "ftp/BanksJK/alas/alas.ly",
+      "midi_sha256": "f4f8cd922588b5dd1821768d125f93fc8a2fa0d3fca7e22683de5813fbad8144",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "299",
+      "composer": "BeethovenLv",
+      "rel": "ftp/BeethovenLv/O13/pathetique-1/pathetique-1.ly",
+      "midi_sha256": "cfe2b012227077a304a0ed282a98dceaca6a73bd0fb4d3f2249ac4bacbe30121",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1509",
+      "composer": "BeethovenLv",
+      "rel": "ftp/BeethovenLv/O31/LVB_Sonate_31no2_1/LVB_Sonate_31no2_1.ly",
+      "midi_sha256": "9b307607864c5b8d43f053b000721b4e57a047a045d9f149c70d3c2eab382f16",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1137",
+      "composer": "BeethovenLv",
+      "rel": "ftp/BeethovenLv/O78/LVB_Sonate_78_1/LVB_Sonate_78_1.ly",
+      "midi_sha256": "0aff5d53da937a86a54358706aae8e512f381ba64d0718d5743216d073d399e0",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 2 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "2209",
+      "composer": "CarcassiM",
+      "rel": "ftp/CarcassiM/O59/CarcassiMethodPreludes/CarcassiMethodPreludes.ly",
+      "midi_sha256": "41789be0611721ae7314fff80e100cab5a42e1ef029025709b148b2e37961056",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "9 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "508",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/10-02-i/10-02-i.ly",
+      "midi_sha256": "ebee39ee0f9bd743586cbcd4890d3f0e39f24808957302341316a734e42a7989",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "484",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/chopin-op-10-09-wfi/chopin-op-10-09-wfi.ly",
+      "midi_sha256": "dbb7ffac4c7299bad98d445932f63464f647d89eef0b67853a671e92f337d814",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "926",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-a4.ly",
+      "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "41 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "926",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-let.ly",
+      "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "41 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-PS-chopin-25-02-i.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "16 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-chopin-25-02-wfp.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "16 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-PS-chopin-25-02-i.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "16 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "757",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-chopin-25-02-wfp.ly",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "16 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "489",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O25/chopin-op-25-01/chopin-op-25-01.ly",
+      "midi_sha256": "d694598daa09b697e4ff9b3f58a61df498128a58cc761436c3eecfa65241d06b",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "921",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O28/Chop-28-4a/Chop-28-4a-lys/chp-28-04-a4.ly",
+      "midi_sha256": "b19f8e0d783915e80e33cc4f622ef9623994ab89f114a53983c3f628265b798b",
+      "disposition": "enrolled_8bar_alias_and_return_dwell_stress",
+      "reason": "Verified CC0-1.0 / Public Domain LilyPond proof and MIDI alignment."
+    },
+    {
+      "mutopia_pid": "921",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O28/Chop-28-4a/Chop-28-4a-lys/chp-28-04-let.ly",
+      "midi_sha256": "b19f8e0d783915e80e33cc4f622ef9623994ab89f114a53983c3f628265b798b",
+      "disposition": "enrolled_8bar_alias_and_return_dwell_stress",
+      "reason": "Verified CC0-1.0 / Public Domain LilyPond proof and MIDI alignment."
+    },
+    {
+      "mutopia_pid": "1693",
+      "composer": "ChopinFF",
+      "rel": "ftp/ChopinFF/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.ly",
+      "midi_sha256": "b29f6add7473b6e931c2e66349e860bf0e884cf68e19e90420a4870aae689f96",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1888",
+      "composer": "GriegE",
+      "rel": "ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.ly",
+      "midi_sha256": "0c256a809b5af1faef81b6aad6106088a71d76b12435d5f0775d4ceee60c917e",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "781",
+      "composer": "GriegE",
+      "rel": "ftp/GriegE/O65/troldhaugen/troldhaugen.ly",
+      "midi_sha256": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "3 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "2239",
+      "composer": "LutkinPC",
+      "rel": "ftp/LutkinPC/TheLordBlessYou/brass-quartet/brass-quartet.ly",
+      "midi_sha256": "0bfe666d74f276e81fcb8c037c5562e4449e3fc0dc59ab10383d39af746996b7",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1042",
+      "composer": "Mendelssohn-BartholdyF",
+      "rel": "ftp/Mendelssohn-BartholdyF/O37/nr1/nr1.ly",
+      "midi_sha256": "30c6c1102b165a0a2da2be03c051cb71f5c332a06ffb784d6a8e3391af201ad6",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1043",
+      "composer": "Mendelssohn-BartholdyF",
+      "rel": "ftp/Mendelssohn-BartholdyF/O37/nr2/nr2.ly",
+      "midi_sha256": "7734cd36bf0b913853cad890eeb0583a832b1addcf19be11c575cf279dbfee4c",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1044",
+      "composer": "Mendelssohn-BartholdyF",
+      "rel": "ftp/Mendelssohn-BartholdyF/O37/nr3/nr3.ly",
+      "midi_sha256": "3fe6ce72f510829bbe9667c7b1388c07d7594d777e0837600a95148e07cbc937",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "2236",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV265/guitar-duo-complete/guitar-duo-complete-lys/guitar-duo-complete.ly",
+      "midi_sha256": "f6c92ab2c25184bc848fb47b4235c27fb4616b91124aec2bd7129b63b9350969",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "2238",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV265/guitar-duo-varV/guitar-duo-varV.ly",
+      "midi_sha256": "b58d0f6431939d337528b381b6a4fbc35622a0116eee717a378e8adade523c48",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "2034",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV397/Fantasia/Fantasia.ly",
+      "midi_sha256": "22a84b967a00f9d7cf6bec68f6d4e9c0578c1275ad0eb7fc8e30979d375e58cb",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "356",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV457/sonata1/sonata1.ly",
+      "midi_sha256": "2361be7e5ad570164438b972f81a818ae80f5d3d0422ca5fe9f82682ab9b896e",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "358",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV457/sonata3/sonata3.ly",
+      "midi_sha256": "8854cb50a05e37043c3c7256c0b196f29cd8d3b3ac78a8ed636e749aa1f8e1bb",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 1 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "570",
+      "composer": "MozartWA",
+      "rel": "ftp/MozartWA/KV594/Fantasia/Fantasia-lys/global.ly",
+      "midi_sha256": "255c9168d7ae5c70539f1453d64c24545f76e4fe477fe4a441bd24e23fed6793",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "970",
+      "composer": "NaujalisJ",
+      "rel": "ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.ly",
+      "midi_sha256": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "3 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "1960",
+      "composer": "RachmaninoffS",
+      "rel": "ftp/RachmaninoffS/O23/rach-prelude23-02/rach-prelude23-02.ly",
+      "midi_sha256": "01c1544b781c22525ebcdc68a3f045535ad93bd874f88263eab9a768fa4cd42a",
+      "disposition": "excluded_license_non_pd",
+      "reason": "CC-BY-SA-4.0 license (Rachmaninoff Op. 23 No. 2); kept out of Public Domain / CC0 corpus."
+    },
+    {
+      "mutopia_pid": "27",
+      "composer": "Saint-SaensC",
+      "rel": "ftp/Saint-SaensC/O94/morceau-de-concert/morceau-de-concert.ly",
+      "midi_sha256": "ea1cd9360c61e7169f2dae0d5059d395dbd87bea7317cf4eed84ea303650731b",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "3 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "1578",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D120/SchubertF-D120-TrostInThraenen/SchubertF-D120-TrostInThraenen.ly",
+      "midi_sha256": "6cf3c60882c186ec642383caf4c5b265778d53159225b56dc121c4b595cdaf9d",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1051",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D163/SchubertF-D163-D165_SaengersMorgenlied/SchubertF-D163-D165_SaengersMorgenlied.ly",
+      "midi_sha256": "507e1827c6b666cb900fbc2146b8c558e67837d5a2af8e13539b17fffa8e4630",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 2 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1579",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D210/SchubertF-D210-DieLiebe/SchubertF-D210-DieLiebe.ly",
+      "midi_sha256": "80f41159cd8bfcdca6f0fd879a15107f5ac162f71ac284d1512521d9024351e0",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "3 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "1555",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein.ly",
+      "midi_sha256": "d0853ca601d13d08a8ea804f8a5835d3787d3ab5c24ba0005f2942a37074aef7",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1580",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.ly",
+      "midi_sha256": "bf347550fa7e0b866d668b10a8cac949acd98c60192800592a744137499df591",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1581",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D296/SchubertF-D296-AnDenMond/SchubertF-D296-AnDenMond.ly",
+      "midi_sha256": "39189569051e43c5e8170a680183c48bfbaee211452edb98edebfb03c5dabfe6",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1030",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D328/Erlkoenig/Erlkoenig.ly",
+      "midi_sha256": "e433eca07d4d1ca85622bfc0fafeb6f74ac84710f1eebe57a1e1199876fc6603",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1621",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D328/Erlkoenig_alt/Erlkoenig_alt-lys/Erlkoenig_alt.ly",
+      "midi_sha256": "0b45b44a34776345094b826581cbdec3190d39c70eb1eaf6ca8c03d1098778a4",
+      "disposition": "excluded_duplicate_edition",
+      "reason": "Alternate Mutopia edition of Schubert Erlkönig D. 328 (same work already in eight_bar_challenge as PID 1030)."
+    },
+    {
+      "mutopia_pid": "1556",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D493/SchubertF-D493_DerWanderer/SchubertF-D493_DerWanderer.ly",
+      "midi_sha256": "7c0a1bf40690aff2c2043a37b9501392615803f2de0f53e11c1b15ce94274023",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1544",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D531/SchubertF-D531_DerTodUndDasMaedchen/SchubertF-D531_DerTodUndDasMaedchen.ly",
+      "midi_sha256": "eae5c704d15e62baac4c184280c62fff43b57ad2ed4bdcede346fc36656146d9",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1196",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D703/SchubertF-D703-Quartettsatz/SchubertF-D703-Quartettsatz.ly",
+      "midi_sha256": "bae1860b67d7ae2d0c4820a9c2f8bf7a9ad73ede7b8e4891518902343c00ebd7",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1135",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D706/SchubertF-D706-Psalm23/SchubertF-D706-Psalm23.ly",
+      "midi_sha256": "505bfe29cbcec5d6fe997da8eeadce72969f8b8b8e1b3451f7b97a00d5770e1d",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1583",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D717/SchubertF-D717-Suleika-2/SchubertF-D717-Suleika-2.ly",
+      "midi_sha256": "45d75c61d70f4216794e489907764e4ea7f39f14de349323ea0c4a7c52be0fa5",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1584",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D720/SchubertF-D720-Suleika-1/SchubertF-D720-Suleika-1.ly",
+      "midi_sha256": "ca3d355916d3eeceb62a60922859270039ff2c139206b01b1ea37d765e1eaf83",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1586",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D744/SchubertF-D744-Schwanengesang/SchubertF-D744-Schwanengesang.ly",
+      "midi_sha256": "27d2b7cc12c5bb016730b3dbedb1bab7ae206c67314201c8f63e49f543c414e3",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1587",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D751/SchubertF-D751-DieLiebeHatGelogen/SchubertF-D751-DieLiebeHatGelogen.ly",
+      "midi_sha256": "ead79c2eaca7f75bc6cfbc7a141c62d873cd7a4fca217fc31c056945fde1c46e",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1558",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D764/SchubertF-D764-DerMusensohn/SchubertF-D764-DerMusensohn.ly",
+      "midi_sha256": "50a29ba4579b984c24b2e13ec4fafb08c468c6c5db6bd9313d9134b00cf8e8c9",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1588",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen.ly",
+      "midi_sha256": "82fe72723e2d5bb8739050e0076f1cd0495a5a551239bc9fd1d035c7ec34ac4a",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1549",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D828/SchubertF-D828_DieJungeNonne/SchubertF-D828_DieJungeNonne.ly",
+      "midi_sha256": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "3 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "1550",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D882/SchubertF-D882_ImFruehling/SchubertF-D882_ImFruehling.ly",
+      "midi_sha256": "f4719d08f9d9e3e436d4dfa9fbe4c8f46371bff672f5997cf40bcd485d1071c0",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1192",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D899/SchubertF-D899-1-Impromptu/SchubertF-D899-1-Impromptu.ly",
+      "midi_sha256": "715b72203b928db3d3c7327b8cae16124ccdb1fccc4b6040dbda54de1b14b374",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1551",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D899/SchubertF-D899-2-Impromptu/SchubertF-D899-2-Impromptu.ly",
+      "midi_sha256": "8e0723800e1cf9e787d496ca5540cac088895dd63566db44f0cad4de2861b786",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1193",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D899/SchubertF-D899-3-Impromptu/SchubertF-D899-3-Impromptu.ly",
+      "midi_sha256": "3ae00ab41634cd65c495a0aec41798ff191bd2690f48ec93daa53dd0266edaa2",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1552",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D899/SchubertF-D899-4-Impromptu/SchubertF-D899-4-Impromptu.ly",
+      "midi_sha256": "6fe7822926b6ae88045511eb8bacd01f3725c1e38f6d140330d5466fd5a06c98",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1194",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D935/SchubertF-D935-1-Impromptu/SchubertF-D935-1-Impromptu.ly",
+      "midi_sha256": "81a793066aca5732fadcca654ac6d92f0037cdf531102016d87e2a8e7a462afa",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1195",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D935/SchubertF-D935-2-Impromptu/SchubertF-D935-2-Impromptu.ly",
+      "midi_sha256": "e4d05090dcc84046317f175fc75c85c59f3327f1966e163b0750dfa766fd49e9",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1553",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D962/SchubertF-D962-TantumErgo/SchubertF-D962-TantumErgo.ly",
+      "midi_sha256": "e867daa73fae0851410e2b006a3dd3fe6653df5c4abe45993344c5a3b999f166",
+      "disposition": "excluded_no_legal_alias",
+      "reason": "Only 2 distinct MIDI tempo event(s); fewer than 3 ordered rates."
+    },
+    {
+      "mutopia_pid": "1554",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D965/SchubertF-D965-DerHirtAufDemFelsen/SchubertF-D965-DerHirtAufDemFelsen-lys/SchubertF-D965-DerHirtAufDemFelsen.ly",
+      "midi_sha256": "da22e1e5c1a06eb08e57d253efda62224247c36946f0a9d23ee1309003eeed02",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "14 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    },
+    {
+      "mutopia_pid": "1559",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D983/SchubertF-D983A_Liebe/SchubertF-D983A_Liebe.ly",
+      "midi_sha256": "a36bc7bac25323a6f2e5f3bef446169053adb296b86e359e42f7e3e118827cad",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1560",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D983/SchubertF-D983B_ZumRundetanz/SchubertF-D983B_ZumRundetanz.ly",
+      "midi_sha256": "ebc088930a90e761986609e728238e33abaec08752d29a45282510a94f9f4b5c",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1561",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D983/SchubertF-D983C_DieNacht/SchubertF-D983C_DieNacht.ly",
+      "midi_sha256": "eff85f5bf4dbec4d0221cc268dfc6c20b283b690b50d0216276d446aad441294",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1562",
+      "composer": "SchubertF",
+      "rel": "ftp/SchubertF/D983/SchubertF-D983_Juenglingswonne/SchubertF-D983_Juenglingswonne.ly",
+      "midi_sha256": "bd2c681efd30cec23b1281fc611a5698d2f8ca713e70b9c8b6098be9c78eb946",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "504",
+      "composer": "SchumannR",
+      "rel": "ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.ly",
+      "midi_sha256": "6e0045d5783ff28dedcf05813074fe407ca3846e5e2a7246f2793ac5614e4851",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1813",
+      "composer": "SchumannR",
+      "rel": "ftp/SchumannR/O25/blume/blume.ly",
+      "midi_sha256": "0aeb8ca4ebcf85dc971b86fb13532604719c8f0dab9637c5ae6f68afdf24cc6c",
+      "disposition": "excluded_prior_corpus",
+      "reason": "Already enrolled in a prior study corpus."
+    },
+    {
+      "mutopia_pid": "1827",
+      "composer": "SchumannR",
+      "rel": "ftp/SchumannR/O48/Ich_will_meine_Seele_tauchen/Ich_will_meine_Seele_tauchen.ly",
+      "midi_sha256": "7b2de1254869caf46a3c04ac4c3d3d5b01347329533f0967a565e20da74a8984",
+      "disposition": "excluded_unsupported_syntax_or_missing_ly",
+      "reason": "4 tempo events present; local LilyPond source not yet verified or contains meter changes/unsupported constructs."
+    }
+  ]
+}

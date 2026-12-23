@@ -1,0 +1,60 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "mozart594",
+      "title": "Fantasia for piano four hands, K. 594",
+      "composer": "Wolfgang Amadeus Mozart",
+      "edition": "Edition Peters 7241",
+      "typesetter": "Felix Braun",
+      "mutopia_id": "Mutopia-2005/07/25-570",
+      "file": "mozart594.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=570",
+      "midi_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV594/Fantasia/Fantasia.mid",
+      "sha256": "255c9168d7ae5c70539f1453d64c24545f76e4fe477fe4a441bd24e23fed6793",
+      "ppq": 384,
+      "bytes": 29370,
+      "excerpt": [
+        41472,
+        50688
+      ],
+      "change_ticks": {
+        "tempo": [
+          44926
+        ],
+        "meter": [
+          44926
+        ]
+      }
+    },
+    {
+      "id": "egmont",
+      "title": "Overture to Egmont, Op. 84",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf and Hartel",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2015/09/03-547",
+      "file": "egmont.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=547",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O84/Egmont/Egmont.mid",
+      "sha256": "f189d4dfbd6058a144555393bfd3f116e751310ffb5134a5b98193ba92ba548e",
+      "ppq": 384,
+      "bytes": 111434,
+      "excerpt": [
+        49920,
+        61440
+      ],
+      "change_ticks": {
+        "tempo": [
+          55296
+        ],
+        "meter": [
+          55296
+        ]
+      }
+    }
+  ]
+}

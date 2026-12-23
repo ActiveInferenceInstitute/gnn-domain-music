@@ -1,0 +1,27 @@
+{
+  "frozen_inputs_verified": 6,
+  "parent_protocols_verified": true,
+  "truth_poisoned_packets_reproduced": 18,
+  "state_counts": {
+    "chopin-op28-4": [
+      45,
+      53,
+      59
+    ],
+    "schumann-op48-5": [
+      33,
+      35
+    ]
+  },
+  "max_inhomogeneous_fb_error_reported": 8.326672684688674e-16,
+  "max_path_posterior_vs_native_onset_error_reported": 3.3306690738754696e-16,
+  "total_native_chains_reported": 36,
+  "arms": [
+    "conditioned_flat_metric",
+    "conditioned_flat_uniform",
+    "conditioned_geom_uniform",
+    "flat_fixed_publisher",
+    "old_path_prior_metric",
+    "old_path_prior_uniform"
+  ]
+}

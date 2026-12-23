@@ -1,0 +1,19 @@
+{
+  "frozen_inputs_verified": 5,
+  "parent_protocols_verified": true,
+  "truth_poisoned_samples_reproduced": 24,
+  "truth_poisoned_packets_reproduced": 24,
+  "folds_refit_verified": 16,
+  "max_refit_weight_delta": 0.0,
+  "total_native_chains_reported": 72,
+  "max_inhomogeneous_fb_error_reported": 6.106226635438361e-16,
+  "max_conditional_logit_vs_native_error_reported": 3.3306690738754696e-16,
+  "arms": [
+    "extended10_nonneg_loo",
+    "extended10_nonneg_metric_loo",
+    "extended10_signed_loo",
+    "flat_attack",
+    "flat_metric",
+    "old4_nonneg_loo"
+  ]
+}

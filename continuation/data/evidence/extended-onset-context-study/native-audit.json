@@ -1,0 +1,14 @@
+{
+  "frozen_inputs_verified": 8,
+  "parent_protocols_verified": true,
+  "truth_poisoned_samples_reproduced": 21,
+  "truth_poisoned_extended_packets_reproduced": 21,
+  "truth_poisoned_long_dwell_context_packets_reproduced": 6,
+  "nested_selected_feature": "atk8",
+  "nested_selected_weight": 0.5198710121525015,
+  "max_refit_weight_delta": 0.0,
+  "total_native_chains_reported": 96,
+  "max_inhomogeneous_fb_error_reported": 7.771561172376096e-16,
+  "max_conditional_logit_vs_native_error_reported": 3.3306690738754696e-16,
+  "historical_and_long_dwell_excluded_from_training": true
+}

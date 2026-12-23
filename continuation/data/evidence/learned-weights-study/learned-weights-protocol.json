@@ -1,0 +1,19 @@
+{
+  "schema": "gnn-domain-music/learned-weights-protocol-v1",
+  "parent_protocol": {
+    "path": "coupled_midi/flat-prior-protocol.json",
+    "sha256": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/learned_weights_benchmark.py": "e73cfa65dd3a48e6e53c00dacf4d63c42e3edd30d4922d63f47f48fe5e6dfd31",
+    "coupled_midi/learned_weights.py": "f9035c5b9f5bcd28ab55de518c62488e34524e86ab92178cc1f456ef3b700b9e",
+    "coupled_midi/models/learned_context_weights.gnn.md": "3fd4a8d16ffb524c3e2f23b62d5e5396659260de371025e693f64f19a5a00d9d",
+    "coupled_midi/models/learned_exit_weights.gnn.md": "404a206565644dbc25d0eaee129956003e70316ded4bcd1aec9df4e9ff12d354"
+  }
+}

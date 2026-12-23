@@ -1,3 +1,7 @@
+# 2026.12.22 · Continuation program (unreleased)
+
+Adds six continuation studies on local `main`: cross-validated learned onset and exit weights, multi-cut and onset-conditioned uncertain-dwell graphs, meter-change-aware LilyPond proofs (4/12 remaining entries verified, 8 blocked), long-dwell sparse-hazard compression, and extended multi-scale exit/onset context. The continuation manuscript (`paper/continuation/continuation-manuscript.pdf` and self-contained HTML) is rendered through the pinned docxology/template tree with a template-rendered cover page, complete author block, three graphical/frontmatter plates, three tables, references, an evidence registry with zero unsupported tokens, and 9/9 passing validation checks. All 429 fresh native RxInfer chains and preserved negative findings remain bounded by their frozen receipts. No new DOI has been assigned and nothing is pushed to the remote.
+
 # 2026.12.16 · Public preprint
 
 This release adds the two-factor sensitivity study, formal bounds for recovery weights and selective omission, primary-source comparisons, a cover based on the reported evidence and a versioned citation. The registered simulations and all earlier evidence remain unchanged. The new analysis reuses the public labels.

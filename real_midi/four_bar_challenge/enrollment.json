@@ -1,0 +1,464 @@
+{
+  "schema": "gnn-domain-music/four-bar-ordered-enrollment-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "Score and mask geometry checked before native inference and metric inspection.",
+  "works": [
+    {
+      "work": "mozart-kv265-v5",
+      "sequence_cue": {
+        "source_proof": "numbered_bars",
+        "voice_start_line": 294,
+        "meter_source_line": 296,
+        "source_tempo_command_lines": [
+          297,
+          303,
+          308
+        ],
+        "source_line": 303,
+        "source_start_line": 297,
+        "source_end_line": 308,
+        "bar_check_lines": [
+          298,
+          302,
+          307
+        ],
+        "preroll_source_line": null,
+        "first_completed_bar_number": 1,
+        "rates_bpm": [
+          84,
+          92,
+          100
+        ],
+        "source_rates_bpm": [
+          84,
+          92,
+          100
+        ],
+        "dwell_quarters": [
+          8
+        ],
+        "bar_meter": [
+          2,
+          4
+        ],
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "four_bar_phase_quarters": 0.0
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            1152,
+            1344
+          ],
+          "visible_right": 6336,
+          "hidden_pulses": [
+            1536,
+            1728,
+            1920,
+            2112,
+            2304,
+            2496,
+            2688,
+            2880,
+            3072,
+            3264,
+            3456,
+            3648,
+            3840,
+            4032,
+            4224,
+            4416,
+            4608,
+            4800,
+            4992,
+            5184,
+            5376,
+            5568,
+            5760,
+            5952,
+            6144
+          ],
+          "candidate_entry_ticks": [
+            1536,
+            1728,
+            1920,
+            2112,
+            2304,
+            2496,
+            2688,
+            2880,
+            3072
+          ],
+          "two_bar_compatible_entry_ticks": [
+            1536,
+            3072
+          ],
+          "four_bar_compatible_entry_ticks": [
+            3072
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            2688,
+            2880
+          ],
+          "visible_right": 7872,
+          "hidden_pulses": [
+            3072,
+            3264,
+            3456,
+            3648,
+            3840,
+            4032,
+            4224,
+            4416,
+            4608,
+            4800,
+            4992,
+            5184,
+            5376,
+            5568,
+            5760,
+            5952,
+            6144,
+            6336,
+            6528,
+            6720,
+            6912,
+            7104,
+            7296,
+            7488,
+            7680
+          ],
+          "candidate_entry_ticks": [
+            3072,
+            3264,
+            3456,
+            3648,
+            3840,
+            4032,
+            4224,
+            4416,
+            4608
+          ],
+          "two_bar_compatible_entry_ticks": [
+            3072,
+            4608
+          ],
+          "four_bar_compatible_entry_ticks": [
+            3072
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            1152,
+            1344
+          ],
+          "visible_right": 7872,
+          "hidden_pulses": [
+            1536,
+            1728,
+            1920,
+            2112,
+            2304,
+            2496,
+            2688,
+            2880,
+            3072,
+            3264,
+            3456,
+            3648,
+            3840,
+            4032,
+            4224,
+            4416,
+            4608,
+            4800,
+            4992,
+            5184,
+            5376,
+            5568,
+            5760,
+            5952,
+            6144,
+            6336,
+            6528,
+            6720,
+            6912,
+            7104,
+            7296,
+            7488,
+            7680
+          ],
+          "candidate_entry_ticks": [
+            1536,
+            1728,
+            1920,
+            2112,
+            2304,
+            2496,
+            2688,
+            2880,
+            3072,
+            3264,
+            3456,
+            3648,
+            3840,
+            4032,
+            4224,
+            4416,
+            4608
+          ],
+          "two_bar_compatible_entry_ticks": [
+            1536,
+            3072,
+            4608
+          ],
+          "four_bar_compatible_entry_ticks": [
+            3072
+          ],
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d706",
+      "sequence_cue": {
+        "source_proof": "tuplet_spacers",
+        "voice_start_line": 2038,
+        "meter_source_line": 74,
+        "initial_rate_source_line": 2290,
+        "source_line": 2131,
+        "source_start_line": 2131,
+        "source_end_line": 2131,
+        "preroll_source_line": 2274,
+        "rates_bpm": [
+          68,
+          60,
+          50
+        ],
+        "source_rates_bpm": [
+          68,
+          60,
+          50
+        ],
+        "dwell_quarters": [
+          1
+        ],
+        "bar_meter": [
+          2,
+          2
+        ],
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 2.0,
+        "score_cycle_phase_quarters": 6.0,
+        "four_bar_phase_quarters": 6.0
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "visible_left": [
+            127872,
+            128064
+          ],
+          "visible_right": 131904,
+          "hidden_pulses": [
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328,
+            131520,
+            131712
+          ],
+          "candidate_entry_ticks": [
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328
+          ],
+          "two_bar_compatible_entry_ticks": [
+            128256,
+            131328
+          ],
+          "four_bar_compatible_entry_ticks": [
+            131328
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "visible_left": [
+            127680,
+            127872
+          ],
+          "visible_right": 131904,
+          "hidden_pulses": [
+            128064,
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328,
+            131520,
+            131712
+          ],
+          "candidate_entry_ticks": [
+            128064,
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328
+          ],
+          "two_bar_compatible_entry_ticks": [
+            128256,
+            131328
+          ],
+          "four_bar_compatible_entry_ticks": [
+            131328
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "visible_left": [
+            127488,
+            127680
+          ],
+          "visible_right": 131904,
+          "hidden_pulses": [
+            127872,
+            128064,
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328,
+            131520,
+            131712
+          ],
+          "candidate_entry_ticks": [
+            127872,
+            128064,
+            128256,
+            128448,
+            128640,
+            128832,
+            129024,
+            129216,
+            129408,
+            129600,
+            129792,
+            129984,
+            130176,
+            130368,
+            130560,
+            130752,
+            130944,
+            131136,
+            131328
+          ],
+          "two_bar_compatible_entry_ticks": [
+            128256,
+            131328
+          ],
+          "four_bar_compatible_entry_ticks": [
+            131328
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

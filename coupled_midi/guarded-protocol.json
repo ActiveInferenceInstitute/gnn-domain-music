@@ -1,0 +1,39 @@
+{
+  "schema": "gnn-domain-music/guarded-reserve-freeze-v1",
+  "heldout_seeds": [
+    11,
+    29,
+    47
+  ],
+  "comparators": [
+    "456b91195d31ec897d4fdd4a36e68c0b8a22f8af",
+    "318e889557381476774c692f67863cd497c564fa"
+  ],
+  "selection": "Prior held-out and first fresh cohort were treated as development for the guarded decoder. Selected a conservative onset/anchored duration tradeoff using only those cohorts. Reserve was untouched.",
+  "sha256": {
+    "coupled_midi/benchmark.py": "c975ca453ab904df76e59626e0c8fca830f497a389916fb72630b90dfcd645a1",
+    "coupled_midi/guarded.py": "a1532ca9c550d5ff972aee603d65dac0a631fb1a64ab4f8096d2ce3626f211cb",
+    "coupled_midi/guarded_benchmark.py": "b91bac5e8782924978e7603f492995869315d2eb94fad2d0d2d8c6af563cb3cf",
+    "coupled_midi/model.py": "801e1a2115ece79fbeb6ff45dbdb08fafc78c370584929dffaa294c6c72ed919",
+    "coupled_midi/models/attack.gnn.md": "2dc9e5bd5baf900efb1f7e42bc5ac34c7836ad34d0cd3b1b4d5c8816127a8778",
+    "coupled_midi/models/guarded_attack.gnn.md": "5f0e0f9c66cee9ae88c474c6dcd1a50eb3e0a3d26d35ae3e649ad4ad62f75872",
+    "coupled_midi/models/refined_attack.gnn.md": "5cd93f848b7b19fbf0e25e2fce1494dbe91d30a825e244921e382a0acffffe5e",
+    "coupled_midi/models/refined_tempo.gnn.md": "78778cc5b275e0ad4c6505bc038d8c4187a541469486dbd9143a5ebc28712698",
+    "coupled_midi/models/tempo_boundary.gnn.md": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4",
+    "coupled_midi/refined.py": "52c050b8aa2dedb31b157e363fbd4ae284ac999bf468c791edddd2162a40799f",
+    "coupled_midi/refined_benchmark.py": "573b119980884e7dca96d3df29a1fff3ec70cf4879f524525556d43d75321320",
+    "coupled_midi/refined_tempo.py": "85f3f49e9be21d59bc3d30c2ea48f62df8b8a7c2edecccd79cdf66397a13bfde",
+    "playback/infer.jl": "c520cbe0c06a8481d98974540c96abf0de52ea6311e11e3e2778e1b50f12ee2e",
+    "playback/run.py": "31af8016889529c8e5072f27118e97e904e48793a9a78a155b234697b79988a5",
+    "real_midi/engine.py": "857f797fca3865532ddf878d46bd63cecc5b4ca35dea6ba50600a83aabd2eb1d",
+    "real_midi/models/meter.gnn.md": "26041fcfd7c754d1ff3a743670ee43b5fd57b8acfddb47bfb72a91036ef271f9",
+    "real_midi/models/polyphony.gnn.md": "9fac62906ac4bf72dfb30a4de85b9208548d792684635ebb36976722463405c0",
+    "real_midi/models/tempo.gnn.md": "0eaadef12b40993abebc622a6984b9f9e2c30ab22d5ff9d50c64a58e202788c8",
+    "real_midi/reserve/appassionata-3.mid": "cba2978986da83870f6d4a84406a9ed923adebf865f19931d629fde204c388d8",
+    "real_midi/reserve/liszt-ballade2.mid": "5b14d624934ffbd84a4dca7ced36fb1d23552a6a9dc48ee3d39755f0bedf1749",
+    "real_midi/reserve/provenance.json": "00dc86222853875ddff95632b6015309d574e18443f269ff9812b52fb6e1ff14",
+    "real_midi/reserve/schubert-d899-1.mid": "715b72203b928db3d3c7327b8cae16124ccdb1fccc4b6040dbda54de1b14b374",
+    "real_midi/score.py": "5f4a04aa602b77e108274e6dc044039a1890fe745e28cb08baeaec6721c68482",
+    "real_midi/study.py": "018f782051371a0e139029a73df1a29097445877e4dda167ffea542326029f3d"
+  }
+}

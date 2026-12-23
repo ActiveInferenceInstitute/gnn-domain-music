@@ -1,0 +1,30 @@
+{
+  "schema": "gnn-domain-music/long-dwell-protocol-v1",
+  "parent_protocol": {
+    "path": "coupled_midi/flat-prior-protocol.json",
+    "sha256": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+    "coupled_midi/multi-cut-protocol.json": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f",
+    "real_midi/meter_change_proofs/registry.json": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "coupled_midi/meter_change_proofs.py": "3767229a3b6d02b510970e6e5c93050804d02a01d0ad68c6cd23c992b2d45ecb",
+    "coupled_midi/meter_change_source.py": "6f5e931083d0c6b9412f48add851fa014379eb45a3c358a04f653ad6b9e54e04",
+    "coupled_midi/long_dwell_benchmark.py": "74574efbfc9664e6e348f6a2503cec3c2335b01579c019f8ae5f93d0659bca1f",
+    "coupled_midi/long_dwell.py": "d2a063908e6202507677c844b2889195184bc11396e77b516adc7ac17a142581",
+    "coupled_midi/long_dwell_source.py": "f65acd0891e0184c5cf7be8ed7f565f807e1dad8a87612def3c10e03252bd722",
+    "coupled_midi/models/long_dwell_compressed.gnn.md": "04b704e6d624cb6c88da6c4eb601973bd6326f139ad6124c7735c283f483a1a3",
+    "real_midi/long_dwell_challenge/provenance.json": "73b966c10f47dd9ef395323830a651bc4f75a55a8ee6e7378a78ecba8d7fa6b4",
+    "real_midi/long_dwell_challenge/README.md": "6af9126ed896c635c16b08ec081280d5c8e9e6404b869966fa696f90e9416907",
+    "real_midi/long_dwell_challenge/grieg-op65-6.ly": "48f9c58dbca9c43903dfbb0da7cf743d603d5373f21fb8e43d4b9982642cf5b3",
+    "real_midi/long_dwell_challenge/grieg-op65-6.mid": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+    "real_midi/long_dwell_challenge/naujalis-op7-popule.ly": "69e00422ef903cb3c2b1bbb114141b32ab55c2a05626d718068696d275f50848",
+    "real_midi/long_dwell_challenge/naujalis-op7-popule.mid": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd"
+  }
+}
