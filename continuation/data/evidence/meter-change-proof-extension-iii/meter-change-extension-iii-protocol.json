@@ -1,0 +1,33 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-iii-protocol-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5"
+  },
+  "parent_extension_i_registry": {
+    "path": "real_midi/meter_change_proofs_extension/registry-extension.json",
+    "sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7"
+  },
+  "parent_extension_ii_registry": {
+    "path": "real_midi/meter_change_proofs_extension_ii/registry-extension-ii.json",
+    "sha256": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20"
+  },
+  "sha256": {
+    "real_midi/meter_change_proofs/registry.json": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "coupled_midi/meter_change_proofs.py": "3767229a3b6d02b510970e6e5c93050804d02a01d0ad68c6cd23c992b2d45ecb",
+    "coupled_midi/meter_change_source.py": "6f5e931083d0c6b9412f48add851fa014379eb45a3c358a04f653ad6b9e54e04",
+    "real_midi/meter_change_proofs_extension/registry-extension.json": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "coupled_midi/meter_change_extension.py": "61cf191675fb176cc7a9ae53c6223adb21a153016f15aec8df40824f411e9a8c",
+    "coupled_midi/meter_change_source_ext.py": "e3233992b6af86923a3225787c2a9afe8f7ec3e087e8403cfc55b41f540038f8",
+    "real_midi/meter_change_proofs_extension_ii/registry-extension-ii.json": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20",
+    "coupled_midi/meter_change_extension2.py": "7efda67fe78debddb76bb4e23d85d4841fceb86bddc3eefddcfa75107136544d",
+    "coupled_midi/meter-change-extension-ii-protocol.json": "4fa8a3b621955d6ab8390c7d78e3c2a90d82eb5f35aa5aed6ec37b55072499a8",
+    "coupled_midi/meter_change_extension3.py": "5793b9c83f1473498cd2cb186ea98dba4ccad19e595104f4cb72900a433d8774",
+    "coupled_midi/meter_change_extension3_benchmark.py": "7e395639c20eadd64dbb356106972346458d94080b5f8c2658e860dc1825b6f3",
+    "coupled_midi/test_meter_change_extension3.py": "8f2497df747b5d5fca1ccdcdbe2ee54485138a9faba853987aeed784a68674e6",
+    "real_midi/meter_change_proofs_extension_iii/registry-extension-iii.json": "58a5c195971a1d628af332e47527484ced94475ff5a384e2980e3bc58f69a6f1",
+    "real_midi/meter_change_proofs_extension_iii/chp-10-05-a4.ly": "854bd327c53fce5c3561db04f8abb6183fc79e3b5c226dda2bd58d83c24a816b",
+    "real_midi/meter_change_proofs_extension_iii/chp-10-05-let.ly": "7327005ee90677d09ca5efffa4f2c7c8c1b87aa47afa90cff24fb1a9d9e2997a",
+    "real_midi/meter_change_proofs_extension_iii/chopin-op10-05-publisher.mid": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336"
+  }
+}

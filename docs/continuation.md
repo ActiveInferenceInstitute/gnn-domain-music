@@ -28,7 +28,9 @@ Additive proof extension I promotes the separately tracked Schubert D. 828 (PID 
 
 Additive proof extension II promotes all four Chopin Op. 25/2 editions (PID 757): each is constant 2/2 with a 1-quarter pickup and 69 full bars (277 quarters total), all linear voices measure 277 quarters, and the grace-attached `2=10` tempo event is modeled by LilyPond's documented MIDI grace rule (grace MIDI length = 1/4 of actual duration; actual grace = 1/3q under 2/3 tuplet; MIDI length = 1/12q), giving performed position `806/3 - 1/12 = 3223/12q`, within 0.005208q of publisher MIDI 268.578125q. All 16 tempo events per edition match within tolerance.
 
-Combined result: **8/12 screening entries verified, 4/12 blocked** (Chopin Op. 10/5 ×2, Saint-Saëns Op. 94, Schubert D. 965), plus tracked Schubert D. 828 verified; **9 total verified proof entries**. Parent and extension I registries and engines remain byte-identical. See `continuation/real_midi/meter_change_proofs_extension_ii/`, `continuation/coupled_midi/meter_change_extension2.py`, and release-packet `meter-change-proof-extension-ii/` receipts.
+Additive proof extension III promotes both Chopin Op. 10/5 editions (PID 926) with split witnesses: the 2/4 global and combined note voices validate 85 full bars (170q), while the `MIDIdynamik` control voice supplies 40 tempo directives matching all 41 publisher MIDI tempo events (max quarter error 0.0, max BPM error 0.0002).
+
+Combined result: **10/12 screening entries verified, 2/12 blocked** (Saint-Saëns Op. 94, Schubert D. 965), plus tracked Schubert D. 828 verified; **11 total verified proof entries**. Parent and extensions I/II/III registries and engines remain byte-identical. See `continuation/real_midi/meter_change_proofs_extension_iii/`, `continuation/coupled_midi/meter_change_extension3.py`, and release-packet `meter-change-proof-extension-iii/` receipts.
 
 ## Preserved negatives and bounded claims
 
@@ -38,7 +40,7 @@ Combined result: **8/12 screening entries verified, 4/12 blocked** (Chopin Op. 1
 - Conditioned multi-cut dwell still leaves Chopin seed 47 favoring the alias (`p=0.480`) under flat priors; metric prior over-smooths Chopin path-MAP to 0/3.
 - Geometric onset hazards remain biased; flat telescoping hazards are required.
 - Long-dwell base flat posterior near-tie is only resolved by externally trained `atk8` context; base flat remains a 0/3 negative.
-- Four of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`): Chopin Op. 10/5 ×2, Saint-Saëns Op. 94 and Schubert D. 965; see [the diagnostic attempt report](continuation-blockers.md). Additive proof extension I verifies tracked Schubert D. 828 and extension II verifies all four Chopin Op. 25/2 editions via the grace-aware MIDI clock model, leaving parent and extension I registries and engines unchanged.
+- Two of twelve LilyPond screening entries remain explicitly blocked (`still_unsupported_no_registered_proof`): Saint-Saëns Op. 94 and Schubert D. 965; see [the diagnostic attempt report](continuation-blockers.md). Additive proof extension I verifies tracked Schubert D. 828, extension II verifies all four Chopin Op. 25/2 editions via the grace-aware MIDI clock model, and extension III verifies both Chopin Op. 10/5 editions via split meter/tempo witnesses, leaving all prior registries and engines unchanged.
 - All evaluations use synthetic missingness on fixed public-domain excerpts with three seeds per work; seeds repeat a score and are not independent musical works. No recorded human performance data are used.
 
 ## Manuscript and verification
