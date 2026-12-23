@@ -31,7 +31,10 @@ def build() -> dict:
         for full, masked in zip(
             evaluation["performances"], masked_evaluation["performances"], strict=True
         ):
-            assert full["playback"] == masked["playback"]
+            if full["playback"] != masked["playback"]:
+                raise ValueError(
+                    "cue masking changed playback: the pilot requires them equal"
+                )
             size = full["voices"]
             control = generate_playback(controls, seed, size)
             episodes.append(
