@@ -1,0 +1,185 @@
+{
+  "schema": "gnn-domain-music/four-bar-ordered-clock-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "mozart-kv265-v5",
+      "title": "Ah vous dirai-je, Maman, K. 265, Variation V",
+      "composer": "Wolfgang Amadeus Mozart",
+      "edition": "Paris: Porro, plate 79. Guitar duet edition.",
+      "typesetter": "Jeffrey Olson",
+      "excerpt": [
+        0,
+        8064
+      ],
+      "file": "mozart-kv265-v5.mid",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2018/12/07-2238",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2238",
+      "midi_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV265/guitar-duo-varV/guitar-duo-varV.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "b58d0f6431939d337528b381b6a4fbc35622a0116eee717a378e8adade523c48",
+      "bytes": 1311,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV265/guitar-duo-varV/guitar-duo-varV-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/MozartWA/KV265/guitar-duo-varV/guitar-duo-varV.ly",
+      "score_source_file": "mozart-kv265-v5.ly",
+      "score_source_sha256": "9736d627fb2f80da290c7d8153c63ca734524faede9e2821fbc3d6a2633c1be0",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "numbered_bars",
+        "voice_start_line": 294,
+        "meter_source_line": 296,
+        "source_tempo_command_lines": [
+          297,
+          303,
+          308
+        ],
+        "source_line": 303,
+        "source_start_line": 297,
+        "source_end_line": 308,
+        "bar_check_lines": [
+          298,
+          302,
+          307
+        ],
+        "preroll_source_line": null,
+        "first_completed_bar_number": 1,
+        "rates_bpm": [
+          84,
+          92,
+          100
+        ],
+        "source_rates_bpm": [
+          84,
+          92,
+          100
+        ],
+        "dwell_quarters": [
+          8
+        ],
+        "bar_meter": [
+          2,
+          4
+        ],
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "four_bar_phase_quarters": 0.0
+      },
+      "change_ticks": {
+        "tempo": [
+          3072,
+          6144
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            1536,
+            6336
+          ]
+        ],
+        "29": [
+          [
+            3072,
+            7872
+          ]
+        ],
+        "47": [
+          [
+            1536,
+            7872
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d706",
+      "title": "Psalm 23, D. 706",
+      "composer": "Franz Schubert",
+      "edition": "Composer’s fair copy, Wienbibliothek im Rathaus",
+      "typesetter": "Ph. Raynaud",
+      "excerpt": [
+        126336,
+        132864
+      ],
+      "file": "schubert-d706.mid",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2007/12/29-1135",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1135",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D706/SchubertF-D706-Psalm23/SchubertF-D706-Psalm23.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "505bfe29cbcec5d6fe997da8eeadce72969f8b8b8e1b3451f7b97a00d5770e1d",
+      "bytes": 38493,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D706/SchubertF-D706-Psalm23/SchubertF-D706-Psalm23-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D706/SchubertF-D706-Psalm23/SchubertF-D706-Psalm23.ly",
+      "score_source_file": "schubert-d706.ly",
+      "score_source_sha256": "a9004a18183358386a732649d6b25f43763c53fa1647ded4b00f5e12632d1105",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "tuplet_spacers",
+        "voice_start_line": 2038,
+        "meter_source_line": 74,
+        "initial_rate_source_line": 2290,
+        "source_line": 2131,
+        "source_start_line": 2131,
+        "source_end_line": 2131,
+        "preroll_source_line": 2274,
+        "rates_bpm": [
+          68,
+          60,
+          50
+        ],
+        "source_rates_bpm": [
+          68,
+          60,
+          50
+        ],
+        "dwell_quarters": [
+          1
+        ],
+        "bar_meter": [
+          2,
+          2
+        ],
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 2.0,
+        "score_cycle_phase_quarters": 6.0,
+        "four_bar_phase_quarters": 6.0
+      },
+      "change_ticks": {
+        "tempo": [
+          131328,
+          131712
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            128256,
+            131904
+          ]
+        ],
+        "29": [
+          [
+            128064,
+            131904
+          ]
+        ],
+        "47": [
+          [
+            127872,
+            131904
+          ]
+        ]
+      }
+    }
+  ]
+}

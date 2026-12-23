@@ -1,0 +1,422 @@
+{
+  "schema": "gnn-domain-music/extended-onset-context-weights-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "folds": {
+    "old4_nonneg_loo": {
+      "folds": {
+        "bach-bwv651": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.17174862027595356,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.0,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.6599926465257798,
+          "converged": true
+        },
+        "chopin-op28-4": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.1680841169975713,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.0,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.6535624858684314,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.4717110426368935,
+            "bass": 0.1980745388639256,
+            "harmonic": 0.09757993581153825,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.0,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.406793385629501,
+          "converged": true
+        }
+      },
+      "external_all_fresh": {
+        "selected_feature": null,
+        "weight_value": null,
+        "weights": {
+          "attack": 0.2838786798405163,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.0,
+          "atk8": 0.0,
+          "atk16": 0.0,
+          "pc8": 0.0,
+          "pc16": 0.0,
+          "rest4": 0.0
+        },
+        "inner_candidates": null,
+        "training_masks": 9,
+        "objective": 0.61081737784722,
+        "converged": true
+      }
+    },
+    "nested_sparse_single_loo": {
+      "folds": {
+        "bach-bwv651": {
+          "selected_feature": "atk8",
+          "weight_value": 0.5196074802068521,
+          "weights": {
+            "attack": 0.0,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.5196074802068521,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": [
+            {
+              "feature": "act4",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5304565533148855
+            },
+            {
+              "feature": "atk8",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7401241021692607
+            },
+            {
+              "feature": "atk16",
+              "inner_exact": 3,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.4607367801463884
+            },
+            {
+              "feature": "pc8",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5062366592650656
+            },
+            {
+              "feature": "pc16",
+              "inner_exact": 3,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.3851077056272713
+            },
+            {
+              "feature": "rest4",
+              "inner_exact": 2,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.4606615089675139
+            }
+          ],
+          "training_masks": 6,
+          "objective": 0.43596901521136955,
+          "converged": true
+        },
+        "chopin-op28-4": {
+          "selected_feature": "atk8",
+          "weight_value": 0.5162579204177973,
+          "weights": {
+            "attack": 0.0,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.5162579204177973,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": [
+            {
+              "feature": "act4",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5325631897170754
+            },
+            {
+              "feature": "atk8",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7418479954509443
+            },
+            {
+              "feature": "atk16",
+              "inner_exact": 5,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5860370170023651
+            },
+            {
+              "feature": "pc8",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7418479954509443
+            },
+            {
+              "feature": "pc16",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7418479954509443
+            },
+            {
+              "feature": "rest4",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.4647750365547387
+            }
+          ],
+          "training_masks": 6,
+          "objective": 0.4318618640496807,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "selected_feature": "atk8",
+          "weight_value": 0.5237272086848292,
+          "weights": {
+            "attack": 0.0,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.0,
+            "atk8": 0.5237272086848292,
+            "atk16": 0.0,
+            "pc8": 0.0,
+            "pc16": 0.0,
+            "rest4": 0.0
+          },
+          "inner_candidates": [
+            {
+              "feature": "act4",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5265026412171919
+            },
+            {
+              "feature": "atk8",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7381227408426035
+            },
+            {
+              "feature": "atk16",
+              "inner_exact": 3,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.3787173254152125
+            },
+            {
+              "feature": "pc8",
+              "inner_exact": 4,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.5014412240012562
+            },
+            {
+              "feature": "pc16",
+              "inner_exact": 3,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.3787173254152125
+            },
+            {
+              "feature": "rest4",
+              "inner_exact": 6,
+              "inner_masks": 6,
+              "inner_mean_prob_true": 0.7381227408426035
+            }
+          ],
+          "training_masks": 6,
+          "objective": 0.44086337184958685,
+          "converged": true
+        }
+      },
+      "external_all_fresh": {
+        "selected_feature": "atk8",
+        "weight_value": 0.5198710121525015,
+        "weights": {
+          "attack": 0.0,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.0,
+          "atk8": 0.5198710121525015,
+          "atk16": 0.0,
+          "pc8": 0.0,
+          "pc16": 0.0,
+          "rest4": 0.0
+        },
+        "inner_candidates": [
+          {
+            "feature": "act4",
+            "inner_exact": 6,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.5298474634145578
+          },
+          {
+            "feature": "atk8",
+            "inner_exact": 9,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.7400446659147968
+          },
+          {
+            "feature": "atk16",
+            "inner_exact": 6,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.4476082710662141
+          },
+          {
+            "feature": "pc8",
+            "inner_exact": 7,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.5924379134503748
+          },
+          {
+            "feature": "pc16",
+            "inner_exact": 6,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.4232179745145875
+          },
+          {
+            "feature": "rest4",
+            "inner_exact": 7,
+            "inner_masks": 9,
+            "inner_mean_prob_true": 0.5299489289034051
+          }
+        ],
+        "training_masks": 9,
+        "objective": 0.43623967362318256,
+        "converged": true
+      }
+    },
+    "all10_nonneg_loo": {
+      "folds": {
+        "bach-bwv651": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.11176063904849716,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.046722575410782265,
+            "atk8": 0.4477986329199282,
+            "atk16": 0.0,
+            "pc8": 0.1878539333850765,
+            "pc16": 0.015161742449950987,
+            "rest4": 0.11058475250920635
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.387742121989546,
+          "converged": true
+        },
+        "chopin-op28-4": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.03172017218318467,
+            "bass": 0.0,
+            "harmonic": 0.0,
+            "phrase": 0.0,
+            "act4": 0.06485275042736302,
+            "atk8": 0.26370737470694383,
+            "atk16": 0.14745005658807855,
+            "pc8": 0.26370737470694383,
+            "pc16": 0.26370737470694383,
+            "rest4": 0.0674826027297598
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.2621210111649655,
+          "converged": true
+        },
+        "schumann-op48-5": {
+          "selected_feature": null,
+          "weight_value": null,
+          "weights": {
+            "attack": 0.26241057988911437,
+            "bass": 0.12750231263163123,
+            "harmonic": 0.07389866211235639,
+            "phrase": 0.022851981567742305,
+            "act4": 0.052808651734373505,
+            "atk8": 0.26241057988911437,
+            "atk16": 0.002447241208465847,
+            "pc8": 0.12436326206849169,
+            "pc16": 0.002447241208465847,
+            "rest4": 0.26241057988911437
+          },
+          "inner_candidates": null,
+          "training_masks": 6,
+          "objective": 0.26443875180715115,
+          "converged": true
+        }
+      },
+      "external_all_fresh": {
+        "selected_feature": null,
+        "weight_value": null,
+        "weights": {
+          "attack": 0.156453919547063,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.04310576705298743,
+          "atk8": 0.3894273922640414,
+          "atk16": 0.0015917495461501329,
+          "pc8": 0.2038326429550317,
+          "pc16": 0.08266166187031593,
+          "rest4": 0.15593840163014977
+        },
+        "inner_candidates": null,
+        "training_masks": 9,
+        "objective": 0.34681665468284706,
+        "converged": true
+      }
+    }
+  },
+  "feature_names": [
+    "attack",
+    "bass",
+    "harmonic",
+    "phrase",
+    "act4",
+    "atk8",
+    "atk16",
+    "pc8",
+    "pc16",
+    "rest4"
+  ]
+}

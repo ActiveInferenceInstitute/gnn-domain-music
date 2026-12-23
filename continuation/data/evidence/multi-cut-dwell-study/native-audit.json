@@ -1,0 +1,12 @@
+{
+  "frozen_inputs_verified": 5,
+  "parent_protocols_verified": true,
+  "truth_poisoned_packets_reproduced": 24,
+  "state_counts": {
+    "chopin-op28-4": 40,
+    "schumann-op48-5": 52
+  },
+  "true_dwell_in_candidate_grid": true,
+  "max_inhomogeneous_fb_error_reported": 7.771561172376096e-16,
+  "total_native_chains_reported": 24
+}

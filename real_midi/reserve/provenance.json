@@ -1,0 +1,84 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "appassionata-3",
+      "title": "Piano Sonata No. 23, Appassionata, Op. 57, III",
+      "file": "appassionata-3.mid",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf & Hartel, 1862–1865",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2007/03/12-937",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=937",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O57/LVB_Sonate_57_3/LVB_Sonate_57_3.mid",
+      "sha256": "cba2978986da83870f6d4a84406a9ed923adebf865f19931d629fde204c388d8",
+      "ppq": 384,
+      "bytes": 61865,
+      "excerpt": [
+        374784,
+        387072
+      ],
+      "change_ticks": {
+        "tempo": [
+          379392,
+          380160,
+          380928,
+          381696
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-d899-1",
+      "title": "Impromptu in C minor, D. 899 No. 1",
+      "file": "schubert-d899-1.mid",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2007/12/29-1192",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1192",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-1-Impromptu/SchubertF-D899-1-Impromptu.mid",
+      "sha256": "715b72203b928db3d3c7327b8cae16124ccdb1fccc4b6040dbda54de1b14b374",
+      "ppq": 384,
+      "bytes": 55205,
+      "excerpt": [
+        0,
+        12288
+      ],
+      "change_ticks": {
+        "tempo": [
+          1536,
+          2688
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "liszt-ballade2",
+      "title": "Ballade No. 2 in B minor",
+      "file": "liszt-ballade2.mid",
+      "composer": "Franz Liszt",
+      "edition": "Unknown (as listed by Mutopia)",
+      "typesetter": "Vassily Checkin",
+      "mutopia_id": "Mutopia-2014/02/23-236",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=236",
+      "midi_url": "https://www.mutopiaproject.org/ftp/LisztF/ballade/ballade.mid",
+      "sha256": "5b14d624934ffbd84a4dca7ced36fb1d23552a6a9dc48ee3d39755f0bedf1749",
+      "ppq": 384,
+      "bytes": 60306,
+      "excerpt": [
+        37056,
+        49344
+      ],
+      "change_ticks": {
+        "tempo": [],
+        "meter": [
+          41664
+        ]
+      }
+    }
+  ]
+}

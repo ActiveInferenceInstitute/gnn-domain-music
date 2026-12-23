@@ -1,0 +1,15 @@
+{
+  "frozen_inputs_verified": 5,
+  "parent_frozen_inputs_verified": 18,
+  "truth_poisoned_samples_reproduced": 33,
+  "folds_refit_verified": 18,
+  "max_refit_weight_delta": 0.0,
+  "total_native_chains_reported": 189,
+  "native_chain_counts": {
+    "onset": 105,
+    "exit": 84
+  },
+  "max_inhomogeneous_fb_error_reported": 7.771561172376096e-16,
+  "max_conditional_logit_vs_native_error_reported": 3.3306690738754696e-16,
+  "historical_fresh_separation": true
+}

@@ -1,0 +1,195 @@
+{
+  "freeze": {
+    "path": "extended-onset-context-protocol.json",
+    "sha256": "f7387b7fc0ae45078f56e17a0e2b683c0b1ba913fefaa4c444272e0d96699586",
+    "inputs": {
+      "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+      "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+      "coupled_midi/long-dwell-protocol.json": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086",
+      "coupled_midi/extended-exit-cues-protocol.json": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842",
+      "coupled_midi/extended_onset_context_benchmark.py": "b002f90b6130fe35d1f8b1fe9fe5cf9a4700f125ada64e935857f4d2e3645d3e",
+      "coupled_midi/extended_onset_context.py": "325dbdb60d2661acf1181fa2bad87845f55b0eca556cd0fb63f196a53d802557",
+      "coupled_midi/extended_exit_cues.py": "0aa974361171e4498b09cac5e49f7c29f153af8be8685110a8e0374db8833719",
+      "coupled_midi/models/extended_onset_context.gnn.md": "7a613b12688c1a593bfad1b9922b3910a3dc2dcf889fbd70ad93077bb34150a2"
+    }
+  },
+  "prior_works": {
+    "bach-bwv651": {
+      "cohort": "fresh",
+      "masks": 3
+    },
+    "bach-bwv847": {
+      "cohort": "fresh",
+      "masks": 3
+    },
+    "chopin-op28-4": {
+      "cohort": "fresh",
+      "masks": 3
+    },
+    "chopin-op28-4-return": {
+      "cohort": "fresh",
+      "masks": 3
+    },
+    "schubert-d328": {
+      "cohort": "historical_extended_comparator",
+      "masks": 3
+    },
+    "schumann-op25-24": {
+      "cohort": "historical_extended_comparator",
+      "masks": 3
+    },
+    "schumann-op48-5": {
+      "cohort": "fresh",
+      "masks": 3
+    }
+  },
+  "fresh_informative_works": [
+    "bach-bwv651",
+    "chopin-op28-4",
+    "schumann-op48-5"
+  ],
+  "nested_folds": {
+    "bach-bwv651": {
+      "selected_feature": "atk8",
+      "weight": 0.5196074802068521,
+      "inner_candidates": [
+        {
+          "feature": "act4",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5304565533148855
+        },
+        {
+          "feature": "atk8",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7401241021692607
+        },
+        {
+          "feature": "atk16",
+          "inner_exact": 3,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.4607367801463884
+        },
+        {
+          "feature": "pc8",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5062366592650656
+        },
+        {
+          "feature": "pc16",
+          "inner_exact": 3,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.3851077056272713
+        },
+        {
+          "feature": "rest4",
+          "inner_exact": 2,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.4606615089675139
+        }
+      ]
+    },
+    "chopin-op28-4": {
+      "selected_feature": "atk8",
+      "weight": 0.5162579204177973,
+      "inner_candidates": [
+        {
+          "feature": "act4",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5325631897170754
+        },
+        {
+          "feature": "atk8",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7418479954509443
+        },
+        {
+          "feature": "atk16",
+          "inner_exact": 5,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5860370170023651
+        },
+        {
+          "feature": "pc8",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7418479954509443
+        },
+        {
+          "feature": "pc16",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7418479954509443
+        },
+        {
+          "feature": "rest4",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.4647750365547387
+        }
+      ]
+    },
+    "schumann-op48-5": {
+      "selected_feature": "atk8",
+      "weight": 0.5237272086848292,
+      "inner_candidates": [
+        {
+          "feature": "act4",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5265026412171919
+        },
+        {
+          "feature": "atk8",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7381227408426035
+        },
+        {
+          "feature": "atk16",
+          "inner_exact": 3,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.3787173254152125
+        },
+        {
+          "feature": "pc8",
+          "inner_exact": 4,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.5014412240012562
+        },
+        {
+          "feature": "pc16",
+          "inner_exact": 3,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.3787173254152125
+        },
+        {
+          "feature": "rest4",
+          "inner_exact": 6,
+          "inner_masks": 6,
+          "inner_mean_prob_true": 0.7381227408426035
+        }
+      ]
+    }
+  },
+  "nested_external": {
+    "selected_feature": "atk8",
+    "weight": 0.5198710121525015
+  },
+  "long_dwell_works": [
+    "grieg-op65-6",
+    "naujalis-op7-popule"
+  ],
+  "candidate_features": [
+    "act4",
+    "atk8",
+    "atk16",
+    "pc8",
+    "pc16",
+    "rest4"
+  ]
+}

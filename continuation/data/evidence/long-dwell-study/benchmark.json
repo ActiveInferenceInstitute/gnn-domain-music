@@ -1,0 +1,722 @@
+{
+  "schema": "gnn-domain-music/long-dwell-benchmark-v1",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "holdout": true,
+  "freeze": {
+    "path": "long-dwell-protocol.json",
+    "sha256": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086",
+    "inputs": {
+      "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+      "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+      "coupled_midi/multi-cut-protocol.json": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f",
+      "real_midi/meter_change_proofs/registry.json": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+      "coupled_midi/meter_change_proofs.py": "3767229a3b6d02b510970e6e5c93050804d02a01d0ad68c6cd23c992b2d45ecb",
+      "coupled_midi/meter_change_source.py": "6f5e931083d0c6b9412f48add851fa014379eb45a3c358a04f653ad6b9e54e04",
+      "coupled_midi/long_dwell_benchmark.py": "74574efbfc9664e6e348f6a2503cec3c2335b01579c019f8ae5f93d0659bca1f",
+      "coupled_midi/long_dwell.py": "d2a063908e6202507677c844b2889195184bc11396e77b516adc7ac17a142581",
+      "coupled_midi/long_dwell_source.py": "f65acd0891e0184c5cf7be8ed7f565f807e1dad8a87612def3c10e03252bd722",
+      "coupled_midi/models/long_dwell_compressed.gnn.md": "04b704e6d624cb6c88da6c4eb601973bd6326f139ad6124c7735c283f483a1a3",
+      "real_midi/long_dwell_challenge/provenance.json": "73b966c10f47dd9ef395323830a651bc4f75a55a8ee6e7378a78ecba8d7fa6b4",
+      "real_midi/long_dwell_challenge/README.md": "6af9126ed896c635c16b08ec081280d5c8e9e6404b869966fa696f90e9416907",
+      "real_midi/long_dwell_challenge/grieg-op65-6.ly": "48f9c58dbca9c43903dfbb0da7cf743d603d5373f21fb8e43d4b9982642cf5b3",
+      "real_midi/long_dwell_challenge/grieg-op65-6.mid": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+      "real_midi/long_dwell_challenge/naujalis-op7-popule.ly": "69e00422ef903cb3c2b1bbb114141b32ab55c2a05626d718068696d275f50848",
+      "real_midi/long_dwell_challenge/naujalis-op7-popule.mid": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd"
+    }
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "total_native_chains": 12,
+  "max_inhomogeneous_fb_error": 1.4432899320127035e-15,
+  "model": {
+    "attack_gain": 0.18,
+    "max_support_onsets": 8,
+    "compression": "duration_run_length_sparse_hazard",
+    "entry_state_index": 0,
+    "sha256": "04b704e6d624cb6c88da6c4eb601973bd6326f139ad6124c7735c283f483a1a3"
+  },
+  "corpus": {
+    "schema": "gnn-domain-music/long-dwell-challenge-v1",
+    "source": "Mutopia Project",
+    "license": "CC0-1.0 / Public Domain",
+    "works": [
+      {
+        "id": "grieg-op65-6",
+        "title": "Wedding-day at Troldhaugen, Op. 65 No. 6",
+        "composer": "Edvard Grieg",
+        "edition": "Mutopia Project typeset (CC0-1.0).",
+        "typesetter": "David Whipple",
+        "edition_family": "grieg-meter-change-long-dwell",
+        "study_role": "long_dwell_164q_meter_change_compressed",
+        "excerpt": [
+          76800,
+          155136
+        ],
+        "file": "grieg-op65-6.mid",
+        "license": "CC0-1.0",
+        "mutopia_id": "Mutopia-2006/06/17-781",
+        "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=781",
+        "midi_url": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.mid",
+        "midi_media_type": "audio/midi",
+        "sha256": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+        "bytes": 34809,
+        "ppq": 384,
+        "source_score_url": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.ly",
+        "score_source_file": "grieg-op65-6.ly",
+        "score_source_sha256": "48f9c58dbca9c43903dfbb0da7cf743d603d5373f21fb8e43d4b9982642cf5b3",
+        "score_source_media_type": "text/plain",
+        "sequence_cue": {
+          "source_proof": "meter_change_linear_repeat_unfold",
+          "proof_work_id": "grieg-op65-6",
+          "bar_meter": [
+            2,
+            4
+          ],
+          "rates_bpm": [
+            120,
+            90,
+            120
+          ],
+          "source_rates_bpm": [
+            120,
+            90,
+            120
+          ],
+          "dwell_quarters": [
+            164.0
+          ],
+          "elapsed_quarters": 224,
+          "phase_quarters": 0.0,
+          "bar_phase_quarters": 0.0,
+          "score_cycle_phase_quarters": 0.0,
+          "four_bar_phase_quarters": 0.0,
+          "eight_bar_phase_quarters": 0.0,
+          "sixteen_bar_phase_quarters": 0.0,
+          "pickup_quarters": 0.0
+        },
+        "change_ticks": {
+          "tempo": [
+            86016,
+            148992
+          ],
+          "meter": []
+        },
+        "tempo_windows": {
+          "11": [
+            [
+              79680,
+              149760
+            ]
+          ],
+          "29": [
+            [
+              79296,
+              149952
+            ]
+          ],
+          "47": [
+            [
+              78912,
+              150144
+            ]
+          ]
+        }
+      },
+      {
+        "id": "naujalis-op7-popule",
+        "title": "Popule Meus, Op. 7 No. 2",
+        "composer": "Juozas Naujalis",
+        "edition": "Mutopia Project typeset (CC0-1.0).",
+        "typesetter": "Daniel Johnson",
+        "edition_family": "naujalis-meter-change-long-dwell",
+        "study_role": "long_dwell_140q_multi_meter_compressed",
+        "excerpt": [
+          38400,
+          119040
+        ],
+        "file": "naujalis-op7-popule.mid",
+        "license": "CC0-1.0",
+        "mutopia_id": "Mutopia-2007/04/30-970",
+        "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=970",
+        "midi_url": "https://www.mutopiaproject.org/ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.mid",
+        "midi_media_type": "audio/midi",
+        "sha256": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd",
+        "bytes": 13900,
+        "ppq": 384,
+        "source_score_url": "https://www.mutopiaproject.org/ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.ly",
+        "score_source_file": "naujalis-op7-popule.ly",
+        "score_source_sha256": "69e00422ef903cb3c2b1bbb114141b32ab55c2a05626d718068696d275f50848",
+        "score_source_media_type": "text/plain",
+        "sequence_cue": {
+          "source_proof": "meter_change_partial_make_moment",
+          "proof_work_id": "naujalis-op7-popule",
+          "bar_meter": [
+            4,
+            4
+          ],
+          "rates_bpm": [
+            70,
+            100,
+            70
+          ],
+          "source_rates_bpm": [
+            70,
+            100,
+            70
+          ],
+          "dwell_quarters": [
+            140.0
+          ],
+          "elapsed_quarters": 152,
+          "phase_quarters": 0.0,
+          "bar_phase_quarters": 0.0,
+          "score_cycle_phase_quarters": 0.0,
+          "four_bar_phase_quarters": 8.0,
+          "eight_bar_phase_quarters": 24.0,
+          "sixteen_bar_phase_quarters": 24.0,
+          "pickup_quarters": 2.0
+        },
+        "change_ticks": {
+          "tempo": [
+            58368,
+            112128
+          ],
+          "meter": []
+        },
+        "tempo_windows": {
+          "11": [
+            [
+              45312,
+              117120
+            ]
+          ],
+          "29": [
+            [
+              44928,
+              117312
+            ]
+          ],
+          "47": [
+            [
+              44544,
+              118272
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "summary": {
+    "flat_compressed": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.4982880420827682,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_entropy_bits": 0.999989538242212,
+        "state_count": 5,
+        "expanded_state_count": 660,
+        "compression_ratio": 132.0,
+        "n_pulses": 408,
+        "support_ticks": [
+          3072,
+          9216
+        ]
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.49770820132396076,
+        "mean_abs_cut_error_quarters": 32.0,
+        "mean_entropy_bits": 0.9999802300418499,
+        "state_count": 5,
+        "expanded_state_count": 564,
+        "compression_ratio": 112.8,
+        "n_pulses": 420,
+        "support_ticks": [
+          7680,
+          19968
+        ]
+      }
+    },
+    "geom_compressed": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.007898325015475187,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_entropy_bits": 0.06651347056574937,
+        "state_count": 5,
+        "expanded_state_count": 660,
+        "compression_ratio": 132.0,
+        "n_pulses": 408,
+        "support_ticks": [
+          3072,
+          9216
+        ]
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 6.366452085459168e-05,
+        "mean_abs_cut_error_quarters": 32.0,
+        "mean_entropy_bits": 0.000979273749367222,
+        "state_count": 5,
+        "expanded_state_count": 564,
+        "compression_ratio": 112.8,
+        "n_pulses": 420,
+        "support_ticks": [
+          7680,
+          19968
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "work": "grieg-op65-6",
+      "seed": 11,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.49887751337979797,
+      "prob_by_onset_tick": {
+        "3072": 0.5011224866202021,
+        "9216": 0.49887751337979797
+      },
+      "top_mode_mass": 0.5011224866202021,
+      "entropy_bits": 0.9999963644740792,
+      "native_max_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "grieg-op65-6",
+      "seed": 11,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.007916780093190669,
+      "prob_by_onset_tick": {
+        "3072": 0.9920832199068093,
+        "9216": 0.007916780093190669
+      },
+      "top_mode_mass": 0.9920832199068093,
+      "entropy_bits": 0.06664218551057678,
+      "native_max_error": 1.3877787807814457e-15
+    },
+    {
+      "work": "grieg-op65-6",
+      "seed": 29,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.4971090994887087,
+      "prob_by_onset_tick": {
+        "3072": 0.5028909005112914,
+        "9216": 0.4971090994887087
+      },
+      "top_mode_mass": 0.5028909005112914,
+      "entropy_bits": 0.9999758857784775,
+      "native_max_error": 1.6653345369377348e-16
+    },
+    {
+      "work": "grieg-op65-6",
+      "seed": 29,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.00786141486004422,
+      "prob_by_onset_tick": {
+        "3072": 0.9921385851399557,
+        "9216": 0.00786141486004422
+      },
+      "top_mode_mass": 0.9921385851399557,
+      "entropy_bits": 0.06625604067609456,
+      "native_max_error": 8.881784197001252e-16
+    },
+    {
+      "work": "grieg-op65-6",
+      "seed": 47,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.49887751337979797,
+      "prob_by_onset_tick": {
+        "3072": 0.5011224866202021,
+        "9216": 0.49887751337979797
+      },
+      "top_mode_mass": 0.5011224866202021,
+      "entropy_bits": 0.9999963644740792,
+      "native_max_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "grieg-op65-6",
+      "seed": 47,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0,
+      "n_pulses": 408,
+      "support_ticks": [
+        3072,
+        9216
+      ],
+      "cut_ticks": [
+        3072,
+        66048
+      ],
+      "cut_errors_ticks": [
+        -6144,
+        -6144
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.00791678009319067,
+      "prob_by_onset_tick": {
+        "3072": 0.9920832199068093,
+        "9216": 0.00791678009319067
+      },
+      "top_mode_mass": 0.9920832199068093,
+      "entropy_bits": 0.06664218551057678,
+      "native_max_error": 1.3322676295501878e-15
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 11,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.4963189487369999,
+      "prob_by_onset_tick": {
+        "7680": 0.5036810512630001,
+        "19968": 0.4963189487369999
+      },
+      "top_mode_mass": 0.5036810512630001,
+      "entropy_bits": 0.9999609022118601,
+      "native_max_error": 1.6653345369377348e-16
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 11,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 6.331092030551973e-05,
+      "prob_by_onset_tick": {
+        "7680": 0.9999366890796945,
+        "19968": 6.331092030551973e-05
+      },
+      "top_mode_mass": 0.9999366890796945,
+      "entropy_bits": 0.0009743446474657773,
+      "native_max_error": 1.2212453270876722e-15
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 29,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.49937828309519366,
+      "prob_by_onset_tick": {
+        "7680": 0.5006217169048064,
+        "19968": 0.49937828309519366
+      },
+      "top_mode_mass": 0.5006217169048064,
+      "entropy_bits": 0.9999988847043739,
+      "native_max_error": 1.6653345369377348e-16
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 29,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 6.40904042858484e-05,
+      "prob_by_onset_tick": {
+        "7680": 0.9999359095957141,
+        "19968": 6.40904042858484e-05
+      },
+      "top_mode_mass": 0.9999359095957141,
+      "entropy_bits": 0.0009852092894308234,
+      "native_max_error": 1.27675647831893e-15
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 47,
+      "arm": "flat_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "flat",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 0.4974273721396887,
+      "prob_by_onset_tick": {
+        "7680": 0.5025726278603114,
+        "19968": 0.4974273721396887
+      },
+      "top_mode_mass": 0.5025726278603114,
+      "entropy_bits": 0.9999809032093158,
+      "native_max_error": 2.220446049250313e-16
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "seed": 47,
+      "arm": "geom_compressed",
+      "level": "long_dwell_compressed",
+      "onset_prior_mode": "geometric",
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8,
+      "n_pulses": 420,
+      "support_ticks": [
+        7680,
+        19968
+      ],
+      "cut_ticks": [
+        7680,
+        61440
+      ],
+      "cut_errors_ticks": [
+        -12288,
+        -12288
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -32.0
+      ],
+      "exact": false,
+      "prob_true_onset": 6.35922379724069e-05,
+      "prob_by_onset_tick": {
+        "7680": 0.9999364077620276,
+        "19968": 6.35922379724069e-05
+      },
+      "top_mode_mass": 0.9999364077620276,
+      "entropy_bits": 0.000978267311205065,
+      "native_max_error": 1.4432899320127035e-15
+    }
+  ],
+  "protocol": {
+    "primary": "flat telescoping onset hazard with duration-run-length sparse hazard compression on verified fixed published dwells",
+    "baseline": "geometric onset hazard over the same compressed states (survival-bias negative control)",
+    "states": "1 + |S| * (len(rates)-1) run-length segment states; independent of dwell pulse count",
+    "dwell_threshold": "enrolled works have 164q (328 pulses at steps=2) and 140q (280 pulses) middle dwells, both >32 pulses",
+    "proof_binding": "every cue must pass its meter-change-aware LilyPond proof and source SHA-256 comparison before inference"
+  }
+}

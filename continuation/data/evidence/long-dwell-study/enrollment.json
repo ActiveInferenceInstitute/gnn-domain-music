@@ -1,0 +1,159 @@
+{
+  "schema": "gnn-domain-music/long-dwell-enrollment-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "Meter-change-proof-bound source cues, mask windows and compressed state counts verified before native inference.",
+  "works": [
+    {
+      "work": "grieg-op65-6",
+      "cases": [
+        {
+          "seed": 11,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            3072,
+            9216
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            2880,
+            72960
+          ],
+          "dwell_pulses": [
+            328
+          ],
+          "expanded_state_count": 660,
+          "compressed_state_count": 5,
+          "compression_ratio": 132.0,
+          "reference_cuts": [
+            9216,
+            72192
+          ]
+        },
+        {
+          "seed": 29,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            3072,
+            9216
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            2496,
+            73152
+          ],
+          "dwell_pulses": [
+            328
+          ],
+          "expanded_state_count": 660,
+          "compressed_state_count": 5,
+          "compression_ratio": 132.0,
+          "reference_cuts": [
+            9216,
+            72192
+          ]
+        },
+        {
+          "seed": 47,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            3072,
+            9216
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            2112,
+            73344
+          ],
+          "dwell_pulses": [
+            328
+          ],
+          "expanded_state_count": 660,
+          "compressed_state_count": 5,
+          "compression_ratio": 132.0,
+          "reference_cuts": [
+            9216,
+            72192
+          ]
+        }
+      ]
+    },
+    {
+      "work": "naujalis-op7-popule",
+      "cases": [
+        {
+          "seed": 11,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            7680,
+            19968
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            6912,
+            78720
+          ],
+          "dwell_pulses": [
+            280
+          ],
+          "expanded_state_count": 564,
+          "compressed_state_count": 5,
+          "compression_ratio": 112.8,
+          "reference_cuts": [
+            19968,
+            73728
+          ]
+        },
+        {
+          "seed": 29,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            7680,
+            19968
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            6528,
+            78912
+          ],
+          "dwell_pulses": [
+            280
+          ],
+          "expanded_state_count": 564,
+          "compressed_state_count": 5,
+          "compression_ratio": 112.8,
+          "reference_cuts": [
+            19968,
+            73728
+          ]
+        },
+        {
+          "seed": 47,
+          "steps_per_quarter": 2,
+          "support_ticks": [
+            7680,
+            19968
+          ],
+          "candidate_count": 2,
+          "gap_ticks": [
+            6144,
+            79872
+          ],
+          "dwell_pulses": [
+            280
+          ],
+          "expanded_state_count": 564,
+          "compressed_state_count": 5,
+          "compression_ratio": 112.8,
+          "reference_cuts": [
+            19968,
+            73728
+          ]
+        }
+      ]
+    }
+  ]
+}

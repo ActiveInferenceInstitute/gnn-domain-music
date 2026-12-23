@@ -1,0 +1,75 @@
+{
+  "schema": "tempo-return-timing-development-v1",
+  "works": [
+    {
+      "id": "schubert-d259",
+      "file": "schubert-d259.mid",
+      "title": "An den Mond, D. 259",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1580",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1580",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "bf347550fa7e0b866d668b10a8cac949acd98c60192800592a744137499df591",
+      "bytes": 6191,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.ly",
+      "score_source_file": "schubert-d259.ly",
+      "score_source_sha256": "570905fd56e46d904bc4cce832d2de89b0678555a36387a6839e021c09b6d541",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_voice": "dynMidiPiano",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFIN",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        28032,
+        32640
+      ],
+      "change_ticks": {
+        "tempo": [
+          30720,
+          31104
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            30720,
+            31296
+          ]
+        ],
+        "29": [
+          [
+            30528,
+            31296
+          ]
+        ],
+        "47": [
+          [
+            30720,
+            31488
+          ]
+        ]
+      },
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            60,
+            36,
+            60
+          ],
+          "duration_quarters": 1,
+          "source_line": 352
+        }
+      ]
+    }
+  ]
+}

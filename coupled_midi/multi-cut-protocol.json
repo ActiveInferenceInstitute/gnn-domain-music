@@ -1,0 +1,19 @@
+{
+  "schema": "gnn-domain-music/multi-cut-protocol-v1",
+  "parent_protocol": {
+    "path": "coupled_midi/flat-prior-protocol.json",
+    "sha256": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237"
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "sha256": {
+    "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+    "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+    "coupled_midi/multi_cut_dwell_benchmark.py": "1bc27a6c62694053eb32de453a88ed9352c6f673fa461d990656ee2f44c08d1d",
+    "coupled_midi/multi_cut_dwell.py": "e487c8e65ab3fea110b08535a21973a7273e1dee88f43ec86f43d3b1d442a1f7",
+    "coupled_midi/models/multi_cut_dwell.gnn.md": "2c3d089b88bea369c987af6c74637ff8a3238f7981a313e3066e2a9e1811fe7c"
+  }
+}

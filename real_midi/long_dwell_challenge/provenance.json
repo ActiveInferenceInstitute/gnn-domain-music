@@ -1,0 +1,171 @@
+{
+  "schema": "gnn-domain-music/long-dwell-challenge-v1",
+  "source": "Mutopia Project",
+  "license": "CC0-1.0 / Public Domain",
+  "works": [
+    {
+      "id": "grieg-op65-6",
+      "title": "Wedding-day at Troldhaugen, Op. 65 No. 6",
+      "composer": "Edvard Grieg",
+      "edition": "Mutopia Project typeset (CC0-1.0).",
+      "typesetter": "David Whipple",
+      "edition_family": "grieg-meter-change-long-dwell",
+      "study_role": "long_dwell_164q_meter_change_compressed",
+      "excerpt": [
+        76800,
+        155136
+      ],
+      "file": "grieg-op65-6.mid",
+      "license": "CC0-1.0",
+      "mutopia_id": "Mutopia-2006/06/17-781",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=781",
+      "midi_url": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "668205876de4597aa3647f0f85bf40f056205512dcb265ca3f549f408e952225",
+      "bytes": 34809,
+      "ppq": 384,
+      "source_score_url": "https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/troldhaugen.ly",
+      "score_source_file": "grieg-op65-6.ly",
+      "score_source_sha256": "48f9c58dbca9c43903dfbb0da7cf743d603d5373f21fb8e43d4b9982642cf5b3",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "meter_change_linear_repeat_unfold",
+        "proof_work_id": "grieg-op65-6",
+        "bar_meter": [
+          2,
+          4
+        ],
+        "rates_bpm": [
+          120,
+          90,
+          120
+        ],
+        "source_rates_bpm": [
+          120,
+          90,
+          120
+        ],
+        "dwell_quarters": [
+          164.0
+        ],
+        "elapsed_quarters": 224,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "four_bar_phase_quarters": 0.0,
+        "eight_bar_phase_quarters": 0.0,
+        "sixteen_bar_phase_quarters": 0.0,
+        "pickup_quarters": 0.0
+      },
+      "change_ticks": {
+        "tempo": [
+          86016,
+          148992
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            79680,
+            149760
+          ]
+        ],
+        "29": [
+          [
+            79296,
+            149952
+          ]
+        ],
+        "47": [
+          [
+            78912,
+            150144
+          ]
+        ]
+      }
+    },
+    {
+      "id": "naujalis-op7-popule",
+      "title": "Popule Meus, Op. 7 No. 2",
+      "composer": "Juozas Naujalis",
+      "edition": "Mutopia Project typeset (CC0-1.0).",
+      "typesetter": "Daniel Johnson",
+      "edition_family": "naujalis-meter-change-long-dwell",
+      "study_role": "long_dwell_140q_multi_meter_compressed",
+      "excerpt": [
+        38400,
+        119040
+      ],
+      "file": "naujalis-op7-popule.mid",
+      "license": "CC0-1.0",
+      "mutopia_id": "Mutopia-2007/04/30-970",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=970",
+      "midi_url": "https://www.mutopiaproject.org/ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "e01fb54644ff2f8d85ade455d59ac54ab96ac77890098dfc438f80e6891623fd",
+      "bytes": 13900,
+      "ppq": 384,
+      "source_score_url": "https://www.mutopiaproject.org/ftp/NaujalisJ/O7/naujalis-popule-meus/naujalis-popule-meus.ly",
+      "score_source_file": "naujalis-op7-popule.ly",
+      "score_source_sha256": "69e00422ef903cb3c2b1bbb114141b32ab55c2a05626d718068696d275f50848",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "meter_change_partial_make_moment",
+        "proof_work_id": "naujalis-op7-popule",
+        "bar_meter": [
+          4,
+          4
+        ],
+        "rates_bpm": [
+          70,
+          100,
+          70
+        ],
+        "source_rates_bpm": [
+          70,
+          100,
+          70
+        ],
+        "dwell_quarters": [
+          140.0
+        ],
+        "elapsed_quarters": 152,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "four_bar_phase_quarters": 8.0,
+        "eight_bar_phase_quarters": 24.0,
+        "sixteen_bar_phase_quarters": 24.0,
+        "pickup_quarters": 2.0
+      },
+      "change_ticks": {
+        "tempo": [
+          58368,
+          112128
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            45312,
+            117120
+          ]
+        ],
+        "29": [
+          [
+            44928,
+            117312
+          ]
+        ],
+        "47": [
+          [
+            44544,
+            118272
+          ]
+        ]
+      }
+    }
+  ]
+}

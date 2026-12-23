@@ -1,0 +1,302 @@
+{
+  "schema": "gnn-domain-music/tempo-return-timing-enrollment-v1",
+  "status": "Prospective publisher score and cue geometry only. No inference or scoring.",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "works": [
+    {
+      "work": "schubert-d493",
+      "score_quarter_bpm": [
+        63,
+        42,
+        63
+      ],
+      "source_order": [
+        63.0,
+        42.0,
+        63.0,
+        90.0,
+        120.0,
+        63.0,
+        20.0
+      ],
+      "design": "reversible-positive",
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            63,
+            42,
+            63
+          ],
+          "duration_quarters": 1.5,
+          "source_line": 730,
+          "source_end_line": 730,
+          "source_text": "s2 \\TEMPOA s4. \\TEMPOBASE s8"
+        }
+      ],
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            34560,
+            34752,
+            34944,
+            35136
+          ],
+          "left_pulses": [
+            34176,
+            34368
+          ],
+          "right_pulse": 35328,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            34368,
+            34560,
+            34752,
+            34944,
+            35136
+          ],
+          "left_pulses": [
+            33984,
+            34176
+          ],
+          "right_pulse": 35328,
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            34560,
+            34752,
+            34944,
+            35136,
+            35328
+          ],
+          "left_pulses": [
+            34176,
+            34368
+          ],
+          "right_pulse": 35520,
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d983b",
+      "score_quarter_bpm": [
+        110,
+        90,
+        110
+      ],
+      "source_order": [
+        110.0,
+        110.0,
+        90.0,
+        110.0,
+        20.0
+      ],
+      "design": "reversible-positive",
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            110,
+            90,
+            110
+          ],
+          "duration_quarters": 3.0,
+          "source_line": 232,
+          "source_end_line": 233,
+          "source_text": "\\TEMPOFERMATA s2 s4\\ppppp\n\\TEMPOBASE s2.\\ff"
+        }
+      ],
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            5760,
+            5952,
+            6144,
+            6336,
+            6528,
+            6720,
+            6912
+          ],
+          "left_pulses": [
+            5376,
+            5568
+          ],
+          "right_pulse": 7104,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            5568,
+            5760,
+            5952,
+            6144,
+            6336,
+            6528,
+            6720,
+            6912
+          ],
+          "left_pulses": [
+            5184,
+            5376
+          ],
+          "right_pulse": 7104,
+          "meter": [
+            6,
+            8
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            5760,
+            5952,
+            6144,
+            6336,
+            6528,
+            6720,
+            6912,
+            7104
+          ],
+          "left_pulses": [
+            5376,
+            5568
+          ],
+          "right_pulse": 7296,
+          "meter": [
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d777",
+      "score_quarter_bpm": [
+        120,
+        100,
+        120
+      ],
+      "source_order": [
+        120.0,
+        100.0,
+        120.0
+      ],
+      "design": "reversible-positive",
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            120,
+            100,
+            120
+          ],
+          "duration_quarters": 5.0,
+          "source_line": 817,
+          "source_end_line": 820,
+          "source_text": "\\TEMPORALENTI s2\ns2\n%--- 31\ns4 \\TEMPOBASE s4\\mf"
+        }
+      ],
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            22464,
+            22656,
+            22848,
+            23040,
+            23232,
+            23424,
+            23616,
+            23808,
+            24000,
+            24192,
+            24384
+          ],
+          "left_pulses": [
+            22080,
+            22272
+          ],
+          "right_pulse": 24576,
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            22272,
+            22464,
+            22656,
+            22848,
+            23040,
+            23232,
+            23424,
+            23616,
+            23808,
+            24000,
+            24192,
+            24384
+          ],
+          "left_pulses": [
+            21888,
+            22080
+          ],
+          "right_pulse": 24576,
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            22464,
+            22656,
+            22848,
+            23040,
+            23232,
+            23424,
+            23616,
+            23808,
+            24000,
+            24192,
+            24384,
+            24576
+          ],
+          "left_pulses": [
+            22080,
+            22272
+          ],
+          "right_pulse": 24768,
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

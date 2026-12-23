@@ -1,0 +1,125 @@
+{
+  "freeze": {
+    "path": "extended-exit-cues-protocol.json",
+    "sha256": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842",
+    "inputs": {
+      "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+      "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+      "coupled_midi/extended_exit_cues_benchmark.py": "6fe259c1633a81367e11c05cedc926a91a112e007db9270f0b883ea03051461c",
+      "coupled_midi/extended_exit_cues.py": "0aa974361171e4498b09cac5e49f7c29f153af8be8685110a8e0374db8833719",
+      "coupled_midi/models/extended_exit_cues.gnn.md": "8132ed1c20c9a4689646518d9b96a2068ee2eca7ab7ccdb31ecf81127321f415"
+    }
+  },
+  "works": {
+    "bach-bwv651": [
+      {
+        "seed": 11,
+        "support_frames": [
+          7,
+          71
+        ],
+        "state_count": 24,
+        "exit_candidates": 65
+      },
+      {
+        "seed": 29,
+        "support_frames": [
+          7,
+          71
+        ],
+        "state_count": 24,
+        "exit_candidates": 66
+      },
+      {
+        "seed": 47,
+        "support_frames": [
+          7,
+          71
+        ],
+        "state_count": 24,
+        "exit_candidates": 67
+      }
+    ],
+    "bach-bwv847": [
+      {
+        "seed": 11,
+        "support_frames": [
+          44
+        ],
+        "state_count": 60,
+        "exit_candidates": 38
+      },
+      {
+        "seed": 29,
+        "support_frames": [
+          44
+        ],
+        "state_count": 60,
+        "exit_candidates": 40
+      },
+      {
+        "seed": 47,
+        "support_frames": [
+          44
+        ],
+        "state_count": 60,
+        "exit_candidates": 42
+      }
+    ],
+    "chopin-op28-4-return": [
+      {
+        "seed": 11,
+        "support_frames": [
+          4
+        ],
+        "state_count": 44,
+        "exit_candidates": 6
+      },
+      {
+        "seed": 29,
+        "support_frames": [
+          4
+        ],
+        "state_count": 44,
+        "exit_candidates": 7
+      },
+      {
+        "seed": 47,
+        "support_frames": [
+          4
+        ],
+        "state_count": 44,
+        "exit_candidates": 8
+      }
+    ],
+    "schumann-op48-5": [
+      {
+        "seed": 11,
+        "support_frames": [
+          15,
+          79
+        ],
+        "state_count": 44,
+        "exit_candidates": 74
+      },
+      {
+        "seed": 29,
+        "support_frames": [
+          15,
+          79
+        ],
+        "state_count": 44,
+        "exit_candidates": 76
+      },
+      {
+        "seed": 47,
+        "support_frames": [
+          15,
+          79
+        ],
+        "state_count": 44,
+        "exit_candidates": 78
+      }
+    ]
+  }
+}

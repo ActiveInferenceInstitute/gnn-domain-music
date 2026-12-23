@@ -1,0 +1,173 @@
+{
+  "schema": "gnn-domain-music/score-cycle-ordered-clock-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d296",
+      "file": "schubert-d296.mid",
+      "title": "An den Mond, D. 296",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1581",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1581",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D296/SchubertF-D296-AnDenMond/SchubertF-D296-AnDenMond.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "39189569051e43c5e8170a680183c48bfbaee211452edb98edebfb03c5dabfe6",
+      "bytes": 13449,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D296/SchubertF-D296-AnDenMond/SchubertF-D296-AnDenMond-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D296/SchubertF-D296-AnDenMond/SchubertF-D296-AnDenMond.ly",
+      "score_source_file": "schubert-d296.ly",
+      "score_source_sha256": "b3c31919ccf660cd8eed0c756e6aae2eaf8683b32fd3314a6a46ab9c00c256d9",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          46,
+          42,
+          34
+        ],
+        "source_rates_bpm": [
+          46,
+          42,
+          34
+        ],
+        "dwell_quarters": [
+          3
+        ],
+        "source_line": 760,
+        "source_start_line": 723,
+        "source_end_line": 761,
+        "voice_start_line": 743,
+        "phase_quarters": 0.0,
+        "preroll_source_line": 823,
+        "bar_phase_quarters": 2.0,
+        "score_cycle_phase_quarters": 5.0,
+        "bar_meter": [
+          3,
+          4
+        ],
+        "meter_source_line": 81,
+        "prefix_voice_start_lines": [
+          722,
+          730,
+          730
+        ],
+        "composition_line": 765
+      },
+      "excerpt": [
+        83712,
+        89856
+      ],
+      "change_ticks": {
+        "tempo": [
+          87168,
+          88320
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            86016,
+            88512
+          ]
+        ],
+        "29": [
+          [
+            87168,
+            89664
+          ]
+        ],
+        "47": [
+          [
+            86016,
+            89664
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d882",
+      "file": "schubert-d882.mid",
+      "title": "Im Frühling, D. 882",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1550",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1550",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D882/SchubertF-D882_ImFruehling/SchubertF-D882_ImFruehling.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "f4719d08f9d9e3e436d4dfa9fbe4c8f46371bff672f5997cf40bcd485d1071c0",
+      "bytes": 18714,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D882/SchubertF-D882_ImFruehling/SchubertF-D882_ImFruehling-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D882/SchubertF-D882_ImFruehling/SchubertF-D882_ImFruehling.ly",
+      "score_source_file": "schubert-d882.ly",
+      "score_source_sha256": "daa367e8828f25b904529b996d1d7ba40774d28d5ecbfa74029c40008845a12f",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          56,
+          52,
+          48
+        ],
+        "source_rates_bpm": [
+          56,
+          52,
+          48
+        ],
+        "dwell_quarters": [
+          1
+        ],
+        "source_line": 687,
+        "source_start_line": 676,
+        "source_end_line": 687,
+        "voice_start_line": 645,
+        "phase_quarters": 0.0,
+        "preroll_source_line": 782,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "bar_meter": [
+          4,
+          4
+        ],
+        "meter_source_line": 79
+      },
+      "excerpt": [
+        57984,
+        65280
+      ],
+      "change_ticks": {
+        "tempo": [
+          61440,
+          61824
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            59904,
+            62016
+          ]
+        ],
+        "29": [
+          [
+            59712,
+            62016
+          ]
+        ],
+        "47": [
+          [
+            59520,
+            62016
+          ]
+        ]
+      }
+    }
+  ]
+}

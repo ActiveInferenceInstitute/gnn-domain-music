@@ -1,0 +1,83 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "pathetique-1",
+      "title": "Sonata No. 8 “Pathétique”, Op. 13, first movement",
+      "file": "pathetique-1.mid",
+      "composer": "Ludwig van Beethoven",
+      "edition": "G. Schirmer, 1894 and Berners, 1908",
+      "typesetter": "Chris Sawer",
+      "mutopia_id": "Mutopia-2009/09/13-299",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-1/pathetique-1.mid",
+      "sha256": "cfe2b012227077a304a0ed282a98dceaca6a73bd0fb4d3f2249ac4bacbe30121",
+      "ppq": 384,
+      "bytes": 37697,
+      "excerpt": [
+        10752,
+        24576
+      ],
+      "change_ticks": {
+        "tempo": [
+          15360
+        ],
+        "meter": [
+          15360
+        ]
+      }
+    },
+    {
+      "id": "bwv910",
+      "title": "Toccata in F-sharp minor, BWV 910",
+      "file": "bwv910.mid",
+      "composer": "Johann Sebastian Bach",
+      "edition": "Bach Gesellschaft Ausgabe, 1853",
+      "typesetter": "Imre Polik",
+      "mutopia_id": "Mutopia-2011/12/19-1814",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1814",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV910/bwv910/bwv910.mid",
+      "sha256": "f4177a7869d4de25e7c0cd0bc4df97f421757f9a464105c8c51179ab57d71966",
+      "ppq": 384,
+      "bytes": 34451,
+      "excerpt": [
+        222720,
+        235008
+      ],
+      "change_ticks": {
+        "tempo": [],
+        "meter": [
+          228096
+        ]
+      }
+    },
+    {
+      "id": "traumerei",
+      "title": "Träumerei, Kinderszenen, Op. 15 No. 7",
+      "file": "traumerei.mid",
+      "composer": "Robert Schumann",
+      "edition": "Leichte Stucke, 1900",
+      "typesetter": "Ying-Chun Liu",
+      "mutopia_id": "Mutopia-2005/12/27-504",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.mid",
+      "sha256": "6e0045d5783ff28dedcf05813074fe407ca3846e5e2a7246f2793ac5614e4851",
+      "ppq": 384,
+      "bytes": 3708,
+      "excerpt": [
+        9600,
+        14784
+      ],
+      "change_ticks": {
+        "tempo": [
+          11328,
+          12768
+        ],
+        "meter": []
+      }
+    }
+  ]
+}

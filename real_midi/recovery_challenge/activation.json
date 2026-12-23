@@ -1,0 +1,104 @@
+{
+  "schema": "gnn-domain-music/recovery-activation-v1",
+  "corpus_sha256": "149a172433c73323c31c617c25671a2dcefae4f1ff635338d22ebbbb20313075",
+  "gnn_sha256": {
+    "tempo_boundary": "b1ad01c2052f10ddf9bb77452b5c9cb23d520546044f1b0704279f9166c47ba4",
+    "refined_tempo": "78778cc5b275e0ad4c6505bc038d8c4187a541469486dbd9143a5ebc28712698",
+    "tempo_gate": "50f629eff69d33b949f9ed08868fee446a75d7d530300a7a1691d7503f63ccf6",
+    "tempo_recovery": "c359f53b15e4c46824407a8f6b29c1227ecc33c138e1a558b26787bb5d9fa83d"
+  },
+  "profile": "asymmetric-change-gap-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "cases": [
+    {
+      "work": "schubert-d899-3",
+      "seed": 11,
+      "rows": [
+        {
+          "masked_run": [
+            263232,
+            264000
+          ],
+          "visible_left_us_per_quarter": 666666,
+          "visible_right_us_per_quarter": 1000000,
+          "meter": [
+            4,
+            2
+          ],
+          "terminal_reentry": false
+        }
+      ]
+    },
+    {
+      "work": "schubert-d899-3",
+      "seed": 29,
+      "rows": [
+        {
+          "masked_run": [
+            263232,
+            264192
+          ],
+          "visible_left_us_per_quarter": 666666,
+          "visible_right_us_per_quarter": 1000000,
+          "meter": [
+            4,
+            2
+          ],
+          "terminal_reentry": false
+        }
+      ]
+    },
+    {
+      "work": "schubert-d899-3",
+      "seed": 47,
+      "rows": [
+        {
+          "masked_run": [
+            263040,
+            263808
+          ],
+          "visible_left_us_per_quarter": 666666,
+          "visible_right_us_per_quarter": 1000000,
+          "meter": [
+            4,
+            2
+          ],
+          "terminal_reentry": false
+        }
+      ]
+    },
+    {
+      "work": "schubert-d935-1",
+      "seed": 11,
+      "rows": []
+    },
+    {
+      "work": "schubert-d935-1",
+      "seed": 29,
+      "rows": []
+    },
+    {
+      "work": "schubert-d935-1",
+      "seed": 47,
+      "rows": [
+        {
+          "masked_run": [
+            382080,
+            382848
+          ],
+          "visible_left_us_per_quarter": 750000,
+          "visible_right_us_per_quarter": 1000000,
+          "meter": [
+            4,
+            4
+          ],
+          "terminal_reentry": false
+        }
+      ]
+    }
+  ]
+}

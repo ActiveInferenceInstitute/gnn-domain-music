@@ -1,0 +1,172 @@
+{
+  "schema": "tempo-return-phase-development-v1",
+  "works": [
+    {
+      "id": "schubert-d777",
+      "file": "schubert-d777.mid",
+      "title": "Lachen und Weinen, D. 777",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1588",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1588",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "82fe72723e2d5bb8739050e0076f1cd0495a5a551239bc9fd1d035c7ec34ac4a",
+      "bytes": 9383,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D777/SchubertF-D777-LachenUndWeinen/SchubertF-D777-LachenUndWeinen.ly",
+      "score_source_file": "schubert-d777.ly",
+      "score_source_sha256": "1afe68085630ea4d112f57ab4bb8a19dd0a800c9f5804ffbce730bb92ad73d5f",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPORALENTI",
+        "TEMPOBASE"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            120,
+            100,
+            120
+          ],
+          "duration_quarters": 5.0,
+          "source_line": 817,
+          "source_end_line": 820,
+          "source_text": "\\TEMPORALENTI s2\ns2\n%--- 31\ns4 \\TEMPOBASE s4\\mf"
+        }
+      ],
+      "excerpt": [
+        19584,
+        25152
+      ],
+      "change_ticks": {
+        "tempo": [
+          22464,
+          24384
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            22464,
+            24576
+          ]
+        ],
+        "29": [
+          [
+            22272,
+            24576
+          ]
+        ],
+        "47": [
+          [
+            22464,
+            24768
+          ]
+        ]
+      },
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            120,
+            100,
+            120
+          ],
+          "source_line": 817,
+          "voice_start_line": 787,
+          "preroll_source_line": 935,
+          "phase_quarters": 0.5
+        }
+      ]
+    },
+    {
+      "id": "schubert-d259",
+      "file": "schubert-d259.mid",
+      "title": "An den Mond, D. 259",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1580",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1580",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "bf347550fa7e0b866d668b10a8cac949acd98c60192800592a744137499df591",
+      "bytes": 6191,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D259/SchubertF-D259-AnDenMond/SchubertF-D259-AnDenMond.ly",
+      "score_source_file": "schubert-d259.ly",
+      "score_source_sha256": "570905fd56e46d904bc4cce832d2de89b0678555a36387a6839e021c09b6d541",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_voice": "dynMidiPiano",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFIN",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        28032,
+        32640
+      ],
+      "change_ticks": {
+        "tempo": [
+          30720,
+          31104
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            30720,
+            31296
+          ]
+        ],
+        "29": [
+          [
+            30528,
+            31296
+          ]
+        ],
+        "47": [
+          [
+            30720,
+            31488
+          ]
+        ]
+      },
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            60,
+            36,
+            60
+          ],
+          "duration_quarters": 1,
+          "source_line": 352
+        }
+      ],
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            60,
+            36,
+            60
+          ],
+          "source_line": 352,
+          "voice_start_line": 341,
+          "preroll_source_line": 470,
+          "phase_quarters": 0
+        }
+      ]
+    }
+  ]
+}

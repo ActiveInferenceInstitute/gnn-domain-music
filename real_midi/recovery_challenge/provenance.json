@@ -1,0 +1,56 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "schubert-d899-3",
+      "title": "Impromptu in G-flat major, D. 899 No. 3",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2015/11/26-1193",
+      "file": "schubert-d899-3.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1193",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-3-Impromptu/SchubertF-D899-3-Impromptu.mid",
+      "sha256": "3ae00ab41634cd65c495a0aec41798ff191bd2690f48ec93daa53dd0266edaa2",
+      "ppq": 384,
+      "bytes": 40676,
+      "excerpt": [
+        261120,
+        266496
+      ],
+      "change_ticks": {
+        "tempo": [
+          263424
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-d935-1",
+      "title": "Impromptu in F minor, D. 935 No. 1",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2007/12/29-1194",
+      "file": "schubert-d935-1.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1194",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-1-Impromptu/SchubertF-D935-1-Impromptu.mid",
+      "sha256": "81a793066aca5732fadcca654ac6d92f0037cdf531102016d87e2a8e7a462afa",
+      "ppq": 384,
+      "bytes": 62200,
+      "excerpt": [
+        378624,
+        383232
+      ],
+      "change_ticks": {
+        "tempo": [
+          382464
+        ],
+        "meter": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "gnn-domain-music/offquarter-ordered-clock-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "bach-bwv582",
+      "file": "bach-bwv582.mid",
+      "title": "Passacaglia, BWV 582",
+      "composer": "Johann Sebastian Bach",
+      "edition": "C. F. Peters, Leipzig, plate 8656",
+      "typesetter": "Urs Metzger",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2006/04/21-741",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV582/bwv582/bwv582.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "9d3b3eb437248199223de863b6290ace699abb4974236b76c1bf22f5c8a8085b",
+      "bytes": 97755,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV582/bwv582/bwv582-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/BachJS/BWV582/bwv582/bwv582.ly",
+      "score_source_file": "bach-bwv582.ly",
+      "score_source_sha256": "c30f8f14afe507de71590e28855443952e5f41a0bef20c7149f9272131091150",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          72,
+          64,
+          15,
+          72
+        ],
+        "source_rates_bpm": [
+          72,
+          64,
+          15,
+          72
+        ],
+        "dwell_quarters": [
+          0.5,
+          0.5
+        ],
+        "source_line": 1626,
+        "source_start_line": 1625,
+        "source_end_line": 1627,
+        "voice_start_line": 1621,
+        "phase_quarters": 0.5,
+        "preroll_source_line": null
+      },
+      "excerpt": [
+        324480,
+        329856
+      ],
+      "change_ticks": {
+        "tempo": [
+          327360,
+          327552,
+          327744
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            327168,
+            327936
+          ]
+        ],
+        "29": [
+          [
+            327360,
+            328128
+          ]
+        ],
+        "47": [
+          [
+            327168,
+            328128
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d744",
+      "file": "schubert-d744.mid",
+      "title": "Schwanengesang, D. 744",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1586",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1586",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D744/SchubertF-D744-Schwanengesang/SchubertF-D744-Schwanengesang.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "27d2b7cc12c5bb016730b3dbedb1bab7ae206c67314201c8f63e49f543c414e3",
+      "bytes": 5354,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D744/SchubertF-D744-Schwanengesang/SchubertF-D744-Schwanengesang-a4.pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D744/SchubertF-D744-Schwanengesang/SchubertF-D744-Schwanengesang.ly",
+      "score_source_file": "schubert-d744.ly",
+      "score_source_sha256": "fd3450c98242fa4cd1863b706223f213510da0c7c5ade4cddfed2d8752da7b3a",
+      "score_source_media_type": "text/x-lilypond",
+      "sequence_cue": {
+        "rates_bpm": [
+          27,
+          7,
+          30
+        ],
+        "source_rates_bpm": [
+          27.5,
+          7.5,
+          30
+        ],
+        "dwell_quarters": [
+          0.5
+        ],
+        "source_line": 447,
+        "source_start_line": 447,
+        "source_end_line": 448,
+        "voice_start_line": 425,
+        "phase_quarters": 0.5,
+        "preroll_source_line": 511
+      },
+      "excerpt": [
+        25344,
+        30720
+      ],
+      "change_ticks": {
+        "tempo": [
+          28224,
+          28416
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            28032,
+            28608
+          ]
+        ],
+        "29": [
+          [
+            28224,
+            28800
+          ]
+        ],
+        "47": [
+          [
+            28032,
+            28800
+          ]
+        ]
+      }
+    }
+  ]
+}
