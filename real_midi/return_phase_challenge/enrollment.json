@@ -1,0 +1,214 @@
+{
+  "schema": "gnn-domain-music/tempo-return-phase-enrollment-v1",
+  "status": "Prospective publisher score and cue geometry only. No inference or scoring.",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "works": [
+    {
+      "work": "schubert-d751",
+      "score_quarter_bpm": [
+        40,
+        20,
+        40
+      ],
+      "source_order": [
+        40.0,
+        20.0,
+        40.0,
+        35.0,
+        30.0,
+        20.0
+      ],
+      "design": "on-quarter-onset-control",
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            40,
+            20,
+            40
+          ],
+          "duration_quarters": 0.5,
+          "source_line": 393,
+          "source_end_line": 393,
+          "source_text": "s2\\!\\ff\\decr s4\\!\\p \\TEMPOFERMATA s8\\pp \\TEMPOBASE s8"
+        }
+      ],
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            40,
+            20,
+            40
+          ],
+          "source_line": 393,
+          "voice_start_line": 374,
+          "phase_quarters": 0.0,
+          "preroll_source_line": 485
+        }
+      ],
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            20352,
+            20544
+          ],
+          "left_pulses": [
+            19968,
+            20160
+          ],
+          "right_pulse": 20736,
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            20160,
+            20352,
+            20544
+          ],
+          "left_pulses": [
+            19776,
+            19968
+          ],
+          "right_pulse": 20736,
+          "meter": [
+            4,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            20352,
+            20544,
+            20736
+          ],
+          "left_pulses": [
+            19968,
+            20160
+          ],
+          "right_pulse": 20928,
+          "meter": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d257",
+      "score_quarter_bpm": [
+        35,
+        69,
+        35
+      ],
+      "source_order": [
+        69.0,
+        35.0,
+        69.0,
+        35.0,
+        69.0,
+        60.0
+      ],
+      "design": "on-quarter-onset-control",
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            35,
+            69,
+            35
+          ],
+          "duration_quarters": 3.0,
+          "source_line": 337,
+          "source_end_line": 338,
+          "source_text": "\\TEMPOBASE s2\\pp\ns4 \\TEMPORIT s4"
+        }
+      ],
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            35,
+            69,
+            35
+          ],
+          "source_line": 337,
+          "voice_start_line": 329,
+          "phase_quarters": 0.0,
+          "preroll_source_line": 400
+        }
+      ],
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            8448,
+            8640,
+            8832,
+            9024,
+            9216,
+            9408,
+            9600
+          ],
+          "left_pulses": [
+            8064,
+            8256
+          ],
+          "right_pulse": 9792,
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            8448,
+            8640,
+            8832,
+            9024,
+            9216,
+            9408,
+            9600
+          ],
+          "left_pulses": [
+            8064,
+            8256
+          ],
+          "right_pulse": 9792,
+          "meter": [
+            2,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            8448,
+            8640,
+            8832,
+            9024,
+            9216,
+            9408,
+            9600
+          ],
+          "left_pulses": [
+            8064,
+            8256
+          ],
+          "right_pulse": 9792,
+          "meter": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

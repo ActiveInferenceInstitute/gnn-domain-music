@@ -1,0 +1,108 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "tempest-1",
+      "title": "Piano Sonata No. 17 ‘Tempest’, Op. 31 No. 2, first movement",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf & Härtel, 1862–1865",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2008/08/12-1509",
+      "file": "tempest-1.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1509",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O31/LVB_Sonate_31no2_1/LVB_Sonate_31no2_1.mid",
+      "sha256": "9b307607864c5b8d43f053b000721b4e57a047a045d9f149c70d3c2eab382f16",
+      "ppq": 384,
+      "bytes": 26263,
+      "excerpt": [
+        230400,
+        244224
+      ],
+      "change_ticks": {
+        "tempo": [
+          235584,
+          240576
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "chopin-66",
+      "title": "Fantaisie-Impromptu, Op. 66",
+      "composer": "Frédéric Chopin",
+      "edition": "Herrmann Scholtz (1845–1918)",
+      "typesetter": "Guy D. Lederfein",
+      "mutopia_id": "Mutopia-2009/09/05-1693",
+      "file": "chopin-66.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1693",
+      "midi_url": "https://www.mutopiaproject.org/ftp/ChopinFF/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.mid",
+      "sha256": "b29f6add7473b6e931c2e66349e860bf0e884cf68e19e90420a4870aae689f96",
+      "ppq": 384,
+      "bytes": 30982,
+      "excerpt": [
+        56832,
+        69888
+      ],
+      "change_ticks": {
+        "tempo": [
+          61440,
+          64512
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "schubert-d935-3",
+      "title": "Impromptu in B-flat major, D. 935 No. 3",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Simon Otten",
+      "mutopia_id": "Mutopia-2009/11/01-1721",
+      "file": "schubert-d935-3.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1721",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D935/SchubertF-D935-3-Impromptu/SchubertF-D935-3-Impromptu.mid",
+      "sha256": "112b07b84dcf1396e2f9cc50e03b6371dff68e76aa22da235e8875f6ce1ad3a4",
+      "ppq": 384,
+      "bytes": 53288,
+      "excerpt": [
+        313344,
+        326400
+      ],
+      "change_ticks": {
+        "tempo": [
+          317952
+        ],
+        "meter": []
+      }
+    },
+    {
+      "id": "kreutzer-1",
+      "title": "Violin Sonata No. 9 ‘Kreutzer’, Op. 47, first movement",
+      "composer": "Ludwig van Beethoven",
+      "edition": "Breitkopf & Härtel, 1862–1865",
+      "typesetter": "Stelios Samelis",
+      "mutopia_id": "Mutopia-2007/02/05-922",
+      "file": "kreutzer-1.mid",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=922",
+      "midi_url": "https://www.mutopiaproject.org/ftp/BeethovenLv/O47/Violinsonata_No9_1/Violinsonata_No9_1.mid",
+      "sha256": "a94c4cfc07a3885101feccdf154b27a4b683689d4cb3aeb8fb77b6690946554c",
+      "ppq": 384,
+      "bytes": 101367,
+      "excerpt": [
+        15360,
+        28032
+      ],
+      "change_ticks": {
+        "tempo": [
+          20352
+        ],
+        "meter": [
+          20352
+        ]
+      }
+    }
+  ]
+}

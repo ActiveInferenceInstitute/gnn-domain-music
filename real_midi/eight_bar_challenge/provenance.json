@@ -1,0 +1,211 @@
+{
+  "schema": "gnn-domain-music/eight-bar-ordered-clock-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schumann-op25-24",
+      "title": "Du bist wie eine Blume, Op. 25 No. 24",
+      "composer": "Robert Schumann",
+      "edition": "Robert Schumanns Werke, Serie XIII. Breitkopf & Härtel, plate R.S. 120.",
+      "typesetter": "Pavel Roskin",
+      "excerpt": [
+        4992,
+        11520
+      ],
+      "file": "schumann-op25-24.mid",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2012/02/05-1813",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1813",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchumannR/O25/blume/blume.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "0aeb8ca4ebcf85dc971b86fb13532604719c8f0dab9637c5ae6f68afdf24cc6c",
+      "bytes": 5337,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchumannR/O25/blume/blume-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchumannR/O25/blume/blume.ly",
+      "score_source_file": "schumann-op25-24.ly",
+      "score_source_sha256": "606e8d1b39d5f166a0f1207eb4c72623ac7991e18fe18c7c92c175fd4302745f",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "linear_bar_checks",
+        "voice_start_line": 39,
+        "meter_source_line": 43,
+        "source_tempo_command_lines": [
+          42,
+          56,
+          57
+        ],
+        "source_line": 56,
+        "source_start_line": 39,
+        "source_end_line": 57,
+        "bar_check_lines": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "midi_voice_source_line": 238,
+        "rates_bpm": [
+          30,
+          27,
+          30
+        ],
+        "source_rates_bpm": [
+          30,
+          27,
+          30
+        ],
+        "dwell_quarters": [
+          1
+        ],
+        "bar_meter": [
+          2,
+          4
+        ],
+        "preroll_source_line": null,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 1.0,
+        "score_cycle_phase_quarters": 1.0,
+        "four_bar_phase_quarters": 1.0,
+        "eight_bar_phase_quarters": 9.0
+      },
+      "change_ticks": {
+        "tempo": [
+          9600,
+          9984
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            6528,
+            10368
+          ]
+        ],
+        "29": [
+          [
+            6336,
+            10560
+          ]
+        ],
+        "47": [
+          [
+            6144,
+            10752
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d328",
+      "title": "Erlkönig, D. 328",
+      "composer": "Franz Schubert",
+      "edition": "C.F. Peters (Band I).",
+      "typesetter": "Ph. Raynaud",
+      "excerpt": [
+        198144,
+        208896
+      ],
+      "file": "schubert-d328.mid",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2007/09/07-1030",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1030",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig/Erlkoenig.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "e433eca07d4d1ca85622bfc0fafeb6f74ac84710f1eebe57a1e1199876fc6603",
+      "bytes": 51169,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig/Erlkoenig-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig/Erlkoenig.ly",
+      "score_source_file": "schubert-d328.ly",
+      "score_source_sha256": "1d1c7f58333446c7fcf9a2fd9d9a7f1ae794ca805990253d0933d2bb0b4f50af",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "macro_spacers",
+        "voice_start_line": 351,
+        "meter_source_line": 332,
+        "initial_rate_source_line": 1693,
+        "source_tempo_command_lines": [
+          397,
+          398
+        ],
+        "source_line": 397,
+        "source_start_line": 351,
+        "source_end_line": 398,
+        "tempo_definition_lines": [
+          114,
+          115
+        ],
+        "instrument_directive_lines": [
+          128,
+          129,
+          130,
+          131
+        ],
+        "midi_voice_source_line": 1685,
+        "rates_bpm": [
+          152,
+          154,
+          156
+        ],
+        "source_rates_bpm": [
+          152,
+          154,
+          156
+        ],
+        "dwell_quarters": [
+          4
+        ],
+        "bar_meter": [
+          4,
+          4
+        ],
+        "preroll_source_line": null,
+        "phase_quarters": 0.0,
+        "bar_phase_quarters": 0.0,
+        "score_cycle_phase_quarters": 0.0,
+        "four_bar_phase_quarters": 8.0,
+        "eight_bar_phase_quarters": 24.0
+      },
+      "change_ticks": {
+        "tempo": [
+          205824,
+          207360
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            199680,
+            207744
+          ]
+        ],
+        "29": [
+          [
+            199488,
+            207936
+          ]
+        ],
+        "47": [
+          [
+            199296,
+            208128
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "gnn-domain-music/conditioned-dwell-verification-v1",
+  "branch": "codex/onset-conditioned-dwell",
+  "parent_commit": "3612552d393577de595ece672cb2024c72558c07",
+  "main_after": "7266b61f0ab412aa7ef23a4da0ce29f3fe96d053",
+  "main_tree": "00ee9a318fc90d902b450be0009654a91bdabbb5",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "unit_tests": {
+    "coupled_midi_all_py315": "138/138 OK",
+    "coupled_midi_all_py314": "138/138 OK",
+    "conditioned_dwell_py315": "6/6 OK",
+    "conditioned_dwell_py314": "6/6 OK"
+  },
+  "cross_python_diff": "0 differences across all generated files",
+  "main_qualification_checks_passed": true,
+  "main_qualification_checks": {
+    "run_sh_check_py315": 0,
+    "coupled_midi_units_py315": 0,
+    "conditioned_dwell_preflight_py315": 0,
+    "meter_change_proofs_py315": 0,
+    "run_sh_check_py314": 0,
+    "coupled_midi_units_py314": 0,
+    "conditioned_dwell_preflight_py314": 0,
+    "meter_change_proofs_py314": 0
+  },
+  "native_audit": {
+    "frozen_inputs_verified": 6,
+    "parent_protocols_verified": true,
+    "truth_poisoned_packets_reproduced": 18,
+    "state_counts": {
+      "chopin-op28-4": [
+        45,
+        53,
+        59
+      ],
+      "schumann-op48-5": [
+        33,
+        35
+      ]
+    },
+    "max_inhomogeneous_fb_error_reported": 8.326672684688674e-16,
+    "max_path_posterior_vs_native_onset_error_reported": 3.3306690738754696e-16,
+    "total_native_chains_reported": 36,
+    "arms": [
+      "conditioned_flat_metric",
+      "conditioned_flat_uniform",
+      "conditioned_geom_uniform",
+      "flat_fixed_publisher",
+      "old_path_prior_metric",
+      "old_path_prior_uniform"
+    ]
+  },
+  "artifacts": {
+    "conditioned_dwell_protocol_sha256": "1323b1dc5fe4652571d386a9f050a572d5d834a9d00b420b0a1c950ee037f8ce",
+    "benchmark_json_sha256": "419f13c8fd548fc5e5be98487ec81e55c31b7c284c9c0a9dce7937588fb517a7",
+    "statistics_json_sha256": "235a4b2c4e8959ea7513ec1472e44db25274b7794817e2cd930e87fff15dc826",
+    "preflight_json_sha256": "7d7448660d4f969152354f74cb4ae395c7d1a8675e12b604746e4c5cedbdb197",
+    "native_audit_json_sha256": "73ac8b5556a2632c88217f0df3927e990d96a3ee0a1c360e7eb472bae96a0102",
+    "qualification_json_sha256": "372ee308eb85d9a4d80bdc8bb41cb941cec5c6dd0ea7c1a0a93b470b77efb50f",
+    "results_md_sha256": "dc819cd1e30049b1e423ecdc3ff247eaccbad5e29bea11f0f8e552d316f39873"
+  }
+}

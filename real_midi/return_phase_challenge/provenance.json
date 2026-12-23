@@ -1,0 +1,175 @@
+{
+  "schema": "gnn-domain-music/tempo-return-phase-corpus-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d751",
+      "file": "schubert-d751.mid",
+      "title": "Die Liebe hat gelogen, D. 751",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1587",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1587",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D751/SchubertF-D751-DieLiebeHatGelogen/SchubertF-D751-DieLiebeHatGelogen.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "ead79c2eaca7f75bc6cfbc7a141c62d873cd7a4fca217fc31c056945fde1c46e",
+      "bytes": 5702,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D751/SchubertF-D751-DieLiebeHatGelogen/SchubertF-D751-DieLiebeHatGelogen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D751/SchubertF-D751-DieLiebeHatGelogen/SchubertF-D751-DieLiebeHatGelogen.ly",
+      "score_source_file": "schubert-d751.ly",
+      "score_source_sha256": "5bd453320fb5c3fc53b6add0fda7260fd977639f6518e925a1965e8d58f35ce7",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFERMATA",
+        "TEMPOBASE"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            40,
+            20,
+            40
+          ],
+          "duration_quarters": 0.5,
+          "source_line": 393,
+          "source_end_line": 393,
+          "source_text": "s2\\!\\ff\\decr s4\\!\\p \\TEMPOFERMATA s8\\pp \\TEMPOBASE s8"
+        }
+      ],
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            40,
+            20,
+            40
+          ],
+          "source_line": 393,
+          "voice_start_line": 374,
+          "phase_quarters": 0.0,
+          "preroll_source_line": 485
+        }
+      ],
+      "excerpt": [
+        17664,
+        23040
+      ],
+      "change_ticks": {
+        "tempo": [
+          20352,
+          20544
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            20352,
+            20736
+          ]
+        ],
+        "29": [
+          [
+            20160,
+            20736
+          ]
+        ],
+        "47": [
+          [
+            20352,
+            20928
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d257",
+      "file": "schubert-d257.mid",
+      "title": "Heidenröslein, D. 257",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1555",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1555",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "d0853ca601d13d08a8ea804f8a5835d3787d3ab5c24ba0005f2942a37074aef7",
+      "bytes": 5993,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D257/SchubertF-D257-Heidenroeslein/SchubertF-D257-Heidenroeslein.ly",
+      "score_source_file": "schubert-d257.ly",
+      "score_source_sha256": "c8117d546d81d9c6205ac3180c9aa321a0004f23cf0cdbd460b4f86d13a05cf5",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPORIT",
+        "TEMPOBASE",
+        "TEMPORIT"
+      ],
+      "score_timing_cues": [
+        {
+          "rates_bpm": [
+            35,
+            69,
+            35
+          ],
+          "duration_quarters": 3.0,
+          "source_line": 337,
+          "source_end_line": 338,
+          "source_text": "\\TEMPOBASE s2\\pp\ns4 \\TEMPORIT s4"
+        }
+      ],
+      "score_phase_cues": [
+        {
+          "rates_bpm": [
+            35,
+            69,
+            35
+          ],
+          "source_line": 337,
+          "voice_start_line": 329,
+          "phase_quarters": 0.0,
+          "preroll_source_line": 400
+        }
+      ],
+      "excerpt": [
+        5760,
+        11136
+      ],
+      "change_ticks": {
+        "tempo": [
+          8448,
+          9600
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            8448,
+            9792
+          ]
+        ],
+        "29": [
+          [
+            8448,
+            9792
+          ]
+        ],
+        "47": [
+          [
+            8448,
+            9792
+          ]
+        ]
+      }
+    }
+  ]
+}

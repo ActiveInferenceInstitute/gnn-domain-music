@@ -1,0 +1,59 @@
+{
+  "schema": "gnn-domain-music/mutopia-corpus-v1",
+  "publisher": "The Mutopia Project",
+  "license": "Public Domain (Mutopia contributor dedication)",
+  "license_url": "https://www.mutopiaproject.org/legal.html",
+  "works": [
+    {
+      "id": "debussy-arab1",
+      "title": "Première Arabesque, L. 66 No. 1",
+      "file": "debussy-arab1.mid",
+      "composer": "Claude Debussy",
+      "edition": "Durand et Fils, 1904",
+      "typesetter": "Keith OHara",
+      "mutopia_id": "Mutopia-2011/10/25-1777",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1777",
+      "midi_url": "https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_1/debussy_Arabesque_1.mid",
+      "sha256": "6732dc10799ec0af47d19d9095562d0671864a750129e0279901def169a34757",
+      "ppq": 384,
+      "bytes": 13154,
+      "excerpt": [
+        138240,
+        150528
+      ],
+      "change_ticks": {
+        "tempo": [],
+        "meter": [
+          142848,
+          143616
+        ]
+      }
+    },
+    {
+      "id": "schubert-d899-4",
+      "title": "Impromptu in A-flat major, D. 899 No. 4",
+      "file": "schubert-d899-4.mid",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel, 1888",
+      "typesetter": "Ph. Raynaud",
+      "mutopia_id": "Mutopia-2008/09/28-1552",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1552",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-4-Impromptu/SchubertF-D899-4-Impromptu.mid",
+      "sha256": "6fe7822926b6ae88045511eb8bacd01f3725c1e38f6d140330d5466fd5a06c98",
+      "ppq": 384,
+      "bytes": 66376,
+      "excerpt": [
+        0,
+        12288
+      ],
+      "change_ticks": {
+        "tempo": [
+          1152
+        ],
+        "meter": [
+          1152
+        ]
+      }
+    }
+  ]
+}

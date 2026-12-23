@@ -1,0 +1,3178 @@
+{
+  "schema": "gnn-domain-music/extended-exit-cues-benchmark-v1",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "holdout": true,
+  "freeze": {
+    "path": "extended-exit-cues-protocol.json",
+    "sha256": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842",
+    "inputs": {
+      "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+      "coupled_midi/learned-weights-protocol.json": "6c5a753c711bb54a0e56cb9d0c55cb099c4a2b4d1d809ba6b8dfd4fcd4088d86",
+      "coupled_midi/extended_exit_cues_benchmark.py": "6fe259c1633a81367e11c05cedc926a91a112e007db9270f0b883ea03051461c",
+      "coupled_midi/extended_exit_cues.py": "0aa974361171e4498b09cac5e49f7c29f153af8be8685110a8e0374db8833719",
+      "coupled_midi/models/extended_exit_cues.gnn.md": "8132ed1c20c9a4689646518d9b96a2068ee2eca7ab7ccdb31ecf81127321f415"
+    }
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "total_native_chains": 72,
+  "max_inhomogeneous_fb_error": 6.106226635438361e-16,
+  "max_conditional_logit_vs_native_error": 3.3306690738754696e-16,
+  "model": {
+    "attack_gain": 0.18,
+    "bar_multiple_bonus": 2.0,
+    "half_bar_bonus": 1.5,
+    "quarter_bonus": 1.2,
+    "l2_penalty": 1.0,
+    "nonnegative": true,
+    "max_log_odds": 1.5,
+    "window_pulses": 4,
+    "extended_windows": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "calibration_folds": "leave_one_work_out",
+    "sha256": "8132ed1c20c9a4689646518d9b96a2068ee2eca7ab7ccdb31ecf81127321f415"
+  },
+  "feature_names": [
+    "attack",
+    "bass",
+    "harmonic",
+    "phrase",
+    "act4",
+    "atk8",
+    "atk16",
+    "pc8",
+    "pc16",
+    "rest4"
+  ],
+  "new_features": [
+    "act4",
+    "atk8",
+    "atk16",
+    "pc8",
+    "pc16",
+    "rest4"
+  ],
+  "folds": {
+    "old4_nonneg_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.17174210189249103,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.5918121188621008,
+        "iterations": 19,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.16660125735343637,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.7007170648463745,
+        "iterations": 13,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.3968215418591416,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.4268521520022177,
+        "iterations": 16,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.33311155922624197,
+          "bass": 0.002003355369327344,
+          "harmonic": 0.00017533698338973735,
+          "phrase": 0.12720479529750484
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.2668691661922054,
+        "iterations": 44,
+        "converged": true
+      }
+    },
+    "extended10_nonneg_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.04293278862873021,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.10995440262243013,
+          "atk8": 0.21003535661126727,
+          "atk16": 0.14245832275466191,
+          "pc8": 0.134867284440378,
+          "pc16": 0.1447558998945326,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.3265483096676436,
+        "iterations": 60,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.0,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.04577509864045761,
+          "act4": 0.11581660203772182,
+          "atk8": 0.14506287230674011,
+          "atk16": 0.20072770789265887,
+          "pc8": 0.19321357026192695,
+          "pc16": 0.3338991672168045,
+          "rest4": 0.02858207764351852
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0920280076570417,
+        "iterations": 65,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.046250691466167115,
+          "bass": 0.020302894842584174,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 9.672939198599145e-09,
+          "atk8": 0.2648901157604597,
+          "atk16": 0.19667347958700507,
+          "pc8": 0.058885299347232946,
+          "pc16": 0.1996638293424025,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.9195149716457818,
+        "iterations": 54,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.13675925817868775,
+          "bass": 0.0035956562974518045,
+          "harmonic": 0.0,
+          "phrase": 0.05740299013231974,
+          "act4": 0.05739337656940128,
+          "atk8": 0.10552840722645518,
+          "atk16": 0.13511768735533564,
+          "pc8": 0.1581005920924583,
+          "pc16": 0.1676526289718554,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0206007652720488,
+        "iterations": 62,
+        "converged": true
+      }
+    },
+    "extended10_signed_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.06914777410485935,
+          "bass": -0.03954203267559096,
+          "harmonic": -0.13684407099122417,
+          "phrase": -0.04617155281870114,
+          "act4": 0.13242394551030426,
+          "atk8": 0.17459183022569116,
+          "atk16": 0.10817157111231145,
+          "pc8": 0.1493475887912027,
+          "pc16": 0.12256442547768422,
+          "rest4": -0.055367690763473705
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.2813801256187671,
+        "iterations": 256,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": -0.03433215662563798,
+          "bass": -0.09648936983220471,
+          "harmonic": -0.07825837010837378,
+          "phrase": 0.03967611837404206,
+          "act4": 0.08749742575404681,
+          "atk8": 0.12475529333921748,
+          "atk16": 0.17101947176377497,
+          "pc8": 0.1704755824706286,
+          "pc16": 0.2919249495124063,
+          "rest4": 0.004694765235142031
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.0704659470099718,
+        "iterations": 84,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.09120418420320298,
+          "bass": 0.025279147258586415,
+          "harmonic": -0.15104665729347333,
+          "phrase": -0.010754590926948292,
+          "act4": -0.0124072169150131,
+          "atk8": 0.23260091263749086,
+          "atk16": 0.18824950341966595,
+          "pc8": 0.07735878751124496,
+          "pc16": 0.17001325359069663,
+          "rest4": -0.08355545257978204
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 0.8640639068791212,
+        "iterations": 121,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.13451601423389728,
+          "bass": 0.0013219236982543318,
+          "harmonic": -0.017807714353665995,
+          "phrase": 0.06355360346236985,
+          "act4": 0.06402339112927619,
+          "atk8": 0.09929739024662534,
+          "atk16": 0.13073971895352984,
+          "pc8": 0.16297385544288956,
+          "pc16": 0.17311988529632136,
+          "rest4": -0.047474615905001856
+        },
+        "l2": 1.0,
+        "nonnegative": false,
+        "training_masks": 9,
+        "objective": 1.0116664327567642,
+        "iterations": 102,
+        "converged": true
+      }
+    },
+    "extended10_nonneg_metric_loo": {
+      "bach-bwv651": {
+        "weights": {
+          "attack": 0.04455481176925135,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.0,
+          "act4": 0.11300133983384399,
+          "atk8": 0.20549514358217946,
+          "atk16": 0.1412127925587154,
+          "pc8": 0.13619682143058887,
+          "pc16": 0.13827895124961795,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 1.0527410074224075,
+        "iterations": 68,
+        "converged": true
+      },
+      "bach-bwv847": {
+        "weights": {
+          "attack": 0.0,
+          "bass": 0.0,
+          "harmonic": 0.0,
+          "phrase": 0.05318559038344877,
+          "act4": 0.10957186054788912,
+          "atk8": 0.14285657302673796,
+          "atk16": 0.2058478191885314,
+          "pc8": 0.19639801631394793,
+          "pc16": 0.33940092823575035,
+          "rest4": 0.032680988697453284
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.9193118126469173,
+        "iterations": 63,
+        "converged": true
+      },
+      "chopin-op28-4-return": {
+        "weights": {
+          "attack": 0.03517319492834403,
+          "bass": 0.03368391065383985,
+          "harmonic": 0.0,
+          "phrase": 0.004979493643954806,
+          "act4": 4.814650107303191e-11,
+          "atk8": 0.2646919788848298,
+          "atk16": 0.20483583644820516,
+          "pc8": 0.06960830772791211,
+          "pc16": 0.22971537361836086,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.7514854616226145,
+        "iterations": 52,
+        "converged": true
+      },
+      "schumann-op48-5": {
+        "weights": {
+          "attack": 0.1315509469457865,
+          "bass": 0.00523226925949666,
+          "harmonic": 0.0,
+          "phrase": 0.06144248220623926,
+          "act4": 0.055629754130497235,
+          "atk8": 0.10811751303919316,
+          "atk16": 0.1443934644635934,
+          "pc8": 0.1558045905970671,
+          "pc16": 0.17600190540239677,
+          "rest4": 0.0
+        },
+        "l2": 1.0,
+        "nonnegative": true,
+        "training_masks": 9,
+        "objective": 0.8875581452135631,
+        "iterations": 72,
+        "converged": true
+      }
+    }
+  },
+  "summary": {
+    "flat_attack": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.19996312475739988,
+        "mean_p_true_onset": 0.19996312475739988,
+        "mean_p_true_exit": 0.1999631247573999,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.922824500984821
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.2751808666866781,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2751808666866781,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.8615688114305295
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 2,
+        "mean_p_true_pair": 0.22507637564883012,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2250763756488301,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.214167123174595
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.12711907071619222,
+        "mean_p_true_onset": 0.5066403267507165,
+        "mean_p_true_exit": 0.12711907071619225,
+        "mean_abs_cut_error_quarters": 0.75,
+        "mean_dwell_entropy_bits": 1.9999943694334996
+      }
+    },
+    "flat_metric": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.175402574957173,
+        "mean_p_true_onset": 0.175402574957173,
+        "mean_p_true_exit": 0.17540257495717299,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.9515491033681607
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.36454207713979275,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.36454207713979275,
+        "mean_abs_cut_error_quarters": 0.16666666666666666,
+        "mean_dwell_entropy_bits": 1.829331164838511
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.28569948949352947,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.28569948949352947,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.1912133523959785
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.18481587308527053,
+        "mean_p_true_onset": 0.5069096209209126,
+        "mean_p_true_exit": 0.1848158730852706,
+        "mean_abs_cut_error_quarters": 0.75,
+        "mean_dwell_entropy_bits": 1.935591387717658
+      }
+    },
+    "old4_nonneg_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.25717711211264255,
+        "mean_p_true_onset": 0.25717711211264255,
+        "mean_p_true_exit": 0.25717711211264255,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.8905886338644593
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.35755565438190634,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.3575556543819063,
+        "mean_abs_cut_error_quarters": 0.16666666666666666,
+        "mean_dwell_entropy_bits": 1.828685559030936
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.1754741462128789,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.17547414621287888,
+        "mean_abs_cut_error_quarters": 0.25,
+        "mean_dwell_entropy_bits": 2.1130175854202284
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.099479591528844,
+        "mean_p_true_onset": 0.46467614867415974,
+        "mean_p_true_exit": 0.09947959152884402,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_dwell_entropy_bits": 1.9937661173121974
+      }
+    },
+    "extended10_nonneg_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.6065537753133208,
+        "mean_p_true_onset": 0.6065537753133208,
+        "mean_p_true_exit": 0.6065537753133208,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.2951061345181487
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 1,
+        "pair_map_exact": 2,
+        "mean_p_true_pair": 0.33879053855467434,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.33879053855467434,
+        "mean_abs_cut_error_quarters": 0.3333333333333333,
+        "mean_dwell_entropy_bits": 1.8257394980106847
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.17640871330613161,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.1764087133061316,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.183059090135303
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.21388132773996754,
+        "mean_p_true_onset": 0.6719905692732682,
+        "mean_p_true_exit": 0.21388132773996754,
+        "mean_abs_cut_error_quarters": 0.5833333333333334,
+        "mean_dwell_entropy_bits": 1.9891655025387724
+      }
+    },
+    "extended10_signed_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.5714889855070006,
+        "mean_p_true_onset": 0.5714889855070006,
+        "mean_p_true_exit": 0.5714889855070007,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.4036661108794548
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 1,
+        "mean_p_true_pair": 0.30241682383772145,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.30241682383772145,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.8245963048477047
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.15271961482772864,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.15271961482772867,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.172487222005292
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.21922531171022527,
+        "mean_p_true_onset": 0.676452746532215,
+        "mean_p_true_exit": 0.21922531171022533,
+        "mean_abs_cut_error_quarters": 0.5833333333333334,
+        "mean_dwell_entropy_bits": 1.9878368571269436
+      }
+    },
+    "extended10_nonneg_metric_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.5587611400735377,
+        "mean_p_true_onset": 0.5587611400735377,
+        "mean_p_true_exit": 0.5587611400735376,
+        "mean_abs_cut_error_quarters": 10.416666666666666,
+        "mean_dwell_entropy_bits": 1.4220384371123544
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.4323685646681277,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.43236856466812773,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.757514440646455
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 1,
+        "mean_p_true_pair": 0.23290357885705415,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2329035788570541,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.1927783677193236
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.3173015748050364,
+        "mean_p_true_onset": 0.7030031060507906,
+        "mean_p_true_exit": 0.31730157480503635,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.9245040395598425
+      }
+    }
+  },
+  "rows": [
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.100696494012121,
+      "dwell_entropy_bits": 1.9229691714467878,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.1997694197529789,
+      "p_true_onset": 0.1997694197529789,
+      "p_true_exit": 0.199769419752979,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.20058120388861067,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.175989371873807,
+      "dwell_entropy_bits": 1.9516419478184976,
+      "native_max_error": 2.498001805406602e-16,
+      "p_true_pair": 0.17522744823899306,
+      "p_true_onset": 0.17522744823899306,
+      "p_true_exit": 0.17522744823899303,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 2112,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2629907775357117,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.0815313724521802,
+      "dwell_entropy_bits": 1.9101709598059728,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.23386639347346877,
+      "p_true_onset": 0.23386639347346877,
+      "p_true_exit": 0.23386639347346874,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.23386639347346877,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.2338663934734687,
+      "conditional_logit_vs_native_error": 8.326672684688674e-17,
+      "weights": {
+        "attack": 0.17174210189249103,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.8641298061041318,
+      "dwell_entropy_bits": 1.4769923843842845,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.5174236638754331,
+      "p_true_onset": 0.5174236638754331,
+      "p_true_exit": 0.5174236638754331,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.5174236638754331,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.517423663875433,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.04293278862873021,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.10995440262243013,
+        "atk8": 0.21003535661126727,
+        "atk16": 0.14245832275466191,
+        "pc8": 0.134867284440378,
+        "pc16": 0.1447558998945326,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.870641633391379,
+      "dwell_entropy_bits": 1.4996648928499234,
+      "native_max_error": 4.440892098500626e-16,
+      "p_true_pair": 0.5233330075399254,
+      "p_true_onset": 0.5233330075399254,
+      "p_true_exit": 0.5233330075399254,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.5233330075399254,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.5233330075399253,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.06914777410485935,
+        "bass": -0.03954203267559096,
+        "harmonic": -0.13684407099122417,
+        "phrase": -0.04617155281870114,
+        "act4": 0.13242394551030426,
+        "atk8": 0.17459183022569116,
+        "atk16": 0.10817157111231145,
+        "pc8": 0.1493475887912027,
+        "pc16": 0.12256442547768422,
+        "rest4": -0.055367690763473705
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 11,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        2112
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -30.5
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.9463314124933576,
+      "dwell_entropy_bits": 1.5930637740210416,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.4659573382920157,
+      "p_true_onset": 0.4659573382920157,
+      "p_true_exit": 0.46595733829201563,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.4659573382920157,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.4659573382920158,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.04455481176925135,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.11300133983384399,
+        "atk8": 0.20549514358217946,
+        "atk16": 0.1412127925587154,
+        "pc8": 0.13619682143058887,
+        "pc16": 0.13827895124961795,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.1004836762553325,
+      "dwell_entropy_bits": 1.9227574329565917,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.20005292944331285,
+      "p_true_onset": 0.20005292944331285,
+      "p_true_exit": 0.2000529294433129,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.20051014097698872,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.1757792918958798,
+      "dwell_entropy_bits": 1.9515060626664558,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.17548376617338401,
+      "p_true_onset": 0.17548376617338401,
+      "p_true_exit": 0.175483766173384,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 2112,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2629090468176878,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.0724586374194378,
+      "dwell_entropy_bits": 1.9022572476257098,
+      "native_max_error": 3.608224830031759e-16,
+      "p_true_pair": 0.2480716861473286,
+      "p_true_onset": 0.2480716861473286,
+      "p_true_exit": 0.24807168614732858,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.2480716861473286,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.24807168614732858,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.17174210189249103,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.7658387456681246,
+      "dwell_entropy_bits": 1.2058608681754088,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.6496060881460938,
+      "p_true_onset": 0.6496060881460938,
+      "p_true_exit": 0.6496060881460939,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.6496060881460938,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.6496060881460939,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.04293278862873021,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.10995440262243013,
+        "atk8": 0.21003535661126727,
+        "atk16": 0.14245832275466191,
+        "pc8": 0.134867284440378,
+        "pc16": 0.1447558998945326,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.8449639962279296,
+      "dwell_entropy_bits": 1.4295713983106382,
+      "native_max_error": 4.440892098500626e-16,
+      "p_true_pair": 0.5598579196300522,
+      "p_true_onset": 0.5598579196300522,
+      "p_true_exit": 0.5598579196300523,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.5598579196300522,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.5598579196300518,
+      "conditional_logit_vs_native_error": 3.3306690738754696e-16,
+      "weights": {
+        "attack": 0.06914777410485935,
+        "bass": -0.03954203267559096,
+        "harmonic": -0.13684407099122417,
+        "phrase": -0.04617155281870114,
+        "act4": 0.13242394551030426,
+        "atk8": 0.17459183022569116,
+        "atk16": 0.10817157111231145,
+        "pc8": 0.1493475887912027,
+        "pc16": 0.12256442547768422,
+        "rest4": -0.055367690763473705
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 29,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.8324797636041619,
+      "dwell_entropy_bits": 1.33493889939813,
+      "native_max_error": 3.885780586188048e-16,
+      "p_true_pair": 0.6050008868312661,
+      "p_true_onset": 0.6050008868312661,
+      "p_true_exit": 0.605000886831266,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.6050008868312661,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.605000886831266,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.04455481176925135,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.11300133983384399,
+        "atk8": 0.20549514358217946,
+        "atk16": 0.1412127925587154,
+        "pc8": 0.13619682143058887,
+        "pc16": 0.13827895124961795,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.100473095308678,
+      "dwell_entropy_bits": 1.9227468985510834,
+      "native_max_error": 2.498001805406602e-16,
+      "p_true_pair": 0.20006702507590787,
+      "p_true_onset": 0.20006702507590787,
+      "p_true_exit": 0.20006702507590785,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.2005066078466319,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.1757688465898302,
+      "dwell_entropy_bits": 1.9514992996195284,
+      "native_max_error": 2.498001805406602e-16,
+      "p_true_pair": 0.17549651045914197,
+      "p_true_onset": 0.17549651045914197,
+      "p_true_exit": 0.17549651045914197,
+      "pair_map_onset_tick": 1344,
+      "pair_map_exit_tick": 2112,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.26290498311598787,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": false,
+      "cut_ticks": [
+        1344,
+        1920
+      ],
+      "cut_errors_quarters": [
+        -32.0,
+        -31.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.03929933572799,
+      "dwell_entropy_bits": 1.8593376941616953,
+      "native_max_error": 4.440892098500626e-16,
+      "p_true_pair": 0.28959325671713027,
+      "p_true_onset": 0.28959325671713027,
+      "p_true_exit": 0.28959325671713027,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.28959325671713027,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.28959325671713015,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.17174210189249103,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.7633675389256783,
+      "dwell_entropy_bits": 1.2024651509947526,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.6526315739184353,
+      "p_true_onset": 0.6526315739184353,
+      "p_true_exit": 0.6526315739184353,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.6526315739184353,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.6526315739184351,
+      "conditional_logit_vs_native_error": 2.220446049250313e-16,
+      "weights": {
+        "attack": 0.04293278862873021,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.10995440262243013,
+        "atk8": 0.21003535661126727,
+        "atk16": 0.14245832275466191,
+        "pc8": 0.134867284440378,
+        "pc16": 0.1447558998945326,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.7876838477947787,
+      "dwell_entropy_bits": 1.2817620414778026,
+      "native_max_error": 4.996003610813204e-16,
+      "p_true_pair": 0.6312760293510242,
+      "p_true_onset": 0.6312760293510242,
+      "p_true_exit": 0.6312760293510242,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.6312760293510242,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.6312760293510242,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.06914777410485935,
+        "bass": -0.03954203267559096,
+        "harmonic": -0.13684407099122417,
+        "phrase": -0.04617155281870114,
+        "act4": 0.13242394551030426,
+        "atk8": 0.17459183022569116,
+        "atk16": 0.10817157111231145,
+        "pc8": 0.1493475887912027,
+        "pc16": 0.12256442547768422,
+        "rest4": -0.055367690763473705
+      }
+    },
+    {
+      "work": "bach-bwv651",
+      "seed": 47,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 0.5,
+      "exact": true,
+      "cut_ticks": [
+        13632,
+        13824
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 0.8316419655321585,
+      "dwell_entropy_bits": 1.338112637917892,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.6053251950973313,
+      "p_true_onset": 0.6053251950973313,
+      "p_true_exit": 0.6053251950973313,
+      "pair_map_onset_tick": 13632,
+      "pair_map_exit_tick": 13824,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.6053251950973313,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.6053251950973312,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.04455481176925135,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 0.11300133983384399,
+        "atk8": 0.20549514358217946,
+        "atk16": 0.1412127925587154,
+        "pc8": 0.13619682143058887,
+        "pc16": 0.13827895124961795,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 2.994438216780202,
+      "dwell_entropy_bits": 1.5849179552611148,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.3314794055934006,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.33147940559340056,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9216,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.3370411888131989,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.10048997118896,
+      "dwell_entropy_bits": 1.5537402920073706,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.4232653735342154,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.42326537353421534,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.4232653735342154,
+      "pair_map_exact": true
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.0893679093080224,
+      "dwell_entropy_bits": 1.543201320110098,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.42781199187492935,
+      "p_true_onset": 1.0000000000000002,
+      "p_true_exit": 0.4278119918749292,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.42781199187492935,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.42781199187492924,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.16660125735343637,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.0951466309855427,
+      "dwell_entropy_bits": 1.5386695409977886,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.4331427971017282,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.43314279710172826,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.4331427971017282,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.43314279710172826,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.04577509864045761,
+        "act4": 0.11581660203772182,
+        "atk8": 0.14506287230674011,
+        "atk16": 0.20072770789265887,
+        "pc8": 0.19321357026192695,
+        "pc16": 0.3338991672168045,
+        "rest4": 0.02858207764351852
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.074672894316884,
+      "dwell_entropy_bits": 1.5602087207376778,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.4084085349450393,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.40840853494503937,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.4084085349450393,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.40840853494503937,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": -0.03433215662563798,
+        "bass": -0.09648936983220471,
+        "harmonic": -0.07825837010837378,
+        "phrase": 0.03967611837404206,
+        "act4": 0.08749742575404681,
+        "atk8": 0.12475529333921748,
+        "atk16": 0.17101947176377497,
+        "pc8": 0.1704755824706286,
+        "pc16": 0.2919249495124063,
+        "rest4": 0.004694765235142031
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 11,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.21266995215052,
+      "dwell_entropy_bits": 1.4456943286546788,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.5222407641871373,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.5222407641871374,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.5222407641871373,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.5222407641871375,
+      "conditional_logit_vs_native_error": 2.220446049250313e-16,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.05318559038344877,
+        "act4": 0.10957186054788912,
+        "atk8": 0.14285657302673796,
+        "atk16": 0.2058478191885314,
+        "pc8": 0.19639801631394793,
+        "pc16": 0.33940092823575035,
+        "rest4": 0.032680988697453284
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 3.4887663620379015,
+      "dwell_entropy_bits": 1.999903609456704,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.24692296003646855,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.24692296003646855,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9216,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.25454229708902254,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.480151167483085,
+      "dwell_entropy_bits": 1.9672521925859707,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.3350604287006135,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.3350604287006136,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.3350604287006135,
+      "pair_map_exact": true
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.646391641383042,
+      "dwell_entropy_bits": 1.951639774133325,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.3614308631827423,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.36143086318274237,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.3614308631827423,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.3614308631827423,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.16660125735343637,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.4300599432835357,
+      "dwell_entropy_bits": 1.992771808271886,
+      "native_max_error": 2.7755575615628914e-16,
+      "p_true_pair": 0.2699494547806576,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.2699494547806577,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.2699494547806576,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.2699494547806576,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.04577509864045761,
+        "act4": 0.11581660203772182,
+        "atk8": 0.14506287230674011,
+        "atk16": 0.20072770789265887,
+        "pc8": 0.19321357026192695,
+        "pc16": 0.3338991672168045,
+        "rest4": 0.02858207764351852
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 3.2662589387910943,
+      "dwell_entropy_bits": 1.965255556057786,
+      "native_max_error": 1.942890293094024e-16,
+      "p_true_pair": 0.2479837242129713,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.24798372421297143,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9216,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.32114588303428343,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.2479837242129715,
+      "conditional_logit_vs_native_error": 1.942890293094024e-16,
+      "weights": {
+        "attack": -0.03433215662563798,
+        "bass": -0.09648936983220471,
+        "harmonic": -0.07825837010837378,
+        "phrase": 0.03967611837404206,
+        "act4": 0.08749742575404681,
+        "atk8": 0.12475529333921748,
+        "atk16": 0.17101947176377497,
+        "pc8": 0.1704755824706286,
+        "pc16": 0.2919249495124063,
+        "rest4": 0.004694765235142031
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 29,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.431426693619351,
+      "dwell_entropy_bits": 1.9453111833843422,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.3561775192962804,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.35617751929628044,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.3561775192962804,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.3561775192962805,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.05318559038344877,
+        "act4": 0.10957186054788912,
+        "atk8": 0.14285657302673796,
+        "atk16": 0.2058478191885314,
+        "pc8": 0.19639801631394793,
+        "pc16": 0.33940092823575035,
+        "rest4": 0.032680988697453284
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 3.4866544273407714,
+      "dwell_entropy_bits": 1.99988486957377,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.24714023443016522,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.24714023443016522,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9216,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2547662759497246,
+      "pair_map_exact": false
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.47842581238504,
+      "dwell_entropy_bits": 1.9670010099221917,
+      "native_max_error": 1.3877787807814457e-16,
+      "p_true_pair": 0.3353004291845494,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.3353004291845493,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.3353004291845494,
+      "pair_map_exact": true
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.4915746557031437,
+      "dwell_entropy_bits": 1.9912155828493852,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.28342410808804736,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.28342410808804724,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.28342410808804736,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.2834241080880473,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.16660125735343637,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 3.0,
+      "expected_dwell_quarters": 3.5340956873484344,
+      "dwell_entropy_bits": 1.9457771447623795,
+      "native_max_error": 1.6653345369377348e-16,
+      "p_true_pair": 0.3132793637816372,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.3132793637816371,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9600,
+      "pair_map_dwell_quarters": 3.0,
+      "pair_map_probability": 0.321259663238875,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.31327936378163707,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.04577509864045761,
+        "act4": 0.11581660203772182,
+        "atk8": 0.14506287230674011,
+        "atk16": 0.20072770789265887,
+        "pc8": 0.19321357026192695,
+        "pc16": 0.3338991672168045,
+        "rest4": 0.02858207764351852
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": false,
+      "cut_ticks": [
+        8448,
+        9600
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 3.0,
+      "expected_dwell_quarters": 3.4073017712574627,
+      "dwell_entropy_bits": 1.9483246377476504,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.2508582123551537,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.2508582123551536,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9600,
+      "pair_map_dwell_quarters": 3.0,
+      "pair_map_probability": 0.3606705619547767,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.2508582123551536,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": -0.03433215662563798,
+        "bass": -0.09648936983220471,
+        "harmonic": -0.07825837010837378,
+        "phrase": 0.03967611837404206,
+        "act4": 0.08749742575404681,
+        "atk8": 0.12475529333921748,
+        "atk16": 0.17101947176377497,
+        "pc8": 0.1704755824706286,
+        "pc16": 0.2919249495124063,
+        "rest4": 0.004694765235142031
+      }
+    },
+    {
+      "work": "bach-bwv847",
+      "seed": 47,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 4.0,
+      "exact": true,
+      "cut_ticks": [
+        8448,
+        9984
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 4.0,
+      "expected_dwell_quarters": 3.5583298103175647,
+      "dwell_entropy_bits": 1.8815378099003435,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.41868741052096536,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.41868741052096536,
+      "pair_map_onset_tick": 8448,
+      "pair_map_exit_tick": 9984,
+      "pair_map_dwell_quarters": 4.0,
+      "pair_map_probability": 0.41868741052096536,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.4186874105209653,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.0,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.05318559038344877,
+        "act4": 0.10957186054788912,
+        "atk8": 0.14285657302673796,
+        "atk16": 0.2058478191885314,
+        "pc8": 0.19639801631394793,
+        "pc16": 0.33940092823575035,
+        "rest4": 0.032680988697453284
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.753694581280788,
+      "dwell_entropy_bits": 1.9995319144361208,
+      "native_max_error": 8.326672684688674e-17,
+      "p_true_pair": 0.26108374384236455,
+      "p_true_onset": 1.0000000000000002,
+      "p_true_exit": 0.26108374384236455,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.26108374384236455,
+      "pair_map_exact": true
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.7494780793319418,
+      "dwell_entropy_bits": 1.972051993297392,
+      "native_max_error": 5.551115123125783e-17,
+      "p_true_pair": 0.33194154488517746,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.3319415448851774,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.33194154488517746,
+      "pair_map_exact": true
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        768,
+        1344
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -0.5
+      ],
+      "map_dwell_quarters": 1.0,
+      "expected_dwell_quarters": 1.618155828315699,
+      "dwell_entropy_bits": 1.9551534468211387,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.2059040901153373,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.20590409011533733,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1152,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.35620516134882774,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.2059040901153373,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.3968215418591416,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 1.832830848032055,
+      "dwell_entropy_bits": 1.977360286648994,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.22789040915699063,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.22789040915699055,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.32891110341863283,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.22789040915699058,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.046250691466167115,
+        "bass": 0.020302894842584174,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 9.672939198599145e-09,
+        "atk8": 0.2648901157604597,
+        "atk16": 0.19667347958700507,
+        "pc8": 0.058885299347232946,
+        "pc16": 0.1996638293424025,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 1.8081565172749292,
+      "dwell_entropy_bits": 1.9503893375836945,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.17986438594004583,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.17986438594004583,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.3512702172695186,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.1798643859400458,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.09120418420320298,
+        "bass": 0.025279147258586415,
+        "harmonic": -0.15104665729347333,
+        "phrase": -0.010754590926948292,
+        "act4": -0.0124072169150131,
+        "atk8": 0.23260091263749086,
+        "atk16": 0.18824950341966595,
+        "pc8": 0.07735878751124496,
+        "pc16": 0.17001325359069663,
+        "rest4": -0.08355545257978204
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 11,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.7972751906079987,
+      "dwell_entropy_bits": 1.984067192442442,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.3018695340964819,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.3018695340964819,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.3018695340964819,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.3018695340964818,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.03517319492834403,
+        "bass": 0.03368391065383985,
+        "harmonic": 0.0,
+        "phrase": 0.004979493643954806,
+        "act4": 4.814650107303191e-11,
+        "atk8": 0.2646919788848298,
+        "atk16": 0.20483583644820516,
+        "pc8": 0.06960830772791211,
+        "pc16": 0.22971537361836086,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 2.0,
+      "dwell_entropy_bits": 2.3210413602003026,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.21414538310412579,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.21414538310412573,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.21414538310412579,
+      "pair_map_exact": true
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 2.0,
+      "dwell_entropy_bits": 2.296589435701292,
+      "native_max_error": 5.551115123125783e-17,
+      "p_true_pair": 0.2709196354598178,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.27091963545981773,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2709196354598178,
+      "pair_map_exact": true
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        768,
+        1344
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -0.5
+      ],
+      "map_dwell_quarters": 1.0,
+      "expected_dwell_quarters": 1.7295583080649874,
+      "dwell_entropy_bits": 2.20925897051097,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.1930683387264995,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.19306833872649945,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1152,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.34471210816924786,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.19306833872649948,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.3968215418591416,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 2.0480045465934986,
+      "dwell_entropy_bits": 2.2882906617135816,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.15343993942121514,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.15343993942121517,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.282425170545033,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.15343993942121512,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.046250691466167115,
+        "bass": 0.020302894842584174,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 9.672939198599145e-09,
+        "atk8": 0.2648901157604597,
+        "atk16": 0.19667347958700507,
+        "pc8": 0.058885299347232946,
+        "pc16": 0.1996638293424025,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 2.057881400663754,
+      "dwell_entropy_bits": 2.267782368243478,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.1300367494440652,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.1300367494440652,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.2891218630435699,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.13003674944406518,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.09120418420320298,
+        "bass": 0.025279147258586415,
+        "harmonic": -0.15104665729347333,
+        "phrase": -0.010754590926948292,
+        "act4": -0.0124072169150131,
+        "atk8": 0.23260091263749086,
+        "atk16": 0.18824950341966595,
+        "pc8": 0.07735878751124496,
+        "pc16": 0.17001325359069663,
+        "rest4": -0.08355545257978204
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 29,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 2.026273407545093,
+      "dwell_entropy_bits": 2.3088345580910667,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.20315821037277626,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.2031582103727762,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.23786545935614467,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.20315821037277623,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.03517319492834403,
+        "bass": 0.03368391065383985,
+        "harmonic": 0.0,
+        "phrase": 0.004979493643954806,
+        "act4": 4.814650107303191e-11,
+        "atk8": 0.2646919788848298,
+        "atk16": 0.20483583644820516,
+        "pc8": 0.06960830772791211,
+        "pc16": 0.22971537361836086,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 1.0,
+      "expected_dwell_quarters": 2.0,
+      "dwell_entropy_bits": 2.321928094887362,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.2,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.2,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1152,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.2,
+      "pair_map_exact": false
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.9999999999999998,
+      "dwell_entropy_bits": 2.304998628189252,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.2542372881355932,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.2542372881355932,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1536,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2542372881355932,
+      "pair_map_exact": true
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        768,
+        1728
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.5
+      ],
+      "map_dwell_quarters": 2.5,
+      "expected_dwell_quarters": 2.2505141445343373,
+      "dwell_entropy_bits": 2.1746403389285764,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.12745000979679988,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.12745000979679988,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1728,
+      "pair_map_dwell_quarters": 2.5,
+      "pair_map_probability": 0.35192162276012684,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.12745000979679988,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.3968215418591416,
+        "bass": 0.0,
+        "harmonic": 0.0,
+        "phrase": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 3.0,
+      "expected_dwell_quarters": 2.0859949743818897,
+      "dwell_entropy_bits": 2.2835263220433335,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.14789579134018904,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.14789579134018904,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1920,
+      "pair_map_dwell_quarters": 3.0,
+      "pair_map_probability": 0.2518348661356347,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.14789579134018901,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.046250691466167115,
+        "bass": 0.020302894842584174,
+        "harmonic": 0.0,
+        "phrase": 0.0,
+        "act4": 9.672939198599145e-09,
+        "atk8": 0.2648901157604597,
+        "atk16": 0.19667347958700507,
+        "pc8": 0.058885299347232946,
+        "pc16": 0.1996638293424025,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 1.0,
+      "expected_dwell_quarters": 2.0177504622767275,
+      "dwell_entropy_bits": 2.299289960188704,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.1482577090990749,
+      "p_true_onset": 0.9999999999999999,
+      "p_true_exit": 0.14825770909907493,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1152,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.2358953214305448,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.14825770909907499,
+      "conditional_logit_vs_native_error": 8.326672684688674e-17,
+      "weights": {
+        "attack": 0.09120418420320298,
+        "bass": 0.025279147258586415,
+        "harmonic": -0.15104665729347333,
+        "phrase": -0.010754590926948292,
+        "act4": -0.0124072169150131,
+        "atk8": 0.23260091263749086,
+        "atk16": 0.18824950341966595,
+        "pc8": 0.07735878751124496,
+        "pc16": 0.17001325359069663,
+        "rest4": -0.08355545257978204
+      }
+    },
+    {
+      "work": "chopin-op28-4-return",
+      "seed": 47,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": true,
+      "cut_ticks": [
+        768,
+        1536
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        0.0
+      ],
+      "map_dwell_quarters": 3.0,
+      "expected_dwell_quarters": 2.0679837013541364,
+      "dwell_entropy_bits": 2.285433352624462,
+      "native_max_error": 1.1102230246251565e-16,
+      "p_true_pair": 0.1936829921019043,
+      "p_true_onset": 1.0,
+      "p_true_exit": 0.19368299210190423,
+      "pair_map_onset_tick": 768,
+      "pair_map_exit_tick": 1920,
+      "pair_map_dwell_quarters": 3.0,
+      "pair_map_probability": 0.25721254655809767,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.19368299210190423,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.03517319492834403,
+        "bass": 0.03368391065383985,
+        "harmonic": 0.0,
+        "phrase": 0.004979493643954806,
+        "act4": 4.814650107303191e-11,
+        "atk8": 0.2646919788848298,
+        "atk16": 0.20483583644820516,
+        "pc8": 0.06960830772791211,
+        "pc16": 0.22971537361836086,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 1.5,
+      "expected_dwell_quarters": 1.2511190907412628,
+      "dwell_entropy_bits": 1.9999966226832666,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.1275751184738103,
+      "p_true_onset": 0.5089776904087617,
+      "p_true_exit": 0.1275751184738104,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 7968,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.12757511847381034,
+      "pair_map_exact": false
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.3646684038178176,
+      "dwell_entropy_bits": 1.935788289511871,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.185505453092817,
+      "p_true_onset": 0.5091782741862172,
+      "p_true_exit": 0.1855054530928171,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.185505453092817,
+      "pair_map_exact": true
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        1440,
+        2208
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.2204926487773649,
+      "dwell_entropy_bits": 1.9957295872602536,
+      "native_max_error": 4.440892098500626e-16,
+      "p_true_pair": 0.11352945634229336,
+      "p_true_onset": 0.49228256192733305,
+      "p_true_exit": 0.11352945634229338,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 7776,
+      "pair_map_dwell_quarters": 0.5,
+      "pair_map_probability": 0.14786061740025677,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.11352945634229346,
+      "conditional_logit_vs_native_error": 9.71445146547012e-17,
+      "weights": {
+        "attack": 0.33311155922624197,
+        "bass": 0.002003355369327344,
+        "harmonic": 0.00017533698338973735,
+        "phrase": 0.12720479529750484
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.277045148841544,
+      "dwell_entropy_bits": 1.9863362271761957,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.23976149177625483,
+      "p_true_onset": 0.7085886192270687,
+      "p_true_exit": 0.2397614917762548,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.23976149177625483,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.23976149177625483,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.13675925817868775,
+        "bass": 0.0035956562974518045,
+        "harmonic": 0.0,
+        "phrase": 0.05740299013231974,
+        "act4": 0.05739337656940128,
+        "atk8": 0.10552840722645518,
+        "atk16": 0.13511768735533564,
+        "pc8": 0.1581005920924583,
+        "pc16": 0.1676526289718554,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.2889783565524469,
+      "dwell_entropy_bits": 1.9834301557433536,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.2461720926785541,
+      "p_true_onset": 0.7106726533468554,
+      "p_true_exit": 0.24617209267855414,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.2461720926785541,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.24617209267855403,
+      "conditional_logit_vs_native_error": 8.326672684688674e-17,
+      "weights": {
+        "attack": 0.13451601423389728,
+        "bass": 0.0013219236982543318,
+        "harmonic": -0.017807714353665995,
+        "phrase": 0.06355360346236985,
+        "act4": 0.06402339112927619,
+        "atk8": 0.09929739024662534,
+        "atk16": 0.13073971895352984,
+        "pc8": 0.16297385544288956,
+        "pc16": 0.17311988529632136,
+        "rest4": -0.047474615905001856
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 11,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.4122304868854805,
+      "dwell_entropy_bits": 1.9064858609972166,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.3547167527733268,
+      "p_true_onset": 0.741171952585874,
+      "p_true_exit": 0.35471675277332676,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.3547167527733268,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.35471675277332687,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.1315509469457865,
+        "bass": 0.00523226925949666,
+        "harmonic": 0.0,
+        "phrase": 0.06144248220623926,
+        "act4": 0.055629754130497235,
+        "atk8": 0.10811751303919316,
+        "atk16": 0.1443934644635934,
+        "pc8": 0.1558045905970671,
+        "pc16": 0.17600190540239677,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.2504758668596778,
+      "dwell_entropy_bits": 1.9999870594171854,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.12818759909797983,
+      "p_true_onset": 0.5085653115362416,
+      "p_true_exit": 0.12818759909797983,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 7968,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.12818759909797983,
+      "pair_map_exact": false
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.3644366982964955,
+      "dwell_entropy_bits": 1.9346917470078864,
+      "native_max_error": 6.106226635438361e-16,
+      "p_true_pair": 0.1862507143265041,
+      "p_true_onset": 0.509149096026172,
+      "p_true_exit": 0.1862507143265041,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.1862507143265041,
+      "pair_map_exact": true
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        1440,
+        2208
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "map_dwell_quarters": 1.5,
+      "expected_dwell_quarters": 1.2235921294776515,
+      "dwell_entropy_bits": 1.9909188791911776,
+      "native_max_error": 4.440892098500626e-16,
+      "p_true_pair": 0.09434965660307257,
+      "p_true_onset": 0.44908461411187106,
+      "p_true_exit": 0.09434965660307253,
+      "pair_map_onset_tick": 1440,
+      "pair_map_exit_tick": 2016,
+      "pair_map_dwell_quarters": 1.5,
+      "pair_map_probability": 0.15872011611537795,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.0943496566030726,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.33311155922624197,
+        "bass": 0.002003355369327344,
+        "harmonic": 0.00017533698338973735,
+        "phrase": 0.12720479529750484
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.1990973808380778,
+      "dwell_entropy_bits": 1.9864378556742885,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.1704931621096182,
+      "p_true_onset": 0.6245094985512785,
+      "p_true_exit": 0.17049316210961815,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.1704931621096182,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.17049316210961815,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.13675925817868775,
+        "bass": 0.0035956562974518045,
+        "harmonic": 0.0,
+        "phrase": 0.05740299013231974,
+        "act4": 0.05739337656940128,
+        "atk8": 0.10552840722645518,
+        "atk16": 0.13511768735533564,
+        "pc8": 0.1581005920924583,
+        "pc16": 0.1676526289718554,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.2011863618946017,
+      "dwell_entropy_bits": 1.98732081487332,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.17318279294279992,
+      "p_true_onset": 0.6325999267020328,
+      "p_true_exit": 0.17318279294279998,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.17318279294279992,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.1731827929427999,
+      "conditional_logit_vs_native_error": 2.7755575615628914e-17,
+      "weights": {
+        "attack": 0.13451601423389728,
+        "bass": 0.0013219236982543318,
+        "harmonic": -0.017807714353665995,
+        "phrase": 0.06355360346236985,
+        "act4": 0.06402339112927619,
+        "atk8": 0.09929739024662534,
+        "atk16": 0.13073971895352984,
+        "pc8": 0.16297385544288956,
+        "pc16": 0.17311988529632136,
+        "rest4": -0.047474615905001856
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 29,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.3228158068236788,
+      "dwell_entropy_bits": 1.9660478220846527,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.26060451810478347,
+      "p_true_onset": 0.6514721882426412,
+      "p_true_exit": 0.2606045181047834,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.26060451810478347,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.26060451810478347,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.1315509469457865,
+        "bass": 0.00523226925949666,
+        "harmonic": 0.0,
+        "phrase": 0.06144248220623926,
+        "act4": 0.055629754130497235,
+        "atk8": 0.10811751303919316,
+        "atk16": 0.1443934644635934,
+        "pc8": 0.1558045905970671,
+        "pc16": 0.17600190540239677,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "flat_attack",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.2501287101447074,
+      "dwell_entropy_bits": 1.9999994262000471,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.1255944945767865,
+      "p_true_onset": 0.502377978307146,
+      "p_true_exit": 0.12559449457678648,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 7968,
+      "pair_map_dwell_quarters": 1.0,
+      "pair_map_probability": 0.1255944945767865,
+      "pair_map_exact": false
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "flat_metric",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7776
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.5
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.3638406074749339,
+      "dwell_entropy_bits": 1.9362941266332165,
+      "native_max_error": 2.220446049250313e-16,
+      "p_true_pair": 0.1826914518364905,
+      "p_true_onset": 0.5024014925503488,
+      "p_true_exit": 0.18269145183649052,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.1826914518364905,
+      "pair_map_exact": true
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "old4_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        1440,
+        2208
+      ],
+      "cut_errors_quarters": [
+        -16.0,
+        -16.0
+      ],
+      "map_dwell_quarters": 0.5,
+      "expected_dwell_quarters": 1.2032480273220691,
+      "dwell_entropy_bits": 1.994649885485161,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.09055966164116606,
+      "p_true_onset": 0.45266126998327516,
+      "p_true_exit": 0.09055966164116615,
+      "pair_map_onset_tick": 1440,
+      "pair_map_exit_tick": 2016,
+      "pair_map_dwell_quarters": 1.5,
+      "pair_map_probability": 0.15740156483181955,
+      "pair_map_exact": false,
+      "conditional_logit_p_true_pair": 0.09055966164116618,
+      "conditional_logit_vs_native_error": 1.1102230246251565e-16,
+      "weights": {
+        "attack": 0.33311155922624197,
+        "bass": 0.002003355369327344,
+        "harmonic": 0.00017533698338973735,
+        "phrase": 0.12720479529750484
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "extended10_nonneg_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.2729735313825805,
+      "dwell_entropy_bits": 1.994722424765833,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.23138932933402961,
+      "p_true_onset": 0.6828735900414573,
+      "p_true_exit": 0.23138932933402967,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.23138932933402961,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.2313893293340297,
+      "conditional_logit_vs_native_error": 8.326672684688674e-17,
+      "weights": {
+        "attack": 0.13675925817868775,
+        "bass": 0.0035956562974518045,
+        "harmonic": 0.0,
+        "phrase": 0.05740299013231974,
+        "act4": 0.05739337656940128,
+        "atk8": 0.10552840722645518,
+        "atk16": 0.13511768735533564,
+        "pc8": 0.1581005920924583,
+        "pc16": 0.1676526289718554,
+        "rest4": 0.0
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "extended10_signed_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.2826180046374969,
+      "dwell_entropy_bits": 1.992759600764157,
+      "native_max_error": 3.3306690738754696e-16,
+      "p_true_pair": 0.23832104950932181,
+      "p_true_onset": 0.6860856595477567,
+      "p_true_exit": 0.23832104950932187,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.23832104950932181,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.23832104950932181,
+      "conditional_logit_vs_native_error": 0.0,
+      "weights": {
+        "attack": 0.13451601423389728,
+        "bass": 0.0013219236982543318,
+        "harmonic": -0.017807714353665995,
+        "phrase": 0.06355360346236985,
+        "act4": 0.06402339112927619,
+        "atk8": 0.09929739024662534,
+        "atk16": 0.13073971895352984,
+        "pc8": 0.16297385544288956,
+        "pc16": 0.17311988529632136,
+        "rest4": -0.047474615905001856
+      }
+    },
+    {
+      "work": "schumann-op48-5",
+      "seed": 47,
+      "arm": "extended10_nonneg_metric_loo",
+      "true_dwell_quarters": 2.0,
+      "exact": false,
+      "cut_ticks": [
+        7584,
+        7968
+      ],
+      "cut_errors_quarters": [
+        0.0,
+        -1.0
+      ],
+      "map_dwell_quarters": 2.0,
+      "expected_dwell_quarters": 1.4033227206097358,
+      "dwell_entropy_bits": 1.9009784355976584,
+      "native_max_error": 5.551115123125783e-16,
+      "p_true_pair": 0.336583453536999,
+      "p_true_onset": 0.7163651773238567,
+      "p_true_exit": 0.3365834535369989,
+      "pair_map_onset_tick": 7584,
+      "pair_map_exit_tick": 8352,
+      "pair_map_dwell_quarters": 2.0,
+      "pair_map_probability": 0.336583453536999,
+      "pair_map_exact": true,
+      "conditional_logit_p_true_pair": 0.3365834535369989,
+      "conditional_logit_vs_native_error": 5.551115123125783e-17,
+      "weights": {
+        "attack": 0.1315509469457865,
+        "bass": 0.00523226925949666,
+        "harmonic": 0.0,
+        "phrase": 0.06144248220623926,
+        "act4": 0.055629754130497235,
+        "atk8": 0.10811751303919316,
+        "atk16": 0.1443934644635934,
+        "pc8": 0.1558045905970671,
+        "pc16": 0.17600190540239677,
+        "rest4": 0.0
+      }
+    }
+  ],
+  "protocol": {
+    "hypothesis": "The chopin-op28-4-return negative was caused by the original four features conflicting across works (true exit attack z negative in Chopin but positive in Bach); prospective multi-scale features pc8/atk8/act4/rest4 may separate the return exit without losing Bach.",
+    "primary": "extended10_nonneg_loo: fresh-only leave-one-work-out nonnegative conditional logit on 10 visible features, L2=1.0, uniform dwell prior",
+    "baselines": "flat_attack and flat_metric (no symbolic exit), old4_nonneg_loo (reproduced four-feature negative), signed ablation",
+    "verification": "closed-form conditional-logit true-pair probability compared to native RxInfer calibrated posterior for every learned chain",
+    "historical_separation": "no historical comparator enters this fresh-only 4-work calibrated-dwell cohort"
+  }
+}

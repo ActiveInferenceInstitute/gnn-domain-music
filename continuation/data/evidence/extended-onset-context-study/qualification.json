@@ -1,0 +1,55 @@
+{
+  "schema": "gnn-domain-music/extended-onset-context-qualification-v1",
+  "local_only": true,
+  "remote_pushed": false,
+  "main_before": "807982f610269a7b4e3e1692e72fb95e1ae30f15",
+  "main_after": "05909237a0dce3aba199961c0a29e9146a211803",
+  "main_tree": "751e62ad68547d2b1e3509e05a60484cb00b23e3",
+  "branch": "codex/extended-onset-context",
+  "branch_commit": "05909237a0dce3aba199961c0a29e9146a211803",
+  "linear_fast_forward": true,
+  "main_tree_equals_branch_tree": true,
+  "checks": {
+    "run_sh_check_py315": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.637s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "......................................................................................................................................................\n----------------------------------------------------------------------\nRan 150 tests in 10.069s\n\nOK"
+    },
+    "extended_onset_preflight_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.extended_onset_context_benchmark /Volumes/GitVault/Local/tmp/eoc-qualify/pre-py315 --preflight",
+      "exit": 0,
+      "tail": "    \"act4\",\n    \"atk8\",\n    \"atk16\",\n    \"pc8\",\n    \"pc16\",\n    \"rest4\"\n  ]\n}"
+    },
+    "meter_change_proofs_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    },
+    "run_sh_check_py314": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 5.496s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "......................................................................................................................................................\n----------------------------------------------------------------------\nRan 150 tests in 8.691s\n\nOK"
+    },
+    "extended_onset_preflight_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.extended_onset_context_benchmark /Volumes/GitVault/Local/tmp/eoc-qualify/pre-py314 --preflight",
+      "exit": 0,
+      "tail": "    \"act4\",\n    \"atk8\",\n    \"atk16\",\n    \"pc8\",\n    \"pc16\",\n    \"rest4\"\n  ]\n}"
+    },
+    "meter_change_proofs_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    }
+  },
+  "all_checks_passed": true
+}

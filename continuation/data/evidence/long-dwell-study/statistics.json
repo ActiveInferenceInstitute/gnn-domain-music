@@ -1,0 +1,70 @@
+{
+  "total_native_chains": 12,
+  "max_inhomogeneous_fb_error": 1.4432899320127035e-15,
+  "summary": {
+    "flat_compressed": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.4982880420827682,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_entropy_bits": 0.999989538242212,
+        "state_count": 5,
+        "expanded_state_count": 660,
+        "compression_ratio": 132.0,
+        "n_pulses": 408,
+        "support_ticks": [
+          3072,
+          9216
+        ]
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.49770820132396076,
+        "mean_abs_cut_error_quarters": 32.0,
+        "mean_entropy_bits": 0.9999802300418499,
+        "state_count": 5,
+        "expanded_state_count": 564,
+        "compression_ratio": 112.8,
+        "n_pulses": 420,
+        "support_ticks": [
+          7680,
+          19968
+        ]
+      }
+    },
+    "geom_compressed": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.007898325015475187,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_entropy_bits": 0.06651347056574937,
+        "state_count": 5,
+        "expanded_state_count": 660,
+        "compression_ratio": 132.0,
+        "n_pulses": 408,
+        "support_ticks": [
+          3072,
+          9216
+        ]
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 6.366452085459168e-05,
+        "mean_abs_cut_error_quarters": 32.0,
+        "mean_entropy_bits": 0.000979273749367222,
+        "state_count": 5,
+        "expanded_state_count": 564,
+        "compression_ratio": 112.8,
+        "n_pulses": 420,
+        "support_ticks": [
+          7680,
+          19968
+        ]
+      }
+    }
+  }
+}

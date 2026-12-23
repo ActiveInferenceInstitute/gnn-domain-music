@@ -1,0 +1,270 @@
+# Manuscript-facing numeric tokens not represented as JSON numbers in the
+# frozen study artifacts: derived totals, interpreter versions, musical-work
+# catalog numbers, Mutopia PIDs, and string-encoded LilyPond clock quantities.
+# Every entry names an existing project-local evidence artifact.
+claims:
+  - claim_id: total-fresh-native-chains
+    kind: number
+    value: 429
+    source: >-
+      Sum of total_native_chains_reported across the six continuation study
+      verification receipts: learned weights 189 + multi-cut dwell 24 +
+      long-dwell 12 + onset-conditioned dwell 36 + extended exit cues 72 +
+      extended onset context 96 = 429.
+    artifact_path: data/evidence
+    source_tier: claim_ledger
+    freshness: active
+
+  - claim_id: python-version-314
+    kind: number
+    value: 3.14
+    source: >-
+      CPython 3.14 interpreter under which the study preflights, unit tests
+      and cross-Python byte-identity checks were run (py314 keys in study
+      verification receipts; 150/150 coupled_midi tests).
+    artifact_path: data/evidence/extended-onset-context-study/verification.json
+    source_tier: project_source
+    freshness: active
+
+  - claim_id: python-version-315
+    kind: number
+    value: 3.15
+    source: >-
+      CPython 3.15 interpreter under which the study preflights, unit tests
+      and cross-Python byte-identity checks were run (py315 keys in study
+      verification receipts; 150/150 coupled_midi tests).
+    artifact_path: data/evidence/extended-onset-context-study/verification.json
+    source_tier: project_source
+    freshness: active
+
+  - claim_id: work-op10
+    kind: number
+    value: 10
+    source: Chopin Op. 10 No. 5, Mutopia screening entries chp-10-05-a4 and chp-10-05-let (PID 926).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-op25
+    kind: number
+    value: 25
+    source: Chopin Op. 25 No. 2, Mutopia screening entries a4/letter-chopin-25-02-* (PID 757).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-op28
+    kind: number
+    value: 28
+    source: Chopin Op. 28 No. 4, work identifier chopin-op28-4 and chopin-op28-4-return in the frozen study packets.
+    artifact_path: data/evidence/learned-weights-study/benchmark.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-op48
+    kind: number
+    value: 48
+    source: Schumann Op. 48 No. 5, work identifier schumann-op48-5 in the frozen study packets.
+    artifact_path: data/evidence/learned-weights-study/benchmark.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-op65
+    kind: number
+    value: 65
+    source: Grieg Op. 65 No. 6, work identifier grieg-op65-6 in the frozen study packets and Mutopia registry.
+    artifact_path: data/evidence/long-dwell-study/benchmark.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-op94
+    kind: number
+    value: 94
+    source: Saint-Saens Op. 94 (Morceau de concert), blocked Mutopia registry entry work_id morceau-de-concert (PID 27).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-d210
+    kind: number
+    value: 210
+    source: Schubert D. 210, Mutopia registry entry work_id schubert-d210 (PID 1579).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-d965
+    kind: number
+    value: 965
+    source: Schubert D. 965, blocked Mutopia registry entry work_id SchubertF-D965-DerHirtAufDemFelsen (PID 1554).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-d828
+    kind: number
+    value: 828
+    source: Schubert D. 828, additional tracked Mutopia registry entry work_id schubert-d828 (PID 1549).
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-bwv651
+    kind: number
+    value: 651
+    source: Bach BWV 651, work identifier bach-bwv651 in frozen benchmark and statistics packets.
+    artifact_path: data/evidence/extended-exit-cues-study/statistics.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: work-bwv847
+    kind: number
+    value: 847
+    source: Bach BWV 847, work identifier bach-bwv847 in frozen benchmark and statistics packets.
+    artifact_path: data/evidence/extended-exit-cues-study/statistics.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-saintsaens-op94
+    kind: number
+    value: 27
+    source: Mutopia PID 27, registry entry morceau-de-concert (Saint-Saens Op. 94), blocked.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-chopin-op10-5
+    kind: number
+    value: 926
+    source: Mutopia PID 926, registry entries chp-10-05-a4 and chp-10-05-let (Chopin Op. 10 No. 5), blocked.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-chopin-op25-2
+    kind: number
+    value: 757
+    source: Mutopia PID 757, registry entries a4/letter-chopin-25-02-* (Chopin Op. 25 No. 2), blocked.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-grieg-op65-6
+    kind: number
+    value: 781
+    source: Mutopia PID 781, registry entry grieg-op65-6, verified meter-change proof.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-naujalis-op7
+    kind: number
+    value: 970
+    source: Mutopia PID 970, registry entry naujalis-op7-popule, verified meter-change proof.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-schubert-d210
+    kind: number
+    value: 1579
+    source: Mutopia PID 1579, registry entry schubert-d210, verified meter-change proof.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-carcassi-preludes
+    kind: number
+    value: 2209
+    source: Mutopia PID 2209, registry entry carcassi-method-preludes, verified meter-change proof.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-schubert-d965
+    kind: number
+    value: 1554
+    source: Mutopia PID 1554, registry entry SchubertF-D965-DerHirtAufDemFelsen, blocked.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: pid-schubert-d828
+    kind: number
+    value: 1549
+    source: Mutopia PID 1549, registry additional_tracked entry schubert-d828, blocked.
+    artifact_path: data/evidence/meter-change-proofs/registry.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: naujalis-total-quarters
+    kind: number
+    value: 336
+    source: Naujalis Op. 7 verified proof total_quarters string field.
+    artifact_path: data/evidence/meter-change-proofs/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: naujalis-meter-position-87
+    kind: number
+    value: 87
+    source: Naujalis Op. 7 meter timeline position_quarters string field (3/4 segment).
+    artifact_path: data/evidence/meter-change-proofs/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: naujalis-meter-position-95
+    kind: number
+    value: 95
+    source: Naujalis Op. 7 meter timeline position_quarters string field (3/4 segment).
+    artifact_path: data/evidence/meter-change-proofs/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: naujalis-meter-position-104
+    kind: number
+    value: 104
+    source: Naujalis Op. 7 meter timeline position_quarters string field (4/4 segment).
+    artifact_path: data/evidence/meter-change-proofs/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: carcassi-total-quarters
+    kind: number
+    value: 636
+    source: Carcassi Method Preludes verified proof total_quarters string field over 16 preludes.
+    artifact_path: data/evidence/meter-change-proofs/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: full-suite-tests-132
+    kind: number
+    value: 132
+    source: Full coupled_midi unittest suite count 132/132 OK on Python 3.14 and 3.15 in the long-dwell verification receipt.
+    artifact_path: data/evidence/long-dwell-study/verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: full-suite-tests-138
+    kind: number
+    value: 138
+    source: Full coupled_midi unittest suite count 138/138 OK on Python 3.14 and 3.15 in the conditioned-dwell verification receipt.
+    artifact_path: data/evidence/conditioned-dwell-study/verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: full-suite-tests-143
+    kind: number
+    value: 143
+    source: Full coupled_midi unittest suite count 143/143 OK on Python 3.14 and 3.15 in the extended-exit-cues verification receipt.
+    artifact_path: data/evidence/extended-exit-cues-study/verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: full-suite-tests-150
+    kind: number
+    value: 150
+    source: Full coupled_midi unittest suite count 150/150 OK on Python 3.14 and 3.15 in the extended-onset-context verification receipt.
+    artifact_path: data/evidence/extended-onset-context-study/verification.json
+    source_tier: data_source
+    freshness: active

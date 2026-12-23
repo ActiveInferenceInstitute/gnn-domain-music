@@ -1,0 +1,181 @@
+{
+  "schema": "gnn-domain-music/tempo-return-corpus-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schubert-d983c",
+      "file": "schubert-d983c.mid",
+      "title": "Die Nacht, D. 983C",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1561",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1561",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983C_DieNacht/SchubertF-D983C_DieNacht.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "eff85f5bf4dbec4d0221cc268dfc6c20b283b690b50d0216276d446aad441294",
+      "bytes": 5907,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983C_DieNacht/SchubertF-D983C_DieNacht-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983C_DieNacht/SchubertF-D983C_DieNacht.ly",
+      "score_source_file": "schubert-d983c.ly",
+      "score_source_sha256": "fb0de541c9757a7300fe803c9eea82a610968e1999ec882766c4ceba82f7d5bf",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFERMATA",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        19968,
+        24576
+      ],
+      "change_ticks": {
+        "tempo": [
+          22656,
+          23040
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            22656,
+            23232
+          ]
+        ],
+        "29": [
+          [
+            22464,
+            23232
+          ]
+        ],
+        "47": [
+          [
+            22656,
+            23424
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d983-1",
+      "file": "schubert-d983-1.mid",
+      "title": "Jünglingswonne, D. 983 No. 1",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/09/28-1562",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1562",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983_Juenglingswonne/SchubertF-D983_Juenglingswonne.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "bd2c681efd30cec23b1281fc611a5698d2f8ca713e70b9c8b6098be9c78eb946",
+      "bytes": 7627,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983_Juenglingswonne/SchubertF-D983_Juenglingswonne-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D983/SchubertF-D983_Juenglingswonne/SchubertF-D983_Juenglingswonne.ly",
+      "score_source_file": "schubert-d983-1.ly",
+      "score_source_sha256": "b9160732dd5e90c0a5cbe02b7fa7ac51179fa5af9354fef47a891734a2941797",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFERMATA",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        13440,
+        18048
+      ],
+      "change_ticks": {
+        "tempo": [
+          16128,
+          16512
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            16128,
+            16704
+          ]
+        ],
+        "29": [
+          [
+            15936,
+            16704
+          ]
+        ],
+        "47": [
+          [
+            16128,
+            16896
+          ]
+        ]
+      }
+    },
+    {
+      "id": "schubert-d120",
+      "file": "schubert-d120.mid",
+      "title": "Trost in Thränen, D. 120",
+      "composer": "Franz Schubert",
+      "edition": "Breitkopf & Härtel (1884–1897)",
+      "typesetter": "Ph. Raynaud",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2008/10/30-1578",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1578",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchubertF/D120/SchubertF-D120-TrostInThraenen/SchubertF-D120-TrostInThraenen.mid",
+      "midi_media_type": "audio/sp-midi",
+      "sha256": "6cf3c60882c186ec642383caf4c5b265778d53159225b56dc121c4b595cdaf9d",
+      "bytes": 7195,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchubertF/D120/SchubertF-D120-TrostInThraenen/SchubertF-D120-TrostInThraenen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchubertF/D120/SchubertF-D120-TrostInThraenen/SchubertF-D120-TrostInThraenen.ly",
+      "score_source_file": "schubert-d120.ly",
+      "score_source_sha256": "fee41a6e361ab6f4c8cbc3b04e825fe2da4e933ef08985e0eba9ce6ca6c76855",
+      "score_source_media_type": "text/x-lilypond",
+      "score_source_directives": [
+        "TEMPOBASE",
+        "TEMPOFERM",
+        "TEMPOBASE"
+      ],
+      "excerpt": [
+        6528,
+        11136
+      ],
+      "change_ticks": {
+        "tempo": [
+          9216,
+          9792
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            9216,
+            9984
+          ]
+        ],
+        "29": [
+          [
+            9024,
+            9984
+          ]
+        ],
+        "47": [
+          [
+            9216,
+            10176
+          ]
+        ]
+      }
+    }
+  ]
+}

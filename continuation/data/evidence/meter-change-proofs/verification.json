@@ -1,0 +1,20 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-verification-v1",
+  "branch": "codex/meter-change-proofs",
+  "parent_commit": "98b288f1aec87288f3c10fb76f40620f858df8eb",
+  "verified_entry_count": 4,
+  "total_screening_entries": 12,
+  "still_unsupported_entry_count": 8,
+  "midi_cross_check_matched": 4,
+  "midi_cross_check_total": 4,
+  "unit_tests": {
+    "meter_change_proofs_py315": "8/8 OK",
+    "meter_change_proofs_py314": "8/8 OK"
+  },
+  "artifacts": {
+    "registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "proof_verification_sha256": "aba7ca59958578aa2193dbff192e43f5dae3927ea776e642c9091d0cefde2fe8",
+    "midi_cross_check_sha256": "cc3365af5adc443f4d2e173106014f7fa5cbc5100613b1f841c38a0e8fad9779",
+    "results_md_sha256": "9a706df93d36ecdb18e2f818be5374cd477b7c4e7dd4f1728cb9cc474bea6625"
+  }
+}

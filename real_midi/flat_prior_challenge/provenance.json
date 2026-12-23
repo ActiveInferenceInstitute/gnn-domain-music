@@ -1,0 +1,123 @@
+{
+  "schema": "gnn-domain-music/flat-prior-challenge-v1",
+  "source": "Mutopia Project",
+  "license": "Public Domain",
+  "works": [
+    {
+      "id": "schumann-op48-5",
+      "title": "Ich will meine Seele tauchen, Op. 48 No. 5",
+      "composer": "Robert Schumann",
+      "edition": "Mutopia Project typeset (Public Domain).",
+      "typesetter": "Mutopia contributor",
+      "edition_family": "schumann-linear-bar-checks-partial-16",
+      "study_role": "subgrid_pickup_16th_grid_eight_bar_alias",
+      "excerpt": [
+        7680,
+        16896
+      ],
+      "file": "schumann-op48-5.mid",
+      "license": "Public Domain",
+      "mutopia_id": "Mutopia-2012/02/05-1827",
+      "source_page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1827",
+      "midi_url": "https://www.mutopiaproject.org/ftp/SchumannR/O48/Ich_will_meine_Seele_tauchen/Ich_will_meine_Seele_tauchen.mid",
+      "midi_media_type": "audio/midi",
+      "sha256": "7b2de1254869caf46a3c04ac4c3d3d5b01347329533f0967a565e20da74a8984",
+      "bytes": 4527,
+      "ppq": 384,
+      "engraving_url": "https://www.mutopiaproject.org/ftp/SchumannR/O48/Ich_will_meine_Seele_tauchen/Ich_will_meine_Seele_tauchen-a4.pdf",
+      "engraving_media_type": "application/pdf",
+      "source_score_url": "https://www.mutopiaproject.org/ftp/SchumannR/O48/Ich_will_meine_Seele_tauchen/Ich_will_meine_Seele_tauchen.ly",
+      "score_source_file": "schumann-op48-5.ly",
+      "score_source_sha256": "0076da50073e0d023c478ff7fa413e96ec1744819af49c58ee1443970b6ff793",
+      "score_source_media_type": "text/plain",
+      "sequence_cue": {
+        "source_proof": "linear_bar_checks_with_pickup",
+        "voice_start_line": 67,
+        "meter_source_line": 68,
+        "partial_source_line": 69,
+        "initial_rate_source_line": 34,
+        "bar_check_lines": [
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88
+        ],
+        "expected_full_bars": 19,
+        "source_line": 90,
+        "second_cut_line": 91,
+        "bar_number_check_line": 93,
+        "expected_bar_number_check": 23,
+        "bar_meter": [
+          2,
+          4
+        ],
+        "pickup_quarters": 0.25,
+        "rates_bpm": [
+          55,
+          48,
+          42,
+          37
+        ],
+        "source_rates_bpm": [
+          55,
+          48,
+          42,
+          37
+        ],
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "phase_quarters": 0.75,
+        "bar_phase_quarters": 1.75,
+        "score_cycle_phase_quarters": 3.75,
+        "four_bar_phase_quarters": 7.75,
+        "eight_bar_phase_quarters": 7.75,
+        "sixteen_bar_phase_quarters": 7.75
+      },
+      "change_ticks": {
+        "tempo": [
+          15264,
+          15648,
+          16032
+        ],
+        "meter": []
+      },
+      "tempo_windows": {
+        "11": [
+          [
+            9120,
+            16416
+          ]
+        ],
+        "29": [
+          [
+            9024,
+            16512
+          ]
+        ],
+        "47": [
+          [
+            8928,
+            16608
+          ]
+        ]
+      }
+    }
+  ]
+}

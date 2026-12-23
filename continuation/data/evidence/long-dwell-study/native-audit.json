@@ -1,0 +1,23 @@
+{
+  "frozen_inputs_verified": 16,
+  "parent_frozen_inputs_verified": 18,
+  "meter_change_proofs_verified_total": 4,
+  "truth_poisoned_packets_reproduced": 12,
+  "compression": {
+    "grieg-op65-6": {
+      "dwell_pulses": 328,
+      "state_count": 5,
+      "expanded_state_count": 660,
+      "compression_ratio": 132.0
+    },
+    "naujalis-op7-popule": {
+      "dwell_pulses": 280,
+      "state_count": 5,
+      "expanded_state_count": 564,
+      "compression_ratio": 112.8
+    }
+  },
+  "max_inhomogeneous_fb_error_reported": 1.4432899320127035e-15,
+  "total_native_chains_reported": 12,
+  "demo_midis_nontempo_equal_to_original": 4
+}

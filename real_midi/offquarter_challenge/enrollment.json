@@ -1,0 +1,228 @@
+{
+  "schema": "gnn-domain-music/offquarter-ordered-enrollment-v1",
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "status": "Score and mask geometry checked before native inference and metric inspection.",
+  "works": [
+    {
+      "work": "bach-bwv582",
+      "midi_rates_bpm": [
+        72,
+        64,
+        15,
+        72
+      ],
+      "sequence_cue": {
+        "rates_bpm": [
+          72,
+          64,
+          15,
+          72
+        ],
+        "source_rates_bpm": [
+          72,
+          64,
+          15,
+          72
+        ],
+        "dwell_quarters": [
+          0.5,
+          0.5
+        ],
+        "source_line": 1626,
+        "source_start_line": 1625,
+        "source_end_line": 1627,
+        "voice_start_line": 1621,
+        "phase_quarters": 0.5,
+        "preroll_source_line": null
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            327168,
+            327360,
+            327552,
+            327744
+          ],
+          "visible_left": [
+            326784,
+            326976
+          ],
+          "visible_right": 327936,
+          "candidate_entry_ticks": [
+            327168,
+            327360
+          ],
+          "phase_compatible_entry_ticks": [
+            327360
+          ],
+          "meter": [
+            3,
+            4
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            327360,
+            327552,
+            327744,
+            327936
+          ],
+          "visible_left": [
+            326976,
+            327168
+          ],
+          "visible_right": 328128,
+          "candidate_entry_ticks": [
+            327360,
+            327552
+          ],
+          "phase_compatible_entry_ticks": [
+            327360
+          ],
+          "meter": [
+            3,
+            4
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            327168,
+            327360,
+            327552,
+            327744,
+            327936
+          ],
+          "visible_left": [
+            326784,
+            326976
+          ],
+          "visible_right": 328128,
+          "candidate_entry_ticks": [
+            327168,
+            327360,
+            327552
+          ],
+          "phase_compatible_entry_ticks": [
+            327360
+          ],
+          "meter": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "work": "schubert-d744",
+      "midi_rates_bpm": [
+        27,
+        7,
+        30
+      ],
+      "sequence_cue": {
+        "rates_bpm": [
+          27,
+          7,
+          30
+        ],
+        "source_rates_bpm": [
+          27.5,
+          7.5,
+          30
+        ],
+        "dwell_quarters": [
+          0.5
+        ],
+        "source_line": 447,
+        "source_start_line": 447,
+        "source_end_line": 448,
+        "voice_start_line": 425,
+        "phase_quarters": 0.5,
+        "preroll_source_line": 511
+      },
+      "cases": [
+        {
+          "seed": 11,
+          "hidden_pulses": [
+            28032,
+            28224,
+            28416
+          ],
+          "visible_left": [
+            27648,
+            27840
+          ],
+          "visible_right": 28608,
+          "candidate_entry_ticks": [
+            28032,
+            28224
+          ],
+          "phase_compatible_entry_ticks": [
+            28224
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 29,
+          "hidden_pulses": [
+            28224,
+            28416,
+            28608
+          ],
+          "visible_left": [
+            27840,
+            28032
+          ],
+          "visible_right": 28800,
+          "candidate_entry_ticks": [
+            28224,
+            28416
+          ],
+          "phase_compatible_entry_ticks": [
+            28224
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        },
+        {
+          "seed": 47,
+          "hidden_pulses": [
+            28032,
+            28224,
+            28416,
+            28608
+          ],
+          "visible_left": [
+            27648,
+            27840
+          ],
+          "visible_right": 28800,
+          "candidate_entry_ticks": [
+            28032,
+            28224,
+            28416
+          ],
+          "phase_compatible_entry_ticks": [
+            28224
+          ],
+          "meter": [
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

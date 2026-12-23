@@ -1,0 +1,19 @@
+{
+  "schema": "gnn-domain-music/stack-qualification-verification-v1",
+  "local_only": true,
+  "remote_pushed": false,
+  "main_before": "1a632cb351f9125cdfe295ea8e6a5fe09ca93bf4",
+  "main_after": "3612552d393577de595ece672cb2024c72558c07",
+  "main_tree": "6ad4f5c32de03d532f7da53d22b413f97e63de83",
+  "layers_passed": 7,
+  "layers_total": 7,
+  "main_final_checks_passed": 12,
+  "main_final_checks_total": 12,
+  "main_tree_equals_tested_long_dwell_tree": true,
+  "artifacts": {
+    "qualification_json_sha256": "2de0c1a26149049ebcfd304593fdf3f0d06fef6d67a3a411a7ab6236f2bc4839",
+    "pr_description_sha256": "bc5bb81b6cb829c94bc841aef676089235f62e80637f85e4d8cde70c3c0e1650",
+    "results_md_sha256": "bc41bca4fd6bcd0072780e695a195fcb7eee149c7a0bbfce01a8534673a98e04",
+    "overall_summary_sha256": "61862dea4f9bdea00dd81e297f58dfcb24db97bac9719d69ff688cf5c7ab984e"
+  }
+}
