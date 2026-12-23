@@ -1,0 +1,2859 @@
+{
+  "schema": "gnn-domain-music/blocked-meter-change-diagnostics-v1",
+  "registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+  "mutopia_source_tgz_sha256": "d31e813d068e71adceb688a8ef12a2b3b19f99decab97c257f51bedbe62d3533",
+  "verified_entry_count": 4,
+  "blocked_entry_count": 8,
+  "additional_tracked_count": 1,
+  "policy": "diagnostic only; frozen registry, proof engine and source artifacts are unchanged",
+  "blocked": [
+    {
+      "work_id": "SchubertF-D965-DerHirtAufDemFelsen",
+      "mutopia_pid": "1554",
+      "rel": "ftp/SchubertF/D965/SchubertF-D965-DerHirtAufDemFelsen/SchubertF-D965-DerHirtAufDemFelsen-lys/SchubertF-D965-DerHirtAufDemFelsen.ly",
+      "source_sha256": "698a115461fa37525a306ae7d19045df26f49a668139c422eeee616883662747",
+      "source_lines": 371,
+      "source_bytes": 14109,
+      "midi": {
+        "midi_sha256": "da22e1e5c1a06eb08e57d253efda62224247c36946f0a9d23ee1309003eeed02",
+        "ppq": 384,
+        "track_count": 5,
+        "track_end_quarters": [
+          922.375,
+          923.25,
+          903.25,
+          923.25,
+          923.25
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 3.0,
+            "bpm": 66.0001
+          },
+          {
+            "quarter": 18.25,
+            "bpm": 36.0
+          },
+          {
+            "quarter": 21.0,
+            "bpm": 44.0
+          },
+          {
+            "quarter": 21.25,
+            "bpm": 80.0
+          },
+          {
+            "quarter": 381.375,
+            "bpm": 66.0001
+          },
+          {
+            "quarter": 651.375,
+            "bpm": 80.0
+          },
+          {
+            "quarter": 653.375,
+            "bpm": 28.0
+          },
+          {
+            "quarter": 654.375,
+            "bpm": 36.0
+          },
+          {
+            "quarter": 660.375,
+            "bpm": 28.0
+          },
+          {
+            "quarter": 661.375,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 662.375,
+            "bpm": 94.0001
+          },
+          {
+            "quarter": 852.375,
+            "bpm": 102.0001
+          },
+          {
+            "quarter": 922.375,
+            "bpm": 44.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 81,
+          "unit": 4,
+          "bpm_value": 80
+        },
+        {
+          "line": 82,
+          "unit": 4,
+          "bpm_value": 102
+        },
+        {
+          "line": 83,
+          "unit": 4,
+          "bpm_value": 94
+        },
+        {
+          "line": 84,
+          "unit": 4,
+          "bpm_value": 66
+        },
+        {
+          "line": 85,
+          "unit": 4,
+          "bpm_value": 44
+        },
+        {
+          "line": 86,
+          "unit": 4,
+          "bpm_value": 40
+        },
+        {
+          "line": 87,
+          "unit": 4,
+          "bpm_value": 36
+        },
+        {
+          "line": 88,
+          "unit": 4,
+          "bpm_value": 28
+        },
+        {
+          "line": 89,
+          "unit": 4,
+          "bpm_value": 20
+        }
+      ],
+      "registered_blocker": "Multi-section Schubert D. 965 with nine tempo macros and 3/4->2/1->2/4 meter changes across a dense song voice; macro-invocation timeline not yet registered.",
+      "diagnostic": {
+        "included_files": [
+          "SchubertF-D965-chant.ly",
+          "SchubertF-D965-clarinette.ly",
+          "SchubertF-D965-pianoHaut.ly",
+          "SchubertF-D965-pianoBas.ly",
+          "SchubertF-D965-pianoDyn.ly"
+        ],
+        "total_bundle_lines": 3729,
+        "tempo_macro_definitions": [
+          {
+            "line": 81,
+            "text": "TEMPOBASE = \\tempo 4=80"
+          },
+          {
+            "line": 82,
+            "text": "TEMPOA = \\tempo 4=102"
+          },
+          {
+            "line": 83,
+            "text": "TEMPOB = \\tempo 4=94"
+          },
+          {
+            "line": 84,
+            "text": "TEMPOC = \\tempo 4=66"
+          },
+          {
+            "line": 85,
+            "text": "TEMPOD = \\tempo 4=44"
+          },
+          {
+            "line": 86,
+            "text": "TEMPOE = \\tempo 4=40"
+          },
+          {
+            "line": 87,
+            "text": "TEMPOF = \\tempo 4=36"
+          },
+          {
+            "line": 88,
+            "text": "TEMPOG = \\tempo 4=28"
+          },
+          {
+            "line": 89,
+            "text": "TEMPOH = \\tempo 4=20"
+          }
+        ],
+        "tempo_macro_invocations": [
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 621,
+            "macro": "TEMPOC"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 624,
+            "macro": "TEMPOF"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 625,
+            "macro": "TEMPOD"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 625,
+            "macro": "TEMPOBASE"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 716,
+            "macro": "TEMPOC"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 746,
+            "macro": "TEMPOBASE"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 746,
+            "macro": "TEMPOG"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 747,
+            "macro": "TEMPOF"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 748,
+            "macro": "TEMPOG"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 748,
+            "macro": "TEMPOH"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 757,
+            "macro": "TEMPOB"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 800,
+            "macro": "TEMPOA"
+          },
+          {
+            "file": "SchubertF-D965-clarinette.ly",
+            "line": 819,
+            "macro": "TEMPOD"
+          }
+        ],
+        "meter_changes_declared": {
+          "main_TIMEA": [
+            119,
+            "3/4"
+          ],
+          "main_TIMEB": [
+            120,
+            "2/4"
+          ],
+          "chant_time_2_1_line": 353,
+          "clarinette_time_2_1_line": 208,
+          "pianoBas_time_2_1_line": 252,
+          "TIMEB_calls": [
+            {
+              "file": "SchubertF-D965-clarinette.ly",
+              "line": 229
+            },
+            {
+              "file": "SchubertF-D965-chant.ly",
+              "line": 363
+            },
+            {
+              "file": "SchubertF-D965-pianoBas.ly",
+              "line": 259
+            }
+          ]
+        },
+        "include_declaration": "\\include \"italiano.ly\" (Italian note names do/re/mi/fa/sol/la/si)",
+        "music_functions_in_main": 5,
+        "repeat_count_includes": 222,
+        "times_count_includes": 403,
+        "finding": "Source is a six-file bundle (main + 5 included staff files; 3729 total lines) using Italian note names, 5 Scheme music-functions in the main file, and tempo macro calls in the clarinet staff only (13 calls at registered lines). The publisher MIDI control track records 14 tempo events (default 60 BPM at 0 plus 13 macro-driven changes) and meter changes 3/4 -> 2/1 at ~654.25q -> 2/4 at ~662.25q. The current generic tokenizer does not resolve include files, Italian note names, custom music-functions, or cross-staff meter segments, so no registered proof exists."
+      }
+    },
+    {
+      "work_id": "morceau-de-concert",
+      "mutopia_pid": "27",
+      "rel": "ftp/Saint-SaensC/O94/morceau-de-concert/morceau-de-concert.ly",
+      "source_sha256": "e3585003b05cffb632e37d2c458b1be4ef7a80a6410cbc82601c975c9d2910bd",
+      "source_lines": 318,
+      "source_bytes": 8068,
+      "midi": {
+        "midi_sha256": "ea1cd9360c61e7169f2dae0d5059d395dbd87bea7317cf4eed84ea303650731b",
+        "ppq": 384,
+        "track_count": 10,
+        "track_end_quarters": [
+          0.0,
+          0.0,
+          486.0,
+          509.0,
+          526.0,
+          600.0,
+          602.0,
+          632.0,
+          634.0,
+          868.984375
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 0.0,
+            "bpm": 100.0
+          },
+          {
+            "quarter": 0.0,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 599.984375,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 600.0,
+            "bpm": 60.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 30,
+          "unit": 4,
+          "bpm_value": 60
+        },
+        {
+          "line": 79,
+          "unit": 4,
+          "bpm_value": 100
+        },
+        {
+          "line": 306,
+          "unit": 2,
+          "bpm_value": 70
+        }
+      ],
+      "registered_blocker": "Concatenated \\themeAndVarations/\\adagio/\\finale multi-voice score with section ordering differing from definition order and nested simultaneous voices; section-level proof not yet registered.",
+      "diagnostic": {
+        "section_attempts": {
+          "adagio": {
+            "name": "adagio",
+            "span": [
+              29,
+              74
+            ],
+            "quarters": "809/4",
+            "quarters_float": 202.25,
+            "bar_checks": 13,
+            "tokens": 208
+          },
+          "themeAndVarations": {
+            "name": "themeAndVarations",
+            "span": [
+              76,
+              211
+            ],
+            "quarters": "456",
+            "quarters_float": 456.0,
+            "bar_checks": 19,
+            "tokens": 659
+          },
+          "finale": {
+            "name": "finale",
+            "span": [
+              214,
+              282
+            ],
+            "error": "ValueError: Note/rest without duration carry near:   unfold 2   c { c4    (  g'   c e g c  d e    f1)   "
+          }
+        },
+        "score_order": [
+          "themeAndVarations",
+          "adagio",
+          "tempo 2=70",
+          "finale"
+        ],
+        "definition_order": [
+          "adagio",
+          "themeAndVarations",
+          "finale"
+        ],
+        "midi_tracks_with_meta": [
+          {
+            "track": 1,
+            "end_tick": 0,
+            "events": [
+              {
+                "tick": 0,
+                "quarter": 0.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "tick": 0,
+                "quarter": 0.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 2,
+            "end_tick": 186624,
+            "events": [
+              {
+                "tick": 186624,
+                "quarter": 486.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "tick": 186624,
+                "quarter": 486.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 3,
+            "end_tick": 195456,
+            "events": [
+              {
+                "tick": 195456,
+                "quarter": 509.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "tick": 195456,
+                "quarter": 509.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 4,
+            "end_tick": 201984,
+            "events": [
+              {
+                "tick": 201984,
+                "quarter": 526.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "tick": 201984,
+                "quarter": 526.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 5,
+            "end_tick": 230400,
+            "events": [
+              {
+                "tick": 230400,
+                "quarter": 600.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "tick": 230400,
+                "quarter": 600.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 6,
+            "end_tick": 231168,
+            "events": [
+              {
+                "tick": 231168,
+                "quarter": 602.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "tick": 231168,
+                "quarter": 602.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 7,
+            "end_tick": 242688,
+            "events": [
+              {
+                "tick": 242688,
+                "quarter": 632.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "tick": 242688,
+                "quarter": 632.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 8,
+            "end_tick": 243456,
+            "events": [
+              {
+                "tick": 243456,
+                "quarter": 634.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "tick": 243456,
+                "quarter": 634.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              }
+            ]
+          },
+          {
+            "track": 9,
+            "end_tick": 333690,
+            "events": [
+              {
+                "tick": 0,
+                "quarter": 0.0,
+                "type": "set_tempo",
+                "tempo": 600000,
+                "bpm": 100.0,
+                "meter": null
+              },
+              {
+                "tick": 0,
+                "quarter": 0.0,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "tick": 0,
+                "quarter": 0.0,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              },
+              {
+                "tick": 156666,
+                "quarter": 407.984375,
+                "type": "set_tempo",
+                "tempo": 1000000,
+                "bpm": 60.0,
+                "meter": null
+              },
+              {
+                "tick": 156666,
+                "quarter": 407.984375,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "tick": 205818,
+                "quarter": 535.984375,
+                "type": "time_signature",
+                "tempo": null,
+                "bpm": null,
+                "meter": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "tick": 230394,
+                "quarter": 599.984375,
+                "type": "set_tempo",
+                "tempo": 428571,
+                "bpm": 140.0001,
+                "meter": null
+              }
+            ]
+          }
+        ],
+        "finding": "The score orders themeAndVarations -> adagio -> finale while definitions are adagio -> themeAndVarations -> finale; finale fails at '\\repeat unfold 2 \\relative c { ... }' because the generic repeat expander expects an immediate brace. The publisher MIDI has 10 tracks with default 60 BPM set_tempo events duplicated across tracks 1-8; track 9 sets 100 BPM and 60 BPM at tick 0 (60 wins), repeats 60 BPM at tick 156666 (407.984375q), and 140 BPM at tick 230394 (599.984375q), while time_signature events occur at 407.984375q (4/4) and 535.984375q (2/2). This MIDI tempo map does not encode the source's marked 100 -> 60 -> 140 timeline at every change, so an exact source/publisher-MIDI clock cross-check cannot be registered for this edition."
+      }
+    },
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-PS-chopin-25-02-i.ly",
+      "source_sha256": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+      "source_lines": 3206,
+      "source_bytes": 71539,
+      "midi": {
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          0.0,
+          276.994792,
+          277.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 1830,
+          "unit": 2,
+          "bpm_value": 110
+        },
+        {
+          "line": 1836,
+          "unit": 2,
+          "bpm_value": 108
+        },
+        {
+          "line": 1841,
+          "unit": 2,
+          "bpm_value": 105
+        },
+        {
+          "line": 1843,
+          "unit": 2,
+          "bpm_value": 102
+        },
+        {
+          "line": 1845,
+          "unit": 2,
+          "bpm_value": 98
+        },
+        {
+          "line": 1847,
+          "unit": 2,
+          "bpm_value": 94
+        },
+        {
+          "line": 1849,
+          "unit": 2,
+          "bpm_value": 90
+        },
+        {
+          "line": 1852,
+          "unit": 2,
+          "bpm_value": 85
+        },
+        {
+          "line": 1854,
+          "unit": 2,
+          "bpm_value": 80
+        },
+        {
+          "line": 1856,
+          "unit": 2,
+          "bpm_value": 75
+        },
+        {
+          "line": 1859,
+          "unit": 2,
+          "bpm_value": 70
+        },
+        {
+          "line": 1862,
+          "unit": 2,
+          "bpm_value": 65
+        },
+        {
+          "line": 1878,
+          "unit": 2,
+          "bpm_value": 35
+        },
+        {
+          "line": 1881,
+          "unit": 2,
+          "bpm_value": 10
+        },
+        {
+          "line": 1925,
+          "unit": 2,
+          "bpm_value": 50
+        },
+        {
+          "line": 3199,
+          "unit": 2,
+          "bpm_value": 112
+        }
+      ],
+      "registered_blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered.",
+      "diagnostic": {
+        "attempts_current_tokenizer": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              409,
+              1961
+            ],
+            "error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #"
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              2243,
+              3170
+            ],
+            "quarters": "881/3",
+            "quarters_float": 293.666667,
+            "bar_checks": 0,
+            "tokens": 594
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              1970,
+              2150
+            ],
+            "quarters": "863/3",
+            "quarters_float": 287.666667,
+            "bar_checks": 0,
+            "tokens": 925
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              2155,
+              2241
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              128,
+              135
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "attempts_diagnostic_scheme_strip": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              409,
+              1961
+            ],
+            "quarters": "523/2",
+            "quarters_float": 261.5,
+            "bar_checks": 0,
+            "tokens": 1269
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              2243,
+              3170
+            ],
+            "quarters": "829/3",
+            "quarters_float": 276.333333,
+            "bar_checks": 0,
+            "tokens": 503
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              1970,
+              2150
+            ],
+            "quarters": "281",
+            "quarters_float": 281.0,
+            "bar_checks": 0,
+            "tokens": 819
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              2155,
+              2241
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              128,
+              135
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "vertical_bar_tokens_in_file": 1,
+        "first_error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #",
+        "finding": "Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \\partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required."
+      }
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/a4-chopin-25-02-wfp.ly",
+      "source_sha256": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+      "source_lines": 1311,
+      "source_bytes": 57600,
+      "midi": {
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          0.0,
+          276.994792,
+          277.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 624,
+          "unit": 2,
+          "bpm_value": 110
+        },
+        {
+          "line": 628,
+          "unit": 2,
+          "bpm_value": 108
+        },
+        {
+          "line": 631,
+          "unit": 2,
+          "bpm_value": 105
+        },
+        {
+          "line": 633,
+          "unit": 2,
+          "bpm_value": 102
+        },
+        {
+          "line": 635,
+          "unit": 2,
+          "bpm_value": 98
+        },
+        {
+          "line": 637,
+          "unit": 2,
+          "bpm_value": 94
+        },
+        {
+          "line": 639,
+          "unit": 2,
+          "bpm_value": 90
+        },
+        {
+          "line": 641,
+          "unit": 2,
+          "bpm_value": 85
+        },
+        {
+          "line": 643,
+          "unit": 2,
+          "bpm_value": 80
+        },
+        {
+          "line": 645,
+          "unit": 2,
+          "bpm_value": 75
+        },
+        {
+          "line": 647,
+          "unit": 2,
+          "bpm_value": 70
+        },
+        {
+          "line": 649,
+          "unit": 2,
+          "bpm_value": 65
+        },
+        {
+          "line": 653,
+          "unit": 2,
+          "bpm_value": 35
+        },
+        {
+          "line": 655,
+          "unit": 2,
+          "bpm_value": 10
+        },
+        {
+          "line": 698,
+          "unit": 2,
+          "bpm_value": 50
+        },
+        {
+          "line": 1304,
+          "unit": 2,
+          "bpm_value": 112
+        }
+      ],
+      "registered_blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered.",
+      "diagnostic": {
+        "attempts_current_tokenizer": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              402,
+              725
+            ],
+            "error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #"
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              1008,
+              1275
+            ],
+            "quarters": "881/3",
+            "quarters_float": 293.666667,
+            "bar_checks": 0,
+            "tokens": 513
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              734,
+              915
+            ],
+            "quarters": "862/3",
+            "quarters_float": 287.333333,
+            "bar_checks": 0,
+            "tokens": 923
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              920,
+              1006
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              128,
+              135
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "attempts_diagnostic_scheme_strip": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              402,
+              725
+            ],
+            "quarters": "523/2",
+            "quarters_float": 261.5,
+            "bar_checks": 0,
+            "tokens": 776
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              1008,
+              1275
+            ],
+            "quarters": "829/3",
+            "quarters_float": 276.333333,
+            "bar_checks": 0,
+            "tokens": 422
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              734,
+              915
+            ],
+            "quarters": "281",
+            "quarters_float": 281.0,
+            "bar_checks": 0,
+            "tokens": 819
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              920,
+              1006
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              128,
+              135
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "vertical_bar_tokens_in_file": 1,
+        "first_error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #",
+        "finding": "Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \\partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required."
+      }
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-PS-chopin-25-02-i.ly",
+      "source_sha256": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+      "source_lines": 3201,
+      "source_bytes": 71384,
+      "midi": {
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          0.0,
+          276.994792,
+          277.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 1826,
+          "unit": 2,
+          "bpm_value": 110
+        },
+        {
+          "line": 1832,
+          "unit": 2,
+          "bpm_value": 108
+        },
+        {
+          "line": 1837,
+          "unit": 2,
+          "bpm_value": 105
+        },
+        {
+          "line": 1839,
+          "unit": 2,
+          "bpm_value": 102
+        },
+        {
+          "line": 1841,
+          "unit": 2,
+          "bpm_value": 98
+        },
+        {
+          "line": 1843,
+          "unit": 2,
+          "bpm_value": 94
+        },
+        {
+          "line": 1845,
+          "unit": 2,
+          "bpm_value": 90
+        },
+        {
+          "line": 1848,
+          "unit": 2,
+          "bpm_value": 85
+        },
+        {
+          "line": 1850,
+          "unit": 2,
+          "bpm_value": 80
+        },
+        {
+          "line": 1852,
+          "unit": 2,
+          "bpm_value": 75
+        },
+        {
+          "line": 1855,
+          "unit": 2,
+          "bpm_value": 70
+        },
+        {
+          "line": 1858,
+          "unit": 2,
+          "bpm_value": 65
+        },
+        {
+          "line": 1874,
+          "unit": 2,
+          "bpm_value": 35
+        },
+        {
+          "line": 1877,
+          "unit": 2,
+          "bpm_value": 10
+        },
+        {
+          "line": 1921,
+          "unit": 2,
+          "bpm_value": 50
+        },
+        {
+          "line": 3194,
+          "unit": 2,
+          "bpm_value": 112
+        }
+      ],
+      "registered_blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup, grace/no-midi substitution blocks and custom scheme macros; edition-specific voice proof not yet registered.",
+      "diagnostic": {
+        "attempts_current_tokenizer": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              405,
+              1957
+            ],
+            "error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #"
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              2238,
+              3165
+            ],
+            "quarters": "881/3",
+            "quarters_float": 293.666667,
+            "bar_checks": 0,
+            "tokens": 594
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              1966,
+              2145
+            ],
+            "quarters": "863/3",
+            "quarters_float": 287.666667,
+            "bar_checks": 0,
+            "tokens": 927
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              2150,
+              2236
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              129,
+              136
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "attempts_diagnostic_scheme_strip": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              405,
+              1957
+            ],
+            "quarters": "523/2",
+            "quarters_float": 261.5,
+            "bar_checks": 0,
+            "tokens": 1269
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              2238,
+              3165
+            ],
+            "quarters": "829/3",
+            "quarters_float": 276.333333,
+            "bar_checks": 0,
+            "tokens": 503
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              1966,
+              2145
+            ],
+            "quarters": "281",
+            "quarters_float": 281.0,
+            "bar_checks": 0,
+            "tokens": 820
+          },
+          "pedal": {
+            "name": "pedal",
+            "span": [
+              2150,
+              2236
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 1106
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              129,
+              136
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "vertical_bar_tokens_in_file": 1,
+        "first_error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #",
+        "finding": "Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \\partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required."
+      }
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "rel": "ftp/ChopinFF/O25/PS-chopin-25-02/PS-chopin-25-02-lys/letter-chopin-25-02-wfp.ly",
+      "source_sha256": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+      "source_lines": 1177,
+      "source_bytes": 52247,
+      "midi": {
+        "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          0.0,
+          276.994792,
+          277.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 224.0001
+          },
+          {
+            "quarter": 261.0,
+            "bpm": 220.0002
+          },
+          {
+            "quarter": 261.333333,
+            "bpm": 216.0006
+          },
+          {
+            "quarter": 261.666667,
+            "bpm": 210.0002
+          },
+          {
+            "quarter": 262.0,
+            "bpm": 204.0004
+          },
+          {
+            "quarter": 262.333333,
+            "bpm": 196.0003
+          },
+          {
+            "quarter": 262.666667,
+            "bpm": 188.0006
+          },
+          {
+            "quarter": 263.0,
+            "bpm": 180.0002
+          },
+          {
+            "quarter": 263.333333,
+            "bpm": 170.0001
+          },
+          {
+            "quarter": 263.666667,
+            "bpm": 160.0
+          },
+          {
+            "quarter": 264.0,
+            "bpm": 150.0
+          },
+          {
+            "quarter": 264.333333,
+            "bpm": 140.0001
+          },
+          {
+            "quarter": 264.666667,
+            "bpm": 130.0001
+          },
+          {
+            "quarter": 268.333333,
+            "bpm": 70.0001
+          },
+          {
+            "quarter": 268.578125,
+            "bpm": 20.0
+          },
+          {
+            "quarter": 268.994792,
+            "bpm": 100.0
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 582,
+          "unit": 2,
+          "bpm_value": 110
+        },
+        {
+          "line": 586,
+          "unit": 2,
+          "bpm_value": 108
+        },
+        {
+          "line": 589,
+          "unit": 2,
+          "bpm_value": 105
+        },
+        {
+          "line": 591,
+          "unit": 2,
+          "bpm_value": 102
+        },
+        {
+          "line": 593,
+          "unit": 2,
+          "bpm_value": 98
+        },
+        {
+          "line": 595,
+          "unit": 2,
+          "bpm_value": 94
+        },
+        {
+          "line": 597,
+          "unit": 2,
+          "bpm_value": 90
+        },
+        {
+          "line": 599,
+          "unit": 2,
+          "bpm_value": 85
+        },
+        {
+          "line": 601,
+          "unit": 2,
+          "bpm_value": 80
+        },
+        {
+          "line": 603,
+          "unit": 2,
+          "bpm_value": 75
+        },
+        {
+          "line": 605,
+          "unit": 2,
+          "bpm_value": 70
+        },
+        {
+          "line": 607,
+          "unit": 2,
+          "bpm_value": 65
+        },
+        {
+          "line": 611,
+          "unit": 2,
+          "bpm_value": 35
+        },
+        {
+          "line": 613,
+          "unit": 2,
+          "bpm_value": 10
+        },
+        {
+          "line": 654,
+          "unit": 2,
+          "bpm_value": 50
+        },
+        {
+          "line": 1170,
+          "unit": 2,
+          "bpm_value": 112
+        }
+      ],
+      "registered_blocker": "16 mid-piece tempo marks in Chopin Op. 25/2 editions with \\partial 4 pickup and custom scheme macros; edition-specific voice proof not yet registered.",
+      "diagnostic": {
+        "attempts_current_tokenizer": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              398,
+              679
+            ],
+            "error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #"
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              878,
+              1142
+            ],
+            "quarters": "881/3",
+            "quarters_float": 293.666667,
+            "bar_checks": 0,
+            "tokens": 513
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              686,
+              876
+            ],
+            "quarters": "863/3",
+            "quarters_float": 287.666667,
+            "bar_checks": 0,
+            "tokens": 924
+          },
+          "pedal": {
+            "name": "pedal",
+            "error": "ValueError: Missing macro pedal"
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              129,
+              136
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "attempts_diagnostic_scheme_strip": {
+          "rechts": {
+            "name": "rechts",
+            "span": [
+              398,
+              679
+            ],
+            "quarters": "523/2",
+            "quarters_float": 261.5,
+            "bar_checks": 0,
+            "tokens": 776
+          },
+          "links": {
+            "name": "links",
+            "span": [
+              878,
+              1142
+            ],
+            "quarters": "829/3",
+            "quarters_float": 276.333333,
+            "bar_checks": 0,
+            "tokens": 422
+          },
+          "keile": {
+            "name": "keile",
+            "span": [
+              686,
+              876
+            ],
+            "quarters": "281",
+            "quarters_float": 281.0,
+            "bar_checks": 0,
+            "tokens": 819
+          },
+          "pedal": {
+            "name": "pedal",
+            "error": "ValueError: Missing macro pedal"
+          },
+          "global": {
+            "name": "global",
+            "span": [
+              129,
+              136
+            ],
+            "quarters": "277",
+            "quarters_float": 277.0,
+            "bar_checks": 0,
+            "tokens": 5
+          }
+        },
+        "vertical_bar_tokens_in_file": 1,
+        "first_error": "ValueError: Note/rest without duration carry near:   Voice =   #(BogenKurve 5 #f) #(Text -.4 1.8 #t) #(Dynamik 0 -2.5 #",
+        "finding": "Current tokenizer fails in rechts at the Scheme boolean '#f' in '#(BogenKurve 5 #f)', which is tokenized as note f without a duration carry. After a diagnostic pre-pass stripping #(...) Scheme expressions and #t/#f, global and pedal (where present; the letter-wfp edition has no pedal macro) both measure 277 quarters (matching the 277-quarter MIDI track), but rechts=261.5, links=276.333333, keile=281 remain non-exact; each edition also carries an active '\\tempo 2=50' inside an annotated no-midi substitution block, 14 mid-piece tempo ramp marks, \\partial 4, grace/substitution blocks, German note names and custom macros. Edition-specific linear proofs are still required."
+      }
+    },
+    {
+      "work_id": "chp-10-05-a4",
+      "mutopia_pid": "926",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-a4.ly",
+      "source_sha256": "854bd327c53fce5c3561db04f8abb6183fc79e3b5c226dda2bd58d83c24a816b",
+      "source_lines": 4011,
+      "source_bytes": 98734,
+      "midi": {
+        "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          133.0625,
+          170.0,
+          170.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 116.0001
+          },
+          {
+            "quarter": 14.0,
+            "bpm": 115.0
+          },
+          {
+            "quarter": 14.0625,
+            "bpm": 114.0002
+          },
+          {
+            "quarter": 14.125,
+            "bpm": 113.0001
+          },
+          {
+            "quarter": 14.1875,
+            "bpm": 111.0001
+          },
+          {
+            "quarter": 14.25,
+            "bpm": 109.0001
+          },
+          {
+            "quarter": 14.3125,
+            "bpm": 107.0001
+          },
+          {
+            "quarter": 14.375,
+            "bpm": 104.0
+          },
+          {
+            "quarter": 14.4375,
+            "bpm": 101.0001
+          },
+          {
+            "quarter": 14.5,
+            "bpm": 98.0001
+          },
+          {
+            "quarter": 14.5625,
+            "bpm": 96.0
+          },
+          {
+            "quarter": 14.625,
+            "bpm": 94.0001
+          },
+          {
+            "quarter": 14.6875,
+            "bpm": 92.0001
+          },
+          {
+            "quarter": 14.75,
+            "bpm": 91.0001
+          },
+          {
+            "quarter": 14.8125,
+            "bpm": 90.0001
+          },
+          {
+            "quarter": 14.875,
+            "bpm": 89.0
+          },
+          {
+            "quarter": 14.9375,
+            "bpm": 88.0
+          },
+          {
+            "quarter": 15.0,
+            "bpm": 87.0
+          },
+          {
+            "quarter": 15.0625,
+            "bpm": 86.0001
+          },
+          {
+            "quarter": 15.125,
+            "bpm": 85.0
+          },
+          {
+            "quarter": 15.1875,
+            "bpm": 84.0001
+          },
+          {
+            "quarter": 16.0,
+            "bpm": 116.0001
+          },
+          {
+            "quarter": 126.0,
+            "bpm": 115.0
+          },
+          {
+            "quarter": 126.125,
+            "bpm": 113.0001
+          },
+          {
+            "quarter": 126.25,
+            "bpm": 110.0001
+          },
+          {
+            "quarter": 126.375,
+            "bpm": 106.0001
+          },
+          {
+            "quarter": 126.5,
+            "bpm": 101.0001
+          },
+          {
+            "quarter": 126.625,
+            "bpm": 96.0
+          },
+          {
+            "quarter": 126.75,
+            "bpm": 92.0001
+          },
+          {
+            "quarter": 126.875,
+            "bpm": 89.0
+          },
+          {
+            "quarter": 127.0,
+            "bpm": 87.0
+          },
+          {
+            "quarter": 127.125,
+            "bpm": 85.0
+          },
+          {
+            "quarter": 127.25,
+            "bpm": 84.0001
+          },
+          {
+            "quarter": 127.375,
+            "bpm": 83.0001
+          },
+          {
+            "quarter": 128.0,
+            "bpm": 40.0
+          },
+          {
+            "quarter": 128.3125,
+            "bpm": 80.0
+          },
+          {
+            "quarter": 129.9375,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 131.6875,
+            "bpm": 90.0001
+          },
+          {
+            "quarter": 132.4375,
+            "bpm": 100.0
+          },
+          {
+            "quarter": 132.9375,
+            "bpm": 109.0001
+          },
+          {
+            "quarter": 133.0625,
+            "bpm": 116.0001
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 3738,
+          "unit": 4,
+          "bpm_value": 115
+        },
+        {
+          "line": 3739,
+          "unit": 4,
+          "bpm_value": 114
+        },
+        {
+          "line": 3740,
+          "unit": 4,
+          "bpm_value": 113
+        },
+        {
+          "line": 3741,
+          "unit": 4,
+          "bpm_value": 111
+        },
+        {
+          "line": 3742,
+          "unit": 4,
+          "bpm_value": 109
+        },
+        {
+          "line": 3743,
+          "unit": 4,
+          "bpm_value": 107
+        },
+        {
+          "line": 3744,
+          "unit": 4,
+          "bpm_value": 104
+        },
+        {
+          "line": 3745,
+          "unit": 4,
+          "bpm_value": 101
+        },
+        {
+          "line": 3746,
+          "unit": 4,
+          "bpm_value": 98
+        },
+        {
+          "line": 3747,
+          "unit": 4,
+          "bpm_value": 96
+        },
+        {
+          "line": 3748,
+          "unit": 4,
+          "bpm_value": 94
+        },
+        {
+          "line": 3749,
+          "unit": 4,
+          "bpm_value": 92
+        },
+        {
+          "line": 3750,
+          "unit": 4,
+          "bpm_value": 91
+        },
+        {
+          "line": 3751,
+          "unit": 4,
+          "bpm_value": 90
+        },
+        {
+          "line": 3752,
+          "unit": 4,
+          "bpm_value": 89
+        },
+        {
+          "line": 3753,
+          "unit": 4,
+          "bpm_value": 88
+        },
+        {
+          "line": 3754,
+          "unit": 4,
+          "bpm_value": 87
+        },
+        {
+          "line": 3755,
+          "unit": 4,
+          "bpm_value": 86
+        },
+        {
+          "line": 3756,
+          "unit": 4,
+          "bpm_value": 85
+        },
+        {
+          "line": 3757,
+          "unit": 4,
+          "bpm_value": 84
+        },
+        {
+          "line": 3760,
+          "unit": 4,
+          "bpm_value": 116
+        },
+        {
+          "line": 3810,
+          "unit": 4,
+          "bpm_value": 115
+        },
+        {
+          "line": 3811,
+          "unit": 4,
+          "bpm_value": 113
+        },
+        {
+          "line": 3812,
+          "unit": 4,
+          "bpm_value": 110
+        },
+        {
+          "line": 3813,
+          "unit": 4,
+          "bpm_value": 106
+        },
+        {
+          "line": 3814,
+          "unit": 4,
+          "bpm_value": 101
+        },
+        {
+          "line": 3815,
+          "unit": 4,
+          "bpm_value": 96
+        },
+        {
+          "line": 3816,
+          "unit": 4,
+          "bpm_value": 92
+        },
+        {
+          "line": 3817,
+          "unit": 4,
+          "bpm_value": 89
+        },
+        {
+          "line": 3818,
+          "unit": 4,
+          "bpm_value": 87
+        },
+        {
+          "line": 3819,
+          "unit": 4,
+          "bpm_value": 85
+        },
+        {
+          "line": 3820,
+          "unit": 4,
+          "bpm_value": 84
+        },
+        {
+          "line": 3821,
+          "unit": 4,
+          "bpm_value": 83
+        },
+        {
+          "line": 3823,
+          "unit": 4,
+          "bpm_value": 40
+        },
+        {
+          "line": 3823,
+          "unit": 4,
+          "bpm_value": 80
+        },
+        {
+          "line": 3824,
+          "unit": 4,
+          "bpm_value": 60
+        },
+        {
+          "line": 3825,
+          "unit": 4,
+          "bpm_value": 90
+        },
+        {
+          "line": 3825,
+          "unit": 4,
+          "bpm_value": 100
+        },
+        {
+          "line": 3826,
+          "unit": 4,
+          "bpm_value": 109
+        },
+        {
+          "line": 3826,
+          "unit": 4,
+          "bpm_value": 116
+        }
+      ],
+      "registered_blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source with edition macros; no linear single-voice proof registered yet.",
+      "diagnostic": {
+        "clock_voice": "MIDIdynamik",
+        "clock_voice_events": 40,
+        "midi_post_initial_events": 40,
+        "clock_voice_total_quarters": "2631/16",
+        "clock_voice_total_float": 164.4375,
+        "global_quarters": "170",
+        "global_span": {
+          "name": "global",
+          "span": [
+            101,
+            101
+          ],
+          "quarters": "170",
+          "quarters_float": 170.0,
+          "bar_checks": 0,
+          "tokens": 7
+        },
+        "tempo_clock_events": [
+          {
+            "quarter": "14",
+            "quarter_float": 14.0,
+            "bpm": 115
+          },
+          {
+            "quarter": "225/16",
+            "quarter_float": 14.0625,
+            "bpm": 114
+          },
+          {
+            "quarter": "113/8",
+            "quarter_float": 14.125,
+            "bpm": 113
+          },
+          {
+            "quarter": "227/16",
+            "quarter_float": 14.1875,
+            "bpm": 111
+          },
+          {
+            "quarter": "57/4",
+            "quarter_float": 14.25,
+            "bpm": 109
+          },
+          {
+            "quarter": "2119/16",
+            "quarter_float": 132.4375,
+            "bpm": 100
+          },
+          {
+            "quarter": "2127/16",
+            "quarter_float": 132.9375,
+            "bpm": 109
+          },
+          {
+            "quarter": "2129/16",
+            "quarter_float": 133.0625,
+            "bpm": 116
+          }
+        ],
+        "note_voice_attempts": [
+          {
+            "name": "rechtsHAUPT",
+            "span": [
+              387,
+              3124
+            ],
+            "quarters": "335/2",
+            "quarters_float": 167.5,
+            "bar_checks": 0,
+            "tokens": 1679
+          },
+          {
+            "name": "linksHAUPT",
+            "span": [
+              3128,
+              3412
+            ],
+            "quarters": "176",
+            "quarters_float": 176.0,
+            "bar_checks": 0,
+            "tokens": 515
+          },
+          {
+            "name": "zeilenC",
+            "span": [
+              3936,
+              3970
+            ],
+            "quarters": "170",
+            "quarters_float": 170.0,
+            "bar_checks": 0,
+            "tokens": 85
+          }
+        ],
+        "finding": "All 40 non-initial publisher MIDI tempo events (115 down to 84 BPM in two ramps plus 40/80/60/90/100/109/116 BPM around bars 64-66) match the isolated MIDIdynamik spacer clock positions and rates exactly; initial 116 BPM comes from the MIDI block tempoWholesPerMinute = 116 4. However the isolated dynamics voice sums to 2631/16 quarter notes versus 170 quarters declared by global s2*85 (85 bars of 2/4), the note-voice definitions measure 167.5 and 176 quarters while the combined MIDI voices are one-line macro references, and the source uses German note names (deutsch.ly), custom Scheme dynamics, and layout macros. A complete bar-checked linear note-voice clock proof is therefore still not registered; the existing blocker is narrowed to full-voice clock reconciliation."
+      }
+    },
+    {
+      "work_id": "chp-10-05-let",
+      "mutopia_pid": "926",
+      "rel": "ftp/ChopinFF/O10/chp-10-05/chp-10-05-lys/chp-10-05-let.ly",
+      "source_sha256": "7327005ee90677d09ca5efffa4f2c7c8c1b87aa47afa90cff24fb1a9d9e2997a",
+      "source_lines": 4011,
+      "source_bytes": 98865,
+      "midi": {
+        "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+        "ppq": 384,
+        "track_count": 3,
+        "track_end_quarters": [
+          133.0625,
+          170.0,
+          170.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 116.0001
+          },
+          {
+            "quarter": 14.0,
+            "bpm": 115.0
+          },
+          {
+            "quarter": 14.0625,
+            "bpm": 114.0002
+          },
+          {
+            "quarter": 14.125,
+            "bpm": 113.0001
+          },
+          {
+            "quarter": 14.1875,
+            "bpm": 111.0001
+          },
+          {
+            "quarter": 14.25,
+            "bpm": 109.0001
+          },
+          {
+            "quarter": 14.3125,
+            "bpm": 107.0001
+          },
+          {
+            "quarter": 14.375,
+            "bpm": 104.0
+          },
+          {
+            "quarter": 14.4375,
+            "bpm": 101.0001
+          },
+          {
+            "quarter": 14.5,
+            "bpm": 98.0001
+          },
+          {
+            "quarter": 14.5625,
+            "bpm": 96.0
+          },
+          {
+            "quarter": 14.625,
+            "bpm": 94.0001
+          },
+          {
+            "quarter": 14.6875,
+            "bpm": 92.0001
+          },
+          {
+            "quarter": 14.75,
+            "bpm": 91.0001
+          },
+          {
+            "quarter": 14.8125,
+            "bpm": 90.0001
+          },
+          {
+            "quarter": 14.875,
+            "bpm": 89.0
+          },
+          {
+            "quarter": 14.9375,
+            "bpm": 88.0
+          },
+          {
+            "quarter": 15.0,
+            "bpm": 87.0
+          },
+          {
+            "quarter": 15.0625,
+            "bpm": 86.0001
+          },
+          {
+            "quarter": 15.125,
+            "bpm": 85.0
+          },
+          {
+            "quarter": 15.1875,
+            "bpm": 84.0001
+          },
+          {
+            "quarter": 16.0,
+            "bpm": 116.0001
+          },
+          {
+            "quarter": 126.0,
+            "bpm": 115.0
+          },
+          {
+            "quarter": 126.125,
+            "bpm": 113.0001
+          },
+          {
+            "quarter": 126.25,
+            "bpm": 110.0001
+          },
+          {
+            "quarter": 126.375,
+            "bpm": 106.0001
+          },
+          {
+            "quarter": 126.5,
+            "bpm": 101.0001
+          },
+          {
+            "quarter": 126.625,
+            "bpm": 96.0
+          },
+          {
+            "quarter": 126.75,
+            "bpm": 92.0001
+          },
+          {
+            "quarter": 126.875,
+            "bpm": 89.0
+          },
+          {
+            "quarter": 127.0,
+            "bpm": 87.0
+          },
+          {
+            "quarter": 127.125,
+            "bpm": 85.0
+          },
+          {
+            "quarter": 127.25,
+            "bpm": 84.0001
+          },
+          {
+            "quarter": 127.375,
+            "bpm": 83.0001
+          },
+          {
+            "quarter": 128.0,
+            "bpm": 40.0
+          },
+          {
+            "quarter": 128.3125,
+            "bpm": 80.0
+          },
+          {
+            "quarter": 129.9375,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 131.6875,
+            "bpm": 90.0001
+          },
+          {
+            "quarter": 132.4375,
+            "bpm": 100.0
+          },
+          {
+            "quarter": 132.9375,
+            "bpm": 109.0001
+          },
+          {
+            "quarter": 133.0625,
+            "bpm": 116.0001
+          }
+        ]
+      },
+      "source_tempo_directives": [
+        {
+          "line": 3738,
+          "unit": 4,
+          "bpm_value": 115
+        },
+        {
+          "line": 3739,
+          "unit": 4,
+          "bpm_value": 114
+        },
+        {
+          "line": 3740,
+          "unit": 4,
+          "bpm_value": 113
+        },
+        {
+          "line": 3741,
+          "unit": 4,
+          "bpm_value": 111
+        },
+        {
+          "line": 3742,
+          "unit": 4,
+          "bpm_value": 109
+        },
+        {
+          "line": 3743,
+          "unit": 4,
+          "bpm_value": 107
+        },
+        {
+          "line": 3744,
+          "unit": 4,
+          "bpm_value": 104
+        },
+        {
+          "line": 3745,
+          "unit": 4,
+          "bpm_value": 101
+        },
+        {
+          "line": 3746,
+          "unit": 4,
+          "bpm_value": 98
+        },
+        {
+          "line": 3747,
+          "unit": 4,
+          "bpm_value": 96
+        },
+        {
+          "line": 3748,
+          "unit": 4,
+          "bpm_value": 94
+        },
+        {
+          "line": 3749,
+          "unit": 4,
+          "bpm_value": 92
+        },
+        {
+          "line": 3750,
+          "unit": 4,
+          "bpm_value": 91
+        },
+        {
+          "line": 3751,
+          "unit": 4,
+          "bpm_value": 90
+        },
+        {
+          "line": 3752,
+          "unit": 4,
+          "bpm_value": 89
+        },
+        {
+          "line": 3753,
+          "unit": 4,
+          "bpm_value": 88
+        },
+        {
+          "line": 3754,
+          "unit": 4,
+          "bpm_value": 87
+        },
+        {
+          "line": 3755,
+          "unit": 4,
+          "bpm_value": 86
+        },
+        {
+          "line": 3756,
+          "unit": 4,
+          "bpm_value": 85
+        },
+        {
+          "line": 3757,
+          "unit": 4,
+          "bpm_value": 84
+        },
+        {
+          "line": 3760,
+          "unit": 4,
+          "bpm_value": 116
+        },
+        {
+          "line": 3810,
+          "unit": 4,
+          "bpm_value": 115
+        },
+        {
+          "line": 3811,
+          "unit": 4,
+          "bpm_value": 113
+        },
+        {
+          "line": 3812,
+          "unit": 4,
+          "bpm_value": 110
+        },
+        {
+          "line": 3813,
+          "unit": 4,
+          "bpm_value": 106
+        },
+        {
+          "line": 3814,
+          "unit": 4,
+          "bpm_value": 101
+        },
+        {
+          "line": 3815,
+          "unit": 4,
+          "bpm_value": 96
+        },
+        {
+          "line": 3816,
+          "unit": 4,
+          "bpm_value": 92
+        },
+        {
+          "line": 3817,
+          "unit": 4,
+          "bpm_value": 89
+        },
+        {
+          "line": 3818,
+          "unit": 4,
+          "bpm_value": 87
+        },
+        {
+          "line": 3819,
+          "unit": 4,
+          "bpm_value": 85
+        },
+        {
+          "line": 3820,
+          "unit": 4,
+          "bpm_value": 84
+        },
+        {
+          "line": 3821,
+          "unit": 4,
+          "bpm_value": 83
+        },
+        {
+          "line": 3823,
+          "unit": 4,
+          "bpm_value": 40
+        },
+        {
+          "line": 3823,
+          "unit": 4,
+          "bpm_value": 80
+        },
+        {
+          "line": 3824,
+          "unit": 4,
+          "bpm_value": 60
+        },
+        {
+          "line": 3825,
+          "unit": 4,
+          "bpm_value": 90
+        },
+        {
+          "line": 3825,
+          "unit": 4,
+          "bpm_value": 100
+        },
+        {
+          "line": 3826,
+          "unit": 4,
+          "bpm_value": 109
+        },
+        {
+          "line": 3826,
+          "unit": 4,
+          "bpm_value": 116
+        }
+      ],
+      "registered_blocker": "40 tempo directives interleaved with literal spacers in dense multi-voice Chopin Op. 10/5 source (letter edition); no linear single-voice proof registered yet.",
+      "diagnostic": {
+        "clock_voice": "MIDIdynamik",
+        "clock_voice_events": 40,
+        "midi_post_initial_events": 40,
+        "clock_voice_total_quarters": "2631/16",
+        "clock_voice_total_float": 164.4375,
+        "global_quarters": "170",
+        "global_span": {
+          "name": "global",
+          "span": [
+            101,
+            101
+          ],
+          "quarters": "170",
+          "quarters_float": 170.0,
+          "bar_checks": 0,
+          "tokens": 7
+        },
+        "tempo_clock_events": [
+          {
+            "quarter": "14",
+            "quarter_float": 14.0,
+            "bpm": 115
+          },
+          {
+            "quarter": "225/16",
+            "quarter_float": 14.0625,
+            "bpm": 114
+          },
+          {
+            "quarter": "113/8",
+            "quarter_float": 14.125,
+            "bpm": 113
+          },
+          {
+            "quarter": "227/16",
+            "quarter_float": 14.1875,
+            "bpm": 111
+          },
+          {
+            "quarter": "57/4",
+            "quarter_float": 14.25,
+            "bpm": 109
+          },
+          {
+            "quarter": "2119/16",
+            "quarter_float": 132.4375,
+            "bpm": 100
+          },
+          {
+            "quarter": "2127/16",
+            "quarter_float": 132.9375,
+            "bpm": 109
+          },
+          {
+            "quarter": "2129/16",
+            "quarter_float": 133.0625,
+            "bpm": 116
+          }
+        ],
+        "note_voice_attempts": [
+          {
+            "name": "rechtsHAUPT",
+            "span": [
+              387,
+              3124
+            ],
+            "quarters": "335/2",
+            "quarters_float": 167.5,
+            "bar_checks": 0,
+            "tokens": 1679
+          },
+          {
+            "name": "linksHAUPT",
+            "span": [
+              3128,
+              3412
+            ],
+            "quarters": "176",
+            "quarters_float": 176.0,
+            "bar_checks": 0,
+            "tokens": 515
+          },
+          {
+            "name": "zeilenC",
+            "span": [
+              3936,
+              3970
+            ],
+            "quarters": "170",
+            "quarters_float": 170.0,
+            "bar_checks": 0,
+            "tokens": 85
+          }
+        ],
+        "finding": "All 40 non-initial publisher MIDI tempo events (115 down to 84 BPM in two ramps plus 40/80/60/90/100/109/116 BPM around bars 64-66) match the isolated MIDIdynamik spacer clock positions and rates exactly; initial 116 BPM comes from the MIDI block tempoWholesPerMinute = 116 4. However the isolated dynamics voice sums to 2631/16 quarter notes versus 170 quarters declared by global s2*85 (85 bars of 2/4), the note-voice definitions measure 167.5 and 176 quarters while the combined MIDI voices are one-line macro references, and the source uses German note names (deutsch.ly), custom Scheme dynamics, and layout macros. A complete bar-checked linear note-voice clock proof is therefore still not registered; the existing blocker is narrowed to full-voice clock reconciliation."
+      }
+    }
+  ],
+  "additional_tracked": [
+    {
+      "work_id": "schubert-d828",
+      "mutopia_pid": "1549",
+      "rel": "ftp/SchubertF/D828/SchubertF-D828_DieJungeNonne/SchubertF-D828_DieJungeNonne.ly",
+      "source_sha256": "ca507bc64f9dae8ada33560df7d25318feb306755faf99ac436699ecfcf180f9",
+      "source_lines": 885,
+      "source_bytes": 31769,
+      "midi": {
+        "midi_sha256": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+        "ppq": 384,
+        "track_count": 4,
+        "track_end_quarters": [
+          561.0,
+          561.0,
+          567.0,
+          567.0
+        ],
+        "merged_tempo_events": [
+          {
+            "quarter": 0.0,
+            "bpm": 60.0
+          },
+          {
+            "quarter": 3.0,
+            "bpm": 120.0
+          },
+          {
+            "quarter": 561.0,
+            "bpm": 90.0001
+          }
+        ]
+      },
+      "registered_blocker": "12/8 with 110+ \\repeat tremolo blocks, partial 2. pickup, macro tempo definitions and 558-quarter middle dwell; tremolo unfolding proof not registered.",
+      "diagnostic": {
+        "repeat_tremolo_blocks": 165,
+        "tempo_macros": [
+          {
+            "line": 76,
+            "text": "TEMPOBASE = \\tempo 4=120"
+          },
+          {
+            "line": 77,
+            "text": "TEMPOFIN  = \\tempo 4=90"
+          },
+          {
+            "line": 695,
+            "text": "\\TEMPOBASE s1.\\pp"
+          },
+          {
+            "line": 780,
+            "text": "\\TEMPOFIN s1.\\!\\ppppp"
+          }
+        ],
+        "partial_pickup": "SILENCE = { \\TIME \\partial 2. s2. }",
+        "voice_attempts": [
+          {
+            "name": "chant",
+            "span": [
+              160,
+              273
+            ],
+            "quarters": "851/2",
+            "quarters_float": 425.5,
+            "bar_checks": 0,
+            "tokens": 452
+          },
+          {
+            "name": "pianoHaut",
+            "span": [
+              308,
+              437
+            ],
+            "quarters": "112",
+            "quarters_float": 112.0,
+            "bar_checks": 0,
+            "tokens": 926
+          },
+          {
+            "name": "pianoBas",
+            "span": [
+              460,
+              580
+            ],
+            "quarters": "515",
+            "quarters_float": 515.0,
+            "bar_checks": 0,
+            "tokens": 473
+          },
+          {
+            "name": "dynMidiPiano",
+            "span": [
+              693,
+              781
+            ],
+            "quarters": "564",
+            "quarters_float": 564.0,
+            "bar_checks": 0,
+            "tokens": 118
+          }
+        ],
+        "finding": "Single 885-line file uses Italian note names, 12/8 meter, 165 literal \\repeat tremolo blocks (not unfolded by the current tokenizer), two tempo macros (TEMPOBASE 4=120 line 76, TEMPOFIN 4=90 line 77; calls at 695 and 780), and a \\partial 2. silence pickup in SILENCE (line 865). Voice measurements disagree (chant 425.5q, pianoHaut 112q, pianoBas 515q, dynMidiPiano 564q), so no proof is promoted; the existing blocker stands with the tremolo count corrected to 165."
+      }
+    }
+  ]
+}

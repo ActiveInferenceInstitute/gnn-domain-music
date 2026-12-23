@@ -16,7 +16,10 @@ registry to validate numeric claims in `docs/manuscript/`.
 | `extended-onset-context-study/` | `outputs/extended-onset-context-study/*.json` |
 | `stack-qualification/` | `outputs/stack-qualification/*.json` |
 
-All 48 copied files matched the workspace originals by SHA-256 at copy time.
+All 50 copied files matched the workspace originals by SHA-256 at copy time.
+The two `meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.{json,md}` files retain
+the read-only diagnostic audit of the eight blocked screening entries plus
+tracked Schubert D. 828; the frozen registry and proof engine are unchanged.
 `data/claim_ledger.yaml` registers manuscript-facing numeric tokens that are
 string-encoded in those artifacts (Mutopia PIDs, work catalog numbers,
 LilyPond clock totals), interpreter versions, or derived totals; each entry
