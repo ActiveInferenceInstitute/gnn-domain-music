@@ -181,6 +181,22 @@ def create() -> None:
         with Image.open(path) as img:
             if img.mode!="RGB" or img.getpixel((0,0))!=(255,255,255) or sum(n for n,v in img.getcolors(250000) if v==(255,255,255)) < .55*img.height*img.width:
                 raise ValueError("Nonwhite background " + path.name)
+    # Rewrite repository-relative links in supplemental chapters to portable GitHub URLs.
+    repo_blob = "https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/"
+    def _portable_href(match):
+        quote, href = match.group(1), html.unescape(match.group(2))
+        if href.startswith(("#", "https://", "http://", "mailto:", "doi:")):
+            return match.group(0)
+        target = (PAPER / href).resolve()
+        try:
+            relative = target.relative_to(ROOT).as_posix()
+        except ValueError:
+            return match.group(0)
+        if not target.exists():
+            return match.group(0)
+        return f"href={quote}{repo_blob}{relative}{quote}"
+
+    body = re.sub(r'href=(["'])(.*?)\1', _portable_href, body)
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
