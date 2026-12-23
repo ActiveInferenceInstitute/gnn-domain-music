@@ -1,3 +1,7 @@
+# 2026.12.23 · Proof extension II (unreleased)
+
+Promotes all four Chopin Op. 25/2 editions (PID 757) with an additive grace-aware MIDI clock model: constant 2/2, one-quarter pickup, 69 full bars, 277 quarters per edition with every linear voice measuring 277q, and 16/16 publisher-MIDI tempo events matched (max quarter error 0.005208, max BPM error 0.0006). LilyPond's documented MIDI grace rule (grace length = 1/4 actual duration) places the grace-attached 2=10 event at 3223/12q, resolving extension I's 0.088542q offset. Combined screening result: 8/12 verified, 4/12 blocked (Chopin Op. 10/5 x2, Saint-Saens Op. 94, Schubert D. 965), plus tracked D. 828 verified. Parent and extension I registries/engines unchanged; no new DOI, release or tag change.
+
 # 2026.12.23 · Proof extension I (unreleased)
 
 Adds an additive meter-change proof extension that promotes tracked Schubert D. 828 (PID 1549) with an exact publisher-MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters) using an Italian/German/Scheme/tremolo-aware measurer while keeping the frozen parent registry, proof engine and source measurer byte-identical. Parent screening result remains 4/12 verified and 8/12 blocked. Four Chopin Op. 25/2 parser probes now parse all linear voices to 277 quarters but remain blocked because the publisher MIDI `2=10` event is offset by 0.088542q from the source-modeled position (above the 0.06q tolerance). No new DOI, release or tag change.

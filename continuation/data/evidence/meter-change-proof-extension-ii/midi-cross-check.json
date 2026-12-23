@@ -1,0 +1,709 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-ii-midi-cross-check-v1",
+  "midi_file": "chopin-op25-02-publisher.mid",
+  "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+  "ppq": 384,
+  "track_count": 3,
+  "track_ends_quarters": [
+    0.0,
+    276.994792,
+    277.0
+  ],
+  "midi_tempo_changes": [
+    {
+      "quarter": 0.0,
+      "bpm": 224.0001
+    },
+    {
+      "quarter": 261.0,
+      "bpm": 220.0002
+    },
+    {
+      "quarter": 261.333333,
+      "bpm": 216.0006
+    },
+    {
+      "quarter": 261.666667,
+      "bpm": 210.0002
+    },
+    {
+      "quarter": 262.0,
+      "bpm": 204.0004
+    },
+    {
+      "quarter": 262.333333,
+      "bpm": 196.0003
+    },
+    {
+      "quarter": 262.666667,
+      "bpm": 188.0006
+    },
+    {
+      "quarter": 263.0,
+      "bpm": 180.0002
+    },
+    {
+      "quarter": 263.333333,
+      "bpm": 170.0001
+    },
+    {
+      "quarter": 263.666667,
+      "bpm": 160.0
+    },
+    {
+      "quarter": 264.0,
+      "bpm": 150.0
+    },
+    {
+      "quarter": 264.333333,
+      "bpm": 140.0001
+    },
+    {
+      "quarter": 264.666667,
+      "bpm": 130.0001
+    },
+    {
+      "quarter": 268.333333,
+      "bpm": 70.0001
+    },
+    {
+      "quarter": 268.578125,
+      "bpm": 20.0
+    },
+    {
+      "quarter": 268.994792,
+      "bpm": 100.0
+    }
+  ],
+  "tolerance_quarters": 0.06,
+  "tolerance_bpm": 0.05,
+  "matched_work_count": 4,
+  "work_count": 4,
+  "all_matched": true,
+  "checks": {
+    "a4-PS-chopin-25-02-i": {
+      "source_sha256": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "proof_event_count": 16,
+      "midi_event_count": 16,
+      "comparison": [
+        {
+          "proof_quarter": 0.0,
+          "proof_bpm": 224.0,
+          "midi_quarter": 0.0,
+          "midi_bpm": 224.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.0,
+          "proof_bpm": 220.0,
+          "midi_quarter": 261.0,
+          "midi_bpm": 220.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.3333333333333,
+          "proof_bpm": 216.0,
+          "midi_quarter": 261.333333,
+          "midi_bpm": 216.0006,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.6666666666667,
+          "proof_bpm": 210.0,
+          "midi_quarter": 261.666667,
+          "midi_bpm": 210.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.0,
+          "proof_bpm": 204.0,
+          "midi_quarter": 262.0,
+          "midi_bpm": 204.0004,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0004,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.3333333333333,
+          "proof_bpm": 196.0,
+          "midi_quarter": 262.333333,
+          "midi_bpm": 196.0003,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0003,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.6666666666667,
+          "proof_bpm": 188.0,
+          "midi_quarter": 262.666667,
+          "midi_bpm": 188.0006,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.0,
+          "proof_bpm": 180.0,
+          "midi_quarter": 263.0,
+          "midi_bpm": 180.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.3333333333333,
+          "proof_bpm": 170.0,
+          "midi_quarter": 263.333333,
+          "midi_bpm": 170.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.6666666666667,
+          "proof_bpm": 160.0,
+          "midi_quarter": 263.666667,
+          "midi_bpm": 160.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.0,
+          "proof_bpm": 150.0,
+          "midi_quarter": 264.0,
+          "midi_bpm": 150.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.3333333333333,
+          "proof_bpm": 140.0,
+          "midi_quarter": 264.333333,
+          "midi_bpm": 140.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.6666666666667,
+          "proof_bpm": 130.0,
+          "midi_quarter": 264.666667,
+          "midi_bpm": 130.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.3333333333333,
+          "proof_bpm": 70.0,
+          "midi_quarter": 268.333333,
+          "midi_bpm": 70.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.5833333333333,
+          "proof_bpm": 20.0,
+          "midi_quarter": 268.578125,
+          "midi_bpm": 20.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 269.0,
+          "proof_bpm": 100.0,
+          "midi_quarter": 268.994792,
+          "midi_bpm": 100.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        }
+      ],
+      "mismatches": [],
+      "max_abs_quarter_error": 0.005208,
+      "max_abs_bpm_error": 0.0006,
+      "matched": true
+    },
+    "a4-chopin-25-02-wfp": {
+      "source_sha256": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "proof_event_count": 16,
+      "midi_event_count": 16,
+      "comparison": [
+        {
+          "proof_quarter": 0.0,
+          "proof_bpm": 224.0,
+          "midi_quarter": 0.0,
+          "midi_bpm": 224.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.0,
+          "proof_bpm": 220.0,
+          "midi_quarter": 261.0,
+          "midi_bpm": 220.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.3333333333333,
+          "proof_bpm": 216.0,
+          "midi_quarter": 261.333333,
+          "midi_bpm": 216.0006,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.6666666666667,
+          "proof_bpm": 210.0,
+          "midi_quarter": 261.666667,
+          "midi_bpm": 210.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.0,
+          "proof_bpm": 204.0,
+          "midi_quarter": 262.0,
+          "midi_bpm": 204.0004,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0004,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.3333333333333,
+          "proof_bpm": 196.0,
+          "midi_quarter": 262.333333,
+          "midi_bpm": 196.0003,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0003,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.6666666666667,
+          "proof_bpm": 188.0,
+          "midi_quarter": 262.666667,
+          "midi_bpm": 188.0006,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.0,
+          "proof_bpm": 180.0,
+          "midi_quarter": 263.0,
+          "midi_bpm": 180.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.3333333333333,
+          "proof_bpm": 170.0,
+          "midi_quarter": 263.333333,
+          "midi_bpm": 170.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.6666666666667,
+          "proof_bpm": 160.0,
+          "midi_quarter": 263.666667,
+          "midi_bpm": 160.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.0,
+          "proof_bpm": 150.0,
+          "midi_quarter": 264.0,
+          "midi_bpm": 150.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.3333333333333,
+          "proof_bpm": 140.0,
+          "midi_quarter": 264.333333,
+          "midi_bpm": 140.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.6666666666667,
+          "proof_bpm": 130.0,
+          "midi_quarter": 264.666667,
+          "midi_bpm": 130.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.3333333333333,
+          "proof_bpm": 70.0,
+          "midi_quarter": 268.333333,
+          "midi_bpm": 70.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.5833333333333,
+          "proof_bpm": 20.0,
+          "midi_quarter": 268.578125,
+          "midi_bpm": 20.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 269.0,
+          "proof_bpm": 100.0,
+          "midi_quarter": 268.994792,
+          "midi_bpm": 100.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        }
+      ],
+      "mismatches": [],
+      "max_abs_quarter_error": 0.005208,
+      "max_abs_bpm_error": 0.0006,
+      "matched": true
+    },
+    "letter-PS-chopin-25-02-i": {
+      "source_sha256": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "proof_event_count": 16,
+      "midi_event_count": 16,
+      "comparison": [
+        {
+          "proof_quarter": 0.0,
+          "proof_bpm": 224.0,
+          "midi_quarter": 0.0,
+          "midi_bpm": 224.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.0,
+          "proof_bpm": 220.0,
+          "midi_quarter": 261.0,
+          "midi_bpm": 220.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.3333333333333,
+          "proof_bpm": 216.0,
+          "midi_quarter": 261.333333,
+          "midi_bpm": 216.0006,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.6666666666667,
+          "proof_bpm": 210.0,
+          "midi_quarter": 261.666667,
+          "midi_bpm": 210.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.0,
+          "proof_bpm": 204.0,
+          "midi_quarter": 262.0,
+          "midi_bpm": 204.0004,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0004,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.3333333333333,
+          "proof_bpm": 196.0,
+          "midi_quarter": 262.333333,
+          "midi_bpm": 196.0003,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0003,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.6666666666667,
+          "proof_bpm": 188.0,
+          "midi_quarter": 262.666667,
+          "midi_bpm": 188.0006,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.0,
+          "proof_bpm": 180.0,
+          "midi_quarter": 263.0,
+          "midi_bpm": 180.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.3333333333333,
+          "proof_bpm": 170.0,
+          "midi_quarter": 263.333333,
+          "midi_bpm": 170.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.6666666666667,
+          "proof_bpm": 160.0,
+          "midi_quarter": 263.666667,
+          "midi_bpm": 160.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.0,
+          "proof_bpm": 150.0,
+          "midi_quarter": 264.0,
+          "midi_bpm": 150.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.3333333333333,
+          "proof_bpm": 140.0,
+          "midi_quarter": 264.333333,
+          "midi_bpm": 140.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.6666666666667,
+          "proof_bpm": 130.0,
+          "midi_quarter": 264.666667,
+          "midi_bpm": 130.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.3333333333333,
+          "proof_bpm": 70.0,
+          "midi_quarter": 268.333333,
+          "midi_bpm": 70.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.5833333333333,
+          "proof_bpm": 20.0,
+          "midi_quarter": 268.578125,
+          "midi_bpm": 20.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 269.0,
+          "proof_bpm": 100.0,
+          "midi_quarter": 268.994792,
+          "midi_bpm": 100.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        }
+      ],
+      "mismatches": [],
+      "max_abs_quarter_error": 0.005208,
+      "max_abs_bpm_error": 0.0006,
+      "matched": true
+    },
+    "letter-chopin-25-02-wfp": {
+      "source_sha256": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+      "midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "proof_event_count": 16,
+      "midi_event_count": 16,
+      "comparison": [
+        {
+          "proof_quarter": 0.0,
+          "proof_bpm": 224.0,
+          "midi_quarter": 0.0,
+          "midi_bpm": 224.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.0,
+          "proof_bpm": 220.0,
+          "midi_quarter": 261.0,
+          "midi_bpm": 220.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.3333333333333,
+          "proof_bpm": 216.0,
+          "midi_quarter": 261.333333,
+          "midi_bpm": 216.0006,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 261.6666666666667,
+          "proof_bpm": 210.0,
+          "midi_quarter": 261.666667,
+          "midi_bpm": 210.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.0,
+          "proof_bpm": 204.0,
+          "midi_quarter": 262.0,
+          "midi_bpm": 204.0004,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0004,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.3333333333333,
+          "proof_bpm": 196.0,
+          "midi_quarter": 262.333333,
+          "midi_bpm": 196.0003,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0003,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 262.6666666666667,
+          "proof_bpm": 188.0,
+          "midi_quarter": 262.666667,
+          "midi_bpm": 188.0006,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0006,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.0,
+          "proof_bpm": 180.0,
+          "midi_quarter": 263.0,
+          "midi_bpm": 180.0002,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0002,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.3333333333333,
+          "proof_bpm": 170.0,
+          "midi_quarter": 263.333333,
+          "midi_bpm": 170.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 263.6666666666667,
+          "proof_bpm": 160.0,
+          "midi_quarter": 263.666667,
+          "midi_bpm": 160.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.0,
+          "proof_bpm": 150.0,
+          "midi_quarter": 264.0,
+          "midi_bpm": 150.0,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.3333333333333,
+          "proof_bpm": 140.0,
+          "midi_quarter": 264.333333,
+          "midi_bpm": 140.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 264.6666666666667,
+          "proof_bpm": 130.0,
+          "midi_quarter": 264.666667,
+          "midi_bpm": 130.0001,
+          "delta_quarters": 0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.3333333333333,
+          "proof_bpm": 70.0,
+          "midi_quarter": 268.333333,
+          "midi_bpm": 70.0001,
+          "delta_quarters": -0.0,
+          "delta_bpm": 0.0001,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 268.5833333333333,
+          "proof_bpm": 20.0,
+          "midi_quarter": 268.578125,
+          "midi_bpm": 20.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        },
+        {
+          "proof_quarter": 269.0,
+          "proof_bpm": 100.0,
+          "midi_quarter": 268.994792,
+          "midi_bpm": 100.0,
+          "delta_quarters": -0.005208,
+          "delta_bpm": 0.0,
+          "within_tolerance": true
+        }
+      ],
+      "mismatches": [],
+      "max_abs_quarter_error": 0.005208,
+      "max_abs_bpm_error": 0.0006,
+      "matched": true
+    }
+  }
+}

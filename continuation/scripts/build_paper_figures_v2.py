@@ -823,7 +823,7 @@ def make_meter_timelines():
 
     fig.suptitle("Meter-change-aware LilyPond proofs match publisher MIDI clocks", x=0.06, y=0.962, ha="left", fontsize=11.8, color=INK, fontweight="bold", family=SERIF)
     fig.text(0.06, 0.905, "Step plots show verified tempo rates and score positions; orange dots mark source tempo events matched to the publisher MIDI set_tempo clock.", fontsize=7.0, color=MUTED)
-    fig.text(0.06, 0.085, "Proof boundary: 4/12 screening entries verified and 8 blocked (Chopin Op. 10/5 ×2, Op. 25/2 ×4, Saint-Saëns Op. 94,\nSchubert D. 965); tracked D. 828 is verified by additive proof extension I. Diagnostics are in the frozen reports.", fontsize=6.7, color=MUTED, va="top", linespacing=1.35)
+    fig.text(0.06, 0.085, "Proof boundary: 8/12 screening entries verified and 4 blocked (Chopin Op. 10/5 ×2, Saint-Saëns Op. 94, Schubert D. 965);\ntracked D. 828 is verified by proof extension I; Chopin Op. 25/2 (4 editions) is verified by proof extension II.", fontsize=6.7, color=MUTED, va="top", linespacing=1.35)
     save(fig, "meter-proof-timelines.png")
 
 

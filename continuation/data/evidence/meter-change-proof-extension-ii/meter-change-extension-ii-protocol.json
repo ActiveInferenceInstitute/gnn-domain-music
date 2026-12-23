@@ -1,0 +1,29 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-ii-protocol-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5"
+  },
+  "parent_extension_i_registry": {
+    "path": "real_midi/meter_change_proofs_extension/registry-extension.json",
+    "sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7"
+  },
+  "sha256": {
+    "real_midi/meter_change_proofs/registry.json": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "coupled_midi/meter_change_proofs.py": "3767229a3b6d02b510970e6e5c93050804d02a01d0ad68c6cd23c992b2d45ecb",
+    "coupled_midi/meter_change_source.py": "6f5e931083d0c6b9412f48add851fa014379eb45a3c358a04f653ad6b9e54e04",
+    "real_midi/meter_change_proofs_extension/registry-extension.json": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "coupled_midi/meter_change_extension.py": "61cf191675fb176cc7a9ae53c6223adb21a153016f15aec8df40824f411e9a8c",
+    "coupled_midi/meter_change_source_ext.py": "e3233992b6af86923a3225787c2a9afe8f7ec3e087e8403cfc55b41f540038f8",
+    "coupled_midi/meter-change-extension-protocol.json": "95c55c400f90724657cb6383a59af5ee9c8b24911abd4e5fcbec2a9d73576f23",
+    "coupled_midi/meter_change_extension2.py": "7efda67fe78debddb76bb4e23d85d4841fceb86bddc3eefddcfa75107136544d",
+    "coupled_midi/meter_change_extension2_benchmark.py": "6b6e7a7161e0f0b3ab6543bdec2d70dc09043fa33abb67b78a14cdbcc09e0b03",
+    "coupled_midi/test_meter_change_extension2.py": "f1ee2e40dcb2d72374cc2dbda0b3d698bd42e37992fb4bf39aa20bff3adb09d9",
+    "real_midi/meter_change_proofs_extension_ii/registry-extension-ii.json": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20",
+    "real_midi/meter_change_proofs_extension_ii/a4-PS-chopin-25-02-i.ly": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+    "real_midi/meter_change_proofs_extension_ii/a4-chopin-25-02-wfp.ly": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+    "real_midi/meter_change_proofs_extension_ii/letter-PS-chopin-25-02-i.ly": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+    "real_midi/meter_change_proofs_extension_ii/letter-chopin-25-02-wfp.ly": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+    "real_midi/meter_change_proofs_extension_ii/chopin-op25-02-publisher.mid": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041"
+  }
+}
