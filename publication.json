@@ -1,12 +1,12 @@
 {
-  "alt": "Paired mean gains with standard errors for Period error avoided and Tonal error avoided under two alternative settings.",
+  "alt": "Graphical abstract with a schematic of emission versus delivery cue timing and leaky tonal memory beside a forest plot and three evidence cards. Under stress, emission-dated weighting avoided 0.7376 ms of next-beat period error (SE 0.02539; 512 paired worlds; 470 wins, 42 losses, 0 ties) and adaptive key inference avoided 0.1003 wrong-key chord fraction (SE 0.008685; 351 wins, 19 ties, 142 losses); independent validation stress gains were 0.6524 ms (SE 0.023636) and 0.09489 (SE 0.009469); synthetic simulations only.",
   "category": "Musical coordination",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "d5183970d444c825603165ce86693598905b2145feea901494482a5ac2e39eca",
-    "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "3eb50f01eb91ee107cc1a2c3ccb93d2848d79ea20acd06d11c40be9721eb5b56",
+    "scripts/offline.py": "b1de0fd298675882a5654595b8bb552d3a0b9146ba28851a611f2be172dc0915",
+    "tests/test_publication.py": "b9c3b36b4cbdc4e73160b14e62970455c6c4db1b137e152d4d8b8fa2c12516d2"
   },
   "doi": "10.5281/zenodo.25247867",
   "heading": "Memory for beats and tonal changes",

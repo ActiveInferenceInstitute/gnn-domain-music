@@ -152,7 +152,7 @@ def create() -> None:
     labels = prepare()
     aux = (ROOT / "output/pdf/_combined_manuscript.aux").read_text()
     pdf_order = re.findall(r"\\newlabel\{eq:([^}]+)\}\{\{(\d+)\}", aux)
-    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math display="block".*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
+    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math\b[^>]*display="block"[^>]*>.*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
     expected = [(key, str(index)) for index, key in enumerate(labels, 1)]
     if pdf_order != expected or html_order != expected or not labels:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
@@ -181,12 +181,28 @@ def create() -> None:
         with Image.open(path) as img:
             if img.mode!="RGB" or img.getpixel((0,0))!=(255,255,255) or sum(n for n,v in img.getcolors(250000) if v==(255,255,255)) < .55*img.height*img.width:
                 raise ValueError("Nonwhite background " + path.name)
+    # Rewrite repository-relative links in supplemental chapters to portable GitHub URLs.
+    repo_blob = "https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/"
+    def _portable_href(match):
+        quote, href = match.group(1), html.unescape(match.group(2))
+        if href.startswith(("#", "https://", "http://", "mailto:", "doi:")):
+            return match.group(0)
+        target = (PAPER / href).resolve()
+        try:
+            relative = target.relative_to(ROOT).as_posix()
+        except ValueError:
+            return match.group(0)
+        if not target.exists():
+            return match.group(0)
+        return f"href={quote}{repo_blob}{relative}{quote}"
+
+    body = re.sub(r"href=([\"'])(.*?)\1", _portable_href, body)
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != (12 if (ROOT / "domain.json").is_file() else 8)
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
         raise ValueError((missing, a.figures))
@@ -204,6 +220,8 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": len([block for block in printed.split("\f") if block.strip()]),
+        "unresolved_references": printed.count("[?]"),
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,
