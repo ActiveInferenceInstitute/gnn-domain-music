@@ -308,3 +308,20 @@ claims:
     artifact_path: data/evidence/meter-change-proof-extension-ii/verification.json
     source_tier: data_source
     freshness: active
+
+  - claim_id: op10-note-voice-quarters-head
+    kind: number
+    value: 166
+    source: Chopin Op. 10/5 split-witness proof extension III — rechtsHAUPT and linksHAUPT each measure 166 quarters before adding the four-quarter closing voices to reach the 170-quarter global; string-encoded in extension III proof receipts.
+    artifact_path: data/evidence/meter-change-proof-extension-iii/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+
+  - claim_id: repository-tests-98
+    kind: number
+    value: 98
+    source: Root repository unittest suite after PR #9 manuscript upgrade (98 of 98 tests pass on Python 3.14 and 3.15 plus synthetic reference).
+    artifact_path: data/evidence/meter-change-proof-extension-iii/verification.json
+    source_tier: project_source
+    freshness: active

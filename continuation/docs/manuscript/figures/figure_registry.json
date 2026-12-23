@@ -6,7 +6,7 @@
       "caption": "Visible musical cues and registered synthetic masks pass through four GNN state-space model families into exact native RxInfer.jl categorical chains, yielding posterior onset and cut estimates, editable Standard MIDI, synchronized WAV audio, and frozen audit receipts.",
       "label": "fig:graphicalabstract",
       "metadata": {
-        "alt_text": "Four-column graphical overview. Visible masked note lanes and publisher score cues enter GNN state-space models: flat telescoping hazard, run-length sparse dwell, onset-conditioned multi-cut, and nested sparse multi-scale context. Native RxInfer.jl categorical chains output onset and cut posteriors, MIDI, WAV, dashboards, and receipts; summary metrics are 8 layers, 0 cross-Python differences, 150/150 tests, and forward\u2013backward error at most 1.44e-15. Bottom panel summarizes three repaired negatives, preserved tradeoffs, and 8/12 blocked LilyPond entries."
+        "alt_text": "Four-column graphical overview. Visible masked note lanes and publisher score cues enter GNN state-space models: flat telescoping hazard, run-length sparse dwell, onset-conditioned multi-cut, and nested sparse multi-scale context. Native RxInfer.jl categorical chains output onset and cut posteriors, MIDI, WAV, dashboards, and receipts; summary metrics are 8 layers, 0 cross-Python differences, 150/150 tests, and forward\u2013backward error at most 1.44e-15. Bottom panel summarizes three repaired negatives, preserved tradeoffs, and 2/12 blocked LilyPond screening entries (10/12 verified)."
       },
       "generated_by": "scripts/build_paper_figures_v2.py"
     },
@@ -75,10 +75,28 @@
     },
     {
       "filename": "meter-proof-timelines.png",
-      "caption": "Verified meter-change-aware LilyPond clock proofs. Step plots show tempo rates (BPM) against score position in quarters for the four parent verified entries; orange markers indicate source tempo events whose positions and rates match the publisher MIDI `set_tempo` clock. The Carcassi panel condenses sixteen tempo events to nine distinct tempo changes over 636 quarters. The bottom boundary note records eight of twelve screening entries verified and four blocked, with tracked Schubert D. 828 verified by proof extension I and Chopin Op. 25/2 verified by proof extension II.",
+      "caption": "Verified meter-change-aware LilyPond clock proofs. Step plots show tempo rates (BPM) against score position in quarters for the four parent verified entries; orange markers indicate source tempo events whose positions and rates match the publisher MIDI `set_tempo` clock. The Carcassi panel condenses sixteen tempo events to nine distinct tempo changes over 636 quarters. The bottom boundary note records ten of twelve screening entries verified and two blocked, with tracked Schubert D. 828 verified by extension I and Chopin Op. 25/2 and Op. 10/5 verified by extensions II and III.",
       "label": "fig:meterproofs",
       "metadata": {
-        "alt_text": "Four-panel step plot of verified tempo clocks. Grieg Op. 65/6, PID 781: 120 BPM until quarter 224, 90 BPM until quarter 388, then 120 BPM; meters 4/4 to 2/4 to 4/4. Naujalis Op. 7, PID 970: 70 BPM until quarter 152, 100 BPM until quarter 292, then 70 BPM, total 336 quarters. Schubert D. 210, PID 1579: 60 BPM for two quarters lead-in, 30 BPM until quarter 42, then 15 BPM, total 44 quarters. Carcassi Method Preludes, PID 2209: step plot of tempo changes over 636 quarters with peaks at 120 BPM. Bottom text states eight of twelve screening entries verified, four blocked, tracked D. 828 verified by proof extension I, and Chopin Op. 25/2 verified by proof extension II."
+        "alt_text": "Four-panel step plot of verified tempo clocks. Grieg Op. 65/6, PID 781: 120 BPM until quarter 224, 90 BPM until quarter 388, then 120 BPM; meters 4/4 to 2/4 to 4/4. Naujalis Op. 7, PID 970: 70 BPM until quarter 152, 100 BPM until quarter 292, then 70 BPM, total 336 quarters. Schubert D. 210, PID 1579: 60 BPM for two quarters lead-in, 30 BPM until quarter 42, then 15 BPM, total 44 quarters. Carcassi Method Preludes, PID 2209: step plot of tempo changes over 636 quarters with peaks at 120 BPM. Bottom text states ten of twelve screening entries verified, two blocked, tracked D. 828 verified by extension I, and Chopin Op. 25/2 and Op. 10/5 verified by extensions II and III."
+      },
+      "generated_by": "scripts/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "grace-clock.png",
+      "caption": "Grace-aware resolution of the Chopin Op. 25/2 clock (proof extension II). **Left:** the performed tempo position for the single grace-attached event follows `main beat - grace MIDI length` (806/3 - 1/12 = 3223/12 quarters), matching the publisher MIDI event within tolerance while direct positions were blocked. **Middle:** all four editions parse every linear voice to exactly 277 quarters. **Right:** per-event absolute quarter residuals across the 16 tempo events, all inside the 0.06-quarter tolerance.",
+      "label": "fig:graceclock",
+      "metadata": {
+        "alt_text": "Three-panel figure for Chopin Op. 25/2 proof extension II. Left: timeline showing notated main beat at 268.6667 quarters minus 1/12 quarter grace MIDI length equals performed position 3223/12 = 268.5833 quarters, compared with publisher MIDI 268.578125 quarters. Middle: four editions a4-PS, a4-wfp, letter-PS and letter-wfp each have all linear voices at 277 quarters. Right: absolute quarter residuals for all 16 tempo events are below the 0.06-quarter tolerance line, with maximum 0.005208 quarters."
+      },
+      "generated_by": "scripts/build_paper_figures_v2.py"
+    },
+    {
+      "filename": "proof-boundary.png",
+      "caption": "Proof-boundary accounting across additive layers. **Top:** the 12 screening entries and tracked Schubert D. 828 coloured by first successful layer (parent, extension I, II, or III) and the two remaining blocked entries. **Bottom:** verified and blocked counts by layer (parent 4/8, extension I tracked 1/0, extension II 4/0, extension III 2/0; combined 10/2 screening plus 1/0 tracked, 11 verified proofs).",
+      "label": "fig:proofboundary",
+      "metadata": {
+        "alt_text": "Proof-boundary figure with two panels. Top grid lists 12 screening entries and tracked Schubert D. 828; parent verifies Grieg, Naujalis, Schubert D.210 and Carcassi; extension I verifies tracked D.828; extension II verifies four Chopin Op.25/2 editions; extension III verifies two Chopin Op.10/5 editions; Saint-Saens Op.94 and Schubert D.965 remain blocked. Bottom stacked bars summarize screening verified and blocked counts per layer, ending at 10 verified and 2 blocked."
       },
       "generated_by": "scripts/build_paper_figures_v2.py"
     }

@@ -1,0 +1,95 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-iii-verification-v1",
+  "branch": "research/2026-12-23-meter-proof-extension-iii",
+  "parent_commit": "f88d8bd1e7196309d3c4d5a493a9f942a8fd0155",
+  "protocol_sha256": "374d371ffbde8e91a100404ccb951b2cb650b875dbf60e44f5262182b8bfdbaa",
+  "parent_registry_sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+  "extension_i_registry_sha256": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+  "extension_ii_registry_sha256": "861a964753fc6a8753a111f76df52e1b7cd4716b045783d88b0a9b370d087f20",
+  "counts": {
+    "parent_verified": 4,
+    "parent_blocked": 8,
+    "extension_i_verified": 1,
+    "extension_ii_verified": 4,
+    "extension_iii_verified": 2,
+    "extension_iii_total": 2,
+    "screening_verified": 10,
+    "screening_blocked": 2,
+    "additional_tracked_verified": 1,
+    "total_verified": 11
+  },
+  "verified_works": [
+    {
+      "work_id": "chp-10-05-a4",
+      "mutopia_pid": "926",
+      "total_quarters": "170",
+      "tempo_events": 41,
+      "control_voice_total_quarters": "2631/16",
+      "note_voice_quarters": {
+        "global": "170",
+        "rechtsHAUPT": "166",
+        "linksHAUPT": "166",
+        "rechtsSCHLUSS": "4",
+        "linksSCHLUSS": "4",
+        "MIDIrechtsSCHLUSS": "4",
+        "MIDIlinksSCHLUSS": "4",
+        "MIDIdynamik": "2631/16"
+      },
+      "bar_checks_verified": {
+        "constant_meter_directives": 1,
+        "partial_directives": 0,
+        "full_2_4_bars": 85,
+        "combined_note_voice_bars": 4,
+        "control_voice_bar_aligned": false
+      }
+    },
+    {
+      "work_id": "chp-10-05-let",
+      "mutopia_pid": "926",
+      "total_quarters": "170",
+      "tempo_events": 41,
+      "control_voice_total_quarters": "2631/16",
+      "note_voice_quarters": {
+        "global": "170",
+        "rechtsHAUPT": "166",
+        "linksHAUPT": "166",
+        "rechtsSCHLUSS": "4",
+        "linksSCHLUSS": "4",
+        "MIDIrechtsSCHLUSS": "4",
+        "MIDIlinksSCHLUSS": "4",
+        "MIDIdynamik": "2631/16"
+      },
+      "bar_checks_verified": {
+        "constant_meter_directives": 1,
+        "partial_directives": 0,
+        "full_2_4_bars": 85,
+        "combined_note_voice_bars": 4,
+        "control_voice_bar_aligned": false
+      }
+    }
+  ],
+  "remaining_blocked_work_ids": [
+    "SchubertF-D965-DerHirtAufDemFelsen",
+    "morceau-de-concert"
+  ],
+  "midi_cross_check": {
+    "midi_sha256": "3b7c267dc6047e881b7404e47259de23dce3cfe8fe74966a1cc28adacf5e3336",
+    "matched_work_count": 2,
+    "work_count": 2,
+    "all_matched": true,
+    "max_abs_quarter_error": 0.0,
+    "max_abs_bpm_error": 0.0002
+  },
+  "unit_tests": {
+    "meter_change_extension_iii_py315": "4/4 OK",
+    "meter_change_extension_iii_py314": "4/4 OK"
+  },
+  "artifacts": {
+    "proof_verification_sha256": "69101e8148731c10f051fba96f187c562899cb74d962dd96bc918af1a60edeed",
+    "midi_cross_check_sha256": "82a035cdeb59945cccd42a0ed3fd664fc818f7886a679687bb33cf99c3cb052f",
+    "protocol_sha256": "374d371ffbde8e91a100404ccb951b2cb650b875dbf60e44f5262182b8bfdbaa",
+    "preflight_sha256": "e7005381ae3a946b4b0ec2a00323c8c87fb1ad6f49de2317af039b3f9e4a5047",
+    "results_md_sha256": "f1178121e9659e72bfa7b6d808e48d1329a39145bdc7897d8288a52f8198f34a",
+    "registry_extension_iii_sha256": "58a5c195971a1d628af332e47527484ced94475ff5a384e2980e3bc58f69a6f1"
+  }
+}

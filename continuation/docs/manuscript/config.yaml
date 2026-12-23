@@ -20,7 +20,7 @@ publication:
   year: "2026"
   publisher: "Active Inference Institute"
   repository_url: "https://github.com/ActiveInferenceInstitute/gnn-domain-music"
-  local_note: "Continuation manuscript revision; repository integration completed via PR #5 and PR #4 (main 930ee75); no new DOI assigned."
+  local_note: "Continuation manuscript revision; additive proof extensions I-III integrated; no new DOI assigned."
 metadata:
   language: "en"
   license: "Apache-2.0"

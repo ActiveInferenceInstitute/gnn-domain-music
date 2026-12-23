@@ -183,14 +183,14 @@ def make_cover():
     ax.text(798, 324, "150/150 tests", fontsize=12.5, color=TEAL, fontweight="bold", va="center")
     ax.text(798, 346, "8 stacked layers", fontsize=7.8, color=INK, va="center")
     ax.text(798, 364, "0 cross-Python diffs", fontsize=7.8, color=INK, va="center")
-    ax.text(798, 382, "4/12 proofs verified · 8 blocked", fontsize=7.3, color=ORANGE, va="center")
+    ax.text(798, 382, "10/12 verified · 2 blocked", fontsize=7.3, color=ORANGE, va="center")
 
     for x1, x2 in ((270, 286), (518, 534), (766, 782)):
         arrow(ax, x1, 294, x2, 294, lw=2.2, ms=10)
 
     rbox(ax, 38, 440, 978, 82, radius=12)
     ax.text(56, 464, "EXACT NATIVE EVIDENCE", fontsize=8.8, color=TEAL, fontweight="bold", va="center")
-    ax.text(56, 486, "429 fresh native RxInfer chains across six studies  ·  8 stacked layers  ·  0 cross-Python differences  ·  4/12 meter-proof entries verified, 8 explicitly blocked", fontsize=8.1, color=INK, va="center")
+    ax.text(56, 486, "429 fresh native RxInfer chains across six studies  ·  8 stacked layers  ·  0 cross-Python differences  ·  10/12 screening proofs verified, 2 blocked, 11 total proofs", fontsize=8.1, color=INK, va="center")
     ax.text(998, 508, "Daniel Ari Friedman  ·  Active Inference Institute", fontsize=8.3, color=MUTED, ha="right", va="center")
     save(fig, "cover.png")
 
@@ -823,8 +823,159 @@ def make_meter_timelines():
 
     fig.suptitle("Meter-change-aware LilyPond proofs match publisher MIDI clocks", x=0.06, y=0.962, ha="left", fontsize=11.8, color=INK, fontweight="bold", family=SERIF)
     fig.text(0.06, 0.905, "Step plots show verified tempo rates and score positions; orange dots mark source tempo events matched to the publisher MIDI set_tempo clock.", fontsize=7.0, color=MUTED)
-    fig.text(0.06, 0.085, "Proof boundary: 8/12 screening entries verified and 4 blocked (Chopin Op. 10/5 ×2, Saint-Saëns Op. 94, Schubert D. 965);\ntracked D. 828 is verified by proof extension I; Chopin Op. 25/2 (4 editions) is verified by proof extension II.", fontsize=6.7, color=MUTED, va="top", linespacing=1.35)
+    fig.text(0.06, 0.085, "Proof boundary: 10/12 screening entries verified and 2 blocked (Saint-Saëns Op. 94, Schubert D. 965);\ntracked D. 828 verified by extension I; Chopin Op. 25/2 (4 editions) by extension II; Chopin Op. 10/5 (2 editions) by extension III.", fontsize=6.7, color=MUTED, va="top", linespacing=1.35)
     save(fig, "meter-proof-timelines.png")
+# Extra deterministic figures for proof extensions II and III
+
+def make_grace_clock():
+    pf = load("meter-change-proof-extension-ii/proof-verification.json")
+    mc = load("meter-change-proof-extension-ii/midi-cross-check.json")
+    fig = plt.figure(figsize=(9.0, 5.5))
+    gs = fig.add_gridspec(1, 3, left=0.08, right=0.985, top=0.79, bottom=0.21, width_ratios=[1.2, 0.95, 1.05], wspace=0.38)
+    ax1 = fig.add_subplot(gs[0, 0])
+    ax2 = fig.add_subplot(gs[0, 1])
+    ax3 = fig.add_subplot(gs[0, 2])
+
+    main_beat = 806 / 3
+    performed = 3223 / 12
+    publisher = 268.578125
+    ax1.axhline(0, color=LINE, lw=1.2)
+    for x, label, color, y, ls in [
+        (publisher, "publisher MIDI", ORANGE, -0.22, "-"),
+        (performed, "performed tempo event", TEAL, 0.0, "-"),
+        (main_beat, "notated main beat", MUTED, 0.22, "--"),
+    ]:
+        ax1.plot([x, x], [-0.45, 0.45], color=color, lw=1.0, ls=ls, alpha=0.75)
+        ax1.scatter([x], [y], color=color, s=42, zorder=4, edgecolor="white", linewidth=0.5)
+        va = "bottom" if y <= 0.0 else "top"
+        dy = 0.09 if y <= 0.0 else -0.09
+        ax1.text(x, y + dy, label, fontsize=6.5, color=color, ha="center", va=va)
+    ax1.annotate("minus 1/12q grace MIDI length", xy=(performed, 0.0), xytext=(268.61, 0.37),
+                 arrowprops=dict(arrowstyle="->", color=TEAL_D, lw=0.8), fontsize=6.3, color=TEAL_D, ha="center")
+    ax1.annotate("delta -0.005208q", xy=(publisher, -0.22), xytext=(268.63, -0.38),
+                 arrowprops=dict(arrowstyle="->", color=ORANGE, lw=0.8), fontsize=6.3, color=RED, ha="center")
+    ax1.set_xlim(268.53, 268.72)
+    ax1.set_ylim(-0.5, 0.5)
+    ax1.set_yticks([])
+    ax1.set_xlabel("score position (quarters)", fontsize=7.1)
+    ax1.set_title("Grace-attached 2=10 event", fontsize=8.5, color=INK, pad=10)
+    ax1.grid(axis="x", color=GRID, lw=0.7)
+    ax1.set_axisbelow(True)
+    for spine in ("top", "right", "left"):
+        ax1.spines[spine].set_visible(False)
+
+    labels = ["a4-PS", "a4-wfp", "letter-PS", "letter-wfp"]
+    rows = pf["extension_ii"]["receipts"]
+    for i, row in enumerate(rows):
+        vq = row["voice_quarters"]
+        n = len(vq)
+        for j in range(n):
+            off = (j - (n - 1) / 2) * 0.11
+            ax2.scatter([i + off], [277.0], s=32, color=TEAL, zorder=3, edgecolor="white", linewidth=0.4)
+
+    ax2.axhline(277, color=ORANGE, lw=0.9, ls="--")
+    ax2.text(1.5, 277.55, "all present linear voices = 277q", ha="center", va="bottom", fontsize=6.4, color=TEAL_D, fontweight="bold")
+    ax2.set_xticks(range(len(labels)))
+    ax2.set_xticklabels(labels, rotation=22, ha="right", fontsize=6.4)
+    ax2.set_ylim(276.8, 278.4)
+    ax2.set_ylabel("linear voice total (quarters)", fontsize=7.0)
+    ax2.set_title("All voices exact at 277q", fontsize=8.5, color=INK, pad=10)
+    ax2.grid(axis="y", color=GRID, lw=0.7)
+    ax2.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax2.spines[spine].set_visible(False)
+
+    check = mc["checks"][rows[0]["work_id"]]
+    dq = [abs(r["delta_quarters"]) for r in check["comparison"]]
+    idx = list(range(len(dq)))
+    ax3.axhline(0.06, color=RED, lw=1.0, ls="--")
+    ax3.text(len(dq) - 0.5, 0.061, "0.06q tolerance", ha="right", va="bottom", fontsize=6.0, color=RED)
+    ax3.vlines(idx, 0, dq, color=TEAL_L, lw=1.0)
+    ax3.scatter(idx, dq, color=TEAL, s=20, zorder=3)
+    ax3.set_xlim(-0.6, len(dq) - 0.4)
+    ax3.set_ylim(0, 0.07)
+    ax3.set_xticks([0, 4, 8, 12, 15])
+    ax3.set_xlabel("tempo event index", fontsize=7.1)
+    ax3.set_ylabel("|MIDI - proof| (quarters)", fontsize=6.9)
+    ax3.set_title("Residuals across 16 events", fontsize=8.5, color=INK, pad=10)
+    ax3.grid(axis="y", color=GRID, lw=0.7)
+    ax3.set_axisbelow(True)
+    for spine in ("top", "right"):
+        ax3.spines[spine].set_visible(False)
+    ax3.text(len(dq) - 0.5, 0.048, "max 0.005208q", ha="right", va="top", fontsize=6.3, color=TEAL_D, fontweight="bold")
+
+    fig.suptitle("Grace-aware clock model resolves the Chopin Op. 25/2 tempo event", x=0.06, y=0.968, ha="left", fontsize=11.8, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.06, 0.902, "LilyPond MIDI grace length is 1/4 of actual notated grace duration; the carried eighth under the 2/3 tuplet yields a 1/12q offset.", fontsize=6.9, color=MUTED)
+    save(fig, "grace-clock.png")
+
+
+def make_proof_boundary():
+    pf = load("meter-change-proof-extension-iii/proof-verification.json")
+    fig = plt.figure(figsize=(9.0, 5.7))
+    ax = fig.add_axes([0.04, 0.32, 0.92, 0.52])
+    ax.set_xlim(0, 100)
+    ax.set_ylim(0, 100)
+    ax.axis("off")
+    layer_of = {}
+    for r in pf["parent"]["receipts"]:
+        if r["verified"]:
+            layer_of[r["work_id"]] = "parent"
+    for r in pf["extension_i"]["entry_receipts"]:
+        layer_of[r["work_id"]] = "extension I"
+    for r in pf["extension_ii"]["entry_receipts"]:
+        layer_of[r["work_id"]] = "extension II"
+    for r in pf["extension_iii"]["receipts"]:
+        layer_of[r["work_id"]] = "extension III"
+    names = {
+        "grieg-op65-6": "Grieg Op. 65/6", "naujalis-op7-popule": "Naujalis Op. 7",
+        "schubert-d210": "Schubert D. 210", "carcassi-method-preludes": "Carcassi Preludes",
+        "schubert-d828": "Schubert D. 828", "a4-PS-chopin-25-02-i": "Chopin 25/2 a4-PS",
+        "a4-chopin-25-02-wfp": "Chopin 25/2 a4-wfp", "letter-PS-chopin-25-02-i": "Chopin 25/2 letter-PS",
+        "letter-chopin-25-02-wfp": "Chopin 25/2 letter-wfp", "chp-10-05-a4": "Chopin 10/5 a4",
+        "chp-10-05-let": "Chopin 10/5 letter", "morceau-de-concert": "Saint-Saëns Op. 94",
+        "SchubertF-D965-DerHirtAufDemFelsen": "Schubert D. 965",
+    }
+    colors = {"parent": TEAL, "extension I": GOLD, "extension II": "#3b7ea1", "extension III": ORANGE, "blocked": RED}
+    order = [
+        ("grieg-op65-6", "781"), ("naujalis-op7-popule", "970"), ("schubert-d210", "1579"),
+        ("carcassi-method-preludes", "2209"), ("schubert-d828", "1549"),
+        ("a4-PS-chopin-25-02-i", "757"), ("a4-chopin-25-02-wfp", "757"),
+        ("letter-PS-chopin-25-02-i", "757"), ("letter-chopin-25-02-wfp", "757"),
+        ("chp-10-05-a4", "926"), ("chp-10-05-let", "926"),
+        ("morceau-de-concert", "27"), ("SchubertF-D965-DerHirtAufDemFelsen", "1554"),
+    ]
+    cols = 5
+    cw, ch = 17.6, 28.0
+    x0, y0 = 1.0, 99.0
+    for i, (wid, pid) in enumerate(order):
+        r, c = divmod(i, cols)
+        x = x0 + c * (cw + 1.6)
+        y = y0 - (r + 1) * (ch + 4.0)
+        layer = layer_of.get(wid, "blocked")
+        color = colors[layer]
+        rbox(ax, x, y, cw, ch, fc="white", ec=color, lw=1.4, radius=2.0)
+        ax.add_patch(Rectangle((x, y), cw, 3.0, color=color, lw=0))
+        ax.text(x + 2.0, y + 20.5, names[wid], fontsize=5.9, color=INK, fontweight="bold", va="center")
+        ax.text(x + 2.0, y + 14.0, f"PID {pid}", fontsize=5.6, color=MUTED, va="center")
+        ax.text(x + 2.0, y + 7.5, layer if layer != "blocked" else "blocked", fontsize=5.6, color=color, va="center", fontweight="bold")
+    axb = fig.add_axes([0.08, 0.12, 0.84, 0.14])
+    layers = ["parent", "ext I", "ext II", "ext III"]
+    counts = [4, 1, 4, 2]
+    colors_b = [TEAL, GOLD, "#3b7ea1", ORANGE]
+    axb.barh(layers, counts, color=colors_b, height=0.60)
+    for i, v in enumerate(counts):
+        axb.text(v + 0.12, i, str(v), va="center", fontsize=6.6, color=INK, fontweight="bold")
+    axb.set_xlim(0, 5.2)
+    axb.set_xlabel("newly verified entries by layer", fontsize=7.0)
+    axb.tick_params(labelsize=6.5)
+    axb.grid(axis="x", color=GRID, lw=0.7)
+    axb.set_axisbelow(True)
+    for spine in ("top", "right"):
+        axb.spines[spine].set_visible(False)
+
+    fig.suptitle("Proof-extension boundary: 10/12 screening entries verified, 2 blocked, 11 total proofs", x=0.04, y=0.965, ha="left", fontsize=11.6, color=INK, fontweight="bold", family=SERIF)
+    fig.text(0.04, 0.905, "Coloured cards show the first layer certifying each entry; parent and extension registries/engines remain byte-identical across additive layers.", fontsize=6.8, color=MUTED)
+    save(fig, "proof-boundary.png")
 
 
 if __name__ == "__main__":
@@ -838,4 +989,6 @@ if __name__ == "__main__":
     make_exit_tradeoffs()
     make_long_dwell_context()
     make_meter_timelines()
+    make_grace_clock()
+    make_proof_boundary()
     print("done")
