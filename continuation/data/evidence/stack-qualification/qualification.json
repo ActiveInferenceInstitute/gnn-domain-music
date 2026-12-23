@@ -1,0 +1,277 @@
+{
+  "schema": "gnn-domain-music/stack-qualification-v1",
+  "local_only": true,
+  "remote_pushed": false,
+  "layers": {
+    "codex/playable-rxinfer-midi": {
+      "ref": "codex/playable-rxinfer-midi",
+      "commit": "5b8654897ae30cf92145c4a77017470d2d6e1a07",
+      "tree": "b099ee46c9a329e4f777d7b6e911dee26b35b0d4",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.452s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "..................................................................................................\n----------------------------------------------------------------------\nRan 98 tests in 0.351s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.307s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "..................................................................................................\n----------------------------------------------------------------------\nRan 98 tests in 0.239s\n\nOK"
+        }
+      }
+    },
+    "codex/beyond-eight-bar-studies": {
+      "ref": "codex/beyond-eight-bar-studies",
+      "commit": "059a86ea9b696b0816ac5a8d85ab57eb41927cee",
+      "tree": "14bdf7b564a2baabe5cb0b5b1760771fed004bff",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.343s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".........................................................................................................\n----------------------------------------------------------------------\nRan 105 tests in 0.344s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.243s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".........................................................................................................\n----------------------------------------------------------------------\nRan 105 tests in 0.349s\n\nOK"
+        }
+      }
+    },
+    "codex/flat-prior-comprehensive-studies": {
+      "ref": "codex/flat-prior-comprehensive-studies",
+      "commit": "ca78412644699a53afefc10cb2e9c6b252d8b915",
+      "tree": "d03d065b397ae43a2616ff157d76c91238591694",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.251s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".............................................................................................................\n----------------------------------------------------------------------\nRan 109 tests in 0.419s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.211s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".............................................................................................................\n----------------------------------------------------------------------\nRan 109 tests in 0.428s\n\nOK"
+        }
+      }
+    },
+    "codex/cv-symbolic-weights": {
+      "ref": "codex/cv-symbolic-weights",
+      "commit": "b3c648c9e8e0ffd32b1351ff540d22b16e5483fd",
+      "tree": "76408b123f141f2b68646b1c2e7fd651430ada86",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.339s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "...................................................................................................................\n----------------------------------------------------------------------\nRan 115 tests in 0.549s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.435s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "...................................................................................................................\n----------------------------------------------------------------------\nRan 115 tests in 0.546s\n\nOK"
+        }
+      }
+    },
+    "codex/multi-cut-dwell": {
+      "ref": "codex/multi-cut-dwell",
+      "commit": "98b288f1aec87288f3c10fb76f40620f858df8eb",
+      "tree": "d94d5b1656997153e0b88d3e1b12a9b739558b26",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.301s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".......................................................................................................................\n----------------------------------------------------------------------\nRan 119 tests in 1.485s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.249s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": ".......................................................................................................................\n----------------------------------------------------------------------\nRan 119 tests in 1.524s\n\nOK"
+        }
+      }
+    },
+    "codex/meter-change-proofs": {
+      "ref": "codex/meter-change-proofs",
+      "commit": "5fe8e809d9e459e2c032f3b7ec760fb16d7ff546",
+      "tree": "dc59f27a8e3b1c5ffe5c39aca89bcb286e5bd13e",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.348s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "...............................................................................................................................\n----------------------------------------------------------------------\nRan 127 tests in 1.516s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.203s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "...............................................................................................................................\n----------------------------------------------------------------------\nRan 127 tests in 1.564s\n\nOK"
+        }
+      }
+    },
+    "codex/long-dwell-compression": {
+      "ref": "codex/long-dwell-compression",
+      "commit": "3612552d393577de595ece672cb2024c72558c07",
+      "tree": "6ad4f5c32de03d532f7da53d22b413f97e63de83",
+      "passed": true,
+      "checks": {
+        "run_sh_check_py315": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.334s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py315": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "....................................................................................................................................\n----------------------------------------------------------------------\nRan 132 tests in 2.261s\n\nOK"
+        },
+        "run_sh_check_py314": {
+          "command": "sh run.sh check",
+          "exit": 0,
+          "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.324s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+        },
+        "coupled_midi_units_py314": {
+          "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+          "exit": 0,
+          "tail": "....................................................................................................................................\n----------------------------------------------------------------------\nRan 132 tests in 2.269s\n\nOK"
+        }
+      }
+    }
+  },
+  "integration": {
+    "main_before": "1a632cb351f9125cdfe295ea8e6a5fe09ca93bf4",
+    "main_worktree": "/Volumes/GitVault/Username/ActiveInferenceInstitute/Public/gnn-domain-music",
+    "linear_fast_forward_possible": true,
+    "main_after": "3612552d393577de595ece672cb2024c72558c07",
+    "main_tree": "6ad4f5c32de03d532f7da53d22b413f97e63de83",
+    "branch_tip_matches_main": true,
+    "layers_are_linear_ancestors": true
+  },
+  "main_final_checks": {
+    "run_sh_check_py315": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.330s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "....................................................................................................................................\n----------------------------------------------------------------------\nRan 132 tests in 3.822s\n\nOK"
+    },
+    "meter_change_proofs_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    },
+    "coupled_midi.learned_weights_benchmark_preflight_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.learned_weights_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/learned_weights_benchmark-py315 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK: 7 onset works, 4 exit works, fresh informative onset folds=['bach-bwv651', 'chopin-op28-4', 'schumann-op48-5'], exit folds=['bach-bwv651', 'bach-bwv847', 'chopin-op28-4-return', 'schumann-op48-5']"
+    },
+    "coupled_midi.multi_cut_dwell_benchmark_preflight_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.multi_cut_dwell_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/multi_cut_dwell_benchmark-py315 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK for 2 multi-cut works."
+    },
+    "coupled_midi.long_dwell_benchmark_preflight_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.long_dwell_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/long_dwell_benchmark-py315 --preflight",
+      "exit": 0,
+      "tail": "        \"reference_cuts\": [\n          19968,\n          73728\n        ]\n      }\n    ]\n  }\n}"
+    },
+    "run_sh_check_py314": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 4.182s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "....................................................................................................................................\n----------------------------------------------------------------------\nRan 132 tests in 2.376s\n\nOK"
+    },
+    "meter_change_proofs_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    },
+    "coupled_midi.learned_weights_benchmark_preflight_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.learned_weights_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/learned_weights_benchmark-py314 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK: 7 onset works, 4 exit works, fresh informative onset folds=['bach-bwv651', 'chopin-op28-4', 'schumann-op48-5'], exit folds=['bach-bwv651', 'bach-bwv847', 'chopin-op28-4-return', 'schumann-op48-5']"
+    },
+    "coupled_midi.multi_cut_dwell_benchmark_preflight_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.multi_cut_dwell_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/multi_cut_dwell_benchmark-py314 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK for 2 multi-cut works."
+    },
+    "coupled_midi.long_dwell_benchmark_preflight_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.long_dwell_benchmark /Volumes/GitVault/Local/tmp/gnn-qualify/long_dwell_benchmark-py314 --preflight",
+      "exit": 0,
+      "tail": "        \"reference_cuts\": [\n          19968,\n          73728\n        ]\n      }\n    ]\n  }\n}"
+    }
+  },
+  "main_tree_equals_tested_long_dwell_tree": true,
+  "all_layer_checks_passed": true,
+  "all_main_final_checks_passed": true
+}

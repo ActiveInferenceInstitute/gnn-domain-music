@@ -1,0 +1,32 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "graphical-abstract.png",
+      "caption": "Visible note cues flow through four GNN state-space model families into exact native RxInfer.jl posterior cuts and editable MIDI and synchronized WAV outputs.",
+      "label": "fig:graphicalabstract",
+      "metadata": {
+        "alt_text": "Graphical abstract: visible masked note lanes and publisher score cues enter GNN models including flat telescoping hazards, run-length sparse dwell compression, onset-conditioned multi-cut graphs, and multi-scale symbolic context; native RxInfer.jl posteriors produce editable MIDI, synchronized WAV, dashboard traces, and audit receipts; metrics show 8 layers, 0 cross-Python differences, and 150/150 tests."
+      },
+      "generated_by": "work/readiness-tools/build_template_figures.py"
+    },
+    {
+      "filename": "negative-fixes.png",
+      "caption": "Grouped bars compare exact cut recovery on three seeds before and after targeted fixes; orange bars show prior failures and teal bars show fixed renewed accuracy while preserved negatives are listed at right.",
+      "label": "fig:negativefixes",
+      "metadata": {
+        "alt_text": "Schumann Op. 48/5 onset old four-family weights 1/3 to nested sparse atk8 3/3; Chopin Op. 28/4 return exit old four-family 0/3 to extended exit10 3/3; Grieg Op. 65/6 long-dwell flat base 0/3 to external atk8 context 3/3; Naujalis Op. 7 long-dwell flat base 0/3 to external atk8 context 3/3; Chopin Op. 28/4 four-cut onset old path prior 0/3 to conditioned sparse 3/3."
+      },
+      "generated_by": "work/readiness-tools/build_template_figures.py"
+    },
+    {
+      "filename": "state-compression.png",
+      "caption": "Run-length segment states compress 164-quarter and 140-quarter dwells from 660 and 564 per-pulse states to five states while preserving exact onset posteriors.",
+      "label": "fig:compression",
+      "metadata": {
+        "alt_text": "Grieg Op. 65/6 has 164-quarter dwell, 328 pulses at two pulses per quarter, 660 expanded per-pulse states compressed to 5 run-length segment states, ratio 132.0 times; Naujalis Op. 7 has 140-quarter dwell, 280 pulses, 564 expanded states compressed to 5 states, ratio 112.8 times; onset posterior equivalence at most 1.67e-16 across seven prior works."
+      },
+      "generated_by": "work/readiness-tools/build_template_figures.py"
+    }
+  ]
+}

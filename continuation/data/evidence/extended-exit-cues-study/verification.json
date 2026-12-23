@@ -1,0 +1,58 @@
+{
+  "schema": "gnn-domain-music/extended-exit-cues-verification-v1",
+  "branch": "codex/extended-exit-cues",
+  "parent_commit": "7266b61f0ab412aa7ef23a4da0ce29f3fe96d053",
+  "main_after": "807982f610269a7b4e3e1692e72fb95e1ae30f15",
+  "main_tree": "aee7db6e1af27d0094fcee10fb46056d49a3e3c0",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "unit_tests": {
+    "coupled_midi_all_py315": "143/143 OK",
+    "coupled_midi_all_py314": "143/143 OK",
+    "extended_exit_cues_py315": "5/5 OK",
+    "extended_exit_cues_py314": "5/5 OK"
+  },
+  "cross_python_diff": "0 differences across all generated files",
+  "main_qualification_checks_passed": true,
+  "main_qualification_checks": {
+    "run_sh_check_py315": 0,
+    "coupled_midi_units_py315": 0,
+    "extended_exit_preflight_py315": 0,
+    "meter_change_proofs_py315": 0,
+    "run_sh_check_py314": 0,
+    "coupled_midi_units_py314": 0,
+    "extended_exit_preflight_py314": 0,
+    "meter_change_proofs_py314": 0
+  },
+  "native_audit": {
+    "frozen_inputs_verified": 5,
+    "parent_protocols_verified": true,
+    "truth_poisoned_samples_reproduced": 24,
+    "truth_poisoned_packets_reproduced": 24,
+    "folds_refit_verified": 16,
+    "max_refit_weight_delta": 0.0,
+    "total_native_chains_reported": 72,
+    "max_inhomogeneous_fb_error_reported": 6.106226635438361e-16,
+    "max_conditional_logit_vs_native_error_reported": 3.3306690738754696e-16,
+    "arms": [
+      "extended10_nonneg_loo",
+      "extended10_nonneg_metric_loo",
+      "extended10_signed_loo",
+      "flat_attack",
+      "flat_metric",
+      "old4_nonneg_loo"
+    ]
+  },
+  "artifacts": {
+    "extended_exit_cues_protocol_sha256": "d888479cc88389d0c8e312aacc481ae2a19c96e3cfd3f3b79b11214f7516d842",
+    "benchmark_json_sha256": "c922bab436c5beea5146dd1be90f6b91838b60e65b2abf1a256d4a2fc43f9dbc",
+    "statistics_json_sha256": "9c2de6b2c76a091afb2f23db55b6f62bc7cfe2bdf6c59d33a1e279ef19fdb94f",
+    "extended_exit_weights_json_sha256": "2a52b864e451c6a0aeb756b672e1eea08f4bf7837210ac2508531864c617ecef",
+    "preflight_json_sha256": "640011c4592a1f9fe7d34bb3c91963780f04d0373be1a753feea22714bcfc243",
+    "native_audit_json_sha256": "f82797d950fc62717b1085ef647e87f476baf971c5c969a3951876753c86058e",
+    "qualification_json_sha256": "8c66df3e4bc7fc89143b8591cc85ca3fad134072015bcc86d478324e1df2795f",
+    "results_md_sha256": "f3cb6df21839bc87e6d108a7ffb344bc4b738d016460d01899f53fa3dc1f9290"
+  }
+}

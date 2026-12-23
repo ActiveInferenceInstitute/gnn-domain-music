@@ -1,0 +1,306 @@
+{
+  "total_native_chains": 96,
+  "max_inhomogeneous_fb_error": 7.771561172376096e-16,
+  "max_conditional_logit_vs_native_error": 3.3306690738754696e-16,
+  "prior_summary": {
+    "flat_8b": {
+      "bach-bwv651": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.5010351399805345,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "bach-bwv847": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 1,
+        "mean_p_true": 0.49371204700647603,
+        "mean_abs_cut_error_quarters": 21.333333333333332
+      },
+      "chopin-op28-4-return": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schubert-d328": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.505150652796184,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op25-24": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.510473516721361,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op48-5": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.5106390838823625,
+        "mean_abs_cut_error_quarters": 0.0
+      }
+    },
+    "old4_nonneg_loo": {
+      "bach-bwv651": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.586044621007744,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "bach-bwv847": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.5770332575249847,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4-return": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schubert-d328": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.6429712090805793,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op25-24": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.6478567026621811,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op48-5": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 1,
+        "mean_p_true": 0.32178574971162655,
+        "mean_abs_cut_error_quarters": 10.666666666666666
+      }
+    },
+    "nested_sparse_single_loo": {
+      "bach-bwv651": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7394969042852529,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "bach-bwv847": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7322760009194732,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4-return": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schubert-d328": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7427311611542258,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op25-24": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7467960994323779,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op48-5": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7483610925396635,
+        "mean_abs_cut_error_quarters": 0.0
+      }
+    },
+    "all10_nonneg_loo": {
+      "bach-bwv651": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.8555455015970682,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "bach-bwv847": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "chopin-op28-4": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 1,
+        "mean_p_true": 0.48175621592378254,
+        "mean_abs_cut_error_quarters": 21.333333333333332
+      },
+      "chopin-op28-4-return": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 1.0,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schubert-d328": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.6742506415506446,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op25-24": {
+        "cohort": "historical_extended_comparator",
+        "masks": 3,
+        "exact": 3,
+        "mean_p_true": 0.7114806228318868,
+        "mean_abs_cut_error_quarters": 0.0
+      },
+      "schumann-op48-5": {
+        "cohort": "fresh",
+        "masks": 3,
+        "exact": 2,
+        "mean_p_true": 0.5166854706190869,
+        "mean_abs_cut_error_quarters": 5.333333333333333
+      }
+    }
+  },
+  "long_dwell_summary": {
+    "flat_base": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.4982880420827682,
+        "mean_abs_cut_error_quarters": 16.0,
+        "state_count": 5,
+        "compression_ratio": 132.0
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 0,
+        "mean_prob_true_onset": 0.49770820132396076,
+        "mean_abs_cut_error_quarters": 32.0,
+        "state_count": 5,
+        "compression_ratio": 112.8
+      }
+    },
+    "context_nested_sparse_external": {
+      "grieg-op65-6": {
+        "masks": 3,
+        "exact": 3,
+        "mean_prob_true_onset": 0.7374760901868999,
+        "mean_abs_cut_error_quarters": 0.0,
+        "state_count": 5,
+        "compression_ratio": 132.0
+      },
+      "naujalis-op7-popule": {
+        "masks": 3,
+        "exact": 3,
+        "mean_prob_true_onset": 0.7370261243708954,
+        "mean_abs_cut_error_quarters": 0.0,
+        "state_count": 5,
+        "compression_ratio": 112.8
+      }
+    }
+  },
+  "nested_external": {
+    "selected_feature": "atk8",
+    "weight_value": 0.5198710121525015,
+    "weights": {
+      "attack": 0.0,
+      "bass": 0.0,
+      "harmonic": 0.0,
+      "phrase": 0.0,
+      "act4": 0.0,
+      "atk8": 0.5198710121525015,
+      "atk16": 0.0,
+      "pc8": 0.0,
+      "pc16": 0.0,
+      "rest4": 0.0
+    },
+    "inner_candidates": [
+      {
+        "feature": "act4",
+        "inner_exact": 6,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.5298474634145578
+      },
+      {
+        "feature": "atk8",
+        "inner_exact": 9,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.7400446659147968
+      },
+      {
+        "feature": "atk16",
+        "inner_exact": 6,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.4476082710662141
+      },
+      {
+        "feature": "pc8",
+        "inner_exact": 7,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.5924379134503748
+      },
+      {
+        "feature": "pc16",
+        "inner_exact": 6,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.4232179745145875
+      },
+      {
+        "feature": "rest4",
+        "inner_exact": 7,
+        "inner_masks": 9,
+        "inner_mean_prob_true": 0.5299489289034051
+      }
+    ],
+    "training_masks": 9,
+    "objective": 0.43623967362318256,
+    "converged": true
+  }
+}

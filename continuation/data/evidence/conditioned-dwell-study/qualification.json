@@ -1,0 +1,55 @@
+{
+  "schema": "gnn-domain-music/conditioned-dwell-qualification-v1",
+  "local_only": true,
+  "remote_pushed": false,
+  "main_before": "3612552d393577de595ece672cb2024c72558c07",
+  "main_after": "7266b61f0ab412aa7ef23a4da0ce29f3fe96d053",
+  "main_tree": "00ee9a318fc90d902b450be0009654a91bdabbb5",
+  "branch": "codex/onset-conditioned-dwell",
+  "branch_commit": "7266b61f0ab412aa7ef23a4da0ce29f3fe96d053",
+  "linear_fast_forward": true,
+  "main_tree_equals_branch_tree": true,
+  "checks": {
+    "run_sh_check_py315": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 7.220s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "..........................................................................................................................................\n----------------------------------------------------------------------\nRan 138 tests in 8.376s\n\nOK"
+    },
+    "conditioned_dwell_preflight_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.conditioned_dwell_benchmark /Volumes/GitVault/Local/tmp/cond-qualify/pre-py315 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK for 2 works: chopin-op28-4=45 states, schumann-op48-5=33 states"
+    },
+    "meter_change_proofs_py315": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-source-env/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    },
+    "run_sh_check_py314": {
+      "command": "sh run.sh check",
+      "exit": 0,
+      "tail": "test_protocol_and_labels (gnn_research.test_validation.ValidationTests.test_protocol_and_labels) ... ok\ntest_streams_are_disjoint (gnn_research.test_validation.ValidationTests.test_streams_are_disjoint) ... ok\n\n----------------------------------------------------------------------\nRan 96 tests in 8.871s\n\nOK\ngnn-ensemble-music synthetic reference passed"
+    },
+    "coupled_midi_units_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m unittest discover -s coupled_midi -p test_*.py",
+      "exit": 0,
+      "tail": "..........................................................................................................................................\n----------------------------------------------------------------------\nRan 138 tests in 8.200s\n\nOK"
+    },
+    "conditioned_dwell_preflight_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.conditioned_dwell_benchmark /Volumes/GitVault/Local/tmp/cond-qualify/pre-py314 --preflight",
+      "exit": 0,
+      "tail": "Preflight OK for 2 works: chopin-op28-4=45 states, schumann-op48-5=33 states"
+    },
+    "meter_change_proofs_py314": {
+      "command": "/Users/4d/Documents/Codex/2026-12-19/rev/work/tempo-anchor-py314/bin/python -m coupled_midi.meter_change_proofs --registry real_midi/meter_change_proofs/registry.json --sources real_midi/meter_change_proofs",
+      "exit": 0,
+      "tail": "        }\n      ],\n      \"bar_checks_verified\": {\n        \"opening_4_4_bars\": 18\n      }\n    }\n  ]\n}"
+    }
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,3416 @@
+{
+  "schema": "gnn-domain-music/conditioned-dwell-benchmark-v1",
+  "native_runtime": {
+    "julia": "1.13.4",
+    "RxInfer": "6.2.0"
+  },
+  "holdout": true,
+  "freeze": {
+    "path": "conditioned-dwell-protocol.json",
+    "sha256": "1323b1dc5fe4652571d386a9f050a572d5d834a9d00b420b0a1c950ee037f8ce",
+    "inputs": {
+      "coupled_midi/flat-prior-protocol.json": "234fc7a5bd8460175363942dc1ae0497ab0f04575ae0252f574a0e3f0ca03237",
+      "coupled_midi/multi-cut-protocol.json": "0fd876a0e90b7eae1e4a14b026535c8796706c13924733294085accbee4f7e2f",
+      "coupled_midi/conditioned_dwell_benchmark.py": "c2a90a2f1252a2ff529196e35372a203ebff359d6b8d6cc50cc42e60d5266531",
+      "coupled_midi/conditioned_dwell.py": "95e15201973fc5df757e99bc169a27358a79df45d6c4ab7250bd53d7786b681b",
+      "coupled_midi/multi_cut_dwell.py": "e487c8e65ab3fea110b08535a21973a7273e1dee88f43ec86f43d3b1d442a1f7",
+      "coupled_midi/models/conditioned_sparse_dwell.gnn.md": "fb29ae5160b86512bbb52104cfe910465a782fc6c96c920401630de1777db23f"
+    }
+  },
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "total_native_chains": 36,
+  "max_inhomogeneous_fb_error": 8.326672684688674e-16,
+  "max_path_posterior_vs_native_onset_error": 3.3306690738754696e-16,
+  "model": {
+    "advance_probability": 0.14,
+    "attack_gain": 0.18,
+    "bar_multiple_bonus": 2.0,
+    "half_bar_bonus": 1.5,
+    "quarter_bonus": 1.2,
+    "max_states": 512,
+    "sha256": "fb29ae5160b86512bbb52104cfe910465a782fc6c96c920401630de1777db23f"
+  },
+  "dwell_grid": {
+    "schumann-op48-5": [
+      [
+        0.5,
+        1.0,
+        1.5
+      ],
+      [
+        0.5,
+        1.0,
+        1.5
+      ]
+    ],
+    "chopin-op28-4": [
+      [
+        0.5,
+        1.0,
+        1.5
+      ],
+      [
+        0.5,
+        1.0,
+        1.5
+      ],
+      [
+        0.5,
+        1.0,
+        1.5
+      ]
+    ]
+  },
+  "summary": {
+    "conditioned_flat_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 20.416666666666668,
+        "mean_prob_true_onset": 0.4921698816929197,
+        "mean_mean_prob_on_true_cuts": 0.2556141361713937,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 2,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.06890058616788404,
+        "mean_prob_true_onset_path": 0.49216988169291975,
+        "mean_path_true_cuts": 0.2556141361713938
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_prob_true_onset": 0.508352157304353,
+        "mean_mean_prob_on_true_cuts": 0.2876501475933684,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 1,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.059703843670142226,
+        "mean_prob_true_onset_path": 0.508352157304353,
+        "mean_path_true_cuts": 0.28765014759336843
+      }
+    },
+    "conditioned_flat_metric": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 20.416666666666668,
+        "mean_prob_true_onset": 0.49221109374128214,
+        "mean_mean_prob_on_true_cuts": 0.24743201254793237,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 0,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.0780541447289976,
+        "mean_prob_true_onset_path": 0.4922110937412823,
+        "mean_path_true_cuts": 0.24743201254793243
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_prob_true_onset": 0.5086574382405541,
+        "mean_mean_prob_on_true_cuts": 0.3055163288575851,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 3,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.09680758892858057,
+        "mean_prob_true_onset_path": 0.5086574382405541,
+        "mean_path_true_cuts": 0.3055163288575851
+      }
+    },
+    "conditioned_geom_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 30.625,
+        "mean_prob_true_onset": 0.4546307064679734,
+        "mean_mean_prob_on_true_cuts": 0.23620806713020934,
+        "state_count": [
+          45,
+          53,
+          59
+        ],
+        "n_pulses": 80,
+        "path_map_exact": 2,
+        "path_map_onset_exact": 3,
+        "mean_path_map_probability": 0.06373969121305974,
+        "mean_prob_true_onset_path": 0.45463070646797354,
+        "mean_path_true_cuts": 0.23620806713020942
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 15.5,
+        "mean_prob_true_onset": 0.470683331549086,
+        "mean_mean_prob_on_true_cuts": 0.2663376653037797,
+        "state_count": [
+          33,
+          35,
+          35
+        ],
+        "n_pulses": 96,
+        "path_map_exact": 0,
+        "path_map_onset_exact": 1,
+        "mean_path_map_probability": 0.05940714809635011,
+        "mean_prob_true_onset_path": 0.47068333154908615,
+        "mean_path_true_cuts": 0.2663376653037798
+      }
+    },
+    "old_path_prior_uniform": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 31.0,
+        "mean_prob_true_onset": 0.2530725769848763,
+        "mean_mean_prob_on_true_cuts": 0.12302929624565896,
+        "state_count": [
+          40,
+          40,
+          40
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 5.5,
+        "mean_prob_true_onset": 0.49854008939873157,
+        "mean_mean_prob_on_true_cuts": 0.2819232578756101,
+        "state_count": [
+          52,
+          52,
+          52
+        ],
+        "n_pulses": 96
+      }
+    },
+    "old_path_prior_metric": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 31.083333333333332,
+        "mean_prob_true_onset": 0.2507182542212882,
+        "mean_mean_prob_on_true_cuts": 0.11739552142980236,
+        "state_count": [
+          40,
+          40,
+          40
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 0,
+        "mean_abs_cut_error_quarters": 5.5,
+        "mean_prob_true_onset": 0.501562077121834,
+        "mean_mean_prob_on_true_cuts": 0.3011519845067401,
+        "state_count": [
+          52,
+          52,
+          52
+        ],
+        "n_pulses": 96
+      }
+    },
+    "flat_fixed_publisher": {
+      "chopin-op28-4": {
+        "masks": 3,
+        "median_exact": 1,
+        "mean_abs_cut_error_quarters": 21.333333333333332,
+        "mean_prob_true_onset": 0.49371204700647603,
+        "mean_mean_prob_on_true_cuts": 0.493712047006476,
+        "state_count": [
+          10,
+          10,
+          10
+        ],
+        "n_pulses": 80
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "median_exact": 3,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_prob_true_onset": 0.5106390838823625,
+        "mean_mean_prob_on_true_cuts": 0.5106390838823625,
+        "state_count": [
+          20,
+          20,
+          20
+        ],
+        "n_pulses": 96
+      }
+    }
+  },
+  "rows": [
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 45,
+      "n_pulses": 80,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.5157956175044551,
+      "onset_posterior_by_tick": {
+        "768": 0.4842043824955449,
+        "13056": 0.5157956175044551
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.5476533829260988,
+          "1": 0.29086137706990267,
+          "1.5": 0.16148524000399858
+        },
+        {
+          "0.5": 0.5498649887181617,
+          "1": 0.28864977127783975,
+          "1.5": 0.16148524000399866
+        },
+        {
+          "0.5": 0.5477781660000455,
+          "1": 0.2909888171966858,
+          "1.5": 0.16123301680326896
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.418715991847861,
+        1.4166783525270685,
+        1.418387608669836
+      ],
+      "true_stage_branch_posteriors": [
+        0.5476533829260988,
+        0.5498649887181617,
+        0.5477781660000455
+      ],
+      "prob_on_true_cuts": [
+        0.5157956175044551,
+        0.38629381168032556,
+        0.25900361164825897,
+        0.12950180582412948
+      ],
+      "mean_prob_on_true_cuts": 0.32264871166429226,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13440,
+          13632
+        ],
+        "posterior_probability": 0.12950180582412954
+      },
+      "path_count": 31,
+      "prob_true_onset_path": 0.5157956175044552,
+      "prob_on_true_cuts_path": [
+        0.5157956175044552,
+        0.38629381168032567,
+        0.2590036116482591,
+        0.12950180582412954
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.5476533829260987,
+        0.5498649887181616,
+        0.5477781660000454
+      ],
+      "path_vs_native_onset_error": 1.6653345369377348e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 45,
+      "n_pulses": 80,
+      "native_max_error": 1.6653345369377348e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.5157469394788706,
+      "onset_posterior_by_tick": {
+        "768": 0.48425306052112943,
+        "13056": 0.5157469394788706
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.5318944320209787,
+          "1": 0.3167304692098581,
+          "1.5": 0.15137509876916325
+        },
+        {
+          "0.5": 0.5342024070546953,
+          "1": 0.3144224941761415,
+          "1.5": 0.1513750987691633
+        },
+        {
+          "0.5": 0.5320219673778303,
+          "1": 0.31680678217385044,
+          "1.5": 0.1511712504483193
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.4221107730715694,
+        1.4203653000624124,
+        1.42179803345261
+      ],
+      "true_stage_branch_posteriors": [
+        0.5318944320209787,
+        0.5342024070546953,
+        0.5320219673778303
+      ],
+      "prob_on_true_cuts": [
+        0.5157469394788706,
+        0.38060217917123923,
+        0.24776539389732435,
+        0.11262063358969289
+      ],
+      "mean_prob_on_true_cuts": 0.31418378653428175,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13440,
+          13824
+        ],
+        "posterior_probability": 0.1351447603076315
+      },
+      "path_count": 31,
+      "prob_true_onset_path": 0.5157469394788708,
+      "prob_on_true_cuts_path": [
+        0.5157469394788707,
+        0.3806021791712393,
+        0.24776539389732444,
+        0.11262063358969295
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.5318944320209786,
+        0.5342024070546953,
+        0.5320219673778303
+      ],
+      "path_vs_native_onset_error": 2.220446049250313e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 45,
+      "n_pulses": 80,
+      "native_max_error": 2.7755575615628914e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.4781091560898145,
+      "onset_posterior_by_tick": {
+        "768": 0.5218908439101855,
+        "13056": 0.4781091560898145
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.5319878279197975,
+          "1": 0.2939582575939966,
+          "1.5": 0.1740539144862058
+        },
+        {
+          "0.5": 0.5340378433580103,
+          "1": 0.291908242155784,
+          "1.5": 0.17405391448620583
+        },
+        {
+          "0.5": 0.5321223230754013,
+          "1": 0.2940956166054373,
+          "1.5": 0.17378206031916146
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.4426493879920783,
+        1.4408789938966642,
+        1.4423283695058031
+      ],
+      "true_stage_branch_posteriors": [
+        0.5319878279197975,
+        0.5340378433580103,
+        0.5321223230754013
+      ],
+      "prob_on_true_cuts": [
+        0.4781091560898145,
+        0.35806936320780774,
+        0.24007958576401361,
+        0.1200397928820068
+      ],
+      "mean_prob_on_true_cuts": 0.2990744744859107,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13440,
+          13632
+        ],
+        "posterior_probability": 0.12003979288200685
+      },
+      "path_count": 31,
+      "prob_true_onset_path": 0.47810915608981475,
+      "prob_on_true_cuts_path": [
+        0.47810915608981475,
+        0.3580693632078079,
+        0.2400795857640137,
+        0.12003979288200685
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.5319878279197976,
+        0.5340378433580103,
+        0.5321223230754013
+      ],
+      "path_vs_native_onset_error": 2.220446049250313e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1152,
+        1536,
+        1920
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.5,
+        -31.0,
+        -30.5
+      ],
+      "prob_true_onset": 0.13630331322744682,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.38990555137166316,
+          "1": 0.32204611243756015,
+          "1.5": 0.28804833619077674
+        },
+        {
+          "0.5": 0.3904899867309041,
+          "1": 0.32146167707831913,
+          "1.5": 0.28804833619077674
+        },
+        {
+          "0.5": 0.3901281324374881,
+          "1": 0.32227343300557554,
+          "1.5": 0.28759843455693634
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5734656886196798,
+        1.5733030706610542,
+        1.57333115894388
+      ],
+      "true_stage_branch_posteriors": [
+        0.38990555137166316,
+        0.3904899867309041,
+        0.3901281324374881
+      ],
+      "prob_on_true_cuts": [
+        0.13630331322744682,
+        0.10208137608077483,
+        0.06844387429334392,
+        0.034221937146671974
+      ],
+      "mean_prob_on_true_cuts": 0.08526262518705939,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1152,
+        1536,
+        1920
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.5,
+        -31.0,
+        -30.5
+      ],
+      "prob_true_onset": 0.13006461984747208,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3677715279232454,
+          "1": 0.36029099799726416,
+          "1.5": 0.27193747407949037
+        },
+        {
+          "0.5": 0.36835356898330707,
+          "1": 0.3597089569372025,
+          "1.5": 0.2719374740794905
+        },
+        {
+          "0.5": 0.3680006385436846,
+          "1": 0.3604280902590453,
+          "1.5": 0.2715712711972701
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5722381547089113,
+        1.572219556082219,
+        1.5720822285545686
+      ],
+      "true_stage_branch_posteriors": [
+        0.3677715279232454,
+        0.36835356898330707,
+        0.3680006385436846
+      ],
+      "prob_on_true_cuts": [
+        0.13006461984747208,
+        0.09598288221941978,
+        0.06248318565142917,
+        0.028401448023376893
+      ],
+      "mean_prob_on_true_cuts": 0.07923303393542448,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 10,
+      "n_pulses": 80,
+      "native_max_error": 3.885780586188048e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.5182952731204895,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.5182952731204895,
+        0.5182952731204895,
+        0.5182952731204894,
+        0.5182952731204895
+      ],
+      "mean_prob_on_true_cuts": 0.5182952731204895,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 53,
+      "n_pulses": 80,
+      "native_max_error": 1.6653345369377348e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.48055927964600387,
+      "onset_posterior_by_tick": {
+        "768": 0.5194407203539961,
+        "13056": 0.48055927964600387
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.4607974231177715,
+          "1": 0.3174831238844172,
+          "1.5": 0.2217194529978114
+        },
+        {
+          "0.5": 0.46186427894332993,
+          "1": 0.3174831238844171,
+          "1.5": 0.22065259717225288
+        },
+        {
+          "0.5": 0.46199814268385364,
+          "1": 0.31761983803581945,
+          "1.5": 0.2203820192803267
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.522429732732456,
+        1.5212982866654783,
+        1.5210835575374984
+      ],
+      "true_stage_branch_posteriors": [
+        0.4607974231177715,
+        0.46186427894332993,
+        0.46199814268385364
+      ],
+      "prob_on_true_cuts": [
+        0.48055927964600387,
+        0.28769545429226717,
+        0.1433142992333544,
+        0.04848267029482379
+      ],
+      "mean_prob_on_true_cuts": 0.2400129258666123,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13440,
+          13632
+        ],
+        "posterior_probability": 0.04848267029482378
+      },
+      "path_count": 37,
+      "prob_true_onset_path": 0.4805592796460039,
+      "prob_on_true_cuts_path": [
+        0.4805592796460039,
+        0.2876954542922673,
+        0.1433142992333544,
+        0.04848267029482378
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.4607974231177715,
+        0.46186427894333,
+        0.46199814268385375
+      ],
+      "path_vs_native_onset_error": 5.551115123125783e-17
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 53,
+      "n_pulses": 80,
+      "native_max_error": 1.6653345369377348e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.48061666790481533,
+      "onset_posterior_by_tick": {
+        "768": 0.5193833320951846,
+        "13056": 0.48061666790481533
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.43757692499006334,
+          "1": 0.3593978847814118,
+          "1.5": 0.203025190228525
+        },
+        {
+          "0.5": 0.4384718318097606,
+          "1": 0.3593978847814119,
+          "1.5": 0.2021302834088277
+        },
+        {
+          "0.5": 0.43839384161745365,
+          "1": 0.35969451152711085,
+          "1.5": 0.20191164685543544
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5193712932902574,
+        1.518375676828187,
+        1.518216162027334
+      ],
+      "true_stage_branch_posteriors": [
+        0.43757692499006334,
+        0.4384718318097606,
+        0.43839384161745365
+      ],
+      "prob_on_true_cuts": [
+        0.48061666790481533,
+        0.2753091340116803,
+        0.1281705433988702,
+        0.040668543250688846
+      ],
+      "mean_prob_on_true_cuts": 0.23119122214151366,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13632,
+          14016
+        ],
+        "posterior_probability": 0.058562702280991905
+      },
+      "path_count": 37,
+      "prob_true_onset_path": 0.4806166679048154,
+      "prob_on_true_cuts_path": [
+        0.4806166679048154,
+        0.2753091340116802,
+        0.12817054339887018,
+        0.04066854325068884
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.4375769249900631,
+        0.43847183180976046,
+        0.4383938416174537
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 53,
+      "n_pulses": 80,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.44309141742829705,
+      "onset_posterior_by_tick": {
+        "768": 0.556908582571703,
+        "13056": 0.44309141742829705
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.45085265962379556,
+          "1": 0.31871217524520384,
+          "1.5": 0.23043516513100065
+        },
+        {
+          "0.5": 0.4518363356861673,
+          "1": 0.31871217524520384,
+          "1.5": 0.22945148906862903
+        },
+        {
+          "0.5": 0.45197985517370765,
+          "1": 0.3188587507470688,
+          "1.5": 0.22916139407922365
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5318854906345596,
+        1.5309284215317163,
+        1.5307182827974295
+      ],
+      "true_stage_branch_posteriors": [
+        0.45085265962379556,
+        0.4518363356861673,
+        0.45197985517370765
+      ],
+      "prob_on_true_cuts": [
+        0.44309141742829705,
+        0.26526464481955514,
+        0.13214048437859177,
+        0.044702612167778356
+      ],
+      "mean_prob_on_true_cuts": 0.22129978969855557,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13440,
+          13632
+        ],
+        "posterior_probability": 0.04470261216777837
+      },
+      "path_count": 37,
+      "prob_true_onset_path": 0.4430914174282971,
+      "prob_on_true_cuts_path": [
+        0.4430914174282971,
+        0.26526464481955525,
+        0.1321404843785918,
+        0.04470261216777837
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.4508526596237956,
+        0.45183633568616727,
+        0.45197985517370765
+      ],
+      "path_vs_native_onset_error": 5.551115123125783e-17
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 4.440892098500626e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1728,
+        2112
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.5,
+        -30.0
+      ],
+      "prob_true_onset": 0.2552027176812794,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.4009830227782829,
+          "1": 0.3248754535437819,
+          "1.5": 0.27414152367793526
+        },
+        {
+          "0.5": 0.4015495803656364,
+          "1": 0.3248754535437819,
+          "1.5": 0.2735749660905817
+        },
+        {
+          "0.5": 0.4017415201698072,
+          "1": 0.32507148039425604,
+          "1.5": 0.2731869994359367
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.567436406197286,
+        1.5671241588465041,
+        1.566968739425449
+      ],
+      "true_stage_branch_posteriors": [
+        0.4009830227782829,
+        0.4015495803656364,
+        0.4017415201698072
+      ],
+      "prob_on_true_cuts": [
+        0.2552027176812794,
+        0.1527816960563555,
+        0.07610756923450095,
+        0.025746894803069378
+      ],
+      "mean_prob_on_true_cuts": 0.1274597194438013,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1152,
+        1536,
+        2112
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.5,
+        -31.0,
+        -30.0
+      ],
+      "prob_true_onset": 0.25184299997416637,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3780040729002012,
+          "1": 0.366815463780613,
+          "1.5": 0.2551804633191858
+        },
+        {
+          "0.5": 0.3784730038242002,
+          "1": 0.366815463780613,
+          "1.5": 0.25471153239518685
+        },
+        {
+          "0.5": 0.3785574988473325,
+          "1": 0.3670459085288863,
+          "1.5": 0.25439659262378134
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.564084478783475,
+        1.5638176079503932,
+        1.563647676942657
+      ],
+      "true_stage_branch_posteriors": [
+        0.3780040729002012,
+        0.3784730038242002,
+        0.3785574988473325
+      ],
+      "prob_on_true_cuts": [
+        0.25184299997416637,
+        0.14426190945904288,
+        0.06716132900385237,
+        0.02131030532395316
+      ],
+      "mean_prob_on_true_cuts": 0.1211441359402537,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 10,
+      "n_pulses": 80,
+      "native_max_error": 6.661338147750939e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        960,
+        1152,
+        1344
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -32.0,
+        -32.0,
+        -32.0
+      ],
+      "prob_true_onset": 0.4841978908418419,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.4841978908418419,
+        0.4841978908418418,
+        0.48419789084184184,
+        0.4841978908418418
+      ],
+      "mean_prob_on_true_cuts": 0.48419789084184184,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 59,
+      "n_pulses": 80,
+      "native_max_error": 2.7755575615628914e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.48015474792830015,
+      "onset_posterior_by_tick": {
+        "768": 0.5198452520716998,
+        "13056": 0.48015474792830015
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3981516052451196,
+          "1": 0.3431287562591958,
+          "1.5": 0.2587196384956846
+        },
+        {
+          "0.5": 0.39815160524511967,
+          "1": 0.3431287562591959,
+          "1.5": 0.2587196384956846
+        },
+        {
+          "0.5": 0.3982855732364784,
+          "1": 0.3432655768812856,
+          "1.5": 0.258448849882236
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5631396821529653,
+        1.5631396821529653,
+        1.5630003519767208
+      ],
+      "true_stage_branch_posteriors": [
+        0.3981516052451196,
+        0.39815160524511967,
+        0.3982855732364784
+      ],
+      "prob_on_true_cuts": [
+        0.48015474792830015,
+        0.22491482751064265,
+        0.08374013137062251,
+        0.027913377123540837
+      ],
+      "mean_prob_on_true_cuts": 0.20418077098327653,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          1.0,
+          1.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13632,
+          14208
+        ],
+        "posterior_probability": 0.028717282384698815
+      },
+      "path_count": 44,
+      "prob_true_onset_path": 0.4801547479283001,
+      "prob_on_true_cuts_path": [
+        0.48015474792830026,
+        0.22491482751064265,
+        0.08374013137062253,
+        0.02791337712354084
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.39815160524511967,
+        0.39815160524511967,
+        0.3982855732364785
+      ],
+      "path_vs_native_onset_error": 5.551115123125783e-17
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 59,
+      "n_pulses": 80,
+      "native_max_error": 1.1102230246251565e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.48026967384016045,
+      "onset_posterior_by_tick": {
+        "768": 0.5197303261598395,
+        "13056": 0.48026967384016045
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.37421516018150125,
+          "1": 0.38437619650527693,
+          "1.5": 0.24140864331322176
+        },
+        {
+          "0.5": 0.37421516018150125,
+          "1": 0.38437619650527705,
+          "1.5": 0.24140864331322173
+        },
+        {
+          "0.5": 0.3743520390120491,
+          "1": 0.38445810029670224,
+          "1.5": 0.24118986069124843
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5558681431659596,
+        1.5558681431659596,
+        1.555726429643733
+      ],
+      "true_stage_branch_posteriors": [
+        0.37421516018150125,
+        0.37421516018150125,
+        0.3743520390120491
+      ],
+      "prob_on_true_cuts": [
+        0.48026967384016045,
+        0.2118389599476133,
+        0.07281941492132044,
+        0.02275606716291263
+      ],
+      "mean_prob_on_true_cuts": 0.1969210289680017,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          13056,
+          13440,
+          13824,
+          14208
+        ],
+        "posterior_probability": 0.04045497159836941
+      },
+      "path_count": 44,
+      "prob_true_onset_path": 0.48026967384016067,
+      "prob_on_true_cuts_path": [
+        0.4802696738401606,
+        0.21183895994761331,
+        0.07281941492132046,
+        0.022756067162912647
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.37421516018150125,
+        0.37421516018150125,
+        0.37435203901204916
+      ],
+      "path_vs_native_onset_error": 2.220446049250313e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 59,
+      "n_pulses": 80,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1920,
+        2304
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.0,
+        -29.5
+      ],
+      "prob_true_onset": 0.44269154588580856,
+      "onset_posterior_by_tick": {
+        "768": 0.5573084541141915,
+        "13056": 0.44269154588580856
+      },
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.39308752735945496,
+          "1": 0.34235773622083365,
+          "1.5": 0.2645547364197114
+        },
+        {
+          "0.5": 0.39308752735945496,
+          "1": 0.3423577362208338,
+          "1.5": 0.26455473641971144
+        },
+        {
+          "0.5": 0.39323114989686836,
+          "1": 0.3425044169668515,
+          "1.5": 0.26426443313627973
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.566461121822225,
+        1.566461121822225,
+        1.5663242032690272
+      ],
+      "true_stage_branch_posteriors": [
+        0.39308752735945496,
+        0.39308752735945496,
+        0.39323114989686836
+      ],
+      "prob_on_true_cuts": [
+        0.44269154588580856,
+        0.20736625663481834,
+        0.0772064597280152,
+        0.025735486576005055
+      ],
+      "mean_prob_on_true_cuts": 0.1882499372061618,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 13056,
+        "dwell_quarters": [
+          0.5,
+          1.0,
+          1.5
+        ],
+        "cut_ticks": [
+          13056,
+          13248,
+          13632,
+          14208
+        ],
+        "posterior_probability": 0.026476668589394008
+      },
+      "path_count": 44,
+      "prob_true_onset_path": 0.4426915458858087,
+      "prob_on_true_cuts_path": [
+        0.44269154588580867,
+        0.2073662566348184,
+        0.0772064597280152,
+        0.025735486576005065
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.39308752735945485,
+        0.39308752735945485,
+        0.3932311498968685
+      ],
+      "path_vs_native_onset_error": 2.220446049250313e-16
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1728,
+        2112
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.5,
+        -30.0
+      ],
+      "prob_true_onset": 0.3677117000459026,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3829521476138115,
+          "1": 0.34081459627379174,
+          "1.5": 0.2762332561123967
+        },
+        {
+          "0.5": 0.3829521476138115,
+          "1": 0.34081459627379174,
+          "1.5": 0.2762332561123967
+        },
+        {
+          "0.5": 0.38311509301567287,
+          "1": 0.34098101133326375,
+          "1.5": 0.2759038956510634
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5722635547157242,
+        1.5722635547157242,
+        1.5721359298536395
+      ],
+      "true_stage_branch_posteriors": [
+        0.3829521476138115,
+        0.3829521476138115,
+        0.38311509301567287
+      ],
+      "prob_on_true_cuts": [
+        0.3677117000459026,
+        0.17224408161391178,
+        0.06412979607348782,
+        0.021376598691162603
+      ],
+      "mean_prob_on_true_cuts": 0.1563655441061162,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 40,
+      "n_pulses": 80,
+      "native_max_error": 4.440892098500626e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        1344,
+        1728,
+        2112
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -31.0,
+        -30.5,
+        -30.0
+      ],
+      "prob_true_onset": 0.3702471428422261,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3600597263453119,
+          "1": 0.38222390452176447,
+          "1.5": 0.2577163691329237
+        },
+        {
+          "0.5": 0.36005972634531186,
+          "1": 0.38222390452176447,
+          "1.5": 0.2577163691329236
+        },
+        {
+          "0.5": 0.3602255812709978,
+          "1": 0.38232314665574435,
+          "1.5": 0.2574512720732578
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.565086917855115,
+        1.565086917855115,
+        1.5649501979106706
+      ],
+      "true_stage_branch_posteriors": [
+        0.3600597263453119,
+        0.36005972634531186,
+        0.3602255812709978
+      ],
+      "prob_on_true_cuts": [
+        0.3702471428422261,
+        0.1633098526420303,
+        0.056137586415740376,
+        0.017542995754918866
+      ],
+      "mean_prob_on_true_cuts": 0.1518093944137289,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "chopin-op28-4",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "reference_cuts": [
+        13056,
+        13248,
+        13440,
+        13632
+      ],
+      "state_count": 10,
+      "n_pulses": 80,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        768,
+        960,
+        1152,
+        1344
+      ],
+      "median_cut_errors_quarters": [
+        -32.0,
+        -32.0,
+        -32.0,
+        -32.0
+      ],
+      "prob_true_onset": 0.47864297705709663,
+      "stage_map_dwell_quarters": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        },
+        {
+          "0.5": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.47864297705709663,
+        0.4786429770570965,
+        0.4786429770570965,
+        0.4786429770570965
+      ],
+      "mean_prob_on_true_cuts": 0.4786429770570966,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 33,
+      "n_pulses": 96,
+      "native_max_error": 1.1102230246251565e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5117363357762142,
+      "onset_posterior_by_tick": {
+        "1440": 0.4882636642237857,
+        "7584": 0.5117363357762142
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3530622488303941,
+          "1": 0.3552691045549018,
+          "1.5": 0.2916686466147041
+        },
+        {
+          "0.5": 0.35416567669264803,
+          "1": 0.35505458928691297,
+          "1.5": 0.29077973402043916
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5791933974397965,
+        1.5789458137550905
+      ],
+      "true_stage_branch_posteriors": [
+        0.3552691045549018,
+        0.35505458928691297
+      ],
+      "prob_on_true_cuts": [
+        0.5117363357762142,
+        0.1928142819586514,
+        0.19148605498763888
+      ],
+      "mean_prob_on_true_cuts": 0.2986788909075015,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.5
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8544
+        ],
+        "posterior_probability": 0.06471416964322131
+      },
+      "path_count": 17,
+      "prob_true_onset_path": 0.5117363357762141,
+      "prob_on_true_cuts_path": [
+        0.5117363357762141,
+        0.1928142819586514,
+        0.1914860549876389
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.3552691045549018,
+        0.3550545892869128
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 33,
+      "n_pulses": 96,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.511982780934706,
+      "onset_posterior_by_tick": {
+        "1440": 0.488017219065294,
+        "7584": 0.511982780934706
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.29731503344758775,
+          "1": 0.4485400400367709,
+          "1.5": 0.2541449265156414
+        },
+        {
+          "0.5": 0.2982476111768813,
+          "1": 0.44832720337327026,
+          "1.5": 0.25342518544984827
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.541365243436281,
+        1.541324948229794
+      ],
+      "true_stage_branch_posteriors": [
+        0.4485400400367709,
+        0.44832720337327026
+      ],
+      "prob_on_true_cuts": [
+        0.511982780934706,
+        0.23974358898233433,
+        0.19303279891805927
+      ],
+      "mean_prob_on_true_cuts": 0.3149197229450332,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8352
+        ],
+        "posterior_probability": 0.10244376529537227
+      },
+      "path_count": 17,
+      "prob_true_onset_path": 0.5119827809347061,
+      "prob_on_true_cuts_path": [
+        0.5119827809347061,
+        0.23974358898233433,
+        0.19303279891805936
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.4485400400367708,
+        0.4483272033732703
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 33,
+      "n_pulses": 96,
+      "native_max_error": 2.7755575615628914e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        1440,
+        2016,
+        2592
+      ],
+      "median_cut_errors_quarters": [
+        -16.0,
+        -15.5,
+        -15.0
+      ],
+      "prob_true_onset": 0.47405609050670594,
+      "onset_posterior_by_tick": {
+        "1440": 0.5259439094932941,
+        "7584": 0.47405609050670594
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.35163216683141674,
+          "1": 0.3536087257894491,
+          "1.5": 0.2947591073791342
+        },
+        {
+          "0.5": 0.3526204463104329,
+          "1": 0.35347780698191145,
+          "1.5": 0.29390174670765556
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5800267021393126,
+        1.579805698926119
+      ],
+      "true_stage_branch_posteriors": [
+        0.3536087257894491,
+        0.35347780698191145
+      ],
+      "prob_on_true_cuts": [
+        0.47405609050670594,
+        0.17861695234232483,
+        0.17738652557532839
+      ],
+      "mean_prob_on_true_cuts": 0.27668652280811973,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.5
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8544
+        ],
+        "posterior_probability": 0.059949126369773786
+      },
+      "path_count": 17,
+      "prob_true_onset_path": 0.47405609050670605,
+      "prob_on_true_cuts_path": [
+        0.47405609050670605,
+        0.1786169523423249,
+        0.17738652557532839
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.3536087257894491,
+        0.3534778069819115
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 2.7755575615628914e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        1440,
+        2016,
+        2592
+      ],
+      "median_cut_errors_quarters": [
+        -16.0,
+        -15.5,
+        -15.0
+      ],
+      "prob_true_onset": 0.4823001320593498,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3519450537391036,
+          "1": 0.3539719992086536,
+          "1.5": 0.29408294705224286
+        },
+        {
+          "0.5": 0.35295852647387854,
+          "1": 0.3538227903743743,
+          "1.5": 0.29321868315174715
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5798500712686527,
+        1.5796233707516607
+      ],
+      "true_stage_branch_posteriors": [
+        0.3539719992086536,
+        0.3538227903743743
+      ],
+      "prob_on_true_cuts": [
+        0.4823001320593498,
+        0.18172317881342193,
+        0.18047135438990813
+      ],
+      "mean_prob_on_true_cuts": 0.2814982217542266,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 6.106226635438361e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        1440,
+        2016,
+        2592
+      ],
+      "median_cut_errors_quarters": [
+        -16.0,
+        -15.5,
+        -15.0
+      ],
+      "prob_true_onset": 0.4906966975785454,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.2968477933931892,
+          "1": 0.447679689286276,
+          "1.5": 0.2554725173205348
+        },
+        {
+          "0.5": 0.29772050036591635,
+          "1": 0.44751789769354167,
+          "1.5": 0.2547616019405419
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.542169414896935,
+        1.5421080438355725
+      ],
+      "true_stage_branch_posteriors": [
+        0.447679689286276,
+        0.44751789769354167
+      ],
+      "prob_on_true_cuts": [
+        0.4906966975785454,
+        0.2297760623208587,
+        0.18500730977808996
+      ],
+      "mean_prob_on_true_cuts": 0.301826689892498,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 11,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 20,
+      "n_pulses": 96,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        7584,
+        7968,
+        8352
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.512520934194626,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "1": 1.0
+        },
+        {
+          "1": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.512520934194626,
+        0.5125209341946259,
+        0.5125209341946259
+      ],
+      "mean_prob_on_true_cuts": 0.5125209341946259,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 1.1102230246251565e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5106401922592477,
+      "onset_posterior_by_tick": {
+        "1440": 0.4893598077407522,
+        "7584": 0.5106401922592477
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.33410549255879307,
+          "1": 0.3349033772358024,
+          "1.5": 0.33099113020540444
+        },
+        {
+          "0.5": 0.3338664523127761,
+          "1": 0.33348811467496775,
+          "1.5": 0.33264543301225624
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5849439856995138,
+        1.5849608094121557
+      ],
+      "true_stage_branch_posteriors": [
+        0.3349033772358024,
+        0.33348811467496775
+      ],
+      "prob_on_true_cuts": [
+        0.5106401922592477,
+        0.17208384636073323,
+        0.17208384636073323
+      ],
+      "mean_prob_on_true_cuts": 0.28493596166023805,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8352
+        ],
+        "posterior_probability": 0.05799239647120065
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.5106401922592478,
+      "prob_on_true_cuts_path": [
+        0.510640192259248,
+        0.17208384636073323,
+        0.17208384636073323
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.33490337723580244,
+        0.33348811467496775
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 1.1102230246251565e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5111271777910069,
+      "onset_posterior_by_tick": {
+        "1440": 0.4888728222089931,
+        "7584": 0.5111271777910069
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.2858562362061927,
+          "1": 0.4305736972340527,
+          "1.5": 0.28357006655975464
+        },
+        {
+          "0.5": 0.2858246687183309,
+          "1": 0.42901533795797175,
+          "1.5": 0.2851599933236975
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5554670301644284,
+        1.556395898605234
+      ],
+      "true_stage_branch_posteriors": [
+        0.4305736972340527,
+        0.42901533795797175
+      ],
+      "prob_on_true_cuts": [
+        0.5111271777910069,
+        0.2214111793833306,
+        0.17953544688037468
+      ],
+      "mean_prob_on_true_cuts": 0.3040246013515707,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8352
+        ],
+        "posterior_probability": 0.09578398187446262
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.5111271777910068,
+      "prob_on_true_cuts_path": [
+        0.5111271777910068,
+        0.22141117938333055,
+        0.17953544688037457
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.43057369723405264,
+        0.42901533795797164
+      ],
+      "path_vs_native_onset_error": 1.1102230246251565e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        1440,
+        2016,
+        2592
+      ],
+      "median_cut_errors_quarters": [
+        -16.0,
+        -15.5,
+        -15.0
+      ],
+      "prob_true_onset": 0.4729624763205133,
+      "onset_posterior_by_tick": {
+        "1440": 0.5270375236794868,
+        "7584": 0.4729624763205133
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3340711660021447,
+          "1": 0.3347422363339391,
+          "1.5": 0.331186597663916
+        },
+        {
+          "0.5": 0.3338157922901299,
+          "1": 0.3334993415018686,
+          "1.5": 0.3326848662080015
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5849470394769525,
+        1.5849610270273695
+      ],
+      "true_stage_branch_posteriors": [
+        0.3347422363339391,
+        0.3334993415018686
+      ],
+      "prob_on_true_cuts": [
+        0.4729624763205133,
+        0.15938659616556491,
+        0.15938659616556491
+      ],
+      "mean_prob_on_true_cuts": 0.26391188955054773,
+      "path_map_exact": false,
+      "path_map_onset_exact": false,
+      "path_map": {
+        "onset_tick": 1440,
+        "dwell_quarters": [
+          0.5,
+          1.0
+        ],
+        "cut_ticks": [
+          1440,
+          1632,
+          2016
+        ],
+        "posterior_probability": 0.05869453084971569
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.47296247632051347,
+      "prob_on_true_cuts_path": [
+        0.47296247632051347,
+        0.15938659616556494,
+        0.15938659616556494
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.3347422363339392,
+        0.3334993415018686
+      ],
+      "path_vs_native_onset_error": 2.220446049250313e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 3.3306690738754696e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5106401922592477,
+      "stage_map_dwell_quarters": [
+        1.0,
+        0.5
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3341054925587932,
+          "1": 0.33490337723580244,
+          "1.5": 0.3309911302054045
+        },
+        {
+          "0.5": 0.33386645231277606,
+          "1": 0.33348811467496775,
+          "1.5": 0.33264543301225624
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.584943985699514,
+        1.5849608094121557
+      ],
+      "true_stage_branch_posteriors": [
+        0.33490337723580244,
+        0.33348811467496775
+      ],
+      "prob_on_true_cuts": [
+        0.5106401922592477,
+        0.17208384636073323,
+        0.1720838463607332
+      ],
+      "mean_prob_on_true_cuts": 0.28493596166023805,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 7.771561172376096e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5111271777910069,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.28585623620619266,
+          "1": 0.43057369723405264,
+          "1.5": 0.28357006655975464
+        },
+        {
+          "0.5": 0.28582466871833084,
+          "1": 0.42901533795797164,
+          "1.5": 0.28515999332369746
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5554670301644284,
+        1.556395898605234
+      ],
+      "true_stage_branch_posteriors": [
+        0.43057369723405264,
+        0.42901533795797164
+      ],
+      "prob_on_true_cuts": [
+        0.5111271777910069,
+        0.2214111793833307,
+        0.1795354468803746
+      ],
+      "mean_prob_on_true_cuts": 0.3040246013515707,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 29,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 20,
+      "n_pulses": 96,
+      "native_max_error": 4.440892098500626e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        7584,
+        7968,
+        8352
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.516564381222254,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "1": 1.0
+        },
+        {
+          "1": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.516564381222254,
+        0.5165643812222539,
+        0.5165643812222538
+      ],
+      "mean_prob_on_true_cuts": 0.5165643812222539,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_flat_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5026799438775971,
+      "onset_posterior_by_tick": {
+        "1440": 0.497320056122403,
+        "7584": 0.5026799438775971
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3332791149710904,
+          "1": 0.3334417700578192,
+          "1.5": 0.3332791149710903
+        },
+        {
+          "0.5": 0.33305014625280194,
+          "1": 0.333899707494396,
+          "1.5": 0.33305014625280194
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5849624625543082,
+        1.5849614597443011
+      ],
+      "true_stage_branch_posteriors": [
+        0.3334417700578192,
+        0.333899707494396
+      ],
+      "prob_on_true_cuts": [
+        0.5026799438775971,
+        0.16797370964140276,
+        0.1673531171180971
+      ],
+      "mean_prob_on_true_cuts": 0.27933559021236565,
+      "path_map_exact": false,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.5
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8544
+        ],
+        "posterior_probability": 0.05640496489600472
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.5026799438775971,
+      "prob_on_true_cuts_path": [
+        0.5026799438775972,
+        0.16797370964140282,
+        0.16735311711809714
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.3334417700578193,
+        0.3338997074943961
+      ],
+      "path_vs_native_onset_error": 0.0
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_flat_metric",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 2.220446049250313e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5028623559959495,
+      "onset_posterior_by_tick": {
+        "1440": 0.4971376440040506,
+        "7584": 0.5028623559959495
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.2856340005639423,
+          "1": 0.42850407546144564,
+          "1.5": 0.2858619239746121
+        },
+        {
+          "0.5": 0.28538172231735154,
+          "1": 0.42900863195462724,
+          "1.5": 0.2856096457280212
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5566960275735764,
+        1.5564003312743382
+      ],
+      "true_stage_branch_posteriors": [
+        0.42850407546144564,
+        0.42900863195462724
+      ],
+      "prob_on_true_cuts": [
+        0.5028623559959495,
+        0.21580548266912516,
+        0.17414614816337962
+      ],
+      "mean_prob_on_true_cuts": 0.29760466227615145,
+      "path_map_exact": true,
+      "path_map_onset_exact": true,
+      "path_map": {
+        "onset_tick": 7584,
+        "dwell_quarters": [
+          1.0,
+          1.0
+        ],
+        "cut_ticks": [
+          7584,
+          7968,
+          8352
+        ],
+        "posterior_probability": 0.09219501961590684
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.5028623559959495,
+      "prob_on_true_cuts_path": [
+        0.5028623559959495,
+        0.21580548266912514,
+        0.1741461481633796
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.42850407546144564,
+        0.42900863195462724
+      ],
+      "path_vs_native_onset_error": 5.551115123125783e-17
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "conditioned_geom_uniform",
+      "decode_family": "conditioned_sparse",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 35,
+      "n_pulses": 96,
+      "native_max_error": 8.326672684688674e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        1440,
+        2016,
+        2592
+      ],
+      "median_cut_errors_quarters": [
+        -16.0,
+        -15.5,
+        -15.0
+      ],
+      "prob_true_onset": 0.46503142782003865,
+      "onset_posterior_by_tick": {
+        "1440": 0.5349685721799614,
+        "7584": 0.46503142782003865
+      },
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.3333061639015276,
+          "1": 0.3333876721969449,
+          "1.5": 0.3333061639015275
+        },
+        {
+          "0.5": 0.33305986161231027,
+          "1": 0.3338802767753795,
+          "1.5": 0.3330598616123102
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5849624911367246,
+        1.5849615299357063
+      ],
+      "true_stage_branch_posteriors": [
+        0.3333876721969449,
+        0.3338802767753795
+      ],
+      "prob_on_true_cuts": [
+        0.46503142782003865,
+        0.1553932178559141,
+        0.15481910498206222
+      ],
+      "mean_prob_on_true_cuts": 0.25841458355267166,
+      "path_map_exact": false,
+      "path_map_onset_exact": false,
+      "path_map": {
+        "onset_tick": 1440,
+        "dwell_quarters": [
+          0.5,
+          1.0
+        ],
+        "cut_ticks": [
+          1440,
+          1632,
+          2016
+        ],
+        "posterior_probability": 0.05957778706956084
+      },
+      "path_count": 18,
+      "prob_true_onset_path": 0.46503142782003887,
+      "prob_on_true_cuts_path": [
+        0.46503142782003887,
+        0.15539321785591423,
+        0.15481910498206233
+      ],
+      "true_stage_branch_posteriors_path": [
+        0.3333876721969448,
+        0.33388027677537946
+      ],
+      "path_vs_native_onset_error": 3.3306690738754696e-16
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "old_path_prior_uniform",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 3.885780586188048e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5026799438775972,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.33327911497109036,
+          "1": 0.3334417700578193,
+          "1.5": 0.33327911497109036
+        },
+        {
+          "0.5": 0.33305014625280205,
+          "1": 0.33389970749439607,
+          "1.5": 0.333050146252802
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5849624625543082,
+        1.5849614597443011
+      ],
+      "true_stage_branch_posteriors": [
+        0.3334417700578193,
+        0.33389970749439607
+      ],
+      "prob_on_true_cuts": [
+        0.5026799438775972,
+        0.16797370964140287,
+        0.16735311711809714
+      ],
+      "mean_prob_on_true_cuts": 0.2793355902123657,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "old_path_prior_metric",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 52,
+      "n_pulses": 96,
+      "native_max_error": 5.551115123125783e-16,
+      "median_exact": false,
+      "median_cut_ticks": [
+        7584,
+        7776,
+        7968
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        -0.5,
+        -1.0
+      ],
+      "prob_true_onset": 0.5028623559959498,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "0.5": 0.2856340005639423,
+          "1": 0.4285040754614456,
+          "1.5": 0.28586192397461213
+        },
+        {
+          "0.5": 0.2853817223173515,
+          "1": 0.4290086319546273,
+          "1.5": 0.2856096457280212
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        1.5566960275735764,
+        1.5564003312743382
+      ],
+      "true_stage_branch_posteriors": [
+        0.4285040754614456,
+        0.4290086319546273
+      ],
+      "prob_on_true_cuts": [
+        0.5028623559959498,
+        0.2158054826691253,
+        0.17414614816337964
+      ],
+      "mean_prob_on_true_cuts": 0.29760466227615157,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    },
+    {
+      "work": "schumann-op48-5",
+      "cohort": "fresh",
+      "seed": 47,
+      "arm": "flat_fixed_publisher",
+      "decode_family": "old_shared_prefix",
+      "true_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "reference_cuts": [
+        7584,
+        7968,
+        8352
+      ],
+      "state_count": 20,
+      "n_pulses": 96,
+      "native_max_error": 5.551115123125783e-16,
+      "median_exact": true,
+      "median_cut_ticks": [
+        7584,
+        7968,
+        8352
+      ],
+      "median_cut_errors_quarters": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prob_true_onset": 0.5028319362302075,
+      "stage_map_dwell_quarters": [
+        1.0,
+        1.0
+      ],
+      "stage_dwell_posteriors": [
+        {
+          "1": 1.0
+        },
+        {
+          "1": 1.0
+        }
+      ],
+      "stage_dwell_entropies_bits": [
+        -0.0,
+        -0.0
+      ],
+      "true_stage_branch_posteriors": [
+        1.0,
+        1.0
+      ],
+      "prob_on_true_cuts": [
+        0.5028319362302075,
+        0.5028319362302074,
+        0.5028319362302075
+      ],
+      "mean_prob_on_true_cuts": 0.5028319362302075,
+      "path_map_exact": null,
+      "path_map_onset_exact": null,
+      "path_map": null,
+      "path_count": null,
+      "prob_true_onset_path": null,
+      "prob_on_true_cuts_path": null,
+      "true_stage_branch_posteriors_path": null,
+      "path_vs_native_onset_error": null
+    }
+  ],
+  "protocol": {
+    "research_hypothesis": "Conditioning the per-stage dwell branch prior on bracket feasibility for each onset and keeping onset prior uniform 1/|S| removes the late-onset dilution negative observed in the shared-prefix multi-cut study.",
+    "new_arms": "conditioned_flat_uniform (primary), conditioned_flat_metric, conditioned_geom_uniform (survival-bias negative control)",
+    "old_arms": "old_path_prior_uniform/metric (exact shared-prefix multi-cut baseline) and flat_fixed_publisher (oracle duration control)",
+    "decoders": "median_cuts decodes each cut marginal median (same as multi-cut study); path_map is the exact joint MAP over complete feasible (onset, branch-path) hypotheses",
+    "path_posterior_check": "path posterior onset marginals are compared to native RxInfer onset marginals for every conditioned chain",
+    "states": "sparse run-length states keyed by (onset, stage, cumulative offset, branch); chopin 45-59 states, schumann 33-35 states"
+  }
+}

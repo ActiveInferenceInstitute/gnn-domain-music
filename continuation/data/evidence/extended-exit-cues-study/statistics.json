@@ -1,0 +1,259 @@
+{
+  "total_native_chains": 72,
+  "max_inhomogeneous_fb_error": 6.106226635438361e-16,
+  "max_conditional_logit_vs_native_error": 3.3306690738754696e-16,
+  "summary": {
+    "flat_attack": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.19996312475739988,
+        "mean_p_true_onset": 0.19996312475739988,
+        "mean_p_true_exit": 0.1999631247573999,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.922824500984821
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.2751808666866781,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2751808666866781,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.8615688114305295
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 2,
+        "mean_p_true_pair": 0.22507637564883012,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2250763756488301,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.214167123174595
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.12711907071619222,
+        "mean_p_true_onset": 0.5066403267507165,
+        "mean_p_true_exit": 0.12711907071619225,
+        "mean_abs_cut_error_quarters": 0.75,
+        "mean_dwell_entropy_bits": 1.9999943694334996
+      }
+    },
+    "flat_metric": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.175402574957173,
+        "mean_p_true_onset": 0.175402574957173,
+        "mean_p_true_exit": 0.17540257495717299,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.9515491033681607
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.36454207713979275,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.36454207713979275,
+        "mean_abs_cut_error_quarters": 0.16666666666666666,
+        "mean_dwell_entropy_bits": 1.829331164838511
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.28569948949352947,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.28569948949352947,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.1912133523959785
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.18481587308527053,
+        "mean_p_true_onset": 0.5069096209209126,
+        "mean_p_true_exit": 0.1848158730852706,
+        "mean_abs_cut_error_quarters": 0.75,
+        "mean_dwell_entropy_bits": 1.935591387717658
+      }
+    },
+    "old4_nonneg_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.25717711211264255,
+        "mean_p_true_onset": 0.25717711211264255,
+        "mean_p_true_exit": 0.25717711211264255,
+        "mean_abs_cut_error_quarters": 31.5,
+        "mean_dwell_entropy_bits": 1.8905886338644593
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.35755565438190634,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.3575556543819063,
+        "mean_abs_cut_error_quarters": 0.16666666666666666,
+        "mean_dwell_entropy_bits": 1.828685559030936
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.1754741462128789,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.17547414621287888,
+        "mean_abs_cut_error_quarters": 0.25,
+        "mean_dwell_entropy_bits": 2.1130175854202284
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.099479591528844,
+        "mean_p_true_onset": 0.46467614867415974,
+        "mean_p_true_exit": 0.09947959152884402,
+        "mean_abs_cut_error_quarters": 16.0,
+        "mean_dwell_entropy_bits": 1.9937661173121974
+      }
+    },
+    "extended10_nonneg_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.6065537753133208,
+        "mean_p_true_onset": 0.6065537753133208,
+        "mean_p_true_exit": 0.6065537753133208,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.2951061345181487
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 1,
+        "pair_map_exact": 2,
+        "mean_p_true_pair": 0.33879053855467434,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.33879053855467434,
+        "mean_abs_cut_error_quarters": 0.3333333333333333,
+        "mean_dwell_entropy_bits": 1.8257394980106847
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.17640871330613161,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.1764087133061316,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.183059090135303
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.21388132773996754,
+        "mean_p_true_onset": 0.6719905692732682,
+        "mean_p_true_exit": 0.21388132773996754,
+        "mean_abs_cut_error_quarters": 0.5833333333333334,
+        "mean_dwell_entropy_bits": 1.9891655025387724
+      }
+    },
+    "extended10_signed_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.5714889855070006,
+        "mean_p_true_onset": 0.5714889855070006,
+        "mean_p_true_exit": 0.5714889855070007,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.4036661108794548
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 1,
+        "mean_p_true_pair": 0.30241682383772145,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.30241682383772145,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.8245963048477047
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 0,
+        "mean_p_true_pair": 0.15271961482772864,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.15271961482772867,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.172487222005292
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.21922531171022527,
+        "mean_p_true_onset": 0.676452746532215,
+        "mean_p_true_exit": 0.21922531171022533,
+        "mean_abs_cut_error_quarters": 0.5833333333333334,
+        "mean_dwell_entropy_bits": 1.9878368571269436
+      }
+    },
+    "extended10_nonneg_metric_loo": {
+      "bach-bwv651": {
+        "masks": 3,
+        "exact": 2,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.5587611400735377,
+        "mean_p_true_onset": 0.5587611400735377,
+        "mean_p_true_exit": 0.5587611400735376,
+        "mean_abs_cut_error_quarters": 10.416666666666666,
+        "mean_dwell_entropy_bits": 1.4220384371123544
+      },
+      "bach-bwv847": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.4323685646681277,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.43236856466812773,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 1.757514440646455
+      },
+      "chopin-op28-4-return": {
+        "masks": 3,
+        "exact": 3,
+        "pair_map_exact": 1,
+        "mean_p_true_pair": 0.23290357885705415,
+        "mean_p_true_onset": 1.0,
+        "mean_p_true_exit": 0.2329035788570541,
+        "mean_abs_cut_error_quarters": 0.0,
+        "mean_dwell_entropy_bits": 2.1927783677193236
+      },
+      "schumann-op48-5": {
+        "masks": 3,
+        "exact": 0,
+        "pair_map_exact": 3,
+        "mean_p_true_pair": 0.3173015748050364,
+        "mean_p_true_onset": 0.7030031060507906,
+        "mean_p_true_exit": 0.31730157480503635,
+        "mean_abs_cut_error_quarters": 0.5,
+        "mean_dwell_entropy_bits": 1.9245040395598425
+      }
+    }
+  }
+}
