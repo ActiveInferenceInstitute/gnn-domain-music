@@ -284,3 +284,27 @@ claims:
     artifact_path: data/evidence/meter-change-proof-extension/verification.json
     source_tier: data_source
     freshness: active
+
+  - claim_id: chopin-grace-main-beat-numerator
+    kind: number
+    value: 806
+    source: Chopin Op. 25/2 grace-aware clock proof — main beat position 806/3 quarters before the grace-attached 2=10 tempo event, string-encoded as 806/3 in extension II registry and proof receipts.
+    artifact_path: data/evidence/meter-change-proof-extension-ii/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: chopin-grace-performed-position-numerator
+    kind: number
+    value: 3223
+    source: Chopin Op. 25/2 grace-aware clock proof — performed tempo position 3223/12 quarters (main beat 806/3 minus 1/12 grace MIDI length), string-encoded in extension II proof receipts.
+    artifact_path: data/evidence/meter-change-proof-extension-ii/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: coupled-midi-tests-163
+    kind: number
+    value: 163
+    source: Full coupled_midi unittest discovery count with additive proof extensions I and II on Python 3.14 and 3.15 (150 parent + 8 extension I + 5 extension II = 163/163 OK).
+    artifact_path: data/evidence/meter-change-proof-extension-ii/verification.json
+    source_tier: data_source
+    freshness: active

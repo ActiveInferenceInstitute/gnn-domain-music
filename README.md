@@ -12,7 +12,7 @@ For software citations, use the [GNN release index](https://github.com/ActiveInf
 
 [Hearable State-Space Music Inference in RxInfer.jl](paper/continuation/continuation-manuscript.pdf) · [Offline HTML](paper/continuation/continuation-manuscript.html) · [Manuscript source](continuation/) · [Study summary, negatives and blockers](docs/continuation.md)
 
-Six continuation studies add learned symbolic onset/exit weights, multi-cut and onset-conditioned dwell graphs, meter-change-aware LilyPond proofs, long-dwell state compression, and extended multi-scale exit/onset context (429 fresh native RxInfer.jl chains). The revised continuation manuscript adds formal definitions and propositions, 26 cited references, five tables, and nine registered figures. Additive proof extension I promotes the tracked Schubert D. 828 with an exact publisher-MIDI clock match while keeping the frozen parent proof registry and engine unchanged; no new DOI has been assigned.
+Six continuation studies add learned symbolic onset/exit weights, multi-cut and onset-conditioned dwell graphs, meter-change-aware LilyPond proofs, long-dwell state compression, and extended multi-scale exit/onset context (429 fresh native RxInfer.jl chains). The revised continuation manuscript adds formal definitions and propositions, 26 cited references, five tables, and nine registered figures. Additive proof extension I promotes the tracked Schubert D. 828 and proof extension II promotes all four Chopin Op. 25/2 editions via a grace-aware MIDI clock model, bringing the combined proof layer to 8/12 screening entries verified and 4 blocked plus D. 828 verified while keeping frozen parent and extension I registries/engines unchanged; no new DOI has been assigned.
 
 ## Listen to state-space inference
 
