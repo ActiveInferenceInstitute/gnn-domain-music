@@ -115,7 +115,7 @@ wheels = [
 
 [[package]]
 name = "gnn-domain-music"
-version = "2026.12.16"
+version = "2026.12.23.1"
 source = { virtual = "." }
 
 [package.optional-dependencies]

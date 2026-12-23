@@ -35,7 +35,7 @@ Inspect `output/pdf/gnn-domain-music_combined.pdf`, `output/offline.html` and th
 
 ## Verify the cover and equation sequence
 
-Confirm the contact and [manuscript identifier](https://doi.org/10.5281/zenodo.25247867) on the cover. The original reservation file preserves the prepublication title. Use `publication.json` for the released metadata.
+Confirm the contact and [manuscript identifier](https://doi.org/10.5281/zenodo.25580694) on the cover. The original reservation file preserves the prepublication title. Use `publication.json` for the released metadata.
 
 Give each display a stable key and refer to it with `@eq:` followed by that key. Use one pair of `$$` delimiters per display and an aligned environment for related lines that share a number. The renderer assigns numbers in reading order. After changing a display, run `python3.15 scripts/number_equations.py`, review the labels and commit the source before rendering. Check that both the PDF and portable HTML resolve every reference.
 
