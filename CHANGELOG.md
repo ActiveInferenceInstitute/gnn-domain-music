@@ -1,3 +1,7 @@
+# 2026.12.23 · Proof extension I (unreleased)
+
+Adds an additive meter-change proof extension that promotes tracked Schubert D. 828 (PID 1549) with an exact publisher-MIDI clock match (60 → 120 → 90 BPM at 0 → 3 → 561 quarters, total 567 quarters) using an Italian/German/Scheme/tremolo-aware measurer while keeping the frozen parent registry, proof engine and source measurer byte-identical. Parent screening result remains 4/12 verified and 8/12 blocked. Four Chopin Op. 25/2 parser probes now parse all linear voices to 277 quarters but remain blocked because the publisher MIDI `2=10` event is offset by 0.088542q from the source-modeled position (above the 0.06q tolerance). No new DOI, release or tag change.
+
 # 2026.12.23 · Continuation manuscript revision (unreleased)
 
 Revises the continuation manuscript through the pinned docxology/template pipeline into a 24-page paper with numbered related work and formal setting (6 definitions, 6 propositions, 1 axiom, 1 remark, 8 numbered equations), 26 cited verified references, 5 tables, 9 registered figures and deterministic matplotlib figure generation from frozen evidence. Preserves all negative findings, 8 blocked LilyPond entries plus tracked D. 828, and the unchanged `v2026.12.16` tag and original DOI. No new DOI or GitHub release was created.

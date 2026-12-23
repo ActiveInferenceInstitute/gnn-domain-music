@@ -268,3 +268,19 @@ claims:
     artifact_path: data/evidence/extended-onset-context-study/verification.json
     source_tier: data_source
     freshness: active
+
+  - claim_id: d828-dwell-quarters
+    kind: number
+    value: 558
+    source: Schubert D. 828 proof extension I tempo span (dynMidiPiano prefix before TEMPOFIN); string-encoded dwell_quarters and dyn_pre_final_quarters in the extension proof verification receipt.
+    artifact_path: data/evidence/meter-change-proof-extension/proof-verification.json
+    source_tier: data_source
+    freshness: active
+
+  - claim_id: coupled-midi-tests-158
+    kind: number
+    value: 158
+    source: Full coupled_midi unittest discovery count with additive proof extension I on Python 3.14 and 3.15 (150 parent tests + 8 extension tests = 158/158 OK).
+    artifact_path: data/evidence/meter-change-proof-extension/verification.json
+    source_tier: data_source
+    freshness: active
