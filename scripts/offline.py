@@ -152,7 +152,7 @@ def create() -> None:
     labels = prepare()
     aux = (ROOT / "output/pdf/_combined_manuscript.aux").read_text()
     pdf_order = re.findall(r"\\newlabel\{eq:([^}]+)\}\{\{(\d+)\}", aux)
-    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math display="block".*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
+    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math\b[^>]*display="block"[^>]*>.*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
     expected = [(key, str(index)) for index, key in enumerate(labels, 1)]
     if pdf_order != expected or html_order != expected or not labels:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
@@ -186,7 +186,7 @@ def create() -> None:
     missing = a.links - a.labels - {""}
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != (12 if (ROOT / "domain.json").is_file() else 8)
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
         raise ValueError((missing, a.figures))
@@ -204,6 +204,8 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": len([block for block in printed.split("\f") if block.strip()]),
+        "unresolved_references": printed.count("[?]"),
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,

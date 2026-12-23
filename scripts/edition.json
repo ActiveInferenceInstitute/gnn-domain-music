@@ -5,10 +5,10 @@
   "color": "#A72D59",
   "light": "#FFACC4",
   "interpretation": [
-    "Only a prediction issued before an onset can score against that onset. A smaller absolute error means a closer forecast.",
-    "The forecasts share one playback stream. Changing a predictor cannot improve the timing of the simulated players.",
-    "The simulator supplies the role label for evaluation. Masking the cue removes that signal from the predictor.",
-    "Each point compares the same part of the score with and without the impulse. The time order matters."
+    "Forecasts are issued before each onset. Lower median absolute error means a closer forecast, and switching barely changes the symmetric median in either ensemble.",
+    "The three filters share one exogenous playback stream. Changing a predictor cannot change the simulated players' timing.",
+    "Cues raise the probability assigned to the simulated leader in every matched performance, yet better role probabilities do not guarantee lower timing error.",
+    "Each point compares the same quartet beats with and without the timing impulse. Spread peaks at the struck onset and then decays over the next beats."
   ],
   "paper_title": "Timing and tonal inference in changing musical ensembles"
 }
