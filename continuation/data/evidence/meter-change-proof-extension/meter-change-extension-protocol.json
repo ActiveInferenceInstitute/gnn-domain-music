@@ -1,0 +1,28 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-protocol-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5"
+  },
+  "parent_protocol": {
+    "path": "coupled_midi/long-dwell-protocol.json",
+    "sha256": "360a206cbf832c6b74379552f1b58cde98cb1f89e4375594980a0f18e0a0b086"
+  },
+  "sha256": {
+    "real_midi/meter_change_proofs/registry.json": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "coupled_midi/meter_change_proofs.py": "3767229a3b6d02b510970e6e5c93050804d02a01d0ad68c6cd23c992b2d45ecb",
+    "coupled_midi/meter_change_source.py": "6f5e931083d0c6b9412f48add851fa014379eb45a3c358a04f653ad6b9e54e04",
+    "coupled_midi/meter_change_extension.py": "61cf191675fb176cc7a9ae53c6223adb21a153016f15aec8df40824f411e9a8c",
+    "coupled_midi/meter_change_source_ext.py": "e3233992b6af86923a3225787c2a9afe8f7ec3e087e8403cfc55b41f540038f8",
+    "coupled_midi/meter_change_extension_benchmark.py": "00a67212297ba919db3abe8a404569d62f069a5ed078a2e28d8d394d472b157d",
+    "coupled_midi/test_meter_change_extension.py": "654d42c71163f775490439515a57ecdd9b978e85f849de05c1360c845526e04b",
+    "real_midi/meter_change_proofs_extension/registry-extension.json": "d2f18f36b9ab21f8df32b05fe446f8e00f1a5d448a27ee606513d5a8e1f778c7",
+    "real_midi/meter_change_proofs_extension/SchubertF-D828_DieJungeNonne.ly": "ca507bc64f9dae8ada33560df7d25318feb306755faf99ac436699ecfcf180f9",
+    "real_midi/meter_change_proofs_extension/SchubertF-D828_DieJungeNonne.mid": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+    "real_midi/meter_change_proofs_extension/a4-PS-chopin-25-02-i.ly": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+    "real_midi/meter_change_proofs_extension/a4-chopin-25-02-wfp.ly": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+    "real_midi/meter_change_proofs_extension/letter-PS-chopin-25-02-i.ly": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+    "real_midi/meter_change_proofs_extension/letter-chopin-25-02-wfp.ly": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+    "real_midi/meter_change_proofs_extension/chopin-op25-02-publisher.mid": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041"
+  }
+}
