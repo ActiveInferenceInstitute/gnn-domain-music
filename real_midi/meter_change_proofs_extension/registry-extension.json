@@ -1,0 +1,861 @@
+{
+  "schema": "gnn-domain-music/meter-change-proof-extension-registry-v1",
+  "parent_registry": {
+    "path": "real_midi/meter_change_proofs/registry.json",
+    "sha256": "9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5",
+    "target_entry_count": 12,
+    "verified_entry_count": 4,
+    "still_unsupported_entry_count": 8,
+    "additional_tracked_count": 1,
+    "additional_tracked_blocked_before_extension": 1
+  },
+  "extension_entries": [
+    {
+      "work_id": "schubert-d828",
+      "mutopia_pid": "1549",
+      "source_file": "SchubertF-D828_DieJungeNonne.ly",
+      "publisher_midi_file": "SchubertF-D828_DieJungeNonne.mid",
+      "proof_status": "verified_meter_change_proof_extension",
+      "promoted_from": {
+        "proof_status": "still_unsupported_no_registered_proof",
+        "blocker": "12/8 with 110+ \\repeat tremolo blocks, partial 2. pickup, macro tempo definitions and 558-quarter middle dwell; tremolo unfolding proof not registered."
+      },
+      "proof_record": {
+        "file": "SchubertF-D828_DieJungeNonne.ly",
+        "proof_kind": "meter_constant_tremolo_macro_silence",
+        "source_sha256": "ca507bc64f9dae8ada33560df7d25318feb306755faf99ac436699ecfcf180f9",
+        "source_midi_sha256": "3305f32db07883c26fa9816e327d7347644afe8702b9e81e5a957dba1a05dd00",
+        "include_line": 13,
+        "tempo_macro_lines": [
+          76,
+          77
+        ],
+        "time_line": 81,
+        "tempo_call_lines": [
+          695,
+          780
+        ],
+        "silence_line": 865,
+        "silence_use_lines": [
+          869,
+          870,
+          871
+        ],
+        "midi_block_lines": [
+          873,
+          879
+        ],
+        "voice_spans": {
+          "chant": [
+            160,
+            273
+          ],
+          "pianoHaut": [
+            308,
+            437
+          ],
+          "pianoBas": [
+            460,
+            580
+          ],
+          "dynMidiPiano": [
+            693,
+            781
+          ]
+        },
+        "dyn_pre_final_span": [
+          693,
+          779
+        ],
+        "expected": {
+          "meter": [
+            12,
+            8
+          ],
+          "elapsed_quarters": "3",
+          "body_quarters": "564",
+          "dwell_quarters": [
+            "558"
+          ],
+          "rates_bpm": [
+            60,
+            120,
+            90
+          ],
+          "cut_quarters": [
+            "3",
+            "561"
+          ],
+          "total_quarters": "567",
+          "body_bars": 94,
+          "cut_body_bars": 93,
+          "final_regime_bars": 1,
+          "voice_quarters": {
+            "chant": "564",
+            "pianoHaut": "564",
+            "pianoBas": "564",
+            "dynMidiPiano": "564",
+            "SILENCE": "3"
+          },
+          "dyn_pre_final_quarters": "558",
+          "repeat_tremolo_blocks": 165
+        },
+        "work_id": "schubert-d828",
+        "mutopia_pid": "1549"
+      }
+    }
+  ],
+  "diagnostic_probes": [
+    {
+      "work_id": "a4-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "a4-PS-chopin-25-02-i.ly",
+      "source_sha256": "daa37c3fd676ff62f0ce9865cf000a3d41cbcbfd789ef7f3ae09745cf7983dce",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "macro_spans": {
+        "global": [
+          128,
+          135
+        ],
+        "rechts": [
+          409,
+          1961
+        ],
+        "keile": [
+          1970,
+          2150
+        ],
+        "pedal": [
+          2155,
+          2241
+        ],
+        "links": [
+          2243,
+          3170
+        ]
+      },
+      "absent_macros": [],
+      "expected_quarters": "277",
+      "tempo_lines": [
+        [
+          1830,
+          110
+        ],
+        [
+          1836,
+          108
+        ],
+        [
+          1841,
+          105
+        ],
+        [
+          1843,
+          102
+        ],
+        [
+          1845,
+          98
+        ],
+        [
+          1847,
+          94
+        ],
+        [
+          1849,
+          90
+        ],
+        [
+          1852,
+          85
+        ],
+        [
+          1854,
+          80
+        ],
+        [
+          1856,
+          75
+        ],
+        [
+          1859,
+          70
+        ],
+        [
+          1862,
+          65
+        ],
+        [
+          1878,
+          35
+        ],
+        [
+          1881,
+          10
+        ],
+        [
+          1925,
+          50
+        ]
+      ],
+      "expected_source_tempo_events": [
+        {
+          "line": 1830,
+          "half_bpm": 110,
+          "position_quarters": "261",
+          "quarter_bpm": "220"
+        },
+        {
+          "line": 1836,
+          "half_bpm": 108,
+          "position_quarters": "784/3",
+          "quarter_bpm": "216"
+        },
+        {
+          "line": 1841,
+          "half_bpm": 105,
+          "position_quarters": "785/3",
+          "quarter_bpm": "210"
+        },
+        {
+          "line": 1843,
+          "half_bpm": 102,
+          "position_quarters": "262",
+          "quarter_bpm": "204"
+        },
+        {
+          "line": 1845,
+          "half_bpm": 98,
+          "position_quarters": "787/3",
+          "quarter_bpm": "196"
+        },
+        {
+          "line": 1847,
+          "half_bpm": 94,
+          "position_quarters": "788/3",
+          "quarter_bpm": "188"
+        },
+        {
+          "line": 1849,
+          "half_bpm": 90,
+          "position_quarters": "263",
+          "quarter_bpm": "180"
+        },
+        {
+          "line": 1852,
+          "half_bpm": 85,
+          "position_quarters": "790/3",
+          "quarter_bpm": "170"
+        },
+        {
+          "line": 1854,
+          "half_bpm": 80,
+          "position_quarters": "791/3",
+          "quarter_bpm": "160"
+        },
+        {
+          "line": 1856,
+          "half_bpm": 75,
+          "position_quarters": "264",
+          "quarter_bpm": "150"
+        },
+        {
+          "line": 1859,
+          "half_bpm": 70,
+          "position_quarters": "793/3",
+          "quarter_bpm": "140"
+        },
+        {
+          "line": 1862,
+          "half_bpm": 65,
+          "position_quarters": "794/3",
+          "quarter_bpm": "130"
+        },
+        {
+          "line": 1878,
+          "half_bpm": 35,
+          "position_quarters": "805/3",
+          "quarter_bpm": "70"
+        },
+        {
+          "line": 1881,
+          "half_bpm": 10,
+          "position_quarters": "806/3",
+          "quarter_bpm": "20"
+        },
+        {
+          "line": 1925,
+          "half_bpm": 50,
+          "position_quarters": "269",
+          "quarter_bpm": "100"
+        }
+      ],
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked."
+    },
+    {
+      "work_id": "a4-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "a4-chopin-25-02-wfp.ly",
+      "source_sha256": "106f971674a40ad90d42f86f71bcec3aca58a0c086a654da93f29aff9433c66f",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "macro_spans": {
+        "global": [
+          128,
+          135
+        ],
+        "rechts": [
+          402,
+          725
+        ],
+        "keile": [
+          734,
+          915
+        ],
+        "pedal": [
+          920,
+          1006
+        ],
+        "links": [
+          1008,
+          1275
+        ]
+      },
+      "absent_macros": [],
+      "expected_quarters": "277",
+      "tempo_lines": [
+        [
+          624,
+          110
+        ],
+        [
+          628,
+          108
+        ],
+        [
+          631,
+          105
+        ],
+        [
+          633,
+          102
+        ],
+        [
+          635,
+          98
+        ],
+        [
+          637,
+          94
+        ],
+        [
+          639,
+          90
+        ],
+        [
+          641,
+          85
+        ],
+        [
+          643,
+          80
+        ],
+        [
+          645,
+          75
+        ],
+        [
+          647,
+          70
+        ],
+        [
+          649,
+          65
+        ],
+        [
+          653,
+          35
+        ],
+        [
+          655,
+          10
+        ],
+        [
+          698,
+          50
+        ]
+      ],
+      "expected_source_tempo_events": [
+        {
+          "line": 624,
+          "half_bpm": 110,
+          "position_quarters": "261",
+          "quarter_bpm": "220"
+        },
+        {
+          "line": 628,
+          "half_bpm": 108,
+          "position_quarters": "784/3",
+          "quarter_bpm": "216"
+        },
+        {
+          "line": 631,
+          "half_bpm": 105,
+          "position_quarters": "785/3",
+          "quarter_bpm": "210"
+        },
+        {
+          "line": 633,
+          "half_bpm": 102,
+          "position_quarters": "262",
+          "quarter_bpm": "204"
+        },
+        {
+          "line": 635,
+          "half_bpm": 98,
+          "position_quarters": "787/3",
+          "quarter_bpm": "196"
+        },
+        {
+          "line": 637,
+          "half_bpm": 94,
+          "position_quarters": "788/3",
+          "quarter_bpm": "188"
+        },
+        {
+          "line": 639,
+          "half_bpm": 90,
+          "position_quarters": "263",
+          "quarter_bpm": "180"
+        },
+        {
+          "line": 641,
+          "half_bpm": 85,
+          "position_quarters": "790/3",
+          "quarter_bpm": "170"
+        },
+        {
+          "line": 643,
+          "half_bpm": 80,
+          "position_quarters": "791/3",
+          "quarter_bpm": "160"
+        },
+        {
+          "line": 645,
+          "half_bpm": 75,
+          "position_quarters": "264",
+          "quarter_bpm": "150"
+        },
+        {
+          "line": 647,
+          "half_bpm": 70,
+          "position_quarters": "793/3",
+          "quarter_bpm": "140"
+        },
+        {
+          "line": 649,
+          "half_bpm": 65,
+          "position_quarters": "794/3",
+          "quarter_bpm": "130"
+        },
+        {
+          "line": 653,
+          "half_bpm": 35,
+          "position_quarters": "805/3",
+          "quarter_bpm": "70"
+        },
+        {
+          "line": 655,
+          "half_bpm": 10,
+          "position_quarters": "806/3",
+          "quarter_bpm": "20"
+        },
+        {
+          "line": 698,
+          "half_bpm": 50,
+          "position_quarters": "269",
+          "quarter_bpm": "100"
+        }
+      ],
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked."
+    },
+    {
+      "work_id": "letter-PS-chopin-25-02-i",
+      "mutopia_pid": "757",
+      "source_file": "letter-PS-chopin-25-02-i.ly",
+      "source_sha256": "fd56bb4710e6c8dc61293da0d129ac9c57f6347fcc52dda348d19d3e68294d66",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "macro_spans": {
+        "global": [
+          129,
+          136
+        ],
+        "rechts": [
+          405,
+          1957
+        ],
+        "keile": [
+          1966,
+          2145
+        ],
+        "pedal": [
+          2150,
+          2236
+        ],
+        "links": [
+          2238,
+          3165
+        ]
+      },
+      "absent_macros": [],
+      "expected_quarters": "277",
+      "tempo_lines": [
+        [
+          1826,
+          110
+        ],
+        [
+          1832,
+          108
+        ],
+        [
+          1837,
+          105
+        ],
+        [
+          1839,
+          102
+        ],
+        [
+          1841,
+          98
+        ],
+        [
+          1843,
+          94
+        ],
+        [
+          1845,
+          90
+        ],
+        [
+          1848,
+          85
+        ],
+        [
+          1850,
+          80
+        ],
+        [
+          1852,
+          75
+        ],
+        [
+          1855,
+          70
+        ],
+        [
+          1858,
+          65
+        ],
+        [
+          1874,
+          35
+        ],
+        [
+          1877,
+          10
+        ],
+        [
+          1921,
+          50
+        ]
+      ],
+      "expected_source_tempo_events": [
+        {
+          "line": 1826,
+          "half_bpm": 110,
+          "position_quarters": "261",
+          "quarter_bpm": "220"
+        },
+        {
+          "line": 1832,
+          "half_bpm": 108,
+          "position_quarters": "784/3",
+          "quarter_bpm": "216"
+        },
+        {
+          "line": 1837,
+          "half_bpm": 105,
+          "position_quarters": "785/3",
+          "quarter_bpm": "210"
+        },
+        {
+          "line": 1839,
+          "half_bpm": 102,
+          "position_quarters": "262",
+          "quarter_bpm": "204"
+        },
+        {
+          "line": 1841,
+          "half_bpm": 98,
+          "position_quarters": "787/3",
+          "quarter_bpm": "196"
+        },
+        {
+          "line": 1843,
+          "half_bpm": 94,
+          "position_quarters": "788/3",
+          "quarter_bpm": "188"
+        },
+        {
+          "line": 1845,
+          "half_bpm": 90,
+          "position_quarters": "263",
+          "quarter_bpm": "180"
+        },
+        {
+          "line": 1848,
+          "half_bpm": 85,
+          "position_quarters": "790/3",
+          "quarter_bpm": "170"
+        },
+        {
+          "line": 1850,
+          "half_bpm": 80,
+          "position_quarters": "791/3",
+          "quarter_bpm": "160"
+        },
+        {
+          "line": 1852,
+          "half_bpm": 75,
+          "position_quarters": "264",
+          "quarter_bpm": "150"
+        },
+        {
+          "line": 1855,
+          "half_bpm": 70,
+          "position_quarters": "793/3",
+          "quarter_bpm": "140"
+        },
+        {
+          "line": 1858,
+          "half_bpm": 65,
+          "position_quarters": "794/3",
+          "quarter_bpm": "130"
+        },
+        {
+          "line": 1874,
+          "half_bpm": 35,
+          "position_quarters": "805/3",
+          "quarter_bpm": "70"
+        },
+        {
+          "line": 1877,
+          "half_bpm": 10,
+          "position_quarters": "806/3",
+          "quarter_bpm": "20"
+        },
+        {
+          "line": 1921,
+          "half_bpm": 50,
+          "position_quarters": "269",
+          "quarter_bpm": "100"
+        }
+      ],
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked."
+    },
+    {
+      "work_id": "letter-chopin-25-02-wfp",
+      "mutopia_pid": "757",
+      "source_file": "letter-chopin-25-02-wfp.ly",
+      "source_sha256": "33ac64aa410870bb82484c937574e2c5370f2d0cbba887e5b202f16266a670a3",
+      "publisher_midi_file": "chopin-op25-02-publisher.mid",
+      "publisher_midi_sha256": "5f48d26f027abf905958571865de36ea3e86a513ed6953b76a24f2af5397e041",
+      "macro_spans": {
+        "global": [
+          129,
+          136
+        ],
+        "rechts": [
+          398,
+          679
+        ],
+        "keile": [
+          686,
+          876
+        ],
+        "pedal": null,
+        "links": [
+          878,
+          1142
+        ]
+      },
+      "absent_macros": [
+        "pedal"
+      ],
+      "expected_quarters": "277",
+      "tempo_lines": [
+        [
+          582,
+          110
+        ],
+        [
+          586,
+          108
+        ],
+        [
+          589,
+          105
+        ],
+        [
+          591,
+          102
+        ],
+        [
+          593,
+          98
+        ],
+        [
+          595,
+          94
+        ],
+        [
+          597,
+          90
+        ],
+        [
+          599,
+          85
+        ],
+        [
+          601,
+          80
+        ],
+        [
+          603,
+          75
+        ],
+        [
+          605,
+          70
+        ],
+        [
+          607,
+          65
+        ],
+        [
+          611,
+          35
+        ],
+        [
+          613,
+          10
+        ],
+        [
+          654,
+          50
+        ]
+      ],
+      "expected_source_tempo_events": [
+        {
+          "line": 582,
+          "half_bpm": 110,
+          "position_quarters": "261",
+          "quarter_bpm": "220"
+        },
+        {
+          "line": 586,
+          "half_bpm": 108,
+          "position_quarters": "784/3",
+          "quarter_bpm": "216"
+        },
+        {
+          "line": 589,
+          "half_bpm": 105,
+          "position_quarters": "785/3",
+          "quarter_bpm": "210"
+        },
+        {
+          "line": 591,
+          "half_bpm": 102,
+          "position_quarters": "262",
+          "quarter_bpm": "204"
+        },
+        {
+          "line": 593,
+          "half_bpm": 98,
+          "position_quarters": "787/3",
+          "quarter_bpm": "196"
+        },
+        {
+          "line": 595,
+          "half_bpm": 94,
+          "position_quarters": "788/3",
+          "quarter_bpm": "188"
+        },
+        {
+          "line": 597,
+          "half_bpm": 90,
+          "position_quarters": "263",
+          "quarter_bpm": "180"
+        },
+        {
+          "line": 599,
+          "half_bpm": 85,
+          "position_quarters": "790/3",
+          "quarter_bpm": "170"
+        },
+        {
+          "line": 601,
+          "half_bpm": 80,
+          "position_quarters": "791/3",
+          "quarter_bpm": "160"
+        },
+        {
+          "line": 603,
+          "half_bpm": 75,
+          "position_quarters": "264",
+          "quarter_bpm": "150"
+        },
+        {
+          "line": 605,
+          "half_bpm": 70,
+          "position_quarters": "793/3",
+          "quarter_bpm": "140"
+        },
+        {
+          "line": 607,
+          "half_bpm": 65,
+          "position_quarters": "794/3",
+          "quarter_bpm": "130"
+        },
+        {
+          "line": 611,
+          "half_bpm": 35,
+          "position_quarters": "805/3",
+          "quarter_bpm": "70"
+        },
+        {
+          "line": 613,
+          "half_bpm": 10,
+          "position_quarters": "806/3",
+          "quarter_bpm": "20"
+        },
+        {
+          "line": 654,
+          "half_bpm": 50,
+          "position_quarters": "269",
+          "quarter_bpm": "100"
+        }
+      ],
+      "diagnostic_outcome": "voices_parse_exactly_midi_cross_check_still_blocked",
+      "blocker": "All linear voices parse to 277q under the extended grammar (German notes, Scheme removal, zero-duration grace notes, braced sibling simultaneous voices); however publisher MIDI places the 2=10 tempo event at 268.578125q (coincident with an earlier note onset) versus source-modeled 806/3=268.666667q (0.088542q > 0.06q tolerance), so exact clock proof remains blocked."
+    }
+  ]
+}

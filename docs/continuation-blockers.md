@@ -1,7 +1,7 @@
 # Blocked LilyPond entries — diagnostic attempt report
 
 - **Registry SHA-256:** `9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5`
-- **Frozen status:** 4/12 verified; 8 of 12 entries blocked; 1 additional tracked entry blocked.
+- **Frozen status:** 4/12 screening entries verified; 8 of 12 screening entries blocked. **Update (proof extension I, 2026-12-23):** the additional tracked entry Schubert D. 828 (PID 1549) is now verified with an exact publisher-MIDI clock match in the additive extension layer; the frozen parent registry and engine remain unchanged. The four Chopin Op. 25/2 entries now parse to exact 277q voice totals under the extended grammar but remain blocked on a publisher-MIDI `2=10` event offset of 0.088542q > 0.06q.
 - **Policy:** diagnostic prototype only; frozen registry, proof engine (`coupled_midi/meter_change_proofs.py`, `meter_change_source.py`) and source artifacts remain unchanged. No entry was promoted.
 - **Mutopia source archive SHA-256:** `d31e813d068e71adceb688a8ef12a2b3b19f99decab97c257f51bedbe62d3533`
 
@@ -83,3 +83,9 @@
 - Registered blocker: 12/8 with 110+ \repeat tremolo blocks, partial 2. pickup, macro tempo definitions and 558-quarter middle dwell; tremolo unfolding proof not registered.
 - **Finding:** Single 885-line file uses Italian note names, 12/8 meter, 165 literal \repeat tremolo blocks (not unfolded by the current tokenizer), two tempo macros (TEMPOBASE 4=120 line 76, TEMPOFIN 4=90 line 77; calls at 695 and 780), and a \partial 2. silence pickup in SILENCE (line 865). Voice measurements disagree (chant 425.5q, pianoHaut 112q, pianoBas 515q, dynMidiPiano 564q), so no proof is promoted; the existing blocker stands with the tremolo count corrected to 165.
 
+
+## Proof extension I update (2026-12-23)
+
+- **Additive layer:** `coupled_midi/meter_change_extension.py` + `coupled_midi/meter_change_source_ext.py`; registry `real_midi/meter_change_proofs_extension/registry-extension.json`; protocol `coupled_midi/meter-change-extension-protocol.json`. Parent registry/proof engine/source measurer remain unchanged.
+- **Promoted tracked entry:** `schubert-d828` (PID 1549) — verified `12/8`, 94 full body bars (564q) plus 3q `\partial 2.` silent pickup; four body voices each 564q; 165 `\repeat tremolo 6` blocks unfolded; `TEMPOBASE` at 3q=120 BPM and `TEMPOFIN` at 561q=90 BPM after default 60 BPM at 0q; total 567q. Publisher MIDI tempo changes `(0q,60.0)`, `(3q,120.0)`, `(561q,90.0001)` match with max quarter error 0.0 and max BPM error 0.0001.
+- **Remaining blocked screening entries:** 8/12 unchanged. Chopin Op. 25/2 (×4) narrowed: all voices exact 277q, but source-modeled `2=10` at `806/3` q versus MIDI `268.578125` q (delta `-0.088542q`, coincident with a MIDI note onset) exceeds the 0.06q tolerance. Chopin Op. 10/5 (×2), Saint-Saëns Op. 94 and Schubert D. 965 remain documented as before.
