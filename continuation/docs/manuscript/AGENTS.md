@@ -10,6 +10,4 @@ figure alternative text must remain supported by `data/evidence/` and
 Author formal blocks only as labelled fenced Divs (`.definition`,
 `.proposition`, `.theorem`, `.lemma`, `.corollary`, `.axiom`, `.example`,
 `.remark`) and reference them with `[@kind:label]`; never hand-number
-definitions, propositions, equations, figures or tables. Regenerate figures
-and `figures/figure_registry.json` with `scripts/build_paper_figures_v2.py`
-after any caption or alternative-text edit.
+definitions, propositions, equations, figures or tables. Regenerate derived statistics with `scripts/build_derived_statistics.py` after any benchmark change, and regenerate figures and `figures/figure_registry.json` with `scripts/build_paper_figures_v2.py` after any caption or alternative-text edit.

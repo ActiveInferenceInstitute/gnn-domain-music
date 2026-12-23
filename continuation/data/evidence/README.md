@@ -34,3 +34,13 @@ preserving all prior registries/engines byte-identically.
 string-encoded in those artifacts (Mutopia PIDs, work catalog numbers,
 LilyPond clock totals), interpreter versions, or derived totals; each entry
 names the exact local artifact and field provenance.
+
+## Derived statistics artifact
+
+`derived-statistics/derived-statistics.json` is generated deterministically by
+`scripts/build_derived_statistics.py` from the frozen benchmark rows (its
+`source_files` block records their SHA-256 digests). It contains exact 95%
+Clopper–Pearson intervals for three-seed recovery counts, paired seed-level
+mean differences, and exact two-sided sign-flip randomization p-values. It is
+a derived audit artifact rather than a new experiment and reproduces
+byte-for-byte on Python 3.14 and 3.15.
