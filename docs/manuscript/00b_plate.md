@@ -1,3 +1,3 @@
 # Quartet next-onset error
 
-![The bars show the median of the ten quartet performance medians for each filter.](figures/panel-2.png){#fig:panel2 width=100% fig-alt="ms. Fixed 4.0398, Symmetric 3.3272, Switching 3.4415."}
+![Quartet next-onset error in milliseconds for the fixed, symmetric and switching filters. Bars mark the median of 10 paired quartet performance medians, dots show the individual performance medians, and direct labels give the group medians; the switching-minus-symmetric paired median is +0.088 ms (seed range −0.357 to +0.711 ms) over 372 directed forecasts per performance.](figures/panel-2.png){#fig:panel2 width=100% fig-alt="Horizontal bar chart of quartet median absolute next-onset error in milliseconds: Fixed 4.040, Symmetric 3.327, Switching 3.442, with 10 individual performance medians overlaid; switching minus symmetric paired median is +0.088 ms (seed range −0.357 to +0.711 ms) across 372 directed forecasts per performance."}
