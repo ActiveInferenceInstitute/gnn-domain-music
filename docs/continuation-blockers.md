@@ -2,10 +2,21 @@
 
 - **Registry SHA-256:** `9c8c262f6969f3b4efe7619e8f93d745a3f35dc5025cc20acfbc5f1ee2a518b5`
 - **Frozen status:** parent registry 4/12 screening entries verified; 8/12 blocked. **Extension I update (2026-12-23):** tracked Schubert D. 828 (PID 1549) verified with exact publisher-MIDI clock. **Extension II update (2026-12-23):** all four Chopin Op. 25/2 editions (PID 757) verified with a grace-aware MIDI clock model. **Extension III update (2026-12-23):** both Chopin Op. 10/5 editions (PID 926) verified with split meter/tempo witnesses (85 full 2/4 bars =170q; 41/41 publisher MIDI tempo events matched). Combined: **10/12 screening entries verified, 2/12 blocked** (Saint-Saëns Op. 94, Schubert D. 965) plus tracked D. 828 verified; 11 total proofs. Parent and extension I/II/III registries/engines remain unchanged.
-- **Policy:** diagnostic prototype only; frozen registry, proof engine (`coupled_midi/meter_change_proofs.py`, `meter_change_source.py`) and source artifacts remain unchanged. No entry was promoted.
+- **Policy:** diagnostic prototype only; frozen registry, proof engine (`coupled_midi/meter_change_proofs.py`, `meter_change_source.py`) and source artifacts remain unchanged. No entry was promoted. The two remaining blocked entries are explicit out-of-scope research limitations; see the [blocker table](#blocker-table-final-212-screening-entries) and the [structured diagnostic report](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.md) ([JSON](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.json)).
 - **Mutopia source archive SHA-256:** `d31e813d068e71adceb688a8ef12a2b3b19f99decab97c257f51bedbe62d3533`
 
+## Blocker table (final 2/12 screening entries)
+
+Both remaining entries are explicitly marked as **out-of-scope research limitations** for the frozen continuation proof checker: resolving them requires registering evaluators the frozen engine intentionally does not implement. No proof is claimed and no entry is promoted.
+
+| Entry | PID | Exact unsupported metric/tempo construct | Status | Diagnostic |
+| --- | ---: | --- | --- | --- |
+| Schubert D. 965 (`SchubertF-D965-DerHirtAufDemFelsen`) | 1554 | Six-file bundle (main + 5 included staff files; 3729 lines) with unresolved `\include` evaluation, Italian note names, 5 custom Scheme music-functions, 9 tempo macros invoked 13 times in the clarinet staff only, and cross-staff meter changes 3/4 → 2/1 at ~654.25q → 2/4 at ~662.25q. | Out-of-scope research limitation; `still_unsupported_no_registered_proof` | [entry diagnostic](#schubertf-d965-derhirtaufdemfelsen-pid-1554), [MD](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.md), [JSON](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.json) |
+| Saint-Saëns Op. 94 (`morceau-de-concert`) | 27 | Concatenated `\themeAndVarations`/`\adagio`/`\finale` multi-voice score whose section order differs from definition order, with nested simultaneous voices; `\repeat unfold 2 \relative c { ... }` fails because the repeat expander expects an immediate brace; the publisher MIDI tempo map does not encode the source's marked 100 → 60 → 140 BPM timeline at every change. | Out-of-scope research limitation; `still_unsupported_no_registered_proof` | [entry diagnostic](#morceau-de-concert-pid-27), [MD](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.md), [JSON](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.json) |
+
 ## SchubertF-D965-DerHirtAufDemFelsen (PID 1554)
+
+- Structured diagnostic: [BLOCKED-ENTRY-DIAGNOSTICS.md](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.md), [BLOCKED-ENTRY-DIAGNOSTICS.json](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.json).
 
 - Source: `ftp/SchubertF/D965/SchubertF-D965-DerHirtAufDemFelsen/SchubertF-D965-DerHirtAufDemFelsen-lys/SchubertF-D965-DerHirtAufDemFelsen.ly` (371 lines, 14109 bytes, sha256 `698a115461fa3752…`)
 - Registered blocker: Multi-section Schubert D. 965 with nine tempo macros and 3/4->2/1->2/4 meter changes across a dense song voice; macro-invocation timeline not yet registered.
@@ -16,6 +27,7 @@
 
 ## morceau-de-concert (PID 27)
 
+- Structured diagnostic: [BLOCKED-ENTRY-DIAGNOSTICS.md](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.md), [BLOCKED-ENTRY-DIAGNOSTICS.json](../continuation/data/evidence/meter-change-proofs/BLOCKED-ENTRY-DIAGNOSTICS.json).
 - Source: `ftp/Saint-SaensC/O94/morceau-de-concert/morceau-de-concert.ly` (318 lines, 8068 bytes, sha256 `e3585003b05cffb6…`)
 - Registered blocker: Concatenated \themeAndVarations/\adagio/\finale multi-voice score with section ordering differing from definition order and nested simultaneous voices; section-level proof not yet registered.
 - Publisher MIDI: 10 tracks, 5 merged tempo events; track ends (q): [0.0, 0.0, 486.0, 509.0, 526.0, 600.0]
