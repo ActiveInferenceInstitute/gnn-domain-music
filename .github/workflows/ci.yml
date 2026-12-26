@@ -59,7 +59,9 @@ jobs:
         run: |
           PYTHON="$(uv python find '${{ matrix.python-version }}')"
           export PYTHON
-          uv pip install --system --python "$PYTHON" -r playback/requirements-midi.txt
+          uv venv --python "$PYTHON" "$RUNNER_TEMP/playback-env"
+          PYTHON="$RUNNER_TEMP/playback-env/bin/python"
+          uv pip install --python "$PYTHON" -r playback/requirements-midi.txt
           export PYTHONPATH="$PWD:$PWD/playback:$PWD/real_midi:$PWD/vendor"
           "$PYTHON" -m unittest discover -s coupled_midi -p 'test_*.py' -v
           "$PYTHON" -m unittest discover -s playback -p 'test_*.py' -v
