@@ -53,12 +53,12 @@ equations, 9 tables and 16 registered figures (plus the cover).
 ## Render and validate
 
 From a clean checkout of the pinned Template tree, link this project under
-`projects/working/continuation-paper`, then run stage 03 and stage 04:
+`projects/working/gnn-domain-music-continuation`, then run stage 03 and stage 04:
 ```bash
 export ENABLE_PDF=1 ENABLE_HTML=1 ENABLE_SLIDES=0 ENABLE_DOCX=0 ENABLE_EPUB=0
-export SOURCE_DATE_EPOCH=$(git -C /path/to/continuation-paper log -1 --format=%ct)
-python scripts/pipeline/stage_03_render.py --project working/continuation-paper --skip-manuscript-hydration
-python scripts/pipeline/stage_04_validate.py --project working/continuation-paper
+export SOURCE_DATE_EPOCH=$(git -C /path/to/gnn-domain-music-continuation log -1 --format=%ct)
+python scripts/pipeline/stage_03_render.py --project working/gnn-domain-music-continuation --skip-manuscript-hydration
+python scripts/pipeline/stage_04_validate.py --project working/gnn-domain-music-continuation
 ```
 
 All nine validation checks must pass: PDF validation, Transmission bookends,
@@ -66,11 +66,12 @@ Enabled render outputs, Markdown validation, Output structure, Figure
 registry, Evidence registry, Project design overlays, and Artifact manifest.
 Outputs:
 
-- `output/pdf/continuation-paper_combined.pdf` — cover page with title,
-  subtitle, complete author block, date, and embedded cover artwork;
+- `output/pdf/gnn-domain-music-continuation_combined.pdf` — cover page with
+  title, subtitle, complete author block, date, and embedded cover artwork;
   three full-width frontmatter plates; abstract, numbered body sections,
-  auto-numbered formal blocks, equations, body figures, eight tables and
-  references.
+  auto-numbered formal blocks, equations, body figures, nine tables and
+  references. The tracked manuscript copy is
+  `paper/continuation/continuation-manuscript.pdf`.
 - `output/web/index.html` — combined HTML plus split section pages.
 - `output/reports/` — validation report, rendered provenance receipt,
   artifact manifest, evidence registry summary, composition manifest.

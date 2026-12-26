@@ -12,13 +12,13 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# The committed evidence reproduces byte-for-byte on macOS arm64; the Linux
+# The committed evidence reproduces byte-for-byte on macOS 26 arm64; the Linux
 # runner recomputes it with last-digit differences, so the job runs where the
-# recorded bytes were produced. See the pull request for the finding.
+# recorded bytes were produced. The runner image is pinned deliberately.
 jobs:
   reference:
     name: reference (offline replay)
-    runs-on: macos-latest
+    runs-on: macos-26
     timeout-minutes: 15
     strategy:
       fail-fast: false
@@ -28,9 +28,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.7"
+          version: "0.13.12"
           python-version: ${{ matrix.python-version }}
           enable-cache: true
       - name: Locked dependency set
@@ -42,5 +42,25 @@ jobs:
       # never run.
       - name: Round protocol regressions
         run: |
-          export PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
           PYTHONPATH=public_core:vendor:. "$PYTHON" -m unittest gnn_round.test_round -v
+      - name: Exploratory sensitivity suite
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          "$PYTHON" -m unittest discover -s exploratory -p 'test_*.py' -v
+      - name: Registered public ledger replay
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          sh run.sh round verify --all
+      - name: Continuation, playback and real MIDI suites
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          uv pip install --system --python "$PYTHON" -r playback/requirements-midi.txt
+          export PYTHONPATH="$PWD:$PWD/playback:$PWD/real_midi:$PWD/vendor"
+          "$PYTHON" -m unittest discover -s coupled_midi -p 'test_*.py' -v
+          "$PYTHON" -m unittest discover -s playback -p 'test_*.py' -v
+          "$PYTHON" -m unittest discover -s real_midi -p 'test_*.py' -v

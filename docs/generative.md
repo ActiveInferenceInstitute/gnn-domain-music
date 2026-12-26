@@ -11,6 +11,6 @@ The v2 study separates delayed filtering from physical timing control. Run one m
 
 ## Independent microcase recipe
 
-A binary state begins uniform. A signal emitted at beat zero matches state zero with likelihood 0.8 and state one with likelihood 0.2. Its posterior at emission is 0.8. When it arrives at the next beat and is backdated, mix this posterior with the uniform prior using refresh probability 0.25. The resulting `emission_dated_probability` is (0.750.8+0.25(0.5)=0.725). Dating the same observation at delivery gives `delivery_dated_probability` of 0.8.
+A binary state begins uniform. A signal emitted at beat zero matches state zero with likelihood 0.8 and state one with likelihood 0.2. Its posterior at emission is 0.8. When it arrives at the next beat and is backdated, mix this posterior with the uniform prior using refresh probability 0.25. The resulting `emission_dated_probability` is $0.75 \times 0.8 + 0.25 \times 0.5 = 0.725$. Dating the same observation at delivery gives `delivery_dated_probability` of 0.8.
 
 Two voices start at phases −10 and +10 ms. Give them a uniform reference, gain 0.25, retention 0.8 and no disturbance. Correction adds +2.5 ms to the first and −2.5 ms to the second. The next phases are −6 and +6 ms, giving `corrected_spread_ms` equal to 12.
