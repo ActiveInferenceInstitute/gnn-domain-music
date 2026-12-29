@@ -37,6 +37,21 @@ def paired(errors, arms=ARMS):
     }
 
 
+def paired_frame(a, b, ppq, legacy_tick):
+    """Use the exact pulse index for new scores and the original clock for v1."""
+    if "reference_frame" not in a and "reference_frame" not in b:
+        return a[legacy_tick] * 2 // ppq
+    if "reference_frame" not in a or "reference_frame" not in b:
+        raise ValueError("Paired reference frames differ")
+    for target in (a, b):
+        frame = target["reference_frame"]
+        if type(frame) is not int or frame < 0:
+            raise ValueError("Invalid reference frame")
+    if a["reference_frame"] != b["reference_frame"]:
+        raise ValueError("Paired reference frames differ")
+    return a["reference_frame"]
+
+
 def probability_score(metadata, target_frame, candidates=None):
     """Score the onset CDF on the same baseline candidate grid for each arm."""
     if candidates is None:
@@ -73,7 +88,9 @@ def summarize(report, arms=ARMS):
         if not current:
             raise ValueError("An evaluated score mask has no tempo targets")
         rows.extend(current)
-        grid = targets[baseline][0]["reference_grid_tick"] * 2 // ppq
+        grid = paired_frame(
+            targets[baseline][0], targets[conditioned][0], ppq, "reference_grid_tick"
+        )
         before = trial[baseline]
         after = trial[conditioned]
         evaluation_grid = before.get("quarter_starts", before["candidate_starts"])

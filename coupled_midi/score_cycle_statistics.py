@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from statistics import mean, median
 
-from coupled_midi.offquarter_statistics import paired, probability_score
+from coupled_midi.offquarter_statistics import paired, paired_frame, probability_score
 
 ARMS = ("bar", "cycle")
 
@@ -37,7 +37,9 @@ def summarize(report):
         if not current:
             raise ValueError("Every score-cycle mask must register ordered targets")
         rows.extend(current)
-        target_frame = cuts[0]["reference_tick"] * 2 // ppq
+        target_frame = paired_frame(
+            paired_targets[0][0], paired_targets[1][0], ppq, "reference_tick"
+        )
         candidates = trial["activation"][f"{baseline}_starts"]
         masks.append({
             "work": ident, "seed": seed, "targets": len(current),
