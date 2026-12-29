@@ -35,6 +35,34 @@ values across hidden states. RxInfer runs batch smoothing, with results
 checked against an independent forward–backward recursion. Each reported
 native probability is within the public-score audit threshold of 1e-6.
 
+## Score new numeric traces
+
+Use [the pulse scorer](scoring.py) for new analyses. It assigns each tempo
+or meter change to the first scheduled sample at or after the source tick,
+capped at the final frame. At 384 ticks per quarter and two samples per
+quarter, a change at tick 3168 uses the visibility flag at 3264. Its
+matching window and tick error still use 3168.
+
+Each scored change carries its zero-based `reference_frame`. The paired
+statistics use this index directly because the displayed tick may be rounded.
+Archived trials without a frame index retain their original scoring convention.
+
+From the repository root, run `python3.15 -m real_midi.scoring < trial.json`.
+The input is a single JSON object with `detail`, `targets` and `ppq`, as in
+[the synthetic examples](test_scoring.py). Supply `steps_per_quarter` if
+the pulse grid differs from the published two samples per quarter. The
+command reads numeric frames and prints the two sets of metrics and
+single-trial counts. For paired analyses, import `metrics`, `target_recovery`
+and `pooled` from `real_midi.scoring`. Keep trials from different profiles
+separate when pooling.
+
+The reproduction command below and the registered coupled benchmarks pin
+the original [study scorer](study.py). It uses the preceding frame for
+off-grid changes. Its mask counts and reference grid ticks can therefore
+differ from the new scorer. Preserve the archived reports and label any
+rescoring separately. A summary without the original frame masks cannot
+establish corrected counts.
+
 ## Reproduce the study
 
 Use Python 3.14 or 3.15, Mido 1.3.3, and Julia 1.13.4. From the repository root:
