@@ -1,0 +1,91 @@
+name: Extended CI
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public_core/gnn_round/**'
+      - 'exploratory/**'
+      - 'playback/**'
+      - 'real_midi/**'
+      - 'coupled_midi/**'
+      - 'playback/requirements-midi.txt'
+      - '.github/workflows/extended.yml'
+  pull_request:
+    paths:
+      - 'public_core/gnn_round/**'
+      - 'exploratory/**'
+      - 'playback/**'
+      - 'real_midi/**'
+      - 'coupled_midi/**'
+      - 'playback/requirements-midi.txt'
+      - '.github/workflows/extended.yml'
+  schedule:
+    # Weekly drift run for the extended suites even without matching changes.
+    - cron: "47 6 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Extended suites moved out of the fast reference lane: round-protocol
+# regressions, exploratory sensitivity, and continuation/playback/real MIDI.
+# They run when their inputs change, on the weekly schedule, or on dispatch.
+# The lane stays on macOS 26 because these suites were validated there; the
+# playback virtual environment is cached and keyed on its requirements file so
+# cached legs skip recreating the venv and reinstalling mido.
+jobs:
+  extended:
+    name: extended (exploratory, round and MIDI)
+    runs-on: macos-26
+    timeout-minutes: 15
+    strategy:
+      fail-fast: true
+      matrix:
+        python-version: ["3.14", "3.15"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.12"
+          python-version: ${{ matrix.python-version }}
+          enable-cache: true
+      # `run.sh check` discovers tests/ only; the round-protocol suite lives
+      # under public_core/gnn_round/, so without this step its regressions
+      # never run.
+      - name: Round protocol regressions
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          PYTHONPATH=public_core:vendor:. "$PYTHON" -m unittest gnn_round.test_round -v
+      - name: Exploratory sensitivity suite
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          "$PYTHON" -m unittest discover -s exploratory -p 'test_*.py' -v
+      - name: Restore cached playback environment
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/playback-env
+          key: playback-env-${{ runner.os }}-${{ runner.arch }}-py${{ matrix.python-version }}-${{ hashFiles('playback/requirements-midi.txt') }}
+      - name: Continuation, playback and real MIDI suites
+        run: |
+          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          export PYTHON
+          playback="$RUNNER_TEMP/playback-env/bin/python"
+          if [ ! -x "$playback" ] || ! "$playback" -c 'import mido' 2>/dev/null; then
+            rm -rf "$RUNNER_TEMP/playback-env"
+            uv venv --python "$PYTHON" "$RUNNER_TEMP/playback-env"
+            uv pip install --python "$playback" -r playback/requirements-midi.txt
+          fi
+          PYTHON="$playback"
+          export PYTHONPATH="$PWD:$PWD/playback:$PWD/real_midi:$PWD/vendor"
+          "$PYTHON" -m unittest discover -s coupled_midi -p 'test_*.py' -v
+          "$PYTHON" -m unittest discover -s playback -p 'test_*.py' -v
+          "$PYTHON" -m unittest discover -s real_midi -p 'test_*.py' -v

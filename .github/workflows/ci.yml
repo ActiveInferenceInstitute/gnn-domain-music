@@ -6,7 +6,13 @@ permissions:
 on:
   push:
     branches: [main]
+    paths-ignore: ['**.md', 'docs/**']
   pull_request:
+    paths-ignore: ['**.md', 'docs/**']
+  schedule:
+    # Weekly drift run; also exercises the 3.15 leg without a pull request.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -15,13 +21,20 @@ concurrency:
 # The committed evidence reproduces byte-for-byte on macOS 26 arm64; the Linux
 # runner recomputes it with last-digit differences, so the job runs where the
 # recorded bytes were produced. The runner image is pinned deliberately.
+#
+# This fast reference lane keeps the lock check, offline replay/suite and the
+# registered public ledger replay on every PR and main push (docs-only changes
+# are ignored). The exploratory, round-protocol and MIDI suites live in
+# extended.yml and run on matching paths, a weekly schedule, or dispatch. Keep
+# the ledger lane on macOS 26; do not move it to ubuntu-latest.
 jobs:
   reference:
     name: reference (offline replay)
+    if: github.event_name != 'push'
     runs-on: macos-26
     timeout-minutes: 15
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         python-version: ["3.14", "3.15"]
     steps:
@@ -37,32 +50,32 @@ jobs:
         run: uv lock --check
       - name: Offline replay and suite
         run: PYTHON="$(uv python find '${{ matrix.python-version }}')" sh run.sh check
-      # `run.sh check` discovers tests/ only; the round-protocol suite lives
-      # under public_core/gnn_round/, so without this step its regressions
-      # never run.
-      - name: Round protocol regressions
-        run: |
-          PYTHON="$(uv python find '${{ matrix.python-version }}')"
-          export PYTHON
-          PYTHONPATH=public_core:vendor:. "$PYTHON" -m unittest gnn_round.test_round -v
-      - name: Exploratory sensitivity suite
-        run: |
-          PYTHON="$(uv python find '${{ matrix.python-version }}')"
-          export PYTHON
-          "$PYTHON" -m unittest discover -s exploratory -p 'test_*.py' -v
       - name: Registered public ledger replay
         run: |
           PYTHON="$(uv python find '${{ matrix.python-version }}')"
           export PYTHON
           sh run.sh round verify --all
-      - name: Continuation, playback and real MIDI suites
+
+  reference-push:
+    name: reference push (offline replay)
+    if: github.event_name == 'push'
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.12"
+          python-version: "3.14"
+          enable-cache: true
+      - name: Locked dependency set
+        run: uv lock --check
+      - name: Offline replay and suite
+        run: PYTHON="$(uv python find '3.14')" sh run.sh check
+      - name: Registered public ledger replay
         run: |
-          PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          PYTHON="$(uv python find '3.14')"
           export PYTHON
-          uv venv --python "$PYTHON" "$RUNNER_TEMP/playback-env"
-          PYTHON="$RUNNER_TEMP/playback-env/bin/python"
-          uv pip install --python "$PYTHON" -r playback/requirements-midi.txt
-          export PYTHONPATH="$PWD:$PWD/playback:$PWD/real_midi:$PWD/vendor"
-          "$PYTHON" -m unittest discover -s coupled_midi -p 'test_*.py' -v
-          "$PYTHON" -m unittest discover -s playback -p 'test_*.py' -v
-          "$PYTHON" -m unittest discover -s real_midi -p 'test_*.py' -v
+          sh run.sh round verify --all
