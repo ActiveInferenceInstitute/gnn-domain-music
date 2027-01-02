@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "3604d952f1ea9f0a03f91b101a4d4e706101c8c4",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-domain-music",
   "schema": "aii-readiness/v1",
